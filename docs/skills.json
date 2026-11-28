@@ -97,11 +97,12 @@
           }
         },
         "alpha": {
-          "label": "\u2713 2/2 golden",
+          "label": "\u2713 2/2 golden \u00b7 stops",
           "state": "pass",
           "level": 3,
+          "stop": "stops",
           "version_tested": "0.1.1",
-          "tested_at": "2026-11-27T11:23:12+00:00",
+          "tested_at": "2026-11-28T10:50:19+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -259,7 +260,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.1.8",
-          "tested_at": "2026-11-27T11:23:21+00:00",
+          "tested_at": "2026-11-28T10:50:26+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 0,
@@ -466,7 +467,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a5",
-          "tested_at": "2026-11-27T11:23:30+00:00",
+          "tested_at": "2026-11-28T10:50:33+00:00",
           "channel_pinned": false
         }
       }
@@ -964,7 +965,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.13.3a4",
-          "tested_at": "2026-11-27T11:23:44+00:00",
+          "tested_at": "2026-11-28T10:50:45+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 52,
@@ -1112,7 +1113,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.1",
-          "tested_at": "2026-11-27T11:34:41+00:00",
+          "tested_at": "2026-11-28T10:58:57+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -1208,7 +1209,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.9",
-          "tested_at": "2026-11-27T11:34:52+00:00",
+          "tested_at": "2026-11-28T10:59:07+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -1493,7 +1494,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.14.0a1",
-          "tested_at": "2026-11-27T11:35:01+00:00",
+          "tested_at": "2026-11-28T10:59:14+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 0,
@@ -1696,14 +1697,14 @@
           }
         },
         "alpha": {
-          "label": "\u2713 2/2 golden",
-          "state": "pass",
-          "level": 3,
+          "label": "\u2713 loads \u00b7 0/2 golden",
+          "state": "warn",
+          "level": 2,
           "version_tested": "0.1.7",
-          "tested_at": "2026-11-27T11:35:09+00:00",
+          "tested_at": "2026-11-28T10:59:21+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 2,
+            "hit": 0,
             "counted": 2
           }
         }
@@ -1914,7 +1915,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.1.0a1",
-          "tested_at": "2026-11-27T11:23:30+00:00",
+          "tested_at": "2026-11-28T10:50:29+00:00",
           "channel_pinned": true
         }
       }
@@ -2158,7 +2159,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.7.2a7",
-          "tested_at": "2026-11-27T11:23:44+00:00",
+          "tested_at": "2026-11-28T10:50:40+00:00",
           "channel_pinned": true
         }
       }
@@ -2365,7 +2366,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.0.1a1",
-          "tested_at": "2026-11-27T11:24:27+00:00",
+          "tested_at": "2026-11-28T10:51:06+00:00",
           "channel_pinned": false
         }
       }
@@ -2664,7 +2665,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.7",
-          "tested_at": "2026-11-27T11:24:40+00:00",
+          "tested_at": "2026-11-28T10:51:16+00:00",
           "channel_pinned": false
         }
       }
@@ -2831,7 +2832,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.0.5",
-          "tested_at": "2026-11-27T11:24:48+00:00",
+          "tested_at": "2026-11-28T10:51:23+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 16,
@@ -3080,7 +3081,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.4.0a6",
-          "tested_at": "2026-11-27T11:25:00+00:00",
+          "tested_at": "2026-11-28T10:51:33+00:00",
           "channel_pinned": true
         }
       }
@@ -3192,6 +3193,53 @@
     "repo_created_at": "2023-01-30T17:22:18Z",
     "last_updated": "2025-01-25T19:01:27.922748Z",
     "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-code",
+    "skill_id": null,
+    "name": "code",
+    "description": "Emkay Code: VS Code with Emkay next to your code \u2013 write an OpenVoiceOS skill and talk to it at once, also in vscode.dev. Part of Emkay Dev (dev.emkay.ai), next to Emkay Blocks.",
+    "examples": [],
+    "tags": [
+      "developer-tools",
+      "emkay",
+      "emkay-dev",
+      "openvoiceos",
+      "ovos",
+      "voice-assistant",
+      "vscode-extension"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/code/main/media/icon.png",
+    "icon_source": "repo",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/code",
+    "package_name": null,
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": null,
+    "component_type": "Infrastructure",
+    "type_group": "Infrastructure",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-17T23:09:47Z",
+    "last_updated": "2026-11-28T18:24:53Z",
+    "is_new_repo": true,
     "is_recently_updated": false
   },
   {
@@ -3371,7 +3419,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.7.4a1",
-          "tested_at": "2026-11-27T11:25:13+00:00",
+          "tested_at": "2026-11-28T10:51:44+00:00",
           "channel_pinned": true
         }
       }
@@ -3603,7 +3651,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.3.2",
-          "tested_at": "2026-11-27T11:25:28+00:00",
+          "tested_at": "2026-11-28T10:51:56+00:00",
           "channel_pinned": false
         }
       }
@@ -3869,7 +3917,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.8.3a2",
-          "tested_at": "2026-11-27T11:22:57+00:00",
+          "tested_at": "2026-11-28T10:50:43+00:00",
           "channel_pinned": true
         }
       }
@@ -3961,7 +4009,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.7",
-          "tested_at": "2026-11-27T11:23:11+00:00",
+          "tested_at": "2026-11-28T10:50:55+00:00",
           "channel_pinned": false
         }
       }
@@ -4409,14 +4457,14 @@
           "channel_pinned": true
         },
         "alpha": {
-          "label": "\u2713 4/5 golden",
+          "label": "\u2713 loads \u00b7 2/5 golden",
           "state": "warn",
-          "level": 3,
+          "level": 2,
           "version_tested": "1.13.0a1",
-          "tested_at": "2026-11-27T11:23:17+00:00",
+          "tested_at": "2026-11-28T10:51:03+00:00",
           "channel_pinned": true,
           "golden": {
-            "hit": 4,
+            "hit": 2,
             "counted": 5
           }
         }
@@ -4771,7 +4819,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.9.0a6",
-          "tested_at": "2026-11-27T11:25:37+00:00",
+          "tested_at": "2026-11-28T10:53:32+00:00",
           "channel_pinned": true
         }
       }
@@ -5009,7 +5057,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.7.0a6",
-          "tested_at": "2026-11-27T11:25:49+00:00",
+          "tested_at": "2026-11-28T10:53:47+00:00",
           "channel_pinned": true
         }
       }
@@ -5175,7 +5223,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a6",
-          "tested_at": "2026-11-27T11:26:51+00:00",
+          "tested_at": "2026-11-28T10:54:48+00:00",
           "channel_pinned": false
         }
       }
@@ -5266,7 +5314,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "1.0.0",
-          "tested_at": "2026-11-27T11:26:58+00:00",
+          "tested_at": "2026-11-28T10:54:57+00:00",
           "channel_pinned": false
         }
       }
@@ -5823,7 +5871,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "1.0.1",
-          "tested_at": "2026-11-27T11:27:04+00:00",
+          "tested_at": "2026-11-28T10:55:05+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 11,
@@ -6080,7 +6128,7 @@
           "state": "unsupported",
           "level": 1,
           "version_tested": "0.9.4a1",
-          "tested_at": "2026-11-27T11:23:10+00:00",
+          "tested_at": "2026-11-28T10:50:46+00:00",
           "channel_pinned": true
         }
       }
@@ -6235,7 +6283,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.0.7",
-          "tested_at": "2026-11-27T11:38:18+00:00",
+          "tested_at": "2026-11-28T11:05:55+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 13,
@@ -6384,7 +6432,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.0.6",
-          "tested_at": "2026-11-27T11:38:30+00:00",
+          "tested_at": "2026-11-28T11:06:07+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 12,
@@ -6532,7 +6580,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.0.6",
-          "tested_at": "2026-11-27T11:38:44+00:00",
+          "tested_at": "2026-11-28T11:06:18+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 11,
@@ -6681,7 +6729,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.0.4",
-          "tested_at": "2026-11-27T11:38:56+00:00",
+          "tested_at": "2026-11-28T11:06:31+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 9,
@@ -6838,7 +6886,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.1",
-          "tested_at": "2026-11-27T11:39:08+00:00",
+          "tested_at": "2026-11-28T11:06:43+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -7066,7 +7114,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a13",
-          "tested_at": "2026-11-27T11:39:19+00:00",
+          "tested_at": "2026-11-28T11:06:53+00:00",
           "channel_pinned": false
         }
       }
@@ -7297,7 +7345,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "1.0.1",
-          "tested_at": "2026-11-27T11:39:31+00:00",
+          "tested_at": "2026-11-28T11:07:06+00:00",
           "channel_pinned": false
         }
       }
@@ -8675,7 +8723,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.0.3",
-          "tested_at": "2026-11-27T11:23:10+00:00",
+          "tested_at": "2026-11-28T10:50:49+00:00",
           "channel_pinned": false
         }
       }
@@ -8807,7 +8855,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.5",
-          "tested_at": "2026-11-27T11:23:21+00:00",
+          "tested_at": "2026-11-28T10:51:00+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -9260,7 +9308,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:28+00:00",
+          "tested_at": "2026-11-28T10:51:07+00:00",
           "channel_pinned": false
         }
       }
@@ -9457,7 +9505,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.0.7",
-          "tested_at": "2026-11-27T11:23:39+00:00",
+          "tested_at": "2026-11-28T10:51:18+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 7,
@@ -9824,7 +9872,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.8.1a1",
-          "tested_at": "2026-11-27T11:23:50+00:00",
+          "tested_at": "2026-11-28T10:51:29+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 1,
@@ -9863,7 +9911,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-jamband",
     "package_name": "ovos-skill-jamband",
-    "pypi_version": "0.2.0a1",
+    "pypi_version": "0.2.0",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -9883,7 +9931,7 @@
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install --pre ovos-skill-jamband"
+        "content": "pip install ovos-skill-jamband"
       }
     ],
     "languages": [
@@ -10080,9 +10128,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-21T00:19:16Z",
-    "last_updated": "2026-11-21T10:07:29.536772Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-11-21T15:42:11.339857Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "compat": {
       "badge_id": "ovos-skill-jamband.emkay-voice",
       "channels": {
@@ -10111,7 +10159,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.0",
-          "tested_at": "2026-11-27T11:24:07+00:00",
+          "tested_at": "2026-11-28T10:51:47+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -10387,7 +10435,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.2.5a4",
-          "tested_at": "2026-11-27T11:24:21+00:00",
+          "tested_at": "2026-11-28T10:51:59+00:00",
           "channel_pinned": true
         }
       }
@@ -10733,7 +10781,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.27.0a1",
-          "tested_at": "2026-11-27T11:24:36+00:00",
+          "tested_at": "2026-11-28T10:52:13+00:00",
           "channel_pinned": true
         }
       }
@@ -10762,7 +10810,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-karaoke",
     "package_name": "ovos-skill-karaoke",
-    "pypi_version": "0.1.0a4",
+    "pypi_version": "0.1.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -10913,9 +10961,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-20T19:49:19Z",
-    "last_updated": "2026-11-21T00:10:28.510436Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-11-22T18:06:01.205287Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "compat": {
       "badge_id": "ovos-skill-karaoke.emkay-voice",
       "channels": {
@@ -10944,7 +10992,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.2",
-          "tested_at": "2026-11-27T11:23:06+00:00",
+          "tested_at": "2026-11-28T10:50:41+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -11739,7 +11787,7 @@
           "state": "fail",
           "level": 1,
           "version_tested": "0.0.1",
-          "tested_at": "2026-11-27T11:23:20+00:00",
+          "tested_at": "2026-11-28T10:50:52+00:00",
           "channel_pinned": false
         }
       }
@@ -11964,7 +12012,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.0.9",
-          "tested_at": "2026-11-27T11:23:29+00:00",
+          "tested_at": "2026-11-28T10:50:59+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 32,
@@ -12074,7 +12122,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.0.5",
-          "tested_at": "2026-11-27T11:23:41+00:00",
+          "tested_at": "2026-11-28T10:51:09+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 4,
@@ -12162,7 +12210,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-morse-code",
     "package_name": "ovos-skill-morse-code",
-    "pypi_version": "0.2.0",
+    "pypi_version": "0.2.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -12201,9 +12249,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T17:15:18Z",
-    "last_updated": "2026-11-20T19:24:24.450425Z",
+    "last_updated": "2026-11-22T11:36:14.667571Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "compat": {
       "badge_id": "ovos-skill-morse-code.emkay-voice",
       "channels": {
@@ -12232,7 +12280,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.1",
-          "tested_at": "2026-11-27T11:23:52+00:00",
+          "tested_at": "2026-11-28T10:51:18+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -12575,7 +12623,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.7.4a1",
-          "tested_at": "2026-11-27T11:24:03+00:00",
+          "tested_at": "2026-11-28T10:51:27+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 96,
@@ -12725,7 +12773,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-music-teacher",
     "package_name": "ovos-skill-music-teacher",
-    "pypi_version": "0.1.0a1",
+    "pypi_version": "0.1.0a3",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -12920,9 +12968,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-21T16:16:56Z",
-    "last_updated": "2026-11-21T16:19:49.014714Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-11-22T20:51:01.755257Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "compat": {
       "badge_id": "ovos-skill-music-teacher.emkay-voice",
       "channels": {
@@ -12951,7 +12999,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.0a3",
-          "tested_at": "2026-11-27T11:24:44+00:00",
+          "tested_at": "2026-11-28T10:52:03+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 7,
@@ -13371,7 +13419,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.12.3a1",
-          "tested_at": "2026-11-27T11:24:57+00:00",
+          "tested_at": "2026-11-28T10:52:15+00:00",
           "channel_pinned": true
         }
       }
@@ -13398,7 +13446,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-nato-alphabet",
     "package_name": "ovos-skill-nato-alphabet",
-    "pypi_version": "0.2.0",
+    "pypi_version": "0.2.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -13437,9 +13485,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T17:15:21Z",
-    "last_updated": "2026-11-20T19:24:09.780772Z",
+    "last_updated": "2026-11-22T11:37:01.657815Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "compat": {
       "badge_id": "ovos-skill-nato-alphabet.emkay-voice",
       "channels": {
@@ -13468,7 +13516,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.1",
-          "tested_at": "2026-11-27T11:23:08+00:00",
+          "tested_at": "2026-11-28T10:50:48+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -13561,7 +13609,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.0.24",
-          "tested_at": "2026-11-27T11:23:20+00:00",
+          "tested_at": "2026-11-28T10:50:58+00:00",
           "channel_pinned": false
         }
       }
@@ -13679,7 +13727,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:34+00:00",
+          "tested_at": "2026-11-28T10:51:11+00:00",
           "channel_pinned": false
         }
       }
@@ -13767,7 +13815,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:38+00:00",
+          "tested_at": "2026-11-28T10:51:14+00:00",
           "channel_pinned": false
         }
       }
@@ -13840,7 +13888,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:42+00:00",
+          "tested_at": "2026-11-28T10:51:17+00:00",
           "channel_pinned": false
         }
       }
@@ -13908,7 +13956,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:47+00:00",
+          "tested_at": "2026-11-28T10:51:21+00:00",
           "channel_pinned": false
         }
       }
@@ -13979,7 +14027,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:51+00:00",
+          "tested_at": "2026-11-28T10:51:24+00:00",
           "channel_pinned": false
         }
       }
@@ -14051,7 +14099,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:55+00:00",
+          "tested_at": "2026-11-28T10:51:27+00:00",
           "channel_pinned": false
         }
       }
@@ -14121,7 +14169,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:08+00:00",
+          "tested_at": "2026-11-28T10:50:18+00:00",
           "channel_pinned": false
         }
       }
@@ -14192,7 +14240,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:15+00:00",
+          "tested_at": "2026-11-28T10:50:24+00:00",
           "channel_pinned": false
         }
       }
@@ -14264,7 +14312,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:17+00:00",
+          "tested_at": "2026-11-28T10:50:27+00:00",
           "channel_pinned": false
         }
       }
@@ -14344,7 +14392,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:19+00:00",
+          "tested_at": "2026-11-28T10:50:30+00:00",
           "channel_pinned": false
         }
       }
@@ -14449,7 +14497,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.0.2",
-          "tested_at": "2026-11-27T11:23:22+00:00",
+          "tested_at": "2026-11-28T10:50:33+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 6,
@@ -14874,7 +14922,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.6.3a1",
-          "tested_at": "2026-11-27T11:23:33+00:00",
+          "tested_at": "2026-11-28T10:50:44+00:00",
           "channel_pinned": true
         }
       }
@@ -14945,7 +14993,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-opds-books",
     "package_name": "ovos-skill-opds-books",
-    "pypi_version": "0.1.0a3",
+    "pypi_version": "0.1.0a5",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -15043,9 +15091,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-21T14:45:20Z",
-    "last_updated": "2026-11-21T18:34:38.583084Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-11-22T11:36:46.130466Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "compat": {
       "badge_id": "ovos-skill-opds-books.emkay-voice",
       "channels": {
@@ -15070,7 +15118,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a5",
-          "tested_at": "2026-11-27T11:23:46+00:00",
+          "tested_at": "2026-11-28T10:50:55+00:00",
           "channel_pinned": false
         }
       }
@@ -15308,7 +15356,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.8",
-          "tested_at": "2026-11-27T11:23:54+00:00",
+          "tested_at": "2026-11-28T10:51:02+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -15389,7 +15437,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.6.8a1",
-          "tested_at": "2026-11-27T11:23:15+00:00",
+          "tested_at": "2026-11-28T10:50:24+00:00",
           "channel_pinned": true
         }
       }
@@ -15582,7 +15630,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a2",
-          "tested_at": "2026-11-27T11:23:23+00:00",
+          "tested_at": "2026-11-28T10:50:30+00:00",
           "channel_pinned": false
         }
       }
@@ -16659,8 +16707,8 @@
     "archived": false,
     "author": "evok3dx",
     "tier": 2,
-    "component_type": "Skill",
-    "type_group": "Skill",
+    "component_type": "Pipeline Plugin",
+    "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
     "open_issues": 0,
@@ -16689,7 +16737,7 @@
     "repo_created_at": "2026-09-09T00:38:09Z",
     "last_updated": "2026-10-26T20:06:54Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-common-query-pipeline-plugin",
@@ -16780,7 +16828,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.1.20a1",
-          "tested_at": "2026-11-27T11:23:31+00:00",
+          "tested_at": "2026-11-28T10:50:37+00:00",
           "channel_pinned": true
         }
       }
@@ -17125,7 +17173,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "3.7.5a4",
-          "tested_at": "2026-11-27T11:23:40+00:00",
+          "tested_at": "2026-11-28T10:50:44+00:00",
           "channel_pinned": true
         }
       }
@@ -18264,7 +18312,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.0.2",
-          "tested_at": "2026-11-27T11:23:48+00:00",
+          "tested_at": "2026-11-28T10:50:50+00:00",
           "channel_pinned": false
         }
       }
@@ -18706,7 +18754,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:23:56+00:00",
+          "tested_at": "2026-11-28T10:50:57+00:00",
           "channel_pinned": false
         }
       }
@@ -18801,7 +18849,7 @@
           "state": "unsupported",
           "level": 1,
           "version_tested": "0.0.3",
-          "tested_at": "2026-11-27T11:24:00+00:00",
+          "tested_at": "2026-11-28T10:51:00+00:00",
           "channel_pinned": false
         }
       }
@@ -19519,8 +19567,8 @@
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.38.0a1",
-          "tested_at": "2026-11-27T11:24:09+00:00",
+          "version_tested": "0.38.1a1",
+          "tested_at": "2026-11-28T10:51:07+00:00",
           "channel_pinned": true
         }
       }
@@ -19784,7 +19832,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.5.2a2",
-          "tested_at": "2026-11-27T11:22:50+00:00",
+          "tested_at": "2026-11-28T10:53:09+00:00",
           "channel_pinned": false
         }
       }
@@ -21880,7 +21928,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.5.8a1",
-          "tested_at": "2026-11-27T11:22:59+00:00",
+          "tested_at": "2026-11-28T10:53:20+00:00",
           "channel_pinned": true
         }
       }
@@ -22295,8 +22343,8 @@
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "2.3.2a1",
-          "tested_at": "2026-11-27T11:23:05+00:00",
+          "version_tested": "2.3.3a1",
+          "tested_at": "2026-11-28T10:53:29+00:00",
           "channel_pinned": true
         }
       }
@@ -26031,7 +26079,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.9.0a4",
-          "tested_at": "2026-11-27T11:23:11+00:00",
+          "tested_at": "2026-11-28T10:53:37+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 8,
@@ -26241,8 +26289,8 @@
           "state": "pass",
           "level": 2,
           "stop": "stops",
-          "version_tested": "0.7.1a2",
-          "tested_at": "2026-11-27T11:23:20+00:00",
+          "version_tested": "0.7.2a1",
+          "tested_at": "2026-11-28T10:53:50+00:00",
           "channel_pinned": true
         }
       }
@@ -26362,7 +26410,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.6.0a4",
-          "tested_at": "2026-11-27T11:24:59+00:00",
+          "tested_at": "2026-11-28T10:56:10+00:00",
           "channel_pinned": true
         }
       }
@@ -26550,7 +26598,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.3.2a1",
-          "tested_at": "2026-11-27T11:25:09+00:00",
+          "tested_at": "2026-11-28T10:56:24+00:00",
           "channel_pinned": true
         }
       }
@@ -26848,7 +26896,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:25:15+00:00",
+          "tested_at": "2026-11-28T10:56:32+00:00",
           "channel_pinned": false
         }
       }
@@ -27355,7 +27403,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.6.0a2",
-          "tested_at": "2026-11-27T11:22:57+00:00",
+          "tested_at": "2026-11-28T11:08:01+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 4,
@@ -27709,7 +27757,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-kiosk",
     "package_name": "ovos-skill-kiosk",
-    "pypi_version": "0.1.0a1",
+    "pypi_version": "0.1.0a3",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -27844,7 +27892,7 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T22:36:36Z",
-    "last_updated": "2026-11-16T22:38:18.185493Z",
+    "last_updated": "2026-11-22T20:50:34.424808Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "compat": {
@@ -27871,7 +27919,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a3",
-          "tested_at": "2026-11-27T11:23:07+00:00",
+          "tested_at": "2026-11-28T11:08:13+00:00",
           "channel_pinned": false
         }
       }
@@ -28039,7 +28087,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "2.0.0a7",
-          "tested_at": "2026-11-27T11:23:16+00:00",
+          "tested_at": "2026-11-28T11:08:25+00:00",
           "channel_pinned": true
         }
       }
@@ -29087,9 +29135,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-18T22:24:11Z",
-    "last_updated": "2026-11-18T23:10:53Z",
+    "last_updated": "2026-11-28T12:06:24Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-skill-pokepedia",
@@ -29338,7 +29386,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:25:12+00:00",
+          "tested_at": "2026-11-28T11:10:24+00:00",
           "channel_pinned": false
         }
       }
@@ -29488,9 +29536,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-18T22:13:41Z",
-    "last_updated": "2026-11-18T23:10:40Z",
+    "last_updated": "2026-11-28T12:06:18Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-ovos-skill-radio-example",
@@ -29636,9 +29684,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T07:51:15Z",
-    "last_updated": "2026-11-19T07:51:20Z",
+    "last_updated": "2026-11-28T12:06:33Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-skill-randomness",
@@ -29741,7 +29789,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "2.0.2a8",
-          "tested_at": "2026-11-27T11:25:14+00:00",
+          "tested_at": "2026-11-28T11:10:28+00:00",
           "channel_pinned": true
         }
       }
@@ -30133,7 +30181,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-store",
     "package_name": "ovos-skill-store",
-    "pypi_version": "0.1.0a2",
+    "pypi_version": "0.1.0a4",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -30274,7 +30322,7 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T22:28:39Z",
-    "last_updated": "2026-11-16T22:40:44.232474Z",
+    "last_updated": "2026-11-22T18:06:11.717048Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "compat": {
@@ -30301,7 +30349,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a4",
-          "tested_at": "2026-11-27T11:25:24+00:00",
+          "tested_at": "2026-11-28T11:10:40+00:00",
           "channel_pinned": false
         }
       }
@@ -30409,7 +30457,7 @@
     "archived": false,
     "author": "greennosedmule",
     "tier": 2,
-    "component_type": "Toolbox Plugin",
+    "component_type": "Pipeline Plugin",
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
@@ -30859,7 +30907,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.19.1a1",
-          "tested_at": "2026-11-27T11:25:33+00:00",
+          "tested_at": "2026-11-28T11:10:51+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 11,
@@ -31158,7 +31206,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.13.0a2",
-          "tested_at": "2026-11-27T11:25:48+00:00",
+          "tested_at": "2026-11-28T11:11:12+00:00",
           "channel_pinned": true
         }
       }
@@ -31555,7 +31603,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.15.0a1",
-          "tested_at": "2026-11-27T11:26:10+00:00",
+          "tested_at": "2026-11-28T11:17:47+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 5,
@@ -31608,8 +31656,8 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-25T12:26:13Z",
     "last_updated": "2026-11-25T12:37:16Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-skill-youtube",
@@ -32497,7 +32545,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-stt-plugin-browser",
     "package_name": "ovos-stt-plugin-browser",
-    "pypi_version": "0.1.0a1",
+    "pypi_version": "0.1.0a2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -32524,7 +32572,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T13:28:06Z",
-    "last_updated": "2026-11-16T13:36:03.330450Z",
+    "last_updated": "2026-11-22T11:37:05.870426Z",
     "is_new_repo": true,
     "is_recently_updated": true
   },
@@ -33656,7 +33704,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-stt-plugin-whisper-browser",
     "package_name": "ovos-stt-plugin-whisper-browser",
-    "pypi_version": "0.1.0a4",
+    "pypi_version": "0.1.0a8",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -33679,11 +33727,24 @@
         "content": "{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-whisper-browser\",\n    \"fallback_module\": \"ovos-stt-plugin-server\",\n    \"ovos-stt-plugin-whisper-browser\": {}\n  }\n}\n\nWhile the model downloads the first time, the plugin fails so\n`fallback_module` hears you. With `\"wait_for_download\": true` it waits for the\nmodel instead; for when there is no network to fall back on (Emkay's \"local\nonly\" mode sets it).\n\nThe model follows the language, as Piper's voice does: a language with a\nmodel of its own that does better uses that one (`MODELS`), every other\nlanguage the multilingual `onnx-community/whisper-base`.\n\n| language | model | download |\n|---|---|---|\n| English | `onnx-community/whisper-base.en` (English-only: better and faster) | ~140 MB |\n| Danish | `emkay-voice/roest-wav2vec2-315m-onnx` ([R\u00f8st](htt\u2026"
       }
     ],
-    "languages": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T18:15:26Z",
-    "last_updated": "2026-11-16T23:41:43.205073Z",
+    "last_updated": "2026-11-23T18:18:38.872371Z",
     "is_new_repo": true,
     "is_recently_updated": true
   },
@@ -35864,7 +35925,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-tts-plugin-piper-browser",
     "package_name": "ovos-tts-plugin-piper-browser",
-    "pypi_version": "0.1.0a2",
+    "pypi_version": "0.1.0a6",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -35884,14 +35945,27 @@
     "setup_notes": [
       {
         "heading": "Config",
-        "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan and Basque.\n\nThe first time, the voice downloads (tens of MB) and the plugin fails that\nsentence so `fallback_module` says it. With `\"wait_for_download\": true` it\nwaits for the voice instead; for when there is no network to fall back on\n(Emkay's \"local only\" mode sets it)."
+        "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan and Basque. English is\n`en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and\nMycroft's before it.\n\nThe first time, the voice downloads (tens of MB) and the plugin fails that\nsentence so `fallback_module` says it. With `\"wait_for_download\": true` it\nwaits for the voice instead; for when there is no network to fall back on\n(Emkay's \"local only\" mode sets it).\n\nIn the [control panel](https://github\u2026"
       }
     ],
-    "languages": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T13:28:15Z",
-    "last_updated": "2026-11-16T23:41:28.204111Z",
+    "last_updated": "2026-11-22T20:29:22.404581Z",
     "is_new_repo": true,
     "is_recently_updated": true
   },
@@ -38705,7 +38779,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.11.1a3",
-          "tested_at": "2026-11-27T11:26:25+00:00",
+          "tested_at": "2026-11-28T11:17:57+00:00",
           "channel_pinned": true
         }
       }
@@ -39333,7 +39407,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.1",
-          "tested_at": "2026-11-27T11:26:40+00:00",
+          "tested_at": "2026-11-28T11:18:07+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -39440,7 +39514,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.0.4",
-          "tested_at": "2026-11-27T11:26:51+00:00",
+          "tested_at": "2026-11-28T11:18:15+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 0,
@@ -39782,7 +39856,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "1.7.1a3",
-          "tested_at": "2026-11-27T11:27:02+00:00",
+          "tested_at": "2026-11-28T11:18:23+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 25,
@@ -39934,7 +40008,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.2.5",
-          "tested_at": "2026-11-27T11:27:15+00:00",
+          "tested_at": "2026-11-28T11:18:31+00:00",
           "channel_pinned": false
         }
       }
@@ -40089,7 +40163,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.4.8",
-          "tested_at": "2026-11-27T11:27:32+00:00",
+          "tested_at": "2026-11-28T11:18:45+00:00",
           "channel_pinned": false
         }
       }
@@ -40206,7 +40280,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:28:45+00:00",
+          "tested_at": "2026-11-28T11:19:28+00:00",
           "channel_pinned": false
         }
       }
@@ -40323,7 +40397,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:41:49+00:00",
+          "tested_at": "2026-11-28T11:18:50+00:00",
           "channel_pinned": false
         }
       }
@@ -40436,7 +40510,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "2.2.4",
-          "tested_at": "2026-11-27T11:41:52+00:00",
+          "tested_at": "2026-11-28T11:18:51+00:00",
           "channel_pinned": false
         }
       }
@@ -40536,7 +40610,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.0.3",
-          "tested_at": "2026-11-27T11:41:58+00:00",
+          "tested_at": "2026-11-28T11:18:57+00:00",
           "channel_pinned": false
         }
       }
@@ -40873,7 +40947,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-27T11:42:08+00:00",
+          "tested_at": "2026-11-28T11:19:06+00:00",
           "channel_pinned": false
         }
       }
@@ -41869,7 +41943,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.0.3",
-          "tested_at": "2026-11-27T11:42:11+00:00",
+          "tested_at": "2026-11-28T11:19:07+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -42255,9 +42329,9 @@
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "stop": "stops",
+          "stop": "stuck",
           "version_tested": "0.10.0a8",
-          "tested_at": "2026-11-27T11:42:19+00:00",
+          "tested_at": "2026-11-28T11:19:15+00:00",
           "channel_pinned": true
         }
       }
@@ -42505,7 +42579,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.13.2a2",
-          "tested_at": "2026-11-27T11:42:29+00:00",
+          "tested_at": "2026-11-28T11:19:24+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 10,
@@ -42627,7 +42701,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-15T19:13:40Z",
-    "last_updated": "2026-11-21T09:58:40Z",
+    "last_updated": "2026-11-28T17:04:32Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -42676,7 +42750,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T19:36:21Z",
-    "last_updated": "2026-11-16T20:10:24Z",
+    "last_updated": "2026-11-23T18:15:54Z",
     "is_new_repo": true,
     "is_recently_updated": true
   },
@@ -42749,7 +42823,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.1.3",
-          "tested_at": "2026-11-27T11:42:39+00:00",
+          "tested_at": "2026-11-28T11:19:32+00:00",
           "channel_pinned": false
         }
       }
@@ -43240,7 +43314,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.5.1a2",
-          "tested_at": "2026-11-27T11:50:34+00:00",
+          "tested_at": "2026-11-28T11:20:15+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 2,
@@ -43364,7 +43438,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.6",
-          "tested_at": "2026-11-27T11:51:02+00:00",
+          "tested_at": "2026-11-28T11:20:33+00:00",
           "channel_pinned": false
         }
       }
@@ -43572,7 +43646,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.10.4a1",
-          "tested_at": "2026-11-27T11:51:11+00:00",
+          "tested_at": "2026-11-28T11:20:40+00:00",
           "channel_pinned": true
         }
       }
@@ -43790,7 +43864,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.0.4",
-          "tested_at": "2026-11-27T11:52:28+00:00",
+          "tested_at": "2026-11-28T11:21:24+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 6,
@@ -43954,7 +44028,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.0.11",
-          "tested_at": "2026-11-27T11:52:39+00:00",
+          "tested_at": "2026-11-28T11:21:33+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 8,
@@ -44235,7 +44309,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.2",
-          "tested_at": "2026-11-27T11:52:52+00:00",
+          "tested_at": "2026-11-28T11:21:43+00:00",
           "channel_pinned": false
         }
       }
@@ -45029,8 +45103,8 @@
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.12.4a1",
-          "tested_at": "2026-11-27T11:53:01+00:00",
+          "version_tested": "0.12.5a1",
+          "tested_at": "2026-11-28T11:21:50+00:00",
           "channel_pinned": true
         }
       }
@@ -45044,52 +45118,6 @@
         "doesnt_work": 0
       }
     }
-  },
-  {
-    "id": "emkay-voice-vscode-emkay",
-    "skill_id": null,
-    "name": "vscode-emkay",
-    "description": "Emkay Dev for VS Code: write an OpenVoiceOS skill and talk to it at once \u2013 Emkay runs next to your code, also in vscode.dev. Start at dev.emkay.ai.",
-    "examples": [],
-    "tags": [
-      "developer-tools",
-      "emkay",
-      "openvoiceos",
-      "ovos",
-      "voice-assistant",
-      "vscode-extension"
-    ],
-    "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/vscode-emkay/main/media/icon.png",
-    "icon_source": "repo",
-    "icon_color": null,
-    "source": "https://github.com/emkay-voice/vscode-emkay",
-    "package_name": null,
-    "pypi_version": null,
-    "license": "NOASSERTION",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": null,
-    "component_type": "Infrastructure",
-    "type_group": "Infrastructure",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 2,
-    "on_pypi": false,
-    "has_release": true,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "setup_notes": [],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-11-17T23:09:47Z",
-    "last_updated": "2026-11-19T12:47:38Z",
-    "is_new_repo": true,
-    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-skill-wallpapers",
@@ -46012,7 +46040,7 @@
           "level": 2,
           "stop": "stops",
           "version_tested": "2.8.1a2",
-          "tested_at": "2026-11-27T11:53:31+00:00",
+          "tested_at": "2026-11-28T11:22:08+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 11,
@@ -46689,8 +46717,8 @@
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "1.5.8a1",
-          "tested_at": "2026-11-27T11:50:32+00:00",
+          "version_tested": "1.5.9a3",
+          "tested_at": "2026-11-28T11:24:54+00:00",
           "channel_pinned": true
         }
       }
@@ -46793,7 +46821,7 @@
           "level": 2,
           "stop": "stops",
           "version_tested": "0.0.3",
-          "tested_at": "2026-11-27T11:59:38+00:00",
+          "tested_at": "2026-11-28T11:36:58+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -46826,7 +46854,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-wiki-offline",
     "package_name": "ovos-skill-wiki-offline",
-    "pypi_version": "0.2.0",
+    "pypi_version": "0.2.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -46896,9 +46924,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-17T20:39:40Z",
-    "last_updated": "2026-11-20T19:24:23.038183Z",
+    "last_updated": "2026-11-22T11:37:02.305090Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "compat": {
       "badge_id": "ovos-skill-wiki-offline.emkay-voice",
       "channels": {
@@ -46923,7 +46951,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.2.1",
-          "tested_at": "2026-11-27T11:59:47+00:00",
+          "tested_at": "2026-11-28T11:37:11+00:00",
           "channel_pinned": false
         }
       }
@@ -46951,7 +46979,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-wikidata",
     "package_name": "ovos-skill-wikidata",
-    "pypi_version": "0.1.0a2",
+    "pypi_version": "0.1.0a3",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -47001,7 +47029,7 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T21:10:22Z",
-    "last_updated": "2026-11-19T21:39:24.900214Z",
+    "last_updated": "2026-11-22T11:37:00.126721Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "compat": {
@@ -47028,7 +47056,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a3",
-          "tested_at": "2026-11-27T11:59:55+00:00",
+          "tested_at": "2026-11-28T11:37:19+00:00",
           "channel_pinned": false
         }
       }
@@ -47263,7 +47291,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.7.3a3",
-          "tested_at": "2026-11-27T12:00:02+00:00",
+          "tested_at": "2026-11-28T11:37:28+00:00",
           "channel_pinned": true
         }
       }
@@ -47516,7 +47544,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.8.0a2",
-          "tested_at": "2026-11-27T12:00:19+00:00",
+          "tested_at": "2026-11-28T11:37:52+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 7,

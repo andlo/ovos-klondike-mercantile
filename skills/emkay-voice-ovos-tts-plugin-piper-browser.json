@@ -22,7 +22,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-tts-plugin-piper-browser",
   "package_name": "ovos-tts-plugin-piper-browser",
-  "pypi_version": "0.1.0a2",
+  "pypi_version": "0.1.0a6",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -42,14 +42,27 @@
   "setup_notes": [
     {
       "heading": "Config",
-      "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan and Basque.\n\nThe first time, the voice downloads (tens of MB) and the plugin fails that\nsentence so `fallback_module` says it. With `\"wait_for_download\": true` it\nwaits for the voice instead; for when there is no network to fall back on\n(Emkay's \"local only\" mode sets it)."
+      "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan and Basque. English is\n`en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and\nMycroft's before it.\n\nThe first time, the voice downloads (tens of MB) and the plugin fails that\nsentence so `fallback_module` says it. With `\"wait_for_download\": true` it\nwaits for the voice instead; for when there is no network to fall back on\n(Emkay's \"local only\" mode sets it).\n\nIn the [control panel](https://github\u2026"
     }
   ],
-  "languages": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nl-nl",
+    "pt-br",
+    "pt-pt"
+  ],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-16T13:28:15Z",
-  "last_updated": "2026-11-16T23:41:28.204111Z",
+  "last_updated": "2026-11-22T20:29:22.404581Z",
   "is_new_repo": true,
   "is_recently_updated": true
 }
