@@ -20586,54 +20586,6 @@
     "is_recently_updated": false
   },
   {
-    "id": "OpenVoiceOS-ovos-media-provider-local",
-    "skill_id": null,
-    "name": "ovos-media-provider-local",
-    "description": "OVOS MediaProvider plugin for a local file-system media library (replaces ovos-skill-local-media)",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-media-provider-local",
-    "package_name": "ovos-media-provider-local",
-    "pypi_version": "0.0.1a5",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 1,
-    "component_type": "Provider Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 1,
-    "on_pypi": true,
-    "has_release": true,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install ovos-media-provider-local"
-      },
-      {
-        "heading": "Configure",
-        "content": "Per-provider settings live under `media_providers` in `mycroft.conf`, keyed\nby the provider's entry-point name:\n\n{\n  \"media_providers\": {\n    \"local\": {\n      \"paths\": [\"~/Music\", \"~/Videos\", \"/mnt/media\"],\n      \"max_results\": 10,\n      \"min_confidence\": 0.3\n    }\n  }\n}\n\n| Key | Default | Description |\n|---|---|---|\n| `paths` | `$XDG_MUSIC_DIR`/`~/Music`, `$XDG_VIDEOS_DIR`/`~/Videos` | Directories scanned recursively for media files. |\n| `max_results` | `10` | Maximum number of matching files returned per search. |\n| `min_confidence` | `0.3` | Files scoring below this are dropped from the results. |\n\nSet `\"enabled\": false` to disable without uninstalling."
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-08-13T18:47:32Z",
-    "last_updated": "2026-09-02T18:40:52.274749Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "OpenVoiceOS-ovos-media-provider-mass",
     "skill_id": null,
     "name": "ovos-media-provider-mass",
@@ -25745,6 +25697,143 @@
     "is_recently_updated": true
   },
   {
+    "id": "emkay-voice-ovos-skill-bedtime-stories-example",
+    "skill_id": null,
+    "name": "ovos-skill-bedtime-stories-example",
+    "description": "Bedtime stories \u2013 an Emkay Blocks example: Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-bedtime-stories-example",
+    "package_name": "ovos-skill-bedtime-stories-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "explica'm una hist\u00f2ria de Luna"
+        ]
+      },
+      "da-dk": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "fort\u00e6l mig en historie fra Luna"
+        ]
+      },
+      "de-de": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "erz\u00e4hl mir eine geschichte aus Luna"
+        ]
+      },
+      "es-es": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "cu\u00e9ntame una historia de Luna"
+        ]
+      },
+      "eu-es": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "kontatu Luna-ren istorio bat"
+        ]
+      },
+      "fr-fr": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "raconte-moi une histoire de Luna"
+        ]
+      },
+      "gl-es": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "c\u00f3ntame unha historia de Luna"
+        ]
+      },
+      "it-it": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "raccontami una storia di Luna"
+        ]
+      },
+      "nl-nl": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "vertel me een verhaal uit Luna"
+        ]
+      },
+      "pt-br": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "conta-me uma hist\u00f3ria de Luna"
+        ]
+      },
+      "pt-pt": {
+        "name": "Bedtime stories",
+        "description": "Say \u201ctell me a story from Luna\u201d \u2013 or \u201cread the snail who wanted to fly\u201d \u2013 and Emkay reads it, a sentence at a time. \u201cPause\u201d and \u201ccontinue\u201d work too.",
+        "examples": [
+          "conta-me uma hist\u00f3ria de Luna"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:57:18Z",
+    "last_updated": "2026-11-28T22:31:50Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "timonvanhasselt-ovos-skill-blackstories",
     "skill_id": null,
     "name": "ovos-skill-blackstories",
@@ -25826,6 +25915,143 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-03T19:00:56Z",
     "last_updated": "2026-08-04T08:38:58Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-christmas-countdown-example",
+    "skill_id": null,
+    "name": "ovos-skill-christmas-countdown-example",
+    "description": "Days until Christmas Eve \u2013 an Emkay Blocks example: Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-christmas-countdown-example",
+    "package_name": "ovos-skill-christmas-countdown-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "quants dies falten per a la nit de nadal"
+        ]
+      },
+      "da-dk": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "hvor mange dage er der til jul"
+        ]
+      },
+      "de-de": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "wie viele tage bis heiligabend"
+        ]
+      },
+      "es-es": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "cu\u00e1ntos d\u00edas faltan para nochebuena"
+        ]
+      },
+      "eu-es": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "zenbat egun falta dira gabonetarako"
+        ]
+      },
+      "fr-fr": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "combien de jours avant le r\u00e9veillon de no\u00ebl"
+        ]
+      },
+      "gl-es": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "cantos d\u00edas faltan para a noite de nadal"
+        ]
+      },
+      "it-it": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "quanti giorni mancano alla vigilia di natale"
+        ]
+      },
+      "nl-nl": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "hoeveel dagen tot kerstavond"
+        ]
+      },
+      "pt-br": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "quantos dias faltam para a v\u00e9spera de natal"
+        ]
+      },
+      "pt-pt": {
+        "name": "Days until Christmas Eve",
+        "description": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+        "examples": [
+          "quantos dias faltam para a v\u00e9spera de natal"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:55:23Z",
+    "last_updated": "2026-11-28T22:31:51Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -26297,6 +26523,154 @@
     }
   },
   {
+    "id": "emkay-voice-ovos-skill-counter-example",
+    "skill_id": null,
+    "name": "ovos-skill-counter-example",
+    "description": "Counter \u2013 an Emkay Blocks example: Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-counter-example",
+    "package_name": "ovos-skill-counter-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "compta",
+          "torna a comen\u00e7ar"
+        ]
+      },
+      "da-dk": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "t\u00e6l op",
+          "nulstil t\u00e6lleren"
+        ]
+      },
+      "de-de": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "z\u00e4hl hoch",
+          "fang von vorne an"
+        ]
+      },
+      "es-es": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "cuenta",
+          "empieza de nuevo"
+        ]
+      },
+      "eu-es": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "zenbatu",
+          "hasi berriro"
+        ]
+      },
+      "fr-fr": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "compte",
+          "recommence"
+        ]
+      },
+      "gl-es": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "conta",
+          "comeza de novo"
+        ]
+      },
+      "it-it": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "conta",
+          "ricomincia"
+        ]
+      },
+      "nl-nl": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "tel op",
+          "begin opnieuw"
+        ]
+      },
+      "pt-br": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "conte",
+          "comece de novo"
+        ]
+      },
+      "pt-pt": {
+        "name": "Counter",
+        "description": "Counts up each time you say it \u2013 a variable belongs to the skill, so it is there between sentences.",
+        "examples": [
+          "conta",
+          "come\u00e7a de novo"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:55:40Z",
+    "last_updated": "2026-11-28T22:31:53Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "OpenVoiceOS-ovos-skill-ddg",
     "skill_id": null,
     "name": "ovos-skill-ddg",
@@ -26417,6 +26791,247 @@
     }
   },
   {
+    "id": "emkay-voice-ovos-skill-dice-example",
+    "skill_id": null,
+    "name": "ovos-skill-dice-example",
+    "description": "Roll a dice \u2013 an Emkay Blocks example: Rolls a dice \u2013 with a block of its own, made in Python.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-dice-example",
+    "package_name": "ovos-skill-dice-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "tira un dau"
+        ]
+      },
+      "da-dk": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "sl\u00e5 med en terning"
+        ]
+      },
+      "de-de": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "w\u00fcrfle"
+        ]
+      },
+      "es-es": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "tira un dado"
+        ]
+      },
+      "eu-es": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "bota dadoa"
+        ]
+      },
+      "fr-fr": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "lance un d\u00e9"
+        ]
+      },
+      "gl-es": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "tira un dado"
+        ]
+      },
+      "it-it": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "tira un dado"
+        ]
+      },
+      "nl-nl": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "gooi een dobbelsteen"
+        ]
+      },
+      "pt-br": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "jogue um dado"
+        ]
+      },
+      "pt-pt": {
+        "name": "Roll a dice",
+        "description": "Rolls a dice \u2013 with a block of its own, made in Python.",
+        "examples": [
+          "lan\u00e7a um dado"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:55:50Z",
+    "last_updated": "2026-11-28T22:31:55Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-did-you-mean-example",
+    "skill_id": null,
+    "name": "ovos-skill-did-you-mean-example",
+    "description": "Did you mean \u2026? \u2013 an Emkay Blocks example: When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-did-you-mean-example",
+    "package_name": "ovos-skill-did-you-mean-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "da-dk": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "de-de": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "es-es": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "eu-es": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "fr-fr": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "gl-es": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "it-it": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "nl-nl": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "pt-br": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      },
+      "pt-pt": {
+        "name": "Did you mean \u2026?",
+        "description": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try."
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:56:43Z",
+    "last_updated": "2026-11-28T22:31:56Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "trueflint-ovos-skill-display-control",
     "skill_id": null,
     "name": "ovos-skill-display-control",
@@ -26454,6 +27069,302 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-05-09T16:04:11Z",
     "last_updated": "2026-08-10T03:37:45Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-egg-timer-example",
+    "skill_id": null,
+    "name": "ovos-skill-egg-timer-example",
+    "description": "Egg timer \u2013 an Emkay Blocks example: A timer: Emkay goes on with other things, and says when the eggs are done.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-egg-timer-example",
+    "package_name": "ovos-skill-egg-timer-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "engega el temporitzador dels ous"
+        ]
+      },
+      "da-dk": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "s\u00e6t \u00e6ggeuret"
+        ]
+      },
+      "de-de": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "starte die eieruhr"
+        ]
+      },
+      "es-es": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "pon el temporizador de huevos"
+        ]
+      },
+      "eu-es": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "abiarazi arrautza-tenporizadorea"
+        ]
+      },
+      "fr-fr": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "lance le minuteur \u00e0 \u0153ufs"
+        ]
+      },
+      "gl-es": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "pon o temporizador dos ovos"
+        ]
+      },
+      "it-it": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "avvia il timer per le uova"
+        ]
+      },
+      "nl-nl": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "start de eierwekker"
+        ]
+      },
+      "pt-br": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "inicie o timer dos ovos"
+        ]
+      },
+      "pt-pt": {
+        "name": "Egg timer",
+        "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+        "examples": [
+          "liga o temporizador dos ovos"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:55:59Z",
+    "last_updated": "2026-11-28T22:31:58Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-faces-example",
+    "skill_id": null,
+    "name": "ovos-skill-faces-example",
+    "description": "Faces and pictures \u2013 an Emkay Blocks example: Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-faces-example",
+    "package_name": "ovos-skill-faces-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "sigues un robot",
+          "mostra'm una estrella",
+          "sigues tu mateix"
+        ]
+      },
+      "da-dk": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "v\u00e6r en robot",
+          "vis mig en stjerne",
+          "v\u00e6r dig selv"
+        ]
+      },
+      "de-de": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "sei ein roboter",
+          "zeig mir einen stern",
+          "sei du selbst"
+        ]
+      },
+      "es-es": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "s\u00e9 un robot",
+          "ens\u00e9\u00f1ame una estrella",
+          "s\u00e9 t\u00fa mismo"
+        ]
+      },
+      "eu-es": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "izan robot bat",
+          "erakutsi izar bat",
+          "izan zu zeu"
+        ]
+      },
+      "fr-fr": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "sois un robot",
+          "montre-moi une \u00e9toile",
+          "sois toi-m\u00eame"
+        ]
+      },
+      "gl-es": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "s\u00e9 un robot",
+          "am\u00f3same unha estrela",
+          "s\u00e9 ti mesmo"
+        ]
+      },
+      "it-it": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "sii un robot",
+          "mostrami una stella",
+          "sii te stesso"
+        ]
+      },
+      "nl-nl": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "wees een robot",
+          "laat een ster zien",
+          "wees jezelf"
+        ]
+      },
+      "pt-br": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "seja um rob\u00f4",
+          "me mostre uma estrela",
+          "seja voc\u00ea mesmo"
+        ]
+      },
+      "pt-pt": {
+        "name": "Faces and pictures",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "examples": [
+          "s\u00ea um rob\u00f4",
+          "mostra-me uma estrela",
+          "s\u00ea tu pr\u00f3prio"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:57:00Z",
+    "last_updated": "2026-11-28T22:32:00Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -26903,6 +27814,160 @@
     }
   },
   {
+    "id": "emkay-voice-ovos-skill-good-morning-example",
+    "skill_id": null,
+    "name": "ovos-skill-good-morning-example",
+    "description": "Good morning \u2013 an Emkay Blocks example: Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-good-morning-example",
+    "package_name": "ovos-skill-good-morning-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [
+      {
+        "name": "say_the_date",
+        "type": "checkbox",
+        "label": "Say today's date too"
+      }
+    ],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "quin dia \u00e9s avui",
+          "quina hora \u00e9s"
+        ]
+      },
+      "da-dk": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "hvilken dag er det",
+          "hvad er klokken"
+        ]
+      },
+      "de-de": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "welcher tag ist heute",
+          "wie sp\u00e4t ist es"
+        ]
+      },
+      "es-es": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "qu\u00e9 d\u00eda es hoy",
+          "qu\u00e9 hora es"
+        ]
+      },
+      "eu-es": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "zer egun da gaur",
+          "zer ordu da"
+        ]
+      },
+      "fr-fr": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "quel jour sommes-nous",
+          "quelle heure est-il"
+        ]
+      },
+      "gl-es": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "que d\u00eda \u00e9 hoxe",
+          "que hora \u00e9"
+        ]
+      },
+      "it-it": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "che giorno \u00e8 oggi",
+          "che ore sono"
+        ]
+      },
+      "nl-nl": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "welke dag is het",
+          "hoe laat is het"
+        ]
+      },
+      "pt-br": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "que dia \u00e9 hoje",
+          "que horas s\u00e3o"
+        ]
+      },
+      "pt-pt": {
+        "name": "Good morning",
+        "description": "Says good morning and today's date at seven on weekdays \u2013 a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+        "examples": [
+          "que dia \u00e9 hoje",
+          "que horas s\u00e3o"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:56:09Z",
+    "last_updated": "2026-11-28T22:32:01Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "trueflint-ovos-skill-goodnight",
     "skill_id": null,
     "name": "ovos-skill-goodnight",
@@ -26949,6 +28014,143 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-05-09T16:22:23Z",
     "last_updated": "2026-06-05T02:13:23Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-guess-the-number-example",
+    "skill_id": null,
+    "name": "ovos-skill-guess-the-number-example",
+    "description": "Guess the number \u2013 an Emkay Blocks example: Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-guess-the-number-example",
+    "package_name": "ovos-skill-guess-the-number-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "juguem a endevinar el nombre"
+        ]
+      },
+      "da-dk": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "lad os spille g\u00e6t et tal"
+        ]
+      },
+      "de-de": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "lass uns zahlen raten spielen"
+        ]
+      },
+      "es-es": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "juguemos a adivinar el n\u00famero"
+        ]
+      },
+      "eu-es": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "jolastu dezagun zenbakia asmatzen"
+        ]
+      },
+      "fr-fr": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "jouons \u00e0 deviner le nombre"
+        ]
+      },
+      "gl-es": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "xoguemos a adivi\u00f1ar o n\u00famero"
+        ]
+      },
+      "it-it": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "giochiamo a indovina il numero"
+        ]
+      },
+      "nl-nl": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "laten we getallen raden"
+        ]
+      },
+      "pt-br": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "vamos jogar adivinhe o n\u00famero"
+        ]
+      },
+      "pt-pt": {
+        "name": "Guess the number",
+        "description": "Say \u201cguess the number\u201d: Emkay thinks of a number from one to ten and says higher or lower. Five guesses \u2013 a loop that waits for an answer each time.",
+        "examples": [
+          "vamos jogar a adivinhar o n\u00famero"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:56:33Z",
+    "last_updated": "2026-11-28T22:32:03Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -27698,6 +28900,176 @@
     "is_recently_updated": false
   },
   {
+    "id": "emkay-voice-ovos-skill-house-example",
+    "skill_id": null,
+    "name": "ovos-skill-house-example",
+    "description": "The house \u2013 an Emkay Blocks example: Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-house-example",
+    "package_name": "ovos-skill-house-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "bona nit casa",
+          "quina temperatura fa a fora",
+          "quina temperatura fa a dins",
+          "com va la teva bateria"
+        ]
+      },
+      "da-dk": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "godnat huset",
+          "hvor varmt er det ude",
+          "hvor varmt er det inde",
+          "hvordan har dit batteri det"
+        ]
+      },
+      "de-de": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "gute nacht haus",
+          "wie warm ist es drau\u00dfen",
+          "wie warm ist es drinnen",
+          "wie voll ist dein akku"
+        ]
+      },
+      "es-es": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "buenas noches casa",
+          "qu\u00e9 temperatura hace fuera",
+          "qu\u00e9 temperatura hace dentro",
+          "c\u00f3mo va tu bater\u00eda"
+        ]
+      },
+      "eu-es": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "gabon etxea",
+          "zenbat gradu daude kanpoan",
+          "zenbat gradu daude barruan",
+          "nola dago zure bateria"
+        ]
+      },
+      "fr-fr": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "bonne nuit la maison",
+          "quelle temp\u00e9rature fait-il dehors",
+          "quelle temp\u00e9rature fait-il dedans",
+          "comment va ta batterie"
+        ]
+      },
+      "gl-es": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "boas noites casa",
+          "que temperatura fai f\u00f3ra",
+          "que temperatura fai dentro",
+          "como vai a t\u00faa bater\u00eda"
+        ]
+      },
+      "it-it": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "buonanotte casa",
+          "quanto fa caldo fuori",
+          "quanto fa caldo dentro",
+          "come sta la tua batteria"
+        ]
+      },
+      "nl-nl": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "welterusten huis",
+          "hoe warm is het buiten",
+          "hoe warm is het binnen",
+          "hoe vol is je batterij"
+        ]
+      },
+      "pt-br": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "boa noite casa",
+          "qual a temperatura l\u00e1 fora",
+          "qual a temperatura dentro de casa",
+          "como est\u00e1 sua bateria"
+        ]
+      },
+      "pt-pt": {
+        "name": "The house",
+        "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+        "examples": [
+          "boa noite casa",
+          "que temperatura est\u00e1 l\u00e1 fora",
+          "que temperatura est\u00e1 dentro de casa",
+          "como est\u00e1 a tua bateria"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:57:27Z",
+    "last_updated": "2026-11-28T22:32:04Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "Meminn-ovos-skill-http-demo",
     "skill_id": null,
     "name": "ovos-skill-http-demo",
@@ -28265,6 +29637,187 @@
     "is_recently_updated": false
   },
   {
+    "id": "emkay-voice-ovos-skill-music-example",
+    "skill_id": null,
+    "name": "ovos-skill-music-example",
+    "description": "Music \u2013 an Emkay Blocks example: A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-music-example",
+    "package_name": "ovos-skill-music-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "taral\u00b7leja una melodia",
+          "ritme de bateria",
+          "fem festa",
+          "la festa s'ha acabat",
+          "anima'm"
+        ]
+      },
+      "da-dk": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "nyn en melodi",
+          "trommerytme",
+          "lad os holde fest",
+          "festen er slut",
+          "hep p\u00e5 mig"
+        ]
+      },
+      "de-de": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "summ eine melodie",
+          "trommelrhythmus",
+          "lass uns feiern",
+          "die party ist vorbei",
+          "feuer mich an"
+        ]
+      },
+      "es-es": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "tararea una melod\u00eda",
+          "ritmo de bater\u00eda",
+          "hagamos una fiesta",
+          "se acab\u00f3 la fiesta",
+          "an\u00edmame"
+        ]
+      },
+      "eu-es": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "txistukatu melodia bat",
+          "bateria erritmoa",
+          "egin dezagun jai",
+          "jaia amaitu da",
+          "animatu nazazu"
+        ]
+      },
+      "fr-fr": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "fredonne un air",
+          "rythme de batterie",
+          "faisons la f\u00eate",
+          "la f\u00eate est finie",
+          "encourage-moi"
+        ]
+      },
+      "gl-es": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "cantaruxa unha melod\u00eda",
+          "ritmo de bater\u00eda",
+          "fagamos festa",
+          "a festa acabou",
+          "an\u00edmame"
+        ]
+      },
+      "it-it": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "canticchia una melodia",
+          "ritmo di batteria",
+          "facciamo festa",
+          "la festa \u00e8 finita",
+          "fai il tifo per me"
+        ]
+      },
+      "nl-nl": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "neurie een liedje",
+          "drumritme",
+          "laten we feest vieren",
+          "het feest is voorbij",
+          "moedig me aan"
+        ]
+      },
+      "pt-br": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "cantarole uma melodia",
+          "batida de bateria",
+          "vamos fazer uma festa",
+          "a festa acabou",
+          "tor\u00e7a por mim"
+        ]
+      },
+      "pt-pt": {
+        "name": "Music",
+        "description": "A tune on a music box, a drum beat and a fanfare \u2013 notes, drums and sounds on Emkay's synth. Say \u201chum a tune\u201d, \u201cdrum beat\u201d or \u201ccheer for me\u201d. \u201cLet's have a party\u201d starts the jam band, and \u201cthe party is over\u201d stops it.",
+        "examples": [
+          "trauteia uma melodia",
+          "ritmo de bateria",
+          "vamos fazer uma festa",
+          "a festa acabou",
+          "torce por mim"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:56:52Z",
+    "last_updated": "2026-11-28T22:32:06Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "JoergZ2-ovos-skill-my-foxess-cloud",
     "skill_id": null,
     "name": "ovos-skill-my-foxess-cloud",
@@ -28665,6 +30218,154 @@
     "is_recently_updated": false
   },
   {
+    "id": "emkay-voice-ovos-skill-nice-to-meet-you-example",
+    "skill_id": null,
+    "name": "ovos-skill-nice-to-meet-you-example",
+    "description": "Nice to meet you \u2013 an Emkay Blocks example: Asks your name and remembers it.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-nice-to-meet-you-example",
+    "package_name": "ovos-skill-nice-to-meet-you-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "hola emkay",
+          "com em dic"
+        ]
+      },
+      "da-dk": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "hej emkay",
+          "hvad hedder jeg"
+        ]
+      },
+      "de-de": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "hallo emkay",
+          "wie hei\u00dfe ich"
+        ]
+      },
+      "es-es": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "hola emkay",
+          "c\u00f3mo me llamo"
+        ]
+      },
+      "eu-es": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "kaixo emkay",
+          "nola dut izena"
+        ]
+      },
+      "fr-fr": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "bonjour emkay",
+          "comment je m'appelle"
+        ]
+      },
+      "gl-es": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "ola emkay",
+          "como me chamo"
+        ]
+      },
+      "it-it": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "ciao emkay",
+          "come mi chiamo"
+        ]
+      },
+      "nl-nl": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "hallo emkay",
+          "hoe heet ik"
+        ]
+      },
+      "pt-br": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "ol\u00e1 emkay",
+          "qual \u00e9 o meu nome"
+        ]
+      },
+      "pt-pt": {
+        "name": "Nice to meet you",
+        "description": "Asks your name and remembers it.",
+        "examples": [
+          "ol\u00e1 emkay",
+          "como me chamo"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:55:32Z",
+    "last_updated": "2026-11-28T22:32:08Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "andlo-ovos-skill-note-practice",
     "skill_id": null,
     "name": "ovos-skill-note-practice",
@@ -28703,6 +30404,143 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T19:43:19Z",
     "last_updated": "2026-08-16T19:59:20Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-number-quiz-example",
+    "skill_id": null,
+    "name": "ovos-skill-number-quiz-example",
+    "description": "A quiz \u2013 an Emkay Blocks example: Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-number-quiz-example",
+    "package_name": "ovos-skill-number-quiz-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "fem un concurs"
+        ]
+      },
+      "da-dk": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "lad os tage en quiz"
+        ]
+      },
+      "de-de": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "lass uns ein quiz machen"
+        ]
+      },
+      "es-es": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "hagamos un concurso"
+        ]
+      },
+      "eu-es": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "egin dezagun galdetegi bat"
+        ]
+      },
+      "fr-fr": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "faisons un quiz"
+        ]
+      },
+      "gl-es": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "fagamos un concurso"
+        ]
+      },
+      "it-it": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "facciamo un quiz"
+        ]
+      },
+      "nl-nl": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "laten we een quiz doen"
+        ]
+      },
+      "pt-br": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "vamos fazer um quiz"
+        ]
+      },
+      "pt-pt": {
+        "name": "A quiz",
+        "description": "Say \u201clet's have a quiz\u201d: three questions, and Emkay counts the points. \u201cSeven\u201d and \u201c7\u201d are both right \u2013 the answer only has to be close enough.",
+        "examples": [
+          "vamos fazer um quiz"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:56:26Z",
+    "last_updated": "2026-11-28T22:32:09Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -28988,6 +30826,269 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-12-28T23:01:11Z",
     "last_updated": "2024-03-30T22:31:08Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-own-answers-example",
+    "skill_id": null,
+    "name": "ovos-skill-own-answers-example",
+    "description": "Your own answers \u2013 an Emkay Blocks example: Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-own-answers-example",
+    "package_name": "ovos-skill-own-answers-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "on s\u00f3n les claus de recanvi",
+          "quina \u00e9s la contrasenya del wifi",
+          "quan recullen les escombraries"
+        ]
+      },
+      "da-dk": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "hvor er reserven\u00f8glerne",
+          "hvad er koden til wifi",
+          "hvorn\u00e5r bliver skraldet hentet"
+        ]
+      },
+      "de-de": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "wo sind die ersatzschl\u00fcssel",
+          "wie ist das wlan passwort",
+          "wann wird der m\u00fcll abgeholt"
+        ]
+      },
+      "es-es": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "d\u00f3nde est\u00e1n las llaves de repuesto",
+          "cu\u00e1l es la contrase\u00f1a del wifi",
+          "cu\u00e1ndo recogen la basura"
+        ]
+      },
+      "eu-es": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "non daude ordezko giltzak",
+          "zein da wifi-aren pasahitza",
+          "noiz biltzen da zaborra"
+        ]
+      },
+      "fr-fr": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "o\u00f9 sont les doubles des cl\u00e9s",
+          "quel est le mot de passe du wifi",
+          "quand passent les \u00e9boueurs"
+        ]
+      },
+      "gl-es": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "onde est\u00e1n as chaves de reserva",
+          "cal \u00e9 o contrasinal da wifi",
+          "cando recollen o lixo"
+        ]
+      },
+      "it-it": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "dove sono le chiavi di riserva",
+          "qual \u00e8 la password del wifi",
+          "quando passano a ritirare la spazzatura"
+        ]
+      },
+      "nl-nl": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "waar zijn de reservesleutels",
+          "wat is het wifi wachtwoord",
+          "wanneer wordt het vuilnis opgehaald"
+        ]
+      },
+      "pt-br": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "onde est\u00e3o as chaves reserva",
+          "qual \u00e9 a senha do wifi",
+          "quando o lixo \u00e9 recolhido"
+        ]
+      },
+      "pt-pt": {
+        "name": "Your own answers",
+        "description": "Answers the house's questions. Ask your own way \u2013 a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+        "examples": [
+          "onde est\u00e3o as chaves suplentes",
+          "qual \u00e9 a palavra-passe do wifi",
+          "quando \u00e9 recolhido o lixo"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:56:18Z",
+    "last_updated": "2026-11-28T22:32:11Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-own-radio-example",
+    "skill_id": null,
+    "name": "ovos-skill-own-radio-example",
+    "description": "Your own radio \u2013 an Emkay Blocks example: Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-own-radio-example",
+    "package_name": "ovos-skill-own-radio-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "da-dk": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "de-de": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "es-es": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "eu-es": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "fr-fr": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "gl-es": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "it-it": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "nl-nl": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "pt-br": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      },
+      "pt-pt": {
+        "name": "Your own radio",
+        "description": "Say \u201cplay Emkay Chill\u201d and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here."
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-28T21:57:08Z",
+    "last_updated": "2026-11-28T22:32:13Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },

@@ -1,0 +1,170 @@
+{
+  "id": "emkay-voice-ovos-skill-house-example",
+  "skill_id": null,
+  "name": "ovos-skill-house-example",
+  "description": "The house \u2013 an Emkay Blocks example: Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door.",
+  "examples": [],
+  "tags": [
+    "emkay",
+    "emkay-blocks",
+    "example",
+    "openvoiceos",
+    "ovos",
+    "ovos-skill"
+  ],
+  "category": "Other",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-house-example",
+  "package_name": "ovos-skill-house-example",
+  "pypi_version": null,
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 2,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": false,
+  "has_release": false,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nl-nl",
+    "pt-br",
+    "pt-pt"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "bona nit casa",
+        "quina temperatura fa a fora",
+        "quina temperatura fa a dins",
+        "com va la teva bateria"
+      ]
+    },
+    "da-dk": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "godnat huset",
+        "hvor varmt er det ude",
+        "hvor varmt er det inde",
+        "hvordan har dit batteri det"
+      ]
+    },
+    "de-de": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "gute nacht haus",
+        "wie warm ist es drau\u00dfen",
+        "wie warm ist es drinnen",
+        "wie voll ist dein akku"
+      ]
+    },
+    "es-es": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "buenas noches casa",
+        "qu\u00e9 temperatura hace fuera",
+        "qu\u00e9 temperatura hace dentro",
+        "c\u00f3mo va tu bater\u00eda"
+      ]
+    },
+    "eu-es": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "gabon etxea",
+        "zenbat gradu daude kanpoan",
+        "zenbat gradu daude barruan",
+        "nola dago zure bateria"
+      ]
+    },
+    "fr-fr": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "bonne nuit la maison",
+        "quelle temp\u00e9rature fait-il dehors",
+        "quelle temp\u00e9rature fait-il dedans",
+        "comment va ta batterie"
+      ]
+    },
+    "gl-es": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "boas noites casa",
+        "que temperatura fai f\u00f3ra",
+        "que temperatura fai dentro",
+        "como vai a t\u00faa bater\u00eda"
+      ]
+    },
+    "it-it": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "buonanotte casa",
+        "quanto fa caldo fuori",
+        "quanto fa caldo dentro",
+        "come sta la tua batteria"
+      ]
+    },
+    "nl-nl": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "welterusten huis",
+        "hoe warm is het buiten",
+        "hoe warm is het binnen",
+        "hoe vol is je batterij"
+      ]
+    },
+    "pt-br": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "boa noite casa",
+        "qual a temperatura l\u00e1 fora",
+        "qual a temperatura dentro de casa",
+        "como est\u00e1 sua bateria"
+      ]
+    },
+    "pt-pt": {
+      "name": "The house",
+      "description": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen \u2013 change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask \u201chow is your battery\u201d, and when the charger goes in, it says thanks (the device's sensors).",
+      "examples": [
+        "boa noite casa",
+        "que temperatura est\u00e1 l\u00e1 fora",
+        "que temperatura est\u00e1 dentro de casa",
+        "como est\u00e1 a tua bateria"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-11-28T21:57:27Z",
+  "last_updated": "2026-11-28T22:32:04Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}
