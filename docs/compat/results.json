@@ -1,7 +1,7 @@
 {
   "channels": {
     "alpha": {
-      "constraints_sha256": "ac5a7a5601a5f40bbe1deda2990abad758ffc7f4c75371257f412eee7135afee",
+      "constraints_sha256": "df66784ada0cf0afbcb4749257ab574e3075a2969cd6aecd7b2d8ee709b282d7",
       "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt",
       "harness_sha": "b752659c25b2637f57095fa5a585a2a0c588550c",
       "resolved_stack": {
@@ -21,6 +21,7 @@
       },
       "route": {
         "baseline_ids": [
+          "ovos-skill-alerts.openvoiceos",
           "ovos-skill-audio-recording.openvoiceos",
           "ovos-skill-count.openvoiceos",
           "ovos-skill-date-time.openvoiceos",
@@ -88,33 +89,33 @@
           "ovos-fallback-pipeline-plugin-low"
         ],
         "route_version": "5",
-        "run_at": "2026-11-28T12:59:50+00:00",
+        "run_at": "2026-11-29T13:11:01+00:00",
         "timing": [
           {
             "lang": "en-US",
             "row_seconds": {
-              "max": 15.04,
-              "median": 0.58,
-              "n": 365,
-              "p95": 3.89
+              "max": 15.05,
+              "median": 3.43,
+              "n": 123,
+              "p95": 15.04
             },
-            "seconds": 1001.6,
+            "seconds": 885.4,
             "status": "ok"
           },
           {
-            "lang": "fr-FR",
+            "lang": "da-DK",
             "row_seconds": {
-              "max": 8.05,
-              "median": 6.37,
-              "n": 4,
-              "p95": 8.05
+              "max": 5.38,
+              "median": 4.26,
+              "n": 5,
+              "p95": 5.38
             },
-            "seconds": 367.8,
+            "seconds": 401.6,
             "status": "ok"
           }
         ]
       },
-      "run_at": "2026-11-28T12:59:50+00:00",
+      "run_at": "2026-11-29T13:11:01+00:00",
       "runner_version": "3",
       "stack": {
         "packages": {
@@ -131,10 +132,7 @@
         },
         "python": "3.11.18"
       },
-      "stack_moved": [
-        "ovos-padatious 2.3.2a1 -> 2.3.3a1",
-        "ovos-m2v-pipeline 0.38.0a1 -> 0.38.1a1"
-      ]
+      "stack_moved": []
     },
     "stable": {
       "constraints_sha256": "dfe3dacba4a572aec3c0ba4e311872ec3d90f143cbbbf8b7aeb9f0d6c6f00a7c",
@@ -223,7 +221,7 @@
           }
         ]
       },
-      "run_at": "2026-11-27T13:30:40+00:00",
+      "run_at": "2026-11-29T13:11:01+00:00",
       "runner_version": "3",
       "stack": {
         "packages": {
@@ -316,6 +314,7 @@
         ],
         "pipeline_used": [
           "ovos-stop-pipeline-plugin-high",
+          "ovos-common-reading-pipeline-plugin-high",
           "ovos-converse-pipeline-plugin",
           "ovos-ocp-pipeline-plugin-high",
           "ovos-persona-pipeline-plugin-high",
@@ -327,25 +326,37 @@
           "ovos-common-query-pipeline-plugin",
           "ovos-fallback-pipeline-plugin-medium",
           "ovos-persona-pipeline-plugin-low",
+          "ovos-common-reading-pipeline-plugin-low",
           "ovos-fallback-pipeline-plugin-low"
         ],
         "route_version": "5",
-        "run_at": "2026-11-27T13:30:40+00:00",
+        "run_at": "2026-11-29T13:11:01+00:00",
         "timing": [
           {
             "lang": "en-US",
             "row_seconds": {
-              "max": 6.79,
-              "median": 0.43,
-              "n": 5,
-              "p95": 6.79
+              "max": 15.04,
+              "median": 3.49,
+              "n": 123,
+              "p95": 15.03
             },
-            "seconds": 140.3,
+            "seconds": 582.4,
+            "status": "ok"
+          },
+          {
+            "lang": "da-DK",
+            "row_seconds": {
+              "max": 15.03,
+              "median": 3.91,
+              "n": 5,
+              "p95": 15.03
+            },
+            "seconds": 46.7,
             "status": "ok"
           }
         ]
       },
-      "run_at": "2026-11-27T13:30:40+00:00",
+      "run_at": "2026-11-29T13:11:01+00:00",
       "runner_version": "3",
       "stack": {
         "packages": {
@@ -365,7 +376,7 @@
       "stack_moved": []
     }
   },
-  "generated_at": "2026-11-28T12:59:50+00:00",
+  "generated_at": "2026-11-29T13:11:01+00:00",
   "installer": {
     "alpha": {
       "OpenVoiceOS-ovos-adapt-pipeline-plugin": {
@@ -917,7 +928,7 @@
               "ovos-common-reading-pipeline-plugin-low",
               "ovos-fallback-pipeline-plugin-low"
             ],
-            "seconds": 7229.9,
+            "seconds": 7436.1,
             "status": "ok"
           }
         ],
@@ -1120,7 +1131,7 @@
                 "utterance": "change wall paper about something"
               }
             ],
-            "reaches": 21,
+            "reaches": 20,
             "takes": 5
           },
           "ovos-ocp-pipeline-plugin": {
@@ -1162,31 +1173,25 @@
           "ovos-padatious-pipeline-plugin": {
             "examples": [
               {
-                "from": "OpenVoiceOS-ovos-skill-alerts",
-                "kind": "wrong_intent",
-                "taken_by": "ovos-skill-alerts.openvoiceos",
-                "utterance": "move my next event to friday"
-              },
-              {
                 "from": "OpenVoiceOS-ovos-skill-date-time",
                 "kind": "baseline",
                 "taken_by": "ovos-skill-convert.andlo",
                 "utterance": "how many days are there between march 1 and june 5"
               },
               {
+                "from": "OpenVoiceOS-ovos-skill-date-time",
+                "kind": "baseline",
+                "taken_by": "ovos-skill-alerts.openvoiceos",
+                "utterance": "how many days between christmas and new year's eve"
+              },
+              {
                 "from": "andlo-ovos-skill-math-practice",
                 "kind": "baseline",
                 "taken_by": "ovos-skill-count.openvoiceos",
                 "utterance": "count to 7"
-              },
-              {
-                "from": "OpenVoiceOS-ovos-skill-screenshot",
-                "kind": "baseline",
-                "taken_by": "ovos-skill-date-time.openvoiceos",
-                "utterance": "grab a screenshot in 5 seconds"
               }
             ],
-            "reaches": 361,
+            "reaches": 363,
             "takes": 13
           },
           "ovos-persona-pipeline-plugin": {
@@ -1237,12 +1242,12 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 210,
-                    "hit": 206
+                    "hit": 205
                   }
                 },
                 "by_pipeline": {
                   "ovos-padatious-pipeline-plugin": {
-                    "hit": 206,
+                    "hit": 205,
                     "miss": 0
                   },
                   "ovos-persona-pipeline-plugin": {
@@ -1253,7 +1258,7 @@
                 "collisions": [],
                 "counted": 210,
                 "hang": 0,
-                "hit": 206,
+                "hit": 205,
                 "langs": [
                   "en-US"
                 ],
@@ -1267,6 +1272,17 @@
                     "pipeline": "ovos-persona-pipeline-plugin",
                     "stage": "ovos-persona-pipeline-plugin",
                     "utterance": "change the priority to 10 of my reminders"
+                  },
+                  {
+                    "expected": "change_until",
+                    "fired": [
+                      "ovos-skill-alerts.openvoiceos:reschedule_alert"
+                    ],
+                    "kind": "wrong_intent",
+                    "lang": "en-US",
+                    "pipeline": "ovos-padatious-pipeline-plugin",
+                    "taken_by": "ovos-skill-alerts.openvoiceos",
+                    "utterance": "change my reminders until 5 minutes"
                   },
                   {
                     "expected": "create_alarm",
@@ -1298,7 +1314,7 @@
                 "status": "ok",
                 "total": 210,
                 "unhandled": 4,
-                "wrong_intent": 0
+                "wrong_intent": 1
               },
               "golden": {
                 "asked": 2,
@@ -1306,16 +1322,16 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 55,
-                    "hit": 51
+                    "hit": 52
                   }
                 },
                 "by_pipeline": {
                   "ovos-m2v-pipeline": {
-                    "hit": 5,
+                    "hit": 4,
                     "miss": 0
                   },
                   "ovos-padatious-pipeline-plugin": {
-                    "hit": 46,
+                    "hit": 48,
                     "miss": 0
                   },
                   "ovos-persona-pipeline-plugin": {
@@ -1326,7 +1342,7 @@
                 "collisions": [],
                 "counted": 55,
                 "hang": 0,
-                "hit": 51,
+                "hit": 52,
                 "langs": [
                   "en-US"
                 ],
@@ -1405,17 +1421,6 @@
                     "utterance": "change my 8 am alarm to 9"
                   },
                   {
-                    "expected": "reschedule_alert",
-                    "fired": [
-                      "ovos-skill-alerts.openvoiceos:change_priority"
-                    ],
-                    "kind": "wrong_intent",
-                    "lang": "en-US",
-                    "pipeline": "ovos-padatious-pipeline-plugin",
-                    "taken_by": "ovos-skill-alerts.openvoiceos",
-                    "utterance": "move my next event to friday"
-                  },
-                  {
                     "expected": "create_alarm",
                     "kind": "unhandled",
                     "lang": "en-US",
@@ -1429,7 +1434,7 @@
                 "status": "ok",
                 "total": 220,
                 "unhandled": 2,
-                "wrong_intent": 2
+                "wrong_intent": 1
               },
               "ref": "0.13.3a4",
               "stop": {
@@ -2026,11 +2031,11 @@
                 },
                 "by_pipeline": {
                   "ovos-m2v-pipeline": {
-                    "hit": 2,
+                    "hit": 4,
                     "miss": 0
                   },
                   "ovos-padatious-pipeline-plugin": {
-                    "hit": 26,
+                    "hit": 24,
                     "miss": 0
                   },
                   "ovos-persona-pipeline-plugin": {
@@ -2584,7 +2589,7 @@
                     ],
                     "kind": "wrong_intent",
                     "lang": "en-US",
-                    "pipeline": "ovos-m2v-pipeline",
+                    "pipeline": "ovos-padatious-pipeline-plugin",
                     "taken_by": "ovos-skill-date-time.openvoiceos",
                     "utterance": "day of the week"
                   },
@@ -2609,11 +2614,11 @@
               },
               "golden": {
                 "asked": 0,
-                "baseline": 2,
+                "baseline": 3,
                 "by_lang": {
                   "en-US": {
                     "counted": 5,
-                    "hit": 3
+                    "hit": 2
                   }
                 },
                 "by_pipeline": {
@@ -2626,14 +2631,14 @@
                     "miss": 0
                   },
                   "ovos-padatious-pipeline-plugin": {
-                    "hit": 2,
-                    "miss": 1
+                    "hit": 1,
+                    "miss": 2
                   }
                 },
                 "collisions": [],
                 "counted": 5,
                 "hang": 0,
-                "hit": 3,
+                "hit": 2,
                 "langs": [
                   "en-US"
                 ],
@@ -2705,6 +2710,15 @@
                     "expected": "time_until",
                     "kind": "baseline",
                     "lang": "en-US",
+                    "pipeline": "ovos-padatious-pipeline-plugin",
+                    "stage": "ovos-padatious-pipeline-plugin",
+                    "taken_by": "ovos-skill-alerts.openvoiceos",
+                    "utterance": "how many days between christmas and new year's eve"
+                  },
+                  {
+                    "expected": "time_until",
+                    "kind": "baseline",
+                    "lang": "en-US",
                     "pipeline": "ovos-fallback-pipeline-plugin",
                     "stage": "ovos-fallback-pipeline-plugin",
                     "taken_by": "ovos-skill-ddg.openvoiceos",
@@ -2722,7 +2736,7 @@
               "stop": {
                 "lang": "en-US",
                 "result": "nothing_to_stop",
-                "utterance": "how many days between christmas and new year's eve"
+                "utterance": "how many days is it from 12/24/2026 to 01/06/2027"
               }
             },
             "skill_id": "ovos-skill-date-time.openvoiceos",
@@ -5705,11 +5719,11 @@
               },
               "golden": {
                 "asked": 0,
-                "baseline": 1,
+                "baseline": 0,
                 "by_lang": {
                   "en-US": {
                     "counted": 26,
-                    "hit": 25
+                    "hit": 26
                   }
                 },
                 "by_pipeline": {
@@ -5718,8 +5732,8 @@
                     "miss": 1
                   },
                   "ovos-padatious-pipeline-plugin": {
-                    "hit": 17,
-                    "miss": 1
+                    "hit": 18,
+                    "miss": 0
                   }
                 },
                 "collisions": [
@@ -5733,7 +5747,7 @@
                 ],
                 "counted": 26,
                 "hang": 0,
-                "hit": 25,
+                "hit": 26,
                 "langs": [
                   "en-US"
                 ],
@@ -5791,17 +5805,7 @@
                   "zsm-MY"
                 ],
                 "manual": 17,
-                "misses": [
-                  {
-                    "expected": "take_screenshot",
-                    "kind": "baseline",
-                    "lang": "en-US",
-                    "pipeline": "ovos-padatious-pipeline-plugin",
-                    "stage": "ovos-padatious-pipeline-plugin",
-                    "taken_by": "ovos-skill-date-time.openvoiceos",
-                    "utterance": "grab a screenshot in 5 seconds"
-                  }
-                ],
+                "misses": [],
                 "neighbour": 1,
                 "not_loaded": 0,
                 "status": "ok",
@@ -5946,8 +5950,8 @@
               "ref": "0.10.0a8",
               "stop": {
                 "lang": "en-US",
-                "result": "stops",
-                "seconds": 1.5,
+                "result": "stuck",
+                "seconds": 0.0,
                 "spoke_after_stop": 0,
                 "utterance": "run a speed test"
               }
@@ -6287,7 +6291,7 @@
                 "by_pipeline": {
                   "ovos-fallback-pipeline-plugin": {
                     "hit": 0,
-                    "miss": 22
+                    "miss": 21
                   },
                   "ovos-m2v-pipeline": {
                     "hit": 0,
@@ -6295,7 +6299,7 @@
                   },
                   "ovos-padatious-pipeline-plugin": {
                     "hit": 40,
-                    "miss": 0
+                    "miss": 1
                   },
                   "ovos-persona-pipeline-plugin": {
                     "hit": 0,
@@ -6350,9 +6354,9 @@
                     "expected": "make_wallpaper",
                     "kind": "baseline",
                     "lang": "en-US",
-                    "pipeline": "ovos-fallback-pipeline-plugin",
-                    "stage": "ovos-fallback-pipeline-plugin",
-                    "taken_by": "ovos-skill-ddg.openvoiceos",
+                    "pipeline": "ovos-padatious-pipeline-plugin",
+                    "stage": "ovos-padatious-pipeline-plugin",
+                    "taken_by": "ovos-skill-alerts.openvoiceos",
                     "utterance": "change the wall paper to this one"
                   },
                   {
@@ -6890,7 +6894,7 @@
               "ref": "1.5.9a3",
               "stop": {
                 "lang": "en-US",
-                "result": "nothing_to_stop",
+                "result": "silent",
                 "utterance": "current humidity level right now in New York"
               }
             },
@@ -7741,11 +7745,11 @@
             "member": true,
             "routing": {
               "generated": {
-                "reason": "git clone failed: fatal: destination path '/tmp/compat-jlxq92mk/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
+                "reason": "git clone failed: fatal: destination path '/tmp/compat-ptsa379m/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
                 "status": "none"
               },
               "golden": {
-                "reason": "git clone failed: fatal: destination path '/tmp/compat-jlxq92mk/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
+                "reason": "git clone failed: fatal: destination path '/tmp/compat-ptsa379m/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
                 "status": "none"
               },
               "stop": {
@@ -8407,7 +8411,7 @@
             "member": false,
             "routing": {
               "generated": {
-                "asked": 8,
+                "asked": 9,
                 "baseline": 0,
                 "by_lang": {
                   "en-US": {
@@ -8919,7 +8923,7 @@
             "member": false,
             "routing": {
               "generated": {
-                "asked": 16,
+                "asked": 14,
                 "baseline": 1,
                 "by_lang": {
                   "en-US": {
@@ -10422,7 +10426,7 @@
               "stop": {
                 "lang": "en-US",
                 "result": "stops",
-                "seconds": 0.1,
+                "seconds": 0.0,
                 "spoke_after_stop": 0,
                 "utterance": "tell me a story from 365 tomorrows"
               }
@@ -12469,7 +12473,7 @@
             "version": "0.1.6"
           }
         },
-        "run_at": "2026-11-28T12:59:50+00:00",
+        "run_at": "2026-11-29T13:11:01+00:00",
         "takes_from": {
           "OpenVoiceOS-ovos-skill-alerts": {
             "generated": [
@@ -12482,6 +12486,13 @@
                 "from": "OpenVoiceOS-ovos-skill-naptime",
                 "lang": "en-US",
                 "utterance": "stop sleeping"
+              }
+            ],
+            "golden": [
+              {
+                "from": "OpenVoiceOS-ovos-skill-date-time",
+                "lang": "en-US",
+                "utterance": "how many days between christmas and new year's eve"
               }
             ]
           },
@@ -12658,7 +12669,7 @@
           }
         }
       },
-      "key": "c902e13839becac3",
+      "key": "f2b6c2faabe738a8",
       "profile": {
         "added_stages": [
           "ovos-common-reading-pipeline-plugin-high",
@@ -51399,31 +51410,31 @@
     },
     "emkay-voice-ovos-skill-about-emkay": {
       "alpha": {
-        "boot_seconds": 8.1,
+        "boot_seconds": 10.0,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.9,
+        "duration_seconds": 12.5,
         "id": "emkay-voice-ovos-skill-about-emkay",
         "intents_by_lang": {
-          "ca-es": 18,
-          "da-dk": 18,
-          "de-de": 18,
-          "en-us": 18,
-          "es-es": 18,
-          "eu-es": 18,
-          "fr-fr": 18,
-          "gl-es": 18,
+          "ca-es": 20,
+          "da-dk": 20,
+          "de-de": 20,
+          "en-us": 20,
+          "es-es": 20,
+          "eu-es": 20,
+          "fr-fr": 20,
+          "gl-es": 20,
           "hu-hu": 10,
-          "it-it": 18,
+          "it-it": 20,
           "kab-kab": 10,
-          "nl-nl": 18,
-          "pt-br": 18,
-          "pt-pt": 18,
+          "nl-nl": 20,
+          "pt-br": 20,
+          "pt-pt": 20,
           "ru-ru": 10,
           "sv-se": 10
         },
-        "key": "cc69d5a707599cda",
+        "key": "e41b5326340dad7c",
         "kind": "skill",
         "languages_booted": [
           "en-US",
@@ -51449,18 +51460,19 @@
           "ovos-skill-about-emkay.emkay-voice"
         ],
         "registrations": {
-          "intents": 256
+          "common_reading": 11,
+          "intents": 280
         },
-        "requested_version": "0.1.0a5",
-        "route_key": "6a35efc8b9f13ae8",
+        "requested_version": "0.1.0a6",
+        "route_key": "153cbd35a5f663a5",
         "routing": {
           "generated": {
             "asked": 0,
             "baseline": 0,
             "by_lang": {
               "en-US": {
-                "counted": 87,
-                "hit": 86
+                "counted": 98,
+                "hit": 96
               }
             },
             "by_pipeline": {
@@ -51469,22 +51481,14 @@
                 "miss": 2
               },
               "ovos-padatious-pipeline-plugin": {
-                "hit": 86,
+                "hit": 96,
                 "miss": 0
               }
             },
-            "collisions": [
-              {
-                "expected": "story",
-                "lang": "en-US",
-                "pipeline": "ovos-common-reading-pipeline-plugin",
-                "taken_by": "ovos-skill-andersen-tales.emkay-voice",
-                "utterance": "tell me the story"
-              }
-            ],
-            "counted": 87,
+            "collisions": [],
+            "counted": 98,
             "hang": 0,
-            "hit": 86,
+            "hit": 96,
             "langs": [
               "en-US"
             ],
@@ -51492,27 +51496,34 @@
             "manual": 0,
             "misses": [
               {
-                "asked": true,
                 "expected": "story",
                 "kind": "unhandled",
                 "lang": "en-US",
                 "pipeline": "ovos-common-reading-pipeline-plugin",
                 "stage": "ovos-common-reading-pipeline-plugin",
                 "utterance": "tell me your story"
+              },
+              {
+                "expected": "story",
+                "kind": "unhandled",
+                "lang": "en-US",
+                "pipeline": "ovos-common-reading-pipeline-plugin",
+                "stage": "ovos-common-reading-pipeline-plugin",
+                "utterance": "tell me the story"
               }
             ],
-            "neighbour": 1,
+            "neighbour": 0,
             "not_loaded": 0,
             "status": "ok",
-            "total": 88,
-            "unhandled": 1,
+            "total": 98,
+            "unhandled": 2,
             "wrong_intent": 0
           },
           "golden": {
-            "reason": "no test/end2end/golden_utterances*.jsonl at v0.1.0a5",
+            "reason": "no test/end2end/golden_utterances*.jsonl at v0.1.0a6",
             "status": "none"
           },
-          "ref": "v0.1.0a5",
+          "ref": "v0.1.0a6",
           "stop": {
             "lang": "en-US",
             "result": "nothing_to_stop",
@@ -51521,17 +51532,17 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-11-28T10:50:33+00:00",
-        "version_tested": "0.1.0a5"
+        "tested_at": "2026-11-29T10:57:46+00:00",
+        "version_tested": "0.1.0a6"
       },
       "stable": {
-        "boot_seconds": 45.9,
+        "boot_seconds": 79.0,
         "channel": "stable",
         "channel_pinned": false,
         "driver": "ovoscope legacy (no lang/wait options)",
-        "duration_seconds": 48.0,
+        "duration_seconds": 80.2,
         "id": "emkay-voice-ovos-skill-about-emkay",
-        "key": "a1cf04efc68fef35",
+        "key": "be3f1e1bff94d924",
         "kind": "skill",
         "languages_booted": [
           "en-US",
@@ -51552,44 +51563,44 @@
           "sv-SE"
         ],
         "level": 1,
-        "log_excerpt": "2026-11-23 11:14:40.195 - OVOS - ovos_bus_client.apis.ocp:ClassicAudioServiceInterface.__init__ - WARNING - Deprecation version=0.1.0. Caller=ocp_pipeline.opm:63. removed from ovos-audio with the adoption of ovos-media service, use OCPInterface instead\n2026-11-23 11:14:56.134 - OVOS - ovos_utils.events:EventSchedulerInterface.__init__ - WARNING - Deprecation version=1.0.0. Caller=ovos_workshop.skills.ovos:148. EventSchedulerInterface moved to ovos_bus_client. 'from ovos_bus_client.apis.events import EventSchedulerInterface'\n2026-11-23 11:14:57.829 - OVOS - ovos_workshop.skills.ovos:on_ready_status:753 - INFO - persona.openvoiceos is ready.\n2026-11-23 11:14:57.830 - OVOS - ovos_persona:load_personas:172 - INFO - Personas path: /home/runner/.config/ovos_persona\n2026-11-23 11:14:57.836 - OVOS - ovos_persona:load_personas:198 - INFO - Found persona (provided via plugin): Remote Llama\n2026-11-23 11:15:00.520 - OVOS - ovos_solver_openai_persona.engines:__init__:129 - ERROR - system prompt not set in config! defaulting to 'You are a helpful assistant.'\n2026-11-23 11:15:00.521 - OVOS - ovos_persona.solvers:load_plugins:37 - INFO - loaded question solver plugin: ovos-solver-openai-plugin\n2026-11-23 11:15:18.474 - OVOS - ovos_core.transformers:load_plugins:32 - INFO - loaded utterance transformer plugin: ovos-utterance-normalizer\n2026-11-23 11:15:18.480 - OVOS - ovos_bus_client.util.scheduler:run:148 - INFO - EventScheduler Started\n2026-11-23 11:15:18.481 - OVOS - ovos_core.skill_manager:on_started:60 - INFO - Skills Manager is starting up.\n2026-11-23 11:15:18.489 - OVOS - ovos_core.skill_manager:on_alive:64 - INFO - Skills Manager is alive.\n2026-11-23 11:15:18.489 - OVOS - ovoscope:load_plugin_skills:49 - INFO - loading skill plugins\n2026-11-23 11:15:18.494 - OVOS - ovoscope:run:65 - INFO - Skills all loaded!\n2026-11-23 11:15:18.495 - OVOS - ovos_core.skill_manager:on_ready:68 - INFO - Skills Manager is ready.\n2026-11-23 11:15:23.697 - OVOS - ovos_core.skill_manager:on_stopping:76 - INFO - Skills Manager is shutting down...\n2026-11-23 11:15:23.698 - OVOS - ovos_bus_client.util.scheduler:run:156 - INFO - EventScheduler Stopped",
+        "log_excerpt": "2026-11-29 10:57:56.095 - OVOS - ovos_bus_client.apis.ocp:ClassicAudioServiceInterface.__init__ - WARNING - Deprecation version=0.1.0. Caller=ocp_pipeline.opm:63. removed from ovos-audio with the adoption of ovos-media service, use OCPInterface instead\n2026-11-29 10:58:20.963 - OVOS - ovos_utils.events:EventSchedulerInterface.__init__ - WARNING - Deprecation version=1.0.0. Caller=ovos_workshop.skills.ovos:148. EventSchedulerInterface moved to ovos_bus_client. 'from ovos_bus_client.apis.events import EventSchedulerInterface'\n2026-11-29 10:58:22.487 - OVOS - ovos_workshop.skills.ovos:on_ready_status:753 - INFO - persona.openvoiceos is ready.\n2026-11-29 10:58:22.488 - OVOS - ovos_persona:load_personas:172 - INFO - Personas path: /home/runner/.config/ovos_persona\n2026-11-29 10:58:22.493 - OVOS - ovos_persona:load_personas:198 - INFO - Found persona (provided via plugin): Remote Llama\n2026-11-29 10:58:24.390 - OVOS - ovos_solver_openai_persona.engines:__init__:129 - ERROR - system prompt not set in config! defaulting to 'You are a helpful assistant.'\n2026-11-29 10:58:24.390 - OVOS - ovos_persona.solvers:load_plugins:37 - INFO - loaded question solver plugin: ovos-solver-openai-plugin\n2026-11-29 10:59:07.809 - OVOS - ovos_core.transformers:load_plugins:32 - INFO - loaded utterance transformer plugin: ovos-utterance-normalizer\n2026-11-29 10:59:07.816 - OVOS - ovos_bus_client.util.scheduler:run:148 - INFO - EventScheduler Started\n2026-11-29 10:59:07.816 - OVOS - ovos_core.skill_manager:on_started:60 - INFO - Skills Manager is starting up.\n2026-11-29 10:59:07.824 - OVOS - ovos_core.skill_manager:on_alive:64 - INFO - Skills Manager is alive.\n2026-11-29 10:59:07.824 - OVOS - ovoscope:load_plugin_skills:49 - INFO - loading skill plugins\n2026-11-29 10:59:07.829 - OVOS - ovoscope:run:65 - INFO - Skills all loaded!\n2026-11-29 10:59:07.829 - OVOS - ovos_core.skill_manager:on_ready:68 - INFO - Skills Manager is ready.\n2026-11-29 10:59:13.070 - OVOS - ovos_core.skill_manager:on_stopping:76 - INFO - Skills Manager is shutting down...\n2026-11-29 10:59:13.075 - OVOS - ovos_bus_client.util.scheduler:run:156 - INFO - EventScheduler Stopped",
         "package": "ovos-skill-about-emkay",
         "plugin_ids": [
           "ovos-skill-about-emkay.emkay-voice"
         ],
         "reason": "ovos-skill-about-emkay.emkay-voice: declared only under entry-point group opm.skill, which this channel's ovos-plugin-manager 0.9.0 does not scan for skills",
-        "requested_version": "0.1.0a5",
+        "requested_version": "0.1.0a6",
         "stage": "load",
         "status": "fail",
-        "tested_at": "2026-11-23T11:14:35+00:00",
-        "version_tested": "0.1.0a5"
+        "tested_at": "2026-11-29T10:57:52+00:00",
+        "version_tested": "0.1.0a6"
       },
       "testing": {
-        "boot_seconds": 56.2,
+        "boot_seconds": 60.7,
         "channel": "testing",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 58.1,
+        "duration_seconds": 62.0,
         "id": "emkay-voice-ovos-skill-about-emkay",
         "intents_by_lang": {
-          "ca-es": 9,
-          "da-dk": 9,
-          "de-de": 9,
-          "en-us": 9,
-          "es-es": 9,
-          "eu-es": 9,
-          "fr-fr": 25,
-          "gl-es": 9,
+          "ca-es": 14,
+          "da-dk": 16,
+          "de-de": 16,
+          "en-us": 14,
+          "es-es": 14,
+          "eu-es": 14,
+          "fr-fr": 30,
+          "gl-es": 14,
           "hu-hu": 5,
-          "it-it": 9,
+          "it-it": 14,
           "kab-kab": 29,
-          "nl-nl": 9,
-          "pt-br": 9,
-          "pt-pt": 9,
+          "nl-nl": 16,
+          "pt-br": 14,
+          "pt-pt": 14,
           "ru-ru": 15,
           "sv-se": 5
         },
-        "key": "5757354dcb789939",
+        "key": "8037b605c309931d",
         "kind": "skill",
         "languages_booted": [
           "en-US",
@@ -51615,31 +51626,25 @@
           "ovos-skill-about-emkay.emkay-voice"
         ],
         "registrations": {
-          "intents": 178
+          "common_reading": 11,
+          "intents": 244
         },
-        "requested_version": "0.1.0a5",
-        "route_key": "949220f58c88bef4",
+        "requested_version": "0.1.0a6",
+        "route_key": "e149a75bc9bb1a72",
         "routing": {
           "generated": {
             "asked": 0,
             "baseline": 0,
             "by_lang": {
               "en-US": {
-                "counted": 87,
-                "hit": 86
+                "counted": 98,
+                "hit": 95
               }
             },
-            "collisions": [
-              {
-                "expected": "story",
-                "lang": "en-US",
-                "taken_by": "ovos-skill-1001-nights.emkay-voice",
-                "utterance": "tell me the story"
-              }
-            ],
-            "counted": 87,
+            "collisions": [],
+            "counted": 98,
             "hang": 0,
-            "hit": 86,
+            "hit": 95,
             "langs": [
               "en-US"
             ],
@@ -51647,26 +51652,39 @@
             "manual": 0,
             "misses": [
               {
-                "asked": true,
                 "expected": "story",
                 "kind": "unhandled",
                 "lang": "en-US",
-                "stage": "last message: ovos-common-reading-pipeline-plugin.andlo.get_response.waiting",
+                "stage": "last message: recognizer_loop:audio_output_end",
                 "utterance": "tell me your story"
+              },
+              {
+                "expected": "story",
+                "kind": "unhandled",
+                "lang": "en-US",
+                "stage": "last message: recognizer_loop:audio_output_end",
+                "utterance": "tell me the story"
+              },
+              {
+                "expected": "what_are_you",
+                "kind": "unhandled",
+                "lang": "en-US",
+                "stage": "last message: recognizer_loop:audio_output_end",
+                "utterance": "what are you"
               }
             ],
-            "neighbour": 1,
+            "neighbour": 0,
             "not_loaded": 0,
             "status": "ok",
-            "total": 88,
-            "unhandled": 1,
+            "total": 98,
+            "unhandled": 3,
             "wrong_intent": 0
           },
           "golden": {
-            "reason": "no test/end2end/golden_utterances*.jsonl at v0.1.0a5",
+            "reason": "no test/end2end/golden_utterances*.jsonl at v0.1.0a6",
             "status": "none"
           },
-          "ref": "v0.1.0a5",
+          "ref": "v0.1.0a6",
           "stop": {
             "lang": "en-US",
             "result": "nothing_to_stop",
@@ -51675,8 +51693,8 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-11-23T11:14:32+00:00",
-        "version_tested": "0.1.0a5"
+        "tested_at": "2026-11-29T10:57:22+00:00",
+        "version_tested": "0.1.0a6"
       }
     },
     "emkay-voice-ovos-skill-andersen-tales": {
@@ -55198,11 +55216,11 @@
     },
     "emkay-voice-ovos-skill-karaoke": {
       "alpha": {
-        "boot_seconds": 8.2,
+        "boot_seconds": 8.7,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.0,
+        "duration_seconds": 11.3,
         "id": "emkay-voice-ovos-skill-karaoke",
         "intents_by_lang": {
           "ca-es": 12,
@@ -55218,7 +55236,7 @@
           "pt-br": 12,
           "pt-pt": 12
         },
-        "key": "66e8876f5c167f94",
+        "key": "74adee38d65a5331",
         "kind": "skill",
         "languages_booted": [
           "en-US",
@@ -55242,8 +55260,8 @@
         "registrations": {
           "intents": 144
         },
-        "requested_version": "0.1.2",
-        "route_key": "6c87d80a40b8e8ae",
+        "requested_version": "0.1.3",
+        "route_key": "f330d54fed506ea9",
         "routing": {
           "generated": {
             "asked": 6,
@@ -55251,43 +55269,30 @@
             "by_lang": {
               "en-US": {
                 "counted": 19,
-                "hit": 18
+                "hit": 19
               }
             },
             "by_pipeline": {
-              "ovos-ocp-pipeline-plugin": {
-                "hit": 0,
-                "miss": 1
-              },
               "ovos-padatious-pipeline-plugin": {
-                "hit": 18,
+                "hit": 19,
                 "miss": 0
               }
             },
             "collisions": [],
             "counted": 19,
             "hang": 0,
-            "hit": 18,
+            "hit": 19,
             "langs": [
               "en-US"
             ],
             "langs_failed": [],
             "manual": 0,
-            "misses": [
-              {
-                "expected": "karaoke_any",
-                "kind": "unhandled",
-                "lang": "en-US",
-                "pipeline": "ovos-ocp-pipeline-plugin",
-                "stage": "ovos-ocp-pipeline-plugin",
-                "utterance": "start karaoke"
-              }
-            ],
+            "misses": [],
             "neighbour": 0,
             "not_loaded": 0,
             "status": "ok",
             "total": 19,
-            "unhandled": 1,
+            "unhandled": 0,
             "wrong_intent": 0
           },
           "golden": {
@@ -55296,86 +55301,39 @@
             "by_lang": {
               "da-DK": {
                 "counted": 5,
-                "hit": 4
+                "hit": 5
               },
               "en-US": {
                 "counted": 6,
-                "hit": 5
+                "hit": 6
               }
             },
             "by_pipeline": {
-              "ovos-ocp-pipeline-plugin": {
-                "hit": 0,
-                "miss": 2
-              },
               "ovos-padatious-pipeline-plugin": {
-                "hit": 9,
+                "hit": 11,
                 "miss": 0
               }
             },
             "collisions": [],
             "counted": 11,
             "hang": 0,
-            "hit": 9,
+            "hit": 11,
             "langs": [
               "en-US",
               "da-DK"
             ],
             "langs_failed": [],
-            "langs_not_routed": [
-              "de-DE",
-              "ca-ES",
-              "es-ES",
-              "eu-ES",
-              "fr-FR",
-              "gl-ES",
-              "it-IT",
-              "nl-NL",
-              "pt-BR",
-              "pt-PT",
-              "es-CO",
-              "fa-IR",
-              "pl-PL",
-              "ru-RU",
-              "sv-SE",
-              "cs-CZ",
-              "el-GR",
-              "hu-HU",
-              "kab",
-              "oc-FR",
-              "ro-RO",
-              "tr-TR"
-            ],
-            "langs_partial": [
-              "da-DK"
-            ],
+            "langs_not_routed": [],
             "manual": 0,
-            "misses": [
-              {
-                "expected": "karaoke_any",
-                "kind": "unhandled",
-                "lang": "en-US",
-                "pipeline": "ovos-ocp-pipeline-plugin",
-                "stage": "ovos-ocp-pipeline-plugin",
-                "utterance": "start karaoke"
-              },
-              {
-                "expected": "karaoke_any",
-                "kind": "unhandled",
-                "lang": "da-DK",
-                "pipeline": "ovos-ocp-pipeline-plugin",
-                "stage": "ovos-ocp-pipeline-plugin",
-                "utterance": "start karaoke"
-              }
-            ],
+            "misses": [],
             "neighbour": 0,
             "not_loaded": 0,
             "status": "ok",
             "total": 11,
-            "unhandled": 2,
+            "unhandled": 0,
             "wrong_intent": 0
           },
-          "ref": "v0.1.2",
+          "ref": "v0.1.3",
           "stop": {
             "lang": "en-US",
             "result": "nothing_to_stop",
@@ -55384,17 +55342,17 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-11-28T10:50:41+00:00",
-        "version_tested": "0.1.2"
+        "tested_at": "2026-11-29T10:58:00+00:00",
+        "version_tested": "0.1.3"
       },
       "stable": {
-        "boot_seconds": 14.3,
+        "boot_seconds": 13.4,
         "channel": "stable",
         "channel_pinned": false,
         "driver": "ovoscope legacy (no lang/wait options)",
-        "duration_seconds": 16.4,
+        "duration_seconds": 14.7,
         "id": "emkay-voice-ovos-skill-karaoke",
-        "key": "97cd9ea3b153c408",
+        "key": "82bd3dff2fd29889",
         "kind": "skill",
         "languages_booted": [
           "en-US",
@@ -55411,24 +55369,24 @@
           "pt-PT"
         ],
         "level": 1,
-        "log_excerpt": "2026-11-23 11:16:46.578 - OVOS - ovos_bus_client.apis.ocp:ClassicAudioServiceInterface.__init__ - WARNING - Deprecation version=0.1.0. Caller=ocp_pipeline.opm:63. removed from ovos-audio with the adoption of ovos-media service, use OCPInterface instead\n2026-11-23 11:16:48.003 - OVOS - ovos_utils.events:EventSchedulerInterface.__init__ - WARNING - Deprecation version=1.0.0. Caller=ovos_workshop.skills.ovos:148. EventSchedulerInterface moved to ovos_bus_client. 'from ovos_bus_client.apis.events import EventSchedulerInterface'\n2026-11-23 11:16:49.588 - OVOS - ovos_workshop.skills.ovos:on_ready_status:753 - INFO - persona.openvoiceos is ready.\n2026-11-23 11:16:49.589 - OVOS - ovos_persona:load_personas:172 - INFO - Personas path: /home/runner/.config/ovos_persona\n2026-11-23 11:16:49.595 - OVOS - ovos_persona:load_personas:198 - INFO - Found persona (provided via plugin): Remote Llama\n2026-11-23 11:16:52.139 - OVOS - ovos_solver_openai_persona.engines:__init__:129 - ERROR - system prompt not set in config! defaulting to 'You are a helpful assistant.'\n2026-11-23 11:16:52.140 - OVOS - ovos_persona.solvers:load_plugins:37 - INFO - loaded question solver plugin: ovos-solver-openai-plugin\n2026-11-23 11:16:53.281 - OVOS - ovos_core.transformers:load_plugins:32 - INFO - loaded utterance transformer plugin: ovos-utterance-normalizer\n2026-11-23 11:16:53.287 - OVOS - ovos_bus_client.util.scheduler:run:148 - INFO - EventScheduler Started\n2026-11-23 11:16:53.288 - OVOS - ovos_core.skill_manager:on_started:60 - INFO - Skills Manager is starting up.\n2026-11-23 11:16:53.296 - OVOS - ovos_core.skill_manager:on_alive:64 - INFO - Skills Manager is alive.\n2026-11-23 11:16:53.296 - OVOS - ovoscope:load_plugin_skills:49 - INFO - loading skill plugins\n2026-11-23 11:16:53.301 - OVOS - ovoscope:run:65 - INFO - Skills all loaded!\n2026-11-23 11:16:53.302 - OVOS - ovos_core.skill_manager:on_ready:68 - INFO - Skills Manager is ready.\n2026-11-23 11:16:58.584 - OVOS - ovos_core.skill_manager:on_stopping:76 - INFO - Skills Manager is shutting down...\n2026-11-23 11:16:58.585 - OVOS - ovos_bus_client.util.scheduler:run:156 - INFO - EventScheduler Stopped",
+        "log_excerpt": "2026-11-29 10:59:16.527 - OVOS - ovos_bus_client.apis.ocp:ClassicAudioServiceInterface.__init__ - WARNING - Deprecation version=0.1.0. Caller=ocp_pipeline.opm:63. removed from ovos-audio with the adoption of ovos-media service, use OCPInterface instead\n2026-11-29 10:59:17.978 - OVOS - ovos_utils.events:EventSchedulerInterface.__init__ - WARNING - Deprecation version=1.0.0. Caller=ovos_workshop.skills.ovos:148. EventSchedulerInterface moved to ovos_bus_client. 'from ovos_bus_client.apis.events import EventSchedulerInterface'\n2026-11-29 10:59:19.411 - OVOS - ovos_workshop.skills.ovos:on_ready_status:753 - INFO - persona.openvoiceos is ready.\n2026-11-29 10:59:19.411 - OVOS - ovos_persona:load_personas:172 - INFO - Personas path: /home/runner/.config/ovos_persona\n2026-11-29 10:59:19.416 - OVOS - ovos_persona:load_personas:198 - INFO - Found persona (provided via plugin): Remote Llama\n2026-11-29 10:59:21.543 - OVOS - ovos_solver_openai_persona.engines:__init__:129 - ERROR - system prompt not set in config! defaulting to 'You are a helpful assistant.'\n2026-11-29 10:59:21.544 - OVOS - ovos_persona.solvers:load_plugins:37 - INFO - loaded question solver plugin: ovos-solver-openai-plugin\n2026-11-29 10:59:22.685 - OVOS - ovos_core.transformers:load_plugins:32 - INFO - loaded utterance transformer plugin: ovos-utterance-normalizer\n2026-11-29 10:59:22.691 - OVOS - ovos_bus_client.util.scheduler:run:148 - INFO - EventScheduler Started\n2026-11-29 10:59:22.692 - OVOS - ovos_core.skill_manager:on_started:60 - INFO - Skills Manager is starting up.\n2026-11-29 10:59:22.700 - OVOS - ovos_core.skill_manager:on_alive:64 - INFO - Skills Manager is alive.\n2026-11-29 10:59:22.700 - OVOS - ovoscope:load_plugin_skills:49 - INFO - loading skill plugins\n2026-11-29 10:59:22.704 - OVOS - ovoscope:run:65 - INFO - Skills all loaded!\n2026-11-29 10:59:22.705 - OVOS - ovos_core.skill_manager:on_ready:68 - INFO - Skills Manager is ready.\n2026-11-29 10:59:27.963 - OVOS - ovos_core.skill_manager:on_stopping:76 - INFO - Skills Manager is shutting down...\n2026-11-29 10:59:27.964 - OVOS - ovos_bus_client.util.scheduler:run:156 - INFO - EventScheduler Stopped",
         "package": "ovos-skill-karaoke",
         "plugin_ids": [
           "ovos-skill-karaoke.emkay-voice"
         ],
         "reason": "ovos-skill-karaoke.emkay-voice: declared only under entry-point group opm.skill, which this channel's ovos-plugin-manager 0.9.0 does not scan for skills",
-        "requested_version": "0.1.2",
+        "requested_version": "0.1.3",
         "stage": "load",
         "status": "fail",
-        "tested_at": "2026-11-23T11:16:42+00:00",
-        "version_tested": "0.1.2"
+        "tested_at": "2026-11-29T10:59:13+00:00",
+        "version_tested": "0.1.3"
       },
       "testing": {
-        "boot_seconds": 17.6,
+        "boot_seconds": 11.6,
         "channel": "testing",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 19.7,
+        "duration_seconds": 13.1,
         "id": "emkay-voice-ovos-skill-karaoke",
         "intents_by_lang": {
           "ca-es": 18,
@@ -55444,7 +55402,7 @@
           "pt-br": 19,
           "pt-pt": 18
         },
-        "key": "a9bc9319957d09f9",
+        "key": "9f2d4b0c743ea3af",
         "kind": "skill",
         "languages_booted": [
           "en-US",
@@ -55468,8 +55426,8 @@
         "registrations": {
           "intents": 224
         },
-        "requested_version": "0.1.2",
-        "route_key": "d4b20778b136a060",
+        "requested_version": "0.1.3",
+        "route_key": "0918ac3987746bdb",
         "routing": {
           "generated": {
             "asked": 6,
@@ -55503,11 +55461,11 @@
             "by_lang": {
               "da-DK": {
                 "counted": 5,
-                "hit": 3
+                "hit": 4
               },
               "en-US": {
                 "counted": 6,
-                "hit": 4
+                "hit": 3
               }
             },
             "collisions": [],
@@ -55519,12 +55477,7 @@
               "da-DK"
             ],
             "langs_failed": [],
-            "langs_not_routed": [
-              "it-IT",
-              "es-ES",
-              "nl-NL",
-              "pt-PT"
-            ],
+            "langs_not_routed": [],
             "manual": 0,
             "misses": [
               {
@@ -55542,18 +55495,18 @@
                 "utterance": "sing me jingle bells"
               },
               {
+                "expected": "karaoke",
+                "kind": "hang",
+                "lang": "en-US",
+                "stage": "last message: ovos.skills.fallback.pong",
+                "utterance": "karaoke hey emkay"
+              },
+              {
                 "expected": "sing",
                 "kind": "hang",
                 "lang": "da-DK",
                 "stage": "last message: ovos.skills.fallback.pong",
                 "utterance": "syng daisy bell"
-              },
-              {
-                "expected": "karaoke",
-                "kind": "hang",
-                "lang": "da-DK",
-                "stage": "last message: ovos.skills.fallback.pong",
-                "utterance": "karaoke jingle bells"
               }
             ],
             "neighbour": 0,
@@ -55563,17 +55516,17 @@
             "unhandled": 0,
             "wrong_intent": 0
           },
-          "ref": "v0.1.2",
+          "ref": "v0.1.3",
           "stop": {
             "lang": "en-US",
             "result": "nothing_to_stop",
-            "utterance": "karaoke hey emkay"
+            "utterance": "start karaoke"
           }
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-11-23T11:16:56+00:00",
-        "version_tested": "0.1.2"
+        "tested_at": "2026-11-29T10:58:26+00:00",
+        "version_tested": "0.1.3"
       }
     },
     "emkay-voice-ovos-skill-kiosk": {
