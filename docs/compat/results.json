@@ -376,7 +376,7 @@
       "stack_moved": []
     }
   },
-  "generated_at": "2026-11-29T13:11:01+00:00",
+  "generated_at": "2026-11-30T14:24:16+00:00",
   "installer": {
     "alpha": {
       "OpenVoiceOS-ovos-adapt-pipeline-plugin": {
@@ -928,7 +928,7 @@
               "ovos-common-reading-pipeline-plugin-low",
               "ovos-fallback-pipeline-plugin-low"
             ],
-            "seconds": 7436.1,
+            "seconds": 7209.9,
             "status": "ok"
           }
         ],
@@ -1045,22 +1045,9 @@
             "takes": 0
           },
           "ovos-common-reading-pipeline-plugin": {
-            "examples": [
-              {
-                "from": "emkay-voice-ovos-skill-arxiv-papers",
-                "kind": "unhandled",
-                "taken_by": null,
-                "utterance": "read me a paper from arxiv"
-              },
-              {
-                "from": "emkay-voice-ovos-skill-arxiv-papers",
-                "kind": "unhandled",
-                "taken_by": null,
-                "utterance": "read me a research paper from the arxiv"
-              }
-            ],
-            "reaches": 15,
-            "takes": 2
+            "examples": [],
+            "reaches": 17,
+            "takes": 0
           },
           "ovos-fallback-pipeline-plugin": {
             "examples": [
@@ -1131,7 +1118,7 @@
                 "utterance": "change wall paper about something"
               }
             ],
-            "reaches": 20,
+            "reaches": 22,
             "takes": 5
           },
           "ovos-ocp-pipeline-plugin": {
@@ -1191,7 +1178,7 @@
                 "utterance": "count to 7"
               }
             ],
-            "reaches": 363,
+            "reaches": 361,
             "takes": 13
           },
           "ovos-persona-pipeline-plugin": {
@@ -1327,11 +1314,11 @@
                 },
                 "by_pipeline": {
                   "ovos-m2v-pipeline": {
-                    "hit": 4,
+                    "hit": 7,
                     "miss": 0
                   },
                   "ovos-padatious-pipeline-plugin": {
-                    "hit": 48,
+                    "hit": 45,
                     "miss": 0
                   },
                   "ovos-persona-pipeline-plugin": {
@@ -2589,7 +2576,7 @@
                     ],
                     "kind": "wrong_intent",
                     "lang": "en-US",
-                    "pipeline": "ovos-padatious-pipeline-plugin",
+                    "pipeline": "ovos-m2v-pipeline",
                     "taken_by": "ovos-skill-date-time.openvoiceos",
                     "utterance": "day of the week"
                   },
@@ -2626,12 +2613,8 @@
                     "hit": 0,
                     "miss": 1
                   },
-                  "ovos-m2v-pipeline": {
-                    "hit": 1,
-                    "miss": 0
-                  },
                   "ovos-padatious-pipeline-plugin": {
-                    "hit": 1,
+                    "hit": 2,
                     "miss": 2
                   }
                 },
@@ -3489,6 +3472,7 @@
                     "utterance": "lets play rock paper scissors lizard spock"
                   },
                   {
+                    "asked": true,
                     "expected": "rock_paper_scissors_lizard_spock_intent",
                     "kind": "unhandled",
                     "lang": "en-US",
@@ -5950,7 +5934,7 @@
               "ref": "0.10.0a8",
               "stop": {
                 "lang": "en-US",
-                "result": "stuck",
+                "result": "stops",
                 "seconds": 0.0,
                 "spoke_after_stop": 0,
                 "utterance": "run a speed test"
@@ -6291,7 +6275,7 @@
                 "by_pipeline": {
                   "ovos-fallback-pipeline-plugin": {
                     "hit": 0,
-                    "miss": 21
+                    "miss": 22
                   },
                   "ovos-m2v-pipeline": {
                     "hit": 0,
@@ -6299,7 +6283,7 @@
                   },
                   "ovos-padatious-pipeline-plugin": {
                     "hit": 40,
-                    "miss": 1
+                    "miss": 0
                   },
                   "ovos-persona-pipeline-plugin": {
                     "hit": 0,
@@ -6354,9 +6338,9 @@
                     "expected": "make_wallpaper",
                     "kind": "baseline",
                     "lang": "en-US",
-                    "pipeline": "ovos-padatious-pipeline-plugin",
-                    "stage": "ovos-padatious-pipeline-plugin",
-                    "taken_by": "ovos-skill-alerts.openvoiceos",
+                    "pipeline": "ovos-fallback-pipeline-plugin",
+                    "stage": "ovos-fallback-pipeline-plugin",
+                    "taken_by": "ovos-skill-ddg.openvoiceos",
                     "utterance": "change the wall paper to this one"
                   },
                   {
@@ -6775,7 +6759,7 @@
               "stop": {
                 "lang": "en-US",
                 "result": "stops",
-                "seconds": 0.0,
+                "seconds": 1.0,
                 "spoke_after_stop": 0,
                 "utterance": "change current wall paper"
               }
@@ -6894,7 +6878,7 @@
               "ref": "1.5.9a3",
               "stop": {
                 "lang": "en-US",
-                "result": "silent",
+                "result": "nothing_to_stop",
                 "utterance": "current humidity level right now in New York"
               }
             },
@@ -7745,11 +7729,11 @@
             "member": true,
             "routing": {
               "generated": {
-                "reason": "git clone failed: fatal: destination path '/tmp/compat-ptsa379m/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
+                "reason": "git clone failed: fatal: destination path '/tmp/compat-ht2v68_l/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
                 "status": "none"
               },
               "golden": {
-                "reason": "git clone failed: fatal: destination path '/tmp/compat-ptsa379m/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
+                "reason": "git clone failed: fatal: destination path '/tmp/compat-ht2v68_l/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
                 "status": "none"
               },
               "stop": {
@@ -8694,7 +8678,7 @@
             "member": false,
             "routing": {
               "generated": {
-                "asked": 5,
+                "asked": 4,
                 "baseline": 0,
                 "by_lang": {
                   "en-US": {
@@ -8923,7 +8907,7 @@
             "member": false,
             "routing": {
               "generated": {
-                "asked": 14,
+                "asked": 16,
                 "baseline": 1,
                 "by_lang": {
                   "en-US": {
@@ -9478,7 +9462,7 @@
               "stop": {
                 "lang": "en-US",
                 "result": "stops",
-                "seconds": 0.1,
+                "seconds": 0.0,
                 "spoke_after_stop": 0,
                 "utterance": "read the latest post from the ovos blog"
               }
@@ -10425,9 +10409,7 @@
               "ref": "v0.1.8",
               "stop": {
                 "lang": "en-US",
-                "result": "stops",
-                "seconds": 0.0,
-                "spoke_after_stop": 0,
+                "result": "nothing_to_stop",
                 "utterance": "tell me a story from 365 tomorrows"
               }
             },
@@ -10442,8 +10424,8 @@
                 "baseline": 0,
                 "by_lang": {
                   "en-US": {
-                    "counted": 87,
-                    "hit": 85
+                    "counted": 97,
+                    "hit": 95
                   }
                 },
                 "by_pipeline": {
@@ -10456,7 +10438,7 @@
                     "miss": 1
                   },
                   "ovos-padatious-pipeline-plugin": {
-                    "hit": 85,
+                    "hit": 95,
                     "miss": 0
                   }
                 },
@@ -10465,13 +10447,13 @@
                     "expected": "story",
                     "lang": "en-US",
                     "pipeline": "ovos-common-reading-pipeline-plugin",
-                    "taken_by": "ovos-skill-1001-nights.emkay-voice",
+                    "taken_by": "ovos-skill-andersen-tales.emkay-voice",
                     "utterance": "tell me the story"
                   }
                 ],
-                "counted": 87,
+                "counted": 97,
                 "hang": 0,
-                "hit": 85,
+                "hit": 95,
                 "langs": [
                   "en-US"
                 ],
@@ -10499,15 +10481,15 @@
                 "neighbour": 1,
                 "not_loaded": 0,
                 "status": "ok",
-                "total": 88,
+                "total": 98,
                 "unhandled": 2,
                 "wrong_intent": 0
               },
               "golden": {
-                "reason": "no test/end2end/golden_utterances*.jsonl at v0.1.0a5",
+                "reason": "no test/end2end/golden_utterances*.jsonl at v0.1.0a6",
                 "status": "none"
               },
-              "ref": "v0.1.0a5",
+              "ref": "v0.1.0a6",
               "stop": {
                 "lang": "en-US",
                 "result": "nothing_to_stop",
@@ -10515,7 +10497,7 @@
               }
             },
             "skill_id": "ovos-skill-about-emkay.emkay-voice",
-            "version": "0.1.0a5"
+            "version": "0.1.0a6"
           },
           "emkay-voice-ovos-skill-andersen-tales": {
             "member": false,
@@ -10611,7 +10593,9 @@
               "ref": "v0.2.1",
               "stop": {
                 "lang": "en-US",
-                "result": "nothing_to_stop",
+                "result": "stops",
+                "seconds": 0.0,
+                "spoke_after_stop": 0,
                 "utterance": "read me a story by hans christian andersen"
               }
             },
@@ -10732,19 +10716,19 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 2,
-                    "hit": 0
+                    "hit": 2
                   }
                 },
                 "by_pipeline": {
                   "ovos-common-reading-pipeline-plugin": {
-                    "hit": 0,
-                    "miss": 2
+                    "hit": 2,
+                    "miss": 0
                   }
                 },
                 "collisions": [],
                 "counted": 2,
                 "hang": 0,
-                "hit": 0,
+                "hit": 2,
                 "langs": [
                   "en-US"
                 ],
@@ -10802,30 +10786,20 @@
                   "zsm-MY"
                 ],
                 "manual": 0,
-                "misses": [
-                  {
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "pipeline": "ovos-common-reading-pipeline-plugin",
-                    "stage": "ovos-common-reading-pipeline-plugin",
-                    "utterance": "read me a paper from arxiv"
-                  },
-                  {
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "pipeline": "ovos-common-reading-pipeline-plugin",
-                    "stage": "ovos-common-reading-pipeline-plugin",
-                    "utterance": "read me a research paper from the arxiv"
-                  }
-                ],
+                "misses": [],
                 "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 2,
-                "unhandled": 2,
+                "unhandled": 0,
                 "wrong_intent": 0
               },
-              "ref": "v0.1.7"
+              "ref": "v0.1.7",
+              "stop": {
+                "lang": "en-US",
+                "result": "nothing_to_stop",
+                "utterance": "read me a paper from arxiv"
+              }
             },
             "skill_id": "ovos-skill-arxiv-papers.andlo",
             "version": "0.1.7"
@@ -11867,7 +11841,7 @@
                 "unhandled": 1,
                 "wrong_intent": 0
               },
-              "ref": "v0.1.2",
+              "ref": "v0.1.3",
               "stop": {
                 "lang": "en-US",
                 "result": "nothing_to_stop",
@@ -11875,7 +11849,7 @@
               }
             },
             "skill_id": "ovos-skill-karaoke.emkay-voice",
-            "version": "0.1.2"
+            "version": "0.1.3"
           },
           "emkay-voice-ovos-skill-kiosk": {
             "member": false,
@@ -12473,7 +12447,7 @@
             "version": "0.1.6"
           }
         },
-        "run_at": "2026-11-29T13:11:01+00:00",
+        "run_at": "2026-11-30T14:24:16+00:00",
         "takes_from": {
           "OpenVoiceOS-ovos-skill-alerts": {
             "generated": [
@@ -12669,7 +12643,7 @@
           }
         }
       },
-      "key": "f2b6c2faabe738a8",
+      "key": "62a9087e2594f928",
       "profile": {
         "added_stages": [
           "ovos-common-reading-pipeline-plugin-high",
@@ -17979,7 +17953,7 @@
               "ovos-common-reading-pipeline-plugin-low",
               "ovos-fallback-pipeline-plugin-low"
             ],
-            "seconds": 5512.0,
+            "seconds": 5048.8,
             "status": "ok"
           }
         ],
@@ -18062,36 +18036,102 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 10,
-                    "hit": 10
+                    "hit": 0
                   }
                 },
                 "collisions": [],
                 "counted": 10,
                 "hang": 0,
-                "hit": 10,
+                "hit": 0,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
-                "misses": [],
+                "misses": [
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a alarm"
+                  },
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a alarms"
+                  },
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a alert"
+                  },
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a alerts"
+                  },
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a event"
+                  },
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a events"
+                  },
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a reminder"
+                  },
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a reminders"
+                  },
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a timer"
+                  },
+                  {
+                    "expected": "missed_alerts",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "did i miss a timers"
+                  }
+                ],
                 "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 10,
-                "unhandled": 0,
+                "unhandled": 10,
                 "wrong_intent": 0
               },
               "golden": {
                 "reason": "no test/end2end/golden_utterances*.jsonl at 0.1.28",
                 "status": "none"
               },
-              "ref": "0.1.28",
-              "stop": {
-                "lang": "en-US",
-                "result": "nothing_to_stop",
-                "utterance": "did i miss a alarm"
-              }
+              "ref": "0.1.28"
             },
             "skill_id": "ovos-skill-alerts.openvoiceos",
             "version": "0.1.28"
@@ -18242,7 +18282,7 @@
             "routing": {
               "generated": {
                 "asked": 0,
-                "baseline": 1,
+                "baseline": 0,
                 "by_lang": {
                   "en-US": {
                     "counted": 4,
@@ -18251,7 +18291,7 @@
                 },
                 "collisions": [],
                 "counted": 4,
-                "hang": 1,
+                "hang": 2,
                 "hit": 2,
                 "langs": [
                   "en-US"
@@ -18261,10 +18301,9 @@
                 "misses": [
                   {
                     "expected": "request-color-by-name",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "Show me the color red"
                   },
                   {
@@ -18388,7 +18427,7 @@
             "member": true,
             "routing": {
               "generated": {
-                "reason": "ovoscope generate exit 1:   File \"/home/runner/work/_temp/gen/lib/python3.11/site-packages/ovos_spec_tools/resources.py\", line 1102, in _load_expanded_uncached |     raise MalformedResource( | ovos_spec_tools.resources.MalformedResource: empty resource file /tmp/compat-yog5nskh/src/OpenVoiceOS-ovos-",
+                "reason": "ovoscope generate exit 1:   File \"/home/runner/work/_temp/gen/lib/python3.11/site-packages/ovos_spec_tools/resources.py\", line 1102, in _load_expanded_uncached |     raise MalformedResource( | ovos_spec_tools.resources.MalformedResource: empty resource file /tmp/compat-op26n1et/src/OpenVoiceOS-ovos-",
                 "status": "error"
               },
               "golden": {
@@ -18405,7 +18444,7 @@
             "routing": {
               "generated": {
                 "asked": 0,
-                "baseline": 1,
+                "baseline": 0,
                 "by_lang": {
                   "en-US": {
                     "counted": 12,
@@ -18414,7 +18453,7 @@
                 },
                 "collisions": [],
                 "counted": 12,
-                "hang": 1,
+                "hang": 2,
                 "hit": 10,
                 "langs": [
                   "en-US"
@@ -18431,10 +18470,9 @@
                   },
                   {
                     "expected": "today_in_history",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "tell me about historical events happened on tomorrow"
                   }
                 ],
@@ -18480,23 +18518,40 @@
             "routing": {
               "generated": {
                 "asked": 0,
-                "baseline": 0,
+                "baseline": 2,
                 "by_lang": {
                   "en-US": {
                     "counted": 60,
-                    "hit": 60
+                    "hit": 58
                   }
                 },
                 "collisions": [],
                 "counted": 60,
                 "hang": 0,
-                "hit": 60,
+                "hit": 58,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
-                "misses": [],
+                "misses": [
+                  {
+                    "expected": "query_langs",
+                    "kind": "baseline",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "taken_by": "skill-easter-eggs.openvoiceos",
+                    "utterance": "what languages can you speak"
+                  },
+                  {
+                    "expected": "query_langs",
+                    "kind": "baseline",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "taken_by": "skill-easter-eggs.openvoiceos",
+                    "utterance": "which languages can you speak"
+                  }
+                ],
                 "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
@@ -18599,7 +18654,7 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 161,
-                    "hit": 152
+                    "hit": 154
                   }
                 },
                 "collisions": [
@@ -18612,8 +18667,8 @@
                   }
                 ],
                 "counted": 161,
-                "hang": 0,
-                "hit": 152,
+                "hang": 1,
+                "hit": 154,
                 "langs": [
                   "en-US"
                 ],
@@ -18628,39 +18683,25 @@
                     "utterance": "enable adult mode please"
                   },
                   {
-                    "expected": "pod_bay_doors_intent",
-                    "kind": "unhandled",
+                    "expected": "languages_you_speak_intent",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "open the pod bay doors"
+                    "utterance": "what languages do you know"
                   },
                   {
-                    "expected": "pod_bay_doors_intent",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "hal please open the pod bay doors hal"
-                  },
-                  {
-                    "expected": "pod_bay_doors_intent",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "hal please open the pod bay door hal"
-                  },
-                  {
-                    "expected": "pod_bay_doors_intent",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "can you please open the pod bay doors hal"
-                  },
-                  {
+                    "asked": true,
                     "expected": "rock_paper_scissors_lizard_spock_intent",
                     "kind": "unhandled",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "stage": "last message: ovos-common-reading-pipeline-plugin.andlo.get_response.waiting",
                     "utterance": "tell me the rules of rock paper scissors lizard spock"
+                  },
+                  {
+                    "expected": "sing_intent",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "i want you to sing me a song"
                   },
                   {
                     "expected": "stardate_intent",
@@ -18691,7 +18732,7 @@
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 162,
-                "unhandled": 6,
+                "unhandled": 3,
                 "wrong_intent": 0
               },
               "golden": {
@@ -18777,26 +18818,19 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 14,
-                    "hit": 13
+                    "hit": 14
                   }
                 },
                 "collisions": [],
                 "counted": 14,
-                "hang": 1,
-                "hit": 13,
+                "hang": 0,
+                "hit": 14,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
-                "misses": [
-                  {
-                    "expected": "Greetings",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "utterance": "greetings"
-                  }
-                ],
+                "misses": [],
                 "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
@@ -18901,14 +18935,14 @@
                     "expected": "what.ssid",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: question:query.response",
                     "utterance": "what wifi are you on"
                   },
                   {
                     "expected": "what.ssid",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: question:query.response",
                     "utterance": "what wifi network are you on"
                   },
                   {
@@ -18929,21 +18963,21 @@
                     "expected": "what.ssid",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: question:query.response",
                     "utterance": "what wifi are you using"
                   },
                   {
                     "expected": "what.ssid",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: question:query.response",
                     "utterance": "what wifi network are you using"
                   },
                   {
                     "expected": "what.ssid",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what network are you connected to"
                   },
                   {
@@ -19065,26 +19099,19 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 10,
-                    "hit": 9
+                    "hit": 10
                   }
                 },
                 "collisions": [],
                 "counted": 10,
-                "hang": 1,
-                "hit": 9,
+                "hang": 0,
+                "hit": 10,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
-                "misses": [
-                  {
-                    "expected": "open.file.browser",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "utterance": "open file browser drive"
-                  }
-                ],
+                "misses": [],
                 "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
@@ -19286,7 +19313,7 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 44,
-                    "hit": 40
+                    "hit": 41
                   }
                 },
                 "collisions": [
@@ -19299,19 +19326,13 @@
                 ],
                 "counted": 44,
                 "hang": 1,
-                "hit": 40,
+                "hit": 41,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
                 "misses": [
-                  {
-                    "expected": "repeat.tts",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "utterance": "Say that one more time."
-                  },
                   {
                     "expected": "start_parrot",
                     "kind": "unhandled",
@@ -19339,7 +19360,7 @@
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 45,
-                "unhandled": 2,
+                "unhandled": 1,
                 "wrong_intent": 0
               },
               "golden": {
@@ -19638,34 +19659,21 @@
                 "baseline": 0,
                 "by_lang": {
                   "en-US": {
-                    "counted": 29,
-                    "hit": 29
+                    "counted": 31,
+                    "hit": 31
                   }
                 },
-                "collisions": [
-                  {
-                    "expected": "volume.mute",
-                    "lang": "en-US",
-                    "taken_by": "skill-musicassistant.oscillatelabsllc",
-                    "utterance": "mute"
-                  },
-                  {
-                    "expected": "volume.unmute",
-                    "lang": "en-US",
-                    "taken_by": "skill-musicassistant.oscillatelabsllc",
-                    "utterance": "unmute"
-                  }
-                ],
-                "counted": 29,
+                "collisions": [],
+                "counted": 31,
                 "hang": 0,
-                "hit": 29,
+                "hit": 31,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
                 "misses": [],
-                "neighbour": 2,
+                "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 31,
@@ -19739,21 +19747,14 @@
                 "baseline": 5,
                 "by_lang": {
                   "en-US": {
-                    "counted": 198,
-                    "hit": 170
+                    "counted": 199,
+                    "hit": 169
                   }
                 },
-                "collisions": [
-                  {
-                    "expected": "next_rain",
-                    "lang": "en-US",
-                    "taken_by": "neon_homeassistant_skill.mikejgray",
-                    "utterance": "is rain coming soon in london"
-                  }
-                ],
-                "counted": 198,
-                "hang": 12,
-                "hit": 170,
+                "collisions": [],
+                "counted": 199,
+                "hang": 6,
+                "hit": 169,
                 "langs": [
                   "en-US"
                 ],
@@ -19761,25 +19762,61 @@
                 "manual": 0,
                 "misses": [
                   {
-                    "expected": "N_days_forecast",
-                    "kind": "hang",
+                    "expected": "humidity",
+                    "kind": "unhandled",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
-                    "utterance": "What is the 2 day forecast in london"
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "do I need a humidifier"
                   },
                   {
-                    "expected": "N_days_forecast",
+                    "expected": "humidity",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "do I need a humidifier in london"
+                  },
+                  {
+                    "expected": "humidity",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "do I need a humidifier today"
+                  },
+                  {
+                    "expected": "humidity",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "do I need a humidifier today in london"
+                  },
+                  {
+                    "expected": "humidity",
                     "kind": "hang",
                     "lang": "en-US",
                     "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "What is the 3 day forecast in london"
+                    "utterance": "how humid is it in london"
                   },
                   {
-                    "expected": "N_days_forecast",
+                    "expected": "humidity",
+                    "kind": "baseline",
+                    "lang": "en-US",
+                    "stage": "last message: ovos.utterance.handled",
+                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "utterance": "is it humid in london"
+                  },
+                  {
+                    "expected": "is_clear",
                     "kind": "hang",
                     "lang": "en-US",
                     "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "What is the 4 day forecast in london"
+                    "utterance": "how clear is it in london"
+                  },
+                  {
+                    "expected": "is_rain",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "do I need a raincoat tomorrow"
                   },
                   {
                     "expected": "is_rain",
@@ -19789,40 +19826,33 @@
                     "utterance": "do I need to bring a rain jacket"
                   },
                   {
-                    "expected": "is_wind",
-                    "kind": "hang",
+                    "expected": "is_rain",
+                    "kind": "unhandled",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "are there gusty conditions expected in london"
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "do I need to prepare for a rainstorm"
                   },
                   {
-                    "expected": "is_wind",
-                    "kind": "hang",
+                    "expected": "is_stormy",
+                    "kind": "unhandled",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "are there windy conditions expected in london"
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "do I need to prepare for a storm"
                   },
                   {
-                    "expected": "is_wind",
-                    "kind": "hang",
+                    "expected": "is_stormy",
+                    "kind": "unhandled",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "do I need to secure outdoor items due to wind in london"
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "do I need to prepare for a storm in london"
                   },
                   {
-                    "expected": "is_wind",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "how strong are the winds in london"
-                  },
-                  {
-                    "expected": "is_wind",
+                    "expected": "next_rain",
                     "kind": "baseline",
                     "lang": "en-US",
                     "stage": "last message: ovos.utterance.handled",
                     "taken_by": "ovos-skill-wolfie.openvoiceos",
-                    "utterance": "how windy is it in london"
+                    "utterance": "is rain coming soon in london"
                   },
                   {
                     "expected": "next_rain",
@@ -19836,7 +19866,7 @@
                     "expected": "next_rain",
                     "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "stage": "last message: ovos.common_play.SEI.get",
                     "taken_by": "ovos-skill-youtube-music.openvoiceos",
                     "utterance": "what time will it start raining in london"
                   },
@@ -19844,7 +19874,7 @@
                     "expected": "next_rain",
                     "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "stage": "last message: ovos.utterance.handled",
                     "taken_by": "ovos-skill-date-time.openvoiceos",
                     "utterance": "when is the next rainfall in london"
                   },
@@ -19871,34 +19901,16 @@
                   },
                   {
                     "expected": "sunset",
-                    "kind": "baseline",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
-                    "utterance": "at what time does it get dark in london"
-                  },
-                  {
-                    "expected": "sunset",
                     "kind": "hang",
                     "lang": "en-US",
                     "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "what time does the sun set in london"
-                  },
-                  {
-                    "expected": "sunset",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "stage": "last message: question:query.response",
                     "utterance": "what's the dusk time in london"
                   },
                   {
                     "expected": "do-i-need-an-umbrella",
-                    "fired": [
-                      "ovos-skill-weather.openvoiceos:is_rain.intent"
-                    ],
-                    "kind": "wrong_intent",
+                    "kind": "unhandled",
                     "lang": "en-US",
-                    "taken_by": "ovos-skill-weather.openvoiceos",
+                    "stage": "last message: recognizer_loop:audio_output_end",
                     "utterance": "do I need a raincoat tomorrow"
                   },
                   {
@@ -19937,34 +19949,14 @@
                     "lang": "en-US",
                     "taken_by": "ovos-skill-weather.openvoiceos",
                     "utterance": "do I need to bring an umbrella to the event"
-                  },
-                  {
-                    "expected": "do-i-need-an-umbrella",
-                    "fired": [
-                      "ovos-skill-weather.openvoiceos:is_rain.intent"
-                    ],
-                    "kind": "wrong_intent",
-                    "lang": "en-US",
-                    "taken_by": "ovos-skill-weather.openvoiceos",
-                    "utterance": "do I need to dress for rainy weather"
-                  },
-                  {
-                    "expected": "do-i-need-an-umbrella",
-                    "fired": [
-                      "ovos-skill-weather.openvoiceos:is_rain.intent"
-                    ],
-                    "kind": "wrong_intent",
-                    "lang": "en-US",
-                    "taken_by": "ovos-skill-weather.openvoiceos",
-                    "utterance": "do I need to prepare for a rainstorm"
                   }
                 ],
-                "neighbour": 1,
+                "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 199,
-                "unhandled": 2,
-                "wrong_intent": 9
+                "unhandled": 12,
+                "wrong_intent": 7
               },
               "golden": {
                 "reason": "no test/end2end/golden_utterances*.jsonl at 1.0.6",
@@ -19973,7 +19965,7 @@
               "ref": "1.0.6",
               "stop": {
                 "lang": "en-US",
-                "result": "silent",
+                "result": "nothing_to_stop",
                 "utterance": "What is the 2 day forecast"
               }
             },
@@ -20020,17 +20012,17 @@
                 "misses": [
                   {
                     "expected": "wikiroulette",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "display random wiki"
                   },
                   {
                     "expected": "wikiroulette",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: ovos.utterance.handled",
+                    "taken_by": "ovos-skill-wolfie.openvoiceos",
                     "utterance": "display random wikipedia"
                   },
                   {
@@ -20051,14 +20043,15 @@
                     "expected": "wikiroulette",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.common_play.SEI.get",
+                    "stage": "last message: ovos.common_play.skill.search_end",
                     "utterance": "play the wiki roulette"
                   },
                   {
                     "expected": "wikiroulette",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.common_play.skill.search_end",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "taken_by": "ovos-skill-youtube-music.openvoiceos",
                     "utterance": "play the wikipedia roulette"
                   },
                   {
@@ -20072,7 +20065,7 @@
                     "expected": "wikiroulette",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.common_play.query.response",
+                    "stage": "last message: ovos.common_play.SEI.get",
                     "utterance": "play wikipedia roulette"
                   },
                   {
@@ -20084,10 +20077,9 @@
                   },
                   {
                     "expected": "wikiroulette",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "random wiki page"
                   }
                 ],
@@ -20159,11 +20151,11 @@
             "member": true,
             "routing": {
               "generated": {
-                "reason": "git clone failed: fatal: destination path '/tmp/compat-yog5nskh/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
+                "reason": "git clone failed: fatal: destination path '/tmp/compat-op26n1et/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
                 "status": "none"
               },
               "golden": {
-                "reason": "git clone failed: fatal: destination path '/tmp/compat-yog5nskh/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
+                "reason": "git clone failed: fatal: destination path '/tmp/compat-op26n1et/src/OscillateLabsLLC-skill-homeassistant' already exists and is not an empty directory.",
                 "status": "none"
               },
               "stop": {
@@ -20196,17 +20188,17 @@
             "routing": {
               "generated": {
                 "asked": 0,
-                "baseline": 3,
+                "baseline": 2,
                 "by_lang": {
                   "en-US": {
                     "counted": 75,
-                    "hit": 63
+                    "hit": 70
                   }
                 },
                 "collisions": [],
                 "counted": 75,
-                "hang": 8,
-                "hit": 63,
+                "hang": 2,
+                "hit": 70,
                 "langs": [
                   "en-US"
                 ],
@@ -20217,66 +20209,15 @@
                     "expected": "now_playing",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what's playing in the london"
                   },
                   {
                     "expected": "now_playing",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what is playing in the london"
-                  },
-                  {
-                    "expected": "pause",
-                    "kind": "baseline",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
-                    "utterance": "pause the music in the london"
-                  },
-                  {
-                    "expected": "pause",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "unpause the music in the london"
-                  },
-                  {
-                    "expected": "pause",
-                    "kind": "baseline",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
-                    "utterance": "pause music in the london"
-                  },
-                  {
-                    "expected": "previous",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "previous track in the london"
-                  },
-                  {
-                    "expected": "previous",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "last track in the london"
-                  },
-                  {
-                    "expected": "previous",
-                    "kind": "baseline",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
-                    "utterance": "previous song in the london"
-                  },
-                  {
-                    "expected": "repeat",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "utterance": "stop repeating"
                   },
                   {
                     "expected": "shuffle",
@@ -20287,17 +20228,19 @@
                   },
                   {
                     "expected": "volume",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "mute the volume in the london"
+                    "stage": "last message: ovos.utterance.handled",
+                    "taken_by": "ovos-skill-volume.openvoiceos",
+                    "utterance": "mute"
                   },
                   {
                     "expected": "volume",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "unmute the volume in the london"
+                    "stage": "last message: ovos.utterance.handled",
+                    "taken_by": "ovos-skill-volume.openvoiceos",
+                    "utterance": "unmute"
                   }
                 ],
                 "neighbour": 0,
@@ -20339,7 +20282,7 @@
                 },
                 "collisions": [],
                 "counted": 16,
-                "hang": 9,
+                "hang": 10,
                 "hit": 2,
                 "langs": [
                   "en-US"
@@ -20369,9 +20312,12 @@
                   },
                   {
                     "expected": "add",
-                    "kind": "hang",
+                    "fired": [
+                      "ovos-skill-calculator.andlo:common_query"
+                    ],
+                    "kind": "wrong_intent",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "taken_by": "ovos-skill-calculator.andlo",
                     "utterance": "what's 7 plus 15"
                   },
                   {
@@ -20390,29 +20336,26 @@
                   },
                   {
                     "expected": "divide",
-                    "kind": "hang",
+                    "fired": [
+                      "ovos-skill-calculator.andlo:common_query"
+                    ],
+                    "kind": "wrong_intent",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "taken_by": "ovos-skill-calculator.andlo",
                     "utterance": "what's 99 divided by 11"
                   },
                   {
                     "expected": "multiply",
-                    "fired": [
-                      "ovos-skill-calculator.andlo:common_query"
-                    ],
-                    "kind": "wrong_intent",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "taken_by": "ovos-skill-calculator.andlo",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what is 12 times 4"
                   },
                   {
                     "expected": "multiply",
-                    "fired": [
-                      "ovos-skill-calculator.andlo:common_query"
-                    ],
-                    "kind": "wrong_intent",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "taken_by": "ovos-skill-calculator.andlo",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what's 7 times 15"
                   },
                   {
@@ -20427,19 +20370,19 @@
                   },
                   {
                     "expected": "percentage",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "what is 3.5 percent of 2"
-                  },
-                  {
-                    "expected": "percentage",
                     "fired": [
                       "ovos-skill-calculator.andlo:common_query"
                     ],
                     "kind": "wrong_intent",
                     "lang": "en-US",
                     "taken_by": "ovos-skill-calculator.andlo",
+                    "utterance": "what is 3.5 percent of 2"
+                  },
+                  {
+                    "expected": "percentage",
+                    "kind": "hang",
+                    "lang": "en-US",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what's 99 percent of 11"
                   },
                   {
@@ -20465,12 +20408,9 @@
                   },
                   {
                     "expected": "subtract",
-                    "fired": [
-                      "ovos-skill-calculator.andlo:common_query"
-                    ],
-                    "kind": "wrong_intent",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "taken_by": "ovos-skill-calculator.andlo",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what's 12 minus 15"
                   }
                 ],
@@ -20479,7 +20419,7 @@
                 "status": "ok",
                 "total": 16,
                 "unhandled": 0,
-                "wrong_intent": 5
+                "wrong_intent": 4
               },
               "ref": "v0.0.5",
               "stop": {
@@ -20578,13 +20518,13 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 36,
-                    "hit": 34
+                    "hit": 35
                   }
                 },
                 "collisions": [],
                 "counted": 36,
                 "hang": 1,
-                "hit": 34,
+                "hit": 35,
                 "langs": [
                   "en-US"
                 ],
@@ -20597,20 +20537,13 @@
                     "lang": "en-US",
                     "stage": "last message: ovos.common_play.skill.search_end",
                     "utterance": "start farting randomly"
-                  },
-                  {
-                    "expected": "random_start",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "surprise me with farts"
                   }
                 ],
                 "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 36,
-                "unhandled": 1,
+                "unhandled": 0,
                 "wrong_intent": 0
               },
               "golden": {
@@ -20702,7 +20635,7 @@
                     "expected": "borders_of",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what countries border france"
                   },
                   {
@@ -20723,14 +20656,14 @@
                     "expected": "currency_of",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: question:query.response",
                     "utterance": "what is the currency of france"
                   },
                   {
                     "expected": "language_of",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what language do they speak in france"
                   },
                   {
@@ -20750,11 +20683,11 @@
               },
               "golden": {
                 "asked": 0,
-                "baseline": 0,
+                "baseline": 1,
                 "by_lang": {
                   "en-US": {
-                    "counted": 12,
-                    "hit": 5
+                    "counted": 13,
+                    "hit": 4
                   }
                 },
                 "collisions": [
@@ -20762,18 +20695,12 @@
                     "expected": "capital_of",
                     "lang": "en-US",
                     "taken_by": "ovos-skill-wikidata.emkay-voice",
-                    "utterance": "what's the capital of Australia"
-                  },
-                  {
-                    "expected": "currency_of",
-                    "lang": "en-US",
-                    "taken_by": "ovos-skill-wikidata.emkay-voice",
-                    "utterance": "what is the currency of Brazil"
+                    "utterance": "what is the capital of Germany"
                   }
                 ],
-                "counted": 12,
-                "hang": 7,
-                "hit": 5,
+                "counted": 13,
+                "hang": 8,
+                "hit": 4,
                 "langs": [
                   "en-US"
                 ],
@@ -20798,6 +20725,13 @@
                     "kind": "hang",
                     "lang": "en-US",
                     "stage": "last message: ovos.skills.fallback.pong",
+                    "utterance": "tell me about Denmark"
+                  },
+                  {
+                    "expected": "about_country",
+                    "kind": "hang",
+                    "lang": "en-US",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what do you know about France"
                   },
                   {
@@ -20809,9 +20743,10 @@
                   },
                   {
                     "expected": "area_of",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "taken_by": "ovos-skill-wolfie.openvoiceos",
                     "utterance": "what is the area of Brazil"
                   },
                   {
@@ -20826,13 +20761,20 @@
                     "kind": "hang",
                     "lang": "en-US",
                     "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "what is the capital of Germany"
+                    "utterance": "what's the capital of Australia"
+                  },
+                  {
+                    "expected": "currency_of",
+                    "kind": "hang",
+                    "lang": "en-US",
+                    "stage": "last message: ovos.skills.fallback.pong",
+                    "utterance": "what is the currency of Brazil"
                   },
                   {
                     "expected": "language_of",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: question:query.response",
                     "utterance": "what language do they speak in Kenya"
                   },
                   {
@@ -20843,7 +20785,7 @@
                     "utterance": "what language is spoken in Canada"
                   }
                 ],
-                "neighbour": 2,
+                "neighbour": 1,
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 14,
@@ -20854,7 +20796,7 @@
               "stop": {
                 "lang": "en-US",
                 "result": "nothing_to_stop",
-                "utterance": "tell me about Denmark"
+                "utterance": "what countries does Canada border"
               }
             },
             "skill_id": "ovos-skill-geography.andlo",
@@ -20891,7 +20833,7 @@
               },
               "golden": {
                 "asked": 8,
-                "baseline": 1,
+                "baseline": 0,
                 "by_lang": {
                   "en-US": {
                     "counted": 12,
@@ -20900,7 +20842,7 @@
                 },
                 "collisions": [],
                 "counted": 12,
-                "hang": 1,
+                "hang": 2,
                 "hit": 10,
                 "langs": [
                   "en-US"
@@ -20930,10 +20872,9 @@
                   },
                   {
                     "expected": "teach_me",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "teach me geography for the Americas"
                   }
                 ],
@@ -20989,13 +20930,13 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 13,
-                    "hit": 3
+                    "hit": 2
                   }
                 },
                 "collisions": [],
                 "counted": 13,
-                "hang": 10,
-                "hit": 3,
+                "hang": 11,
+                "hit": 2,
                 "langs": [
                   "en-US"
                 ],
@@ -21019,7 +20960,7 @@
                     "expected": "area_of_circle",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: question:query.response",
                     "utterance": "what is the area of a circle with radius 5"
                   },
                   {
@@ -21033,21 +20974,21 @@
                     "expected": "area_of_square",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what is the area of a square with side 5"
                   },
                   {
                     "expected": "area_of_triangle",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what is the area of a triangle with base 5 and height 5"
                   },
                   {
                     "expected": "circumference_of_circle",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: question:query.response",
                     "utterance": "what is the circumference of a circle with radius 3"
                   },
                   {
@@ -21061,7 +21002,7 @@
                     "expected": "hypotenuse_of_right_triangle",
                     "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what is the hypotenuse of a right triangle with legs 5 and 4"
                   },
                   {
@@ -21084,6 +21025,13 @@
                     "lang": "en-US",
                     "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "what is a angle"
+                  },
+                  {
+                    "expected": "what_is",
+                    "kind": "hang",
+                    "lang": "en-US",
+                    "stage": "last message: ovos.skills.fallback.pong",
+                    "utterance": "what is hypotenuse"
                   }
                 ],
                 "neighbour": 0,
@@ -21246,17 +21194,17 @@
                 "misses": [
                   {
                     "expected": "days_until_holiday",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "how many days left until christmas day"
                   },
                   {
                     "expected": "when_is_holiday",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: question:query.response",
+                    "stage": "last message: ovos.utterance.handled",
+                    "taken_by": "ovos-skill-date-time.openvoiceos",
                     "utterance": "when's christmas day"
                   }
                 ],
@@ -21333,8 +21281,8 @@
                 "wrong_intent": 0
               },
               "golden": {
-                "asked": 20,
-                "baseline": 8,
+                "asked": 17,
+                "baseline": 2,
                 "by_lang": {
                   "en-US": {
                     "counted": 31,
@@ -21356,7 +21304,7 @@
                   }
                 ],
                 "counted": 31,
-                "hang": 1,
+                "hang": 7,
                 "hit": 22,
                 "langs": [
                   "en-US"
@@ -21387,34 +21335,30 @@
                   },
                   {
                     "expected": "quiz_chain",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "quiz me on chained addition"
                   },
                   {
                     "expected": "quiz_chain",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "test me on chained subtraction"
                   },
                   {
                     "expected": "quiz_decimal",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "quiz me on decimal division"
                   },
                   {
                     "expected": "quiz_decimal",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "test me on decimal addition"
                   },
                   {
@@ -21426,18 +21370,16 @@
                   },
                   {
                     "expected": "quiz_operation",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "test me on multiplication"
                   },
                   {
                     "expected": "teach_me_operation",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "teach me multiplication facts for 9"
                   },
                   {
@@ -21460,7 +21402,7 @@
               "stop": {
                 "lang": "en-US",
                 "result": "nothing_to_stop",
-                "utterance": "say the 9 times table"
+                "utterance": "quiz me on (easy|medium|hard) division"
               }
             },
             "skill_id": "ovos-skill-math-practice.andlo",
@@ -21475,24 +21417,31 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 4,
-                    "hit": 4
+                    "hit": 3
                   }
                 },
                 "collisions": [],
                 "counted": 4,
                 "hang": 0,
-                "hit": 4,
+                "hit": 3,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
-                "misses": [],
+                "misses": [
+                  {
+                    "expected": "start_metronome",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "utterance": "start the metronome"
+                  }
+                ],
                 "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 4,
-                "unhandled": 0,
+                "unhandled": 1,
                 "wrong_intent": 0
               },
               "golden": {
@@ -21577,7 +21526,7 @@
               },
               "golden": {
                 "asked": 0,
-                "baseline": 2,
+                "baseline": 1,
                 "by_lang": {
                   "en-US": {
                     "counted": 6,
@@ -21586,7 +21535,7 @@
                 },
                 "collisions": [],
                 "counted": 6,
-                "hang": 0,
+                "hang": 1,
                 "hit": 4,
                 "langs": [
                   "en-US"
@@ -21617,10 +21566,9 @@
                   },
                   {
                     "expected": "check_device",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "do you see a phone"
                   }
                 ],
@@ -21717,7 +21665,7 @@
                 },
                 "collisions": [],
                 "counted": 3,
-                "hang": 2,
+                "hang": 1,
                 "hit": 0,
                 "langs": [
                   "en-US"
@@ -21740,9 +21688,12 @@
                 "misses": [
                   {
                     "expected": "recipe",
-                    "kind": "hang",
+                    "fired": [
+                      "ovos-skill-recipe-helper.andlo:fallback"
+                    ],
+                    "kind": "wrong_intent",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "taken_by": "ovos-skill-recipe-helper.andlo",
                     "utterance": "recipe for pancakes"
                   },
                   {
@@ -21765,7 +21716,7 @@
                 "status": "ok",
                 "total": 3,
                 "unhandled": 1,
-                "wrong_intent": 0
+                "wrong_intent": 1
               },
               "ref": "v0.1.1"
             },
@@ -21861,7 +21812,7 @@
                     "expected": "set_rhythm",
                     "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "stage": "last message: ovos.common_play.SEI.get",
                     "taken_by": "ovos-skill-youtube-music.openvoiceos",
                     "utterance": "play a rock beat at 120 bpm"
                   },
@@ -21892,7 +21843,7 @@
                     "expected": "start_rhythm",
                     "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "stage": "last message: ovos.common_play.SEI.get",
                     "taken_by": "ovos-skill-youtube-music.openvoiceos",
                     "utterance": "start the beat"
                   },
@@ -22128,7 +22079,7 @@
               },
               "golden": {
                 "asked": 0,
-                "baseline": 3,
+                "baseline": 4,
                 "by_lang": {
                   "en-US": {
                     "counted": 7,
@@ -22137,7 +22088,7 @@
                 },
                 "collisions": [],
                 "counted": 7,
-                "hang": 2,
+                "hang": 1,
                 "hit": 2,
                 "langs": [
                   "en-US"
@@ -22175,9 +22126,10 @@
                   },
                   {
                     "expected": "start_noise",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.common_play.query.response",
+                    "stage": "last message: ovos.common_play.SEI.get",
+                    "taken_by": "ovos-skill-youtube-music.openvoiceos",
                     "utterance": "play some noise"
                   },
                   {
@@ -22265,7 +22217,9 @@
               "ref": "v0.1.1",
               "stop": {
                 "lang": "en-US",
-                "result": "nothing_to_stop",
+                "result": "stops",
+                "seconds": 0.0,
+                "spoke_after_stop": 0,
                 "utterance": "tell me a story from the arabian nights"
               }
             },
@@ -22321,9 +22275,7 @@
               "ref": "v0.1.8",
               "stop": {
                 "lang": "en-US",
-                "result": "stops",
-                "seconds": 0.0,
-                "spoke_after_stop": 0,
+                "result": "nothing_to_stop",
                 "utterance": "tell me a story from 365 tomorrows"
               }
             },
@@ -22338,21 +22290,21 @@
                 "baseline": 1,
                 "by_lang": {
                   "en-US": {
-                    "counted": 87,
-                    "hit": 85
+                    "counted": 97,
+                    "hit": 95
                   }
                 },
                 "collisions": [
                   {
                     "expected": "story",
                     "lang": "en-US",
-                    "taken_by": "ovos-skill-grimm-tales.emkay-voice",
+                    "taken_by": "ovos-skill-andrew-lang-tales.andlo",
                     "utterance": "tell me the story"
                   }
                 ],
-                "counted": 87,
+                "counted": 97,
                 "hang": 0,
-                "hit": 85,
+                "hit": 95,
                 "langs": [
                   "en-US"
                 ],
@@ -22379,15 +22331,15 @@
                 "neighbour": 1,
                 "not_loaded": 0,
                 "status": "ok",
-                "total": 88,
+                "total": 98,
                 "unhandled": 1,
                 "wrong_intent": 0
               },
               "golden": {
-                "reason": "no test/end2end/golden_utterances*.jsonl at v0.1.0a5",
+                "reason": "no test/end2end/golden_utterances*.jsonl at v0.1.0a6",
                 "status": "none"
               },
-              "ref": "v0.1.0a5",
+              "ref": "v0.1.0a6",
               "stop": {
                 "lang": "en-US",
                 "result": "nothing_to_stop",
@@ -22395,7 +22347,7 @@
               }
             },
             "skill_id": "ovos-skill-about-emkay.emkay-voice",
-            "version": "0.1.0a5"
+            "version": "0.1.0a6"
           },
           "emkay-voice-ovos-skill-andersen-tales": {
             "member": false,
@@ -22446,7 +22398,9 @@
               "ref": "v0.2.1",
               "stop": {
                 "lang": "en-US",
-                "result": "nothing_to_stop",
+                "result": "stops",
+                "seconds": 0.0,
+                "spoke_after_stop": 0,
                 "utterance": "read me a story by hans christian andersen"
               }
             },
@@ -22522,13 +22476,13 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 2,
-                    "hit": 0
+                    "hit": 1
                   }
                 },
                 "collisions": [],
                 "counted": 2,
-                "hang": 0,
-                "hit": 0,
+                "hang": 1,
+                "hit": 1,
                 "langs": [
                   "en-US"
                 ],
@@ -22549,13 +22503,7 @@
                 "manual": 0,
                 "misses": [
                   {
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "read me a paper from arxiv"
-                  },
-                  {
-                    "kind": "unhandled",
+                    "kind": "hang",
                     "lang": "en-US",
                     "stage": "last message: recognizer_loop:audio_output_end",
                     "utterance": "read me a research paper from the arxiv"
@@ -22565,10 +22513,17 @@
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 2,
-                "unhandled": 2,
+                "unhandled": 0,
                 "wrong_intent": 0
               },
-              "ref": "v0.1.7"
+              "ref": "v0.1.7",
+              "stop": {
+                "lang": "en-US",
+                "result": "stops",
+                "seconds": 0.0,
+                "spoke_after_stop": 0,
+                "utterance": "read me a paper from arxiv"
+              }
             },
             "skill_id": "ovos-skill-arxiv-papers.andlo",
             "version": "0.1.7"
@@ -22816,26 +22771,19 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 53,
-                    "hit": 51
+                    "hit": 52
                   }
                 },
                 "collisions": [],
                 "counted": 53,
                 "hang": 0,
-                "hit": 51,
+                "hit": 52,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
                 "misses": [
-                  {
-                    "expected": "go_online",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "open the network"
-                  },
                   {
                     "expected": "sent_today",
                     "kind": "unhandled",
@@ -22848,7 +22796,7 @@
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 53,
-                "unhandled": 2,
+                "unhandled": 1,
                 "wrong_intent": 0
               },
               "golden": {
@@ -22930,7 +22878,7 @@
               },
               "golden": {
                 "asked": 0,
-                "baseline": 4,
+                "baseline": 5,
                 "by_lang": {
                   "en-US": {
                     "counted": 9,
@@ -22939,7 +22887,7 @@
                 },
                 "collisions": [],
                 "counted": 9,
-                "hang": 4,
+                "hang": 3,
                 "hit": 1,
                 "langs": [
                   "en-US"
@@ -22962,10 +22910,9 @@
                 "misses": [
                   {
                     "expected": "send_message",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: ovos.utterance.handled",
-                    "taken_by": "ovos-skill-wolfie.openvoiceos",
+                    "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "send a message to the kitchen"
                   },
                   {
@@ -22993,9 +22940,10 @@
                   },
                   {
                     "expected": "send_message_with_text",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: ovos.utterance.handled",
+                    "taken_by": "ovos-skill-wolfie.openvoiceos",
                     "utterance": "send message to the bedroom saying come downstairs"
                   },
                   {
@@ -23008,9 +22956,10 @@
                   },
                   {
                     "expected": "set_intercom_code",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: ovos.utterance.handled",
+                    "taken_by": "ovos-skill-wolfie.openvoiceos",
                     "utterance": "set intercom code to four seven two nine"
                   },
                   {
@@ -23043,37 +22992,23 @@
             "routing": {
               "generated": {
                 "asked": 0,
-                "baseline": 7,
+                "baseline": 6,
                 "by_lang": {
                   "en-US": {
                     "counted": 45,
-                    "hit": 32
+                    "hit": 34
                   }
                 },
                 "collisions": [],
                 "counted": 45,
-                "hang": 1,
-                "hit": 32,
+                "hang": 2,
+                "hit": 34,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
                 "misses": [
-                  {
-                    "expected": "guided",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "make a jam with me step by step"
-                  },
-                  {
-                    "expected": "guided",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "build a jam with me"
-                  },
                   {
                     "expected": "jam",
                     "kind": "baseline",
@@ -23084,24 +23019,16 @@
                   },
                   {
                     "expected": "jam",
-                    "kind": "baseline",
+                    "kind": "hang",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "taken_by": "ovos-skill-youtube-music.openvoiceos",
+                    "stage": "last message: ovos.common_play.query.response",
                     "utterance": "start a jam session"
                   },
                   {
                     "expected": "jam",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "jam with me"
-                  },
-                  {
-                    "expected": "jam",
                     "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "stage": "last message: ovos.common_play.SEI.get",
                     "taken_by": "ovos-skill-youtube-music.openvoiceos",
                     "utterance": "start the band"
                   },
@@ -23110,7 +23037,14 @@
                     "kind": "unhandled",
                     "lang": "en-US",
                     "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "let me hum you a melody"
+                    "utterance": "i've got a melody"
+                  },
+                  {
+                    "expected": "melody",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "i'll hum you a tune"
                   },
                   {
                     "expected": "melody",
@@ -23119,6 +23053,13 @@
                     "stage": "last message: recognizer_loop:audio_output_end",
                     "taken_by": "ovos-skill-youtube-music.openvoiceos",
                     "utterance": "play my melody"
+                  },
+                  {
+                    "expected": "melody",
+                    "kind": "unhandled",
+                    "lang": "en-US",
+                    "stage": "last message: recognizer_loop:audio_output_end",
+                    "utterance": "i'll play you a melody"
                   },
                   {
                     "expected": "play_saved",
@@ -23150,20 +23091,13 @@
                     "lang": "en-US",
                     "stage": "last message: ovos.common_play.query.response",
                     "utterance": "play a random jam"
-                  },
-                  {
-                    "expected": "surprise",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "surprise me with a jam"
                   }
                 ],
                 "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 45,
-                "unhandled": 5,
+                "unhandled": 3,
                 "wrong_intent": 0
               },
               "golden": {
@@ -23264,17 +23198,17 @@
               },
               "golden": {
                 "asked": 1,
-                "baseline": 1,
+                "baseline": 2,
                 "by_lang": {
                   "en-US": {
                     "counted": 6,
-                    "hit": 2
+                    "hit": 3
                   }
                 },
                 "collisions": [],
                 "counted": 6,
-                "hang": 3,
-                "hit": 2,
+                "hang": 1,
+                "hit": 3,
                 "langs": [
                   "en-US"
                 ],
@@ -23296,9 +23230,10 @@
                 "misses": [
                   {
                     "expected": "sing",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: ovos.utterance.handled",
+                    "taken_by": "ovos-skill-wolfie.openvoiceos",
                     "utterance": "sing daisy bell"
                   },
                   {
@@ -23307,13 +23242,6 @@
                     "lang": "en-US",
                     "stage": "last message: ovos.skills.fallback.pong",
                     "utterance": "sing me jingle bells"
-                  },
-                  {
-                    "expected": "karaoke",
-                    "kind": "hang",
-                    "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
-                    "utterance": "karaoke hey emkay"
                   },
                   {
                     "expected": "karaoke_any",
@@ -23331,15 +23259,15 @@
                 "unhandled": 0,
                 "wrong_intent": 0
               },
-              "ref": "v0.1.2",
+              "ref": "v0.1.3",
               "stop": {
                 "lang": "en-US",
                 "result": "nothing_to_stop",
-                "utterance": "what songs can you sing"
+                "utterance": "karaoke hey emkay"
               }
             },
             "skill_id": "ovos-skill-karaoke.emkay-voice",
-            "version": "0.1.2"
+            "version": "0.1.3"
           },
           "emkay-voice-ovos-skill-kiosk": {
             "member": false,
@@ -23350,39 +23278,24 @@
                 "by_lang": {
                   "en-US": {
                     "counted": 32,
-                    "hit": 30
+                    "hit": 32
                   }
                 },
                 "collisions": [],
                 "counted": 32,
                 "hang": 0,
-                "hit": 30,
+                "hit": 32,
                 "langs": [
                   "en-US"
                 ],
                 "langs_failed": [],
                 "manual": 0,
-                "misses": [
-                  {
-                    "expected": "keep_awake_off",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "let the screen sleep"
-                  },
-                  {
-                    "expected": "keep_awake_off",
-                    "kind": "unhandled",
-                    "lang": "en-US",
-                    "stage": "last message: recognizer_loop:audio_output_end",
-                    "utterance": "let the screen turn off"
-                  }
-                ],
+                "misses": [],
                 "neighbour": 0,
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 32,
-                "unhandled": 2,
+                "unhandled": 0,
                 "wrong_intent": 0
               },
               "golden": {
@@ -23512,7 +23425,7 @@
               },
               "golden": {
                 "asked": 0,
-                "baseline": 1,
+                "baseline": 2,
                 "by_lang": {
                   "en-US": {
                     "counted": 8,
@@ -23521,7 +23434,7 @@
                 },
                 "collisions": [],
                 "counted": 8,
-                "hang": 3,
+                "hang": 1,
                 "hit": 4,
                 "langs": [
                   "en-US"
@@ -23552,9 +23465,9 @@
                   },
                   {
                     "expected": "teach",
-                    "kind": "hang",
+                    "kind": "unhandled",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: recognizer_loop:audio_output_end",
                     "utterance": "how do i play a minor on guitar"
                   },
                   {
@@ -23566,9 +23479,10 @@
                   },
                   {
                     "expected": "teach",
-                    "kind": "hang",
+                    "kind": "baseline",
                     "lang": "en-US",
-                    "stage": "last message: ovos.skills.fallback.pong",
+                    "stage": "last message: ovos.utterance.handled",
+                    "taken_by": "ovos-skill-wolfie.openvoiceos",
                     "utterance": "teach me to jam a blues in a on guitar"
                   }
                 ],
@@ -23576,7 +23490,7 @@
                 "not_loaded": 0,
                 "status": "ok",
                 "total": 8,
-                "unhandled": 0,
+                "unhandled": 1,
                 "wrong_intent": 0
               },
               "ref": "v0.1.0a3",
@@ -23768,7 +23682,7 @@
             "version": "0.0.24"
           }
         },
-        "run_at": "2026-11-28T12:59:50+00:00",
+        "run_at": "2026-11-30T14:24:16+00:00",
         "takes_from": {
           "OpenVoiceOS-ovos-skill-date-time": {
             "generated": [
@@ -23779,49 +23693,48 @@
               }
             ]
           },
+          "OpenVoiceOS-ovos-skill-easter-eggs": {
+            "generated": [
+              {
+                "from": "OpenVoiceOS-ovos-skill-diagnostics",
+                "lang": "en-US",
+                "utterance": "what languages can you speak"
+              },
+              {
+                "from": "OpenVoiceOS-ovos-skill-diagnostics",
+                "lang": "en-US",
+                "utterance": "which languages can you speak"
+              }
+            ]
+          },
           "OpenVoiceOS-ovos-skill-wolfie": {
             "generated": [
               {
-                "from": "OpenVoiceOS-ovos-skill-color-picker",
+                "from": "OpenVoiceOS-ovos-skill-weather",
                 "lang": "en-US",
-                "utterance": "Show me the color red"
-              },
-              {
-                "from": "OpenVoiceOS-ovos-skill-days-in-history",
-                "lang": "en-US",
-                "utterance": "tell me about historical events happened on tomorrow"
+                "utterance": "is it humid in london"
               },
               {
                 "from": "OpenVoiceOS-ovos-skill-weather",
                 "lang": "en-US",
-                "utterance": "how windy is it in london"
-              },
-              {
-                "from": "OpenVoiceOS-ovos-skill-weather",
-                "lang": "en-US",
-                "utterance": "at what time does it get dark in london"
+                "utterance": "is rain coming soon in london"
               },
               {
                 "from": "OpenVoiceOS-ovos-skill-wikipedia",
                 "lang": "en-US",
-                "utterance": "display random wiki"
-              },
-              {
-                "from": "OpenVoiceOS-ovos-skill-wikipedia",
-                "lang": "en-US",
-                "utterance": "random wiki page"
+                "utterance": "display random wikipedia"
               }
             ],
             "golden": [
               {
-                "from": "andlo-ovos-skill-network-scanner",
+                "from": "andlo-ovos-skill-geography",
                 "lang": "en-US",
-                "utterance": "can you see my printer"
+                "utterance": "what is the area of Brazil"
               },
               {
                 "from": "andlo-ovos-skill-network-scanner",
                 "lang": "en-US",
-                "utterance": "do you see a phone"
+                "utterance": "can you see my printer"
               }
             ]
           },
@@ -23856,6 +23769,11 @@
                 "from": "OpenVoiceOS-ovos-skill-weather",
                 "lang": "en-US",
                 "utterance": "what time will it start raining in london"
+              },
+              {
+                "from": "OpenVoiceOS-ovos-skill-wikipedia",
+                "lang": "en-US",
+                "utterance": "play the wikipedia roulette"
               },
               {
                 "from": "OpenVoiceOS-ovos-skill-easter-eggs",
@@ -23913,7 +23831,7 @@
           }
         }
       },
-      "key": "f21f34a3e5a7c3ce",
+      "key": "723bdc121e9ff804",
       "profile": {
         "added_stages": [
           "ovos-common-reading-pipeline-plugin-high",

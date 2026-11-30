@@ -1,6 +1,6 @@
 {
  "schema": "ovos-profile-report/1",
- "generated_at": "2026-11-29T13:11:01+00:00",
+ "generated_at": "2026-11-30T14:24:16+00:00",
  "channels": {
   "stable": {
    "run_at": "2026-11-27T13:30:40+00:00",
@@ -1165,7 +1165,7 @@
   },
   "testing": {
    "run_at": "2026-11-29T13:11:01+00:00",
-   "klondike_run_at": "2026-11-28T12:59:50+00:00",
+   "klondike_run_at": "2026-11-30T14:24:16+00:00",
    "pipeline_not_loaded": [
     "ovos-m2v-pipeline-high"
    ],
@@ -1862,8 +1862,8 @@
         }
        },
        "klondike": {
-        "hit": 5,
-        "counted": 12
+        "hit": 4,
+        "counted": 13
        },
        "gold": false,
        "note": "geography facts (offline)",
@@ -1904,7 +1904,7 @@
         }
        },
        "klondike": {
-        "hit": 3,
+        "hit": 2,
         "counted": 13
        },
        "gold": false,
@@ -2341,7 +2341,7 @@
   },
   "alpha": {
    "run_at": "2026-11-29T13:11:01+00:00",
-   "klondike_run_at": "2026-11-29T13:11:01+00:00",
+   "klondike_run_at": "2026-11-30T14:24:16+00:00",
    "pipeline_not_loaded": [],
    "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt",
    "profiles": [
@@ -2451,7 +2451,7 @@
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 20,
+        "reaches": 22,
         "takes": 5,
         "examples": [
          {
@@ -2551,7 +2551,7 @@
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 363,
+        "reaches": 361,
         "takes": 13,
         "examples": [
          {
@@ -3175,25 +3175,11 @@
        "tested_at": "2026-11-28T10:51:56+00:00",
        "golden": null,
        "klondike": null,
-       "gold": false,
+       "gold": true,
        "pipeline_route": {
         "measured": true,
-        "reaches": 15,
-        "takes": 2,
-        "examples": [
-         {
-          "from": "emkay-voice-ovos-skill-arxiv-papers",
-          "kind": "unhandled",
-          "taken_by": null,
-          "utterance": "read me a paper from arxiv"
-         },
-         {
-          "from": "emkay-voice-ovos-skill-arxiv-papers",
-          "kind": "unhandled",
-          "taken_by": null,
-          "utterance": "read me a research paper from the arxiv"
-         }
-        ]
+        "reaches": 17,
+        "takes": 0
        },
        "in_profile": true
       },
@@ -3816,7 +3802,7 @@
       "untested": 0,
       "not_in_store": 2,
       "routes": 12,
-      "gold": 11
+      "gold": 12
      },
      "cumulative": {
       "total": 59,
@@ -3827,7 +3813,7 @@
       "untested": 0,
       "not_in_store": 2,
       "routes": 17,
-      "gold": 17
+      "gold": 18
      }
     }
    ]
