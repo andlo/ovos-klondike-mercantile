@@ -2,6 +2,7 @@ ahocorasick-ner @ git+https://github.com/TigreGotico/ahocorasick-ner@7037e2b787e
 annotated-types==0.8.0
 anyio==4.16.0
 attrs==26.1.0
+babel==2.19.0
 beautifulsoup4==4.15.0
 bs4==0.0.2
 caldav==1.6.0
@@ -9,14 +10,14 @@ cattrs==26.2.1
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
-chronologia==0.54.6a1
+chronologia==0.55.6a1
 click==8.5.1
 cloudpickle==3.1.3
-combo_lock==0.3.1
+combo_lock==0.3.2
 dateparser==1.5.1
 dbus-next==0.2.3
 decorator==5.3.2
-filelock==3.32.7
+filelock==4.3.2
 flatbuffers==25.12.19
 fsspec==2026.9.0
 ftfy==6.3.1
@@ -25,8 +26,8 @@ geocoder==1.38.1
 h11==0.16.0
 h3==4.5.1
 hf-xet==1.8.0
-httpcore2==2.16.2
-httpx2==2.16.2
+httpcore2==2.17.0
+httpx2==2.17.0
 huggingface_hub==2.5.0
 icalendar==5.0.14
 idna==3.20
@@ -39,26 +40,24 @@ keyword-template-matcher==0.1.11a1
 kthread==0.2.3
 langcodes==3.5.1
 language_data==1.4.0
-linguatag==0.20.2a1
+linguatag==0.22.1a1
 linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@39166a14a977bca252328c280d7817e5284750c3
-lxml==6.2.0
-marisa-trie==1.4.1
+lxml==6.2.1
+marisa-trie==1.4.2
 markdown-it-py==4.3.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
 mediavocab==1.3.0a3
 memory-tempfile==2.2.3
-mido==1.3.3
 model2vec==0.11.0
 model2vec-rs==0.5.1
-narwhals==2.29.0
+narwhals==2.30.0
 nebulento @ git+https://github.com/OpenVoiceOS/nebulento@8af5d46f252cde812c6a4f64d9c1062a582db238
 numpy==2.4.6
-numtag==0.51.12a1
+numtag==0.53.16a1
 ovos-audio==2.3.1a1
 ovos-bidirectional-translation-plugin==0.1.6a1
 ovos-bus-client==2.11.29a1
-ovos-common-reading-pipeline-plugin==0.3.2
 ovos-config==3.9.0a2
 ovos-core==3.7.5a4
 ovos-date-parser==0.41.6a3
@@ -70,12 +69,11 @@ ovos-lang-parser==0.8.0a3
 ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@2d831ccaab26519b3ac473466ef56012077f6105
 ovos-media==4.2.0a1
 ovos-media-classifier==0.2.1a2
-ovos-number-parser==0.31.7a3
+ovos-number-parser==0.31.8a1
 ovos-option-matcher-fuzzy-plugin==0.0.4a1
 ovos-persona==0.9.0a36
-ovos-phal-plugin-midi==0.2.0
+ovos-PHAL-plugin-home==0.1.0a3
 ovos-plugin-manager==2.12.5a1
-ovos-skill-about-emkay==0.1.0a6
 ovos-skill-alerts==0.13.3a4
 ovos-skill-audio-recording==0.7.2a7
 ovos-skill-boot-finished==0.9.4a1
@@ -86,8 +84,8 @@ ovos-skill-diagnostics==0.5.1a2
 ovos-skill-dictation==0.7.0a6
 ovos-skill-fallback-unknown==0.3.2a1
 ovos-skill-hello-world==0.6.0a2
+ovos-skill-home==0.1.0a1
 ovos-skill-ip==0.9.0a6
-ovos-skill-karaoke==0.1.3
 ovos-skill-naptime==0.12.3a1
 ovos-skill-parrot==0.11.1a3
 ovos-skill-personal==1.1.0a1
@@ -148,7 +146,7 @@ RAKEkeywords==0.3.1
 RapidFuzz==3.14.6
 ratelim==0.1.6
 recurring-ical-events==3.3.4
-regex==2026.11.25
+regex==2026.11.30
 requests==2.34.2
 requests-cache==1.3.3
 rich==15.0.0
@@ -161,8 +159,11 @@ simplematch==1.4
 six==1.17.0
 skops==0.16.0
 snowballstemmer==3.1.1
-soupsieve==4.1.3
+soupsieve==4.1.4
 speedtest-cli==2.1.3
+thalovant-languages==0.3.7
+thalovant-skill-interaction-modes==0.1.13
+thalovant-skillkit==0.41.1
 threadpoolctl==3.8.0
 timezonefinder==9.0.0
 timezonefinder-data==3.2026.3.post1
@@ -174,7 +175,7 @@ typing-inspection==0.4.5
 typing_extensions==4.16.0
 tzdata==2026.6
 tzlocal==5.4.5
-unicode-rbnf==2.5.1
+unicode-rbnf==2.5.2
 url-normalize==4.0.0
 urllib3==2.8.0
 vobject==0.9.10
