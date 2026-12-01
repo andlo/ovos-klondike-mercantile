@@ -28,7 +28,7 @@
   "type_group": "Tool",
   "stars": 16,
   "forks": 1,
-  "open_issues": 7,
+  "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -38,12 +38,8 @@
   "settings_fields": [],
   "setup_notes": [
     {
-      "heading": "Protocol Configuration",
-      "content": "HiveMind Core supports a configuration file. This lets you define server settings without long command-line arguments.\n\n> The configuration file is stored at `~/.config/hivemind-core/server.json`\n\nThe default configuration:\n\n{\n  \"agent_protocol\": {\n    \"module\": \"hivemind-ovos-agent-plugin\",\n    \"hivemind-ovos-agent-plugin\": {\n      \"host\": \"127.0.0.1\",\n      \"port\": 8181\n    }\n  },\n  \"binary_protocol\": {\n    \"module\": null\n  },\n  \"network_protocol\": {\n    \"hivemind-websocket-plugin\": {\n      \"host\": \"0.0.0.0\",\n      \"port\": 5678\n    },\n    \"hivemind-http-plugin\": {\n      \"host\": \"0.0.0.0\",\n      \"port\": 5679\n    }\n  },\n  \"policy\": {\n    \"chain\": [\n      {\"module\": \"hivemind-ovos-agent-policy\"}\n    ]\n  },\n  \"database\": {\n    \"module\": \"hivemind-sqlite-db-plugin\",\n    \"hivemind-sqlite-db-pl\u2026"
-    },
-    {
-      "heading": "Installation",
-      "content": "pip install --pre hivemind-core\n\nhivemind-core is published as pre-releases, so pass `--pre`. Without it, pip installs\nthe last stable release, 4.0.0, and its dependencies. That release predates the\nprotocol v3 (Noise) handshake these docs describe and lacks commands such as\n`reset-noise-pin` and `derive-psk`. With uv, the same install is\n`uv pip install --prerelease=allow hivemind-core`."
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow hivemind-core"
     }
   ],
   "languages": [],

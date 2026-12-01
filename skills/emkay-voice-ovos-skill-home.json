@@ -1,0 +1,219 @@
+{
+  "id": "emkay-voice-ovos-skill-home",
+  "skill_id": "ovos-skill-home.emkay-voice",
+  "name": "Home",
+  "description": "Your home by voice: lights, heat, blinds and what's happening in the house \u2013 every brand in one home, all in the house. Says which one when two things share a name, and tells you when there's water or smoke.",
+  "examples": [
+    "Turn on the floor lamp",
+    "Turn off the light",
+    "Dim the living room to 30 percent",
+    "Set the heat in the bedroom to 21 degrees",
+    "What is the temperature in the kitchen",
+    "Close the blinds",
+    "Which lights are on"
+  ],
+  "tags": [
+    "home",
+    "smart home",
+    "lights",
+    "heating",
+    "emkay"
+  ],
+  "category": "Home",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-home/main/res/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-home",
+  "package_name": "ovos-skill-home",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-home\n\nIt brings the home plugin with it. Then a brand \u2013 or the demo house to try it out:\n\npip install ovos-home-plugin-demo"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nl-nl",
+    "pt-br",
+    "pt-pt"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Casa",
+      "description": "La teva casa amb la veu: llums, calefacci\u00f3, persianes i el que passa a casa \u2013 totes les marques en una sola casa, i tot es queda a casa. Pregunta quin quan dues coses es diuen igual i avisa si hi ha aigua o fum.",
+      "examples": [
+        "Enc\u00e9n el llum de peu",
+        "Apaga el llum",
+        "Posa el menjador al 30 per cent",
+        "Posa la calefacci\u00f3 de l'habitaci\u00f3 a 21 graus",
+        "Quina temperatura fa a la cuina",
+        "Tanca les persianes",
+        "Quins llums estan encesos"
+      ]
+    },
+    "da-dk": {
+      "name": "Hjemmet",
+      "description": "Dit hjem med stemmen: lys, varme, gardiner og hvad der sker i huset \u2013 alle m\u00e6rker i \u00e9t hjem, og alt bliver i huset. Sp\u00f8rger hvilken, n\u00e5r to ting hedder det samme, og siger til, n\u00e5r der er vand eller r\u00f8g.",
+      "examples": [
+        "T\u00e6nd standerlampen",
+        "Sluk lyset",
+        "D\u00e6mp stuen til 30 procent",
+        "S\u00e6t varmen i sovev\u00e6relset til 21 grader",
+        "Hvad er temperaturen i k\u00f8kkenet",
+        "Luk rullegardinerne",
+        "Hvilke lamper er t\u00e6ndt"
+      ]
+    },
+    "de-de": {
+      "name": "Zuhause",
+      "description": "Dein Zuhause per Stimme: Licht, Heizung, Rollos und was im Haus passiert \u2013 alle Marken in einem Zuhause, alles bleibt im Haus. Fragt nach, wenn zwei Dinge gleich hei\u00dfen, und sagt Bescheid bei Wasser oder Rauch.",
+      "examples": [
+        "Schalte die Stehlampe ein",
+        "Mach das Licht aus",
+        "Dimme das Wohnzimmer auf 30 Prozent",
+        "Stell die Heizung im Schlafzimmer auf 21 Grad",
+        "Wie ist die Temperatur im Wohnzimmer",
+        "Schlie\u00dfe die Rollos",
+        "Welche Lampen sind an"
+      ]
+    },
+    "es-es": {
+      "name": "Casa",
+      "description": "Tu casa por voz: luces, calefacci\u00f3n, persianas y lo que pasa en casa \u2013 todas las marcas en una sola casa, y todo se queda en casa. Pregunta cu\u00e1l cuando dos cosas se llaman igual y avisa si hay agua o humo.",
+      "examples": [
+        "Enciende la l\u00e1mpara de pie",
+        "Apaga la luz",
+        "Pon el sal\u00f3n al 30 por ciento",
+        "Pon la calefacci\u00f3n del dormitorio a 21 grados",
+        "Qu\u00e9 temperatura hace en la cocina",
+        "Cierra las persianas",
+        "Qu\u00e9 luces est\u00e1n encendidas"
+      ]
+    },
+    "eu-es": {
+      "name": "Etxea",
+      "description": "Zure etxea ahotsez: argiak, berogailua, pertsianak eta etxean gertatzen dena \u2013 marka guztiak etxe bakarrean, eta dena etxean geratzen da. Zein den galdetzen du bi gauzak izen bera dutenean, eta abisatzen du ura edo kea badago.",
+      "examples": [
+        "Piztu zutikako lanpara",
+        "Itzali argia",
+        "Jarri egongela 30 ehunekoan",
+        "Jarri logelako berogailua 21 gradutan",
+        "Zer tenperatura dago sukaldean",
+        "Itxi pertsianak",
+        "Zein argi daude piztuta"
+      ]
+    },
+    "fr-fr": {
+      "name": "Maison",
+      "description": "Ta maison \u00e0 la voix : lumi\u00e8res, chauffage, volets et ce qui se passe \u00e0 la maison \u2013 toutes les marques dans une seule maison, et tout reste \u00e0 la maison. Demande lequel quand deux choses portent le m\u00eame nom, et pr\u00e9vient en cas d'eau ou de fum\u00e9e.",
+      "examples": [
+        "Allume le lampadaire",
+        "\u00c9teins la lumi\u00e8re",
+        "Mets le salon \u00e0 30 pour cent",
+        "Mets le chauffage de la chambre \u00e0 21 degr\u00e9s",
+        "Quelle est la temp\u00e9rature dans la cuisine",
+        "Ferme les volets",
+        "Quelles lumi\u00e8res sont allum\u00e9es"
+      ]
+    },
+    "gl-es": {
+      "name": "Casa",
+      "description": "A t\u00faa casa coa voz: luces, calefacci\u00f3n, persianas e o que pasa na casa \u2013 todas as marcas nunha soa casa, e todo queda na casa. Pregunta cal cando d\u00faas cousas se chaman igual e avisa se hai auga ou fume.",
+      "examples": [
+        "Acende a l\u00e1mpada de p\u00e9",
+        "Apaga a luz",
+        "Pon o sal\u00f3n ao 30 por cento",
+        "Pon a calefacci\u00f3n do dormitorio a 21 graos",
+        "Que temperatura fai na coci\u00f1a",
+        "Pecha as persianas",
+        "Que luces est\u00e1n acesas"
+      ]
+    },
+    "it-it": {
+      "name": "Casa",
+      "description": "La tua casa con la voce: luci, riscaldamento, tapparelle e quello che succede in casa \u2013 tutte le marche in un'unica casa, e tutto resta in casa. Chiede quale quando due cose hanno lo stesso nome e avvisa se c'\u00e8 acqua o fumo.",
+      "examples": [
+        "Accendi la lampada da terra",
+        "Spegni la luce",
+        "Metti il soggiorno al 30 per cento",
+        "Metti il riscaldamento in camera a 21 gradi",
+        "Che temperatura c'\u00e8 in cucina",
+        "Chiudi le tapparelle",
+        "Quali luci sono accese"
+      ]
+    },
+    "nl-nl": {
+      "name": "Thuis",
+      "description": "Je huis met je stem: lampen, verwarming, zonwering en wat er in huis gebeurt \u2013 alle merken in \u00e9\u00e9n huis, en alles blijft in huis. Vraagt welke als twee dingen dezelfde naam hebben, en waarschuwt bij water of rook.",
+      "examples": [
+        "Zet de staande lamp aan",
+        "Doe het licht uit",
+        "Zet de woonkamer op 30 procent",
+        "Zet de verwarming in de slaapkamer op 21 graden",
+        "Wat is de temperatuur in de keuken",
+        "Sluit de rolluiken",
+        "Welke lampen staan aan"
+      ]
+    },
+    "pt-br": {
+      "name": "Casa",
+      "description": "Sua casa por voz: luzes, aquecimento, persianas e o que acontece em casa \u2013 todas as marcas em uma s\u00f3 casa, e tudo fica em casa. Pergunta qual quando duas coisas t\u00eam o mesmo nome e avisa se houver \u00e1gua ou fuma\u00e7a.",
+      "examples": [
+        "Liga o abajur",
+        "Apaga a luz",
+        "Coloca a sala em 30 por cento",
+        "Coloca o aquecimento no quarto em 21 graus",
+        "Que temperatura est\u00e1 na cozinha",
+        "Fecha as persianas",
+        "Quais luzes est\u00e3o acesas"
+      ]
+    },
+    "pt-pt": {
+      "name": "Casa",
+      "description": "A sua casa por voz: luzes, aquecimento, estores e o que acontece em casa \u2013 todas as marcas numa s\u00f3 casa, e tudo fica em casa. Pergunta qual quando duas coisas t\u00eam o mesmo nome e avisa se houver \u00e1gua ou fumo.",
+      "examples": [
+        "Liga o candeeiro de p\u00e9",
+        "Apaga a luz",
+        "P\u00f5e a sala a 30 por cento",
+        "P\u00f5e o aquecimento no quarto a 21 graus",
+        "Que temperatura est\u00e1 na cozinha",
+        "Fecha os estores",
+        "Que luzes est\u00e3o acesas"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-11-30T21:33:19Z",
+  "last_updated": "2026-11-30T21:40:30.568504Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "compat": {
+    "badge_id": "ovos-skill-home.emkay-voice",
+    "channels": {}
+  }
+}
