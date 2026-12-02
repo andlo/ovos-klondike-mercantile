@@ -1549,7 +1549,7 @@
     "repo_created_at": "2026-05-21T17:30:05Z",
     "last_updated": "2026-10-29T01:15:31Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-ovos-skill-arxiv-papers",
@@ -5723,6 +5723,217 @@
     "is_recently_updated": false
   },
   {
+    "id": "emkay-voice-ovos-skill-exercise-coach",
+    "skill_id": "ovos-skill-exercise-coach.emkay-voice",
+    "name": "Exercise coach",
+    "description": "Guided exercises at home, by voice and with moving pictures: chair exercises, an exercise band, dumbbells, balance, stretching, a standing workout, an office break, morning exercises and calm breathing - with the jam band playing along if you like. No gym needed.",
+    "examples": [
+      "Let's do chair exercises",
+      "Morning exercises with funk",
+      "Office break",
+      "Surprise me with a workout",
+      "How much have I exercised this week?",
+      "Box breathing"
+    ],
+    "tags": [
+      "breathing",
+      "emkay",
+      "exercise",
+      "fitness",
+      "health",
+      "music",
+      "seniors",
+      "stretching",
+      "wellbeing"
+    ],
+    "category": "Music",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-exercise-coach/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-exercise-coach",
+    "package_name": "ovos-skill-exercise-coach",
+    "pypi_version": "0.1.0a4",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 3,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [
+      {
+        "heading": "Install",
+        "content": "pip install ovos-skill-exercise-coach"
+      }
+    ],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Entrenador",
+        "description": "Exercicis a casa, guiats per la veu i amb imatges animades: gimn\u00e0stica a la cadira, goma, peses, equilibri, estiraments, entrenament dret, pausa a l'oficina, gimn\u00e0stica del mat\u00ed i respiraci\u00f3 tranquil\u00b7la, amb la jam band tocant si vols. Sense gimn\u00e0s.",
+        "examples": [
+          "Fem gimn\u00e0stica a la cadira",
+          "Gimn\u00e0stica del mat\u00ed amb funk",
+          "Pausa a l'oficina",
+          "Sorpr\u00e8n-me amb un entrenament",
+          "Quant he entrenat aquesta setmana?",
+          "Respiraci\u00f3 quadrada"
+        ]
+      },
+      "da-dk": {
+        "name": "Tr\u00e6ningscoach",
+        "description": "\u00d8velser derhjemme, guidet med stemmen og med levende billeder: stolegymnastik, elastik, h\u00e5ndv\u00e6gte, balance, udstr\u00e6kning, st\u00e5ende tr\u00e6ning, kontorpause, morgengymnastik og rolig vejrtr\u00e6kning - med jambandet til at spille med, hvis du vil. Uden fitnesscenter.",
+        "examples": [
+          "Lad os lave stolegymnastik",
+          "Morgengymnastik med funk",
+          "Kontorpause",
+          "Overrask mig med en tr\u00e6ning",
+          "Hvor meget har jeg tr\u00e6net i denne uge?",
+          "Firkant-vejrtr\u00e6kning"
+        ]
+      },
+      "de-de": {
+        "name": "Trainingscoach",
+        "description": "\u00dcbungen zu Hause, mit Stimme angeleitet und mit bewegten Bildern: Stuhlgymnastik, Fitnessband, Hanteln, Gleichgewicht, Dehnen, Training im Stehen, B\u00fcropause, Morgengymnastik und ruhiges Atmen \u2013 auf Wunsch spielt die Jam-Band mit. Kein Fitnessstudio n\u00f6tig.",
+        "examples": [
+          "Lass uns Stuhlgymnastik machen",
+          "Morgengymnastik mit Funk",
+          "B\u00fcropause",
+          "\u00dcberrasch mich mit einem Training",
+          "Wie viel habe ich diese Woche trainiert?",
+          "Box-Atmung"
+        ]
+      },
+      "es-es": {
+        "name": "Entrenador",
+        "description": "Ejercicios en casa, guiados por voz y con im\u00e1genes animadas: gimnasia en silla, banda el\u00e1stica, pesas, equilibrio, estiramientos, entrenamiento de pie, pausa de oficina, gimnasia de la ma\u00f1ana y respiraci\u00f3n tranquila, con la jam band tocando si quieres. Sin gimnasio.",
+        "examples": [
+          "Vamos a hacer gimnasia en silla",
+          "Gimnasia de la ma\u00f1ana con funk",
+          "Pausa de oficina",
+          "Sorpr\u00e9ndeme con un entrenamiento",
+          "\u00bfCu\u00e1nto he entrenado esta semana?",
+          "Respiraci\u00f3n cuadrada"
+        ]
+      },
+      "eu-es": {
+        "name": "Entrenatzailea",
+        "description": "Etxeko ariketak, ahotsez gidatuta eta irudi animatuekin: aulkiko gimnasia, goma, pisuak, oreka, luzaketak, zutik entrenamendua, bulegoko atsedenaldia, goizeko gimnasia eta arnasketa lasaia, nahi baduzu jam bandak jotzen duela. Gimnasiorik gabe.",
+        "examples": [
+          "Egin dezagun aulkiko gimnasia",
+          "Goizeko gimnasia funk-ekin",
+          "Bulegoko atsedenaldia",
+          "Harritu nazazu entrenamendu batekin",
+          "Zenbat entrenatu dut aste honetan?",
+          "Arnasketa karratua"
+        ]
+      },
+      "fr-fr": {
+        "name": "Coach sportif",
+        "description": "Des exercices \u00e0 la maison, guid\u00e9s \u00e0 la voix avec des images anim\u00e9es : gym sur chaise, \u00e9lastique, halt\u00e8res, \u00e9quilibre, \u00e9tirements, entra\u00eenement debout, pause bureau, gym du matin et respiration calme, avec la jam band qui joue si tu veux. Pas besoin de salle de sport.",
+        "examples": [
+          "On fait la gym sur chaise",
+          "Gym du matin avec du funk",
+          "Pause bureau",
+          "Surprends-moi avec un entra\u00eenement",
+          "Combien je me suis entra\u00een\u00e9 cette semaine ?",
+          "Respiration carr\u00e9e"
+        ]
+      },
+      "gl-es": {
+        "name": "Adestrador",
+        "description": "Exercicios na casa, guiados pola voz e con imaxes animadas: ximnasia na cadeira, goma, pesas, equilibrio, estiramentos, adestramento de p\u00e9, pausa na oficina, ximnasia da ma\u00f1\u00e1 e respiraci\u00f3n tranquila, coa jam band tocando se queres. Sen ximnasio.",
+        "examples": [
+          "Imos facer ximnasia na cadeira",
+          "Ximnasia da ma\u00f1\u00e1 con funk",
+          "Pausa na oficina",
+          "Sorpr\u00e9ndeme cun adestramento",
+          "Canto adestrei esta semana?",
+          "Respiraci\u00f3n cadrada"
+        ]
+      },
+      "it-it": {
+        "name": "Allenatore",
+        "description": "Esercizi a casa, guidati dalla voce e con immagini animate: ginnastica sulla sedia, elastico, pesi, equilibrio, allungamento, allenamento in piedi, pausa dall'ufficio, ginnastica del mattino e respirazione calma, con la jam band che suona se vuoi. Senza palestra.",
+        "examples": [
+          "Facciamo ginnastica sulla sedia",
+          "Ginnastica del mattino con il funk",
+          "Pausa dall'ufficio",
+          "Sorprendimi con un allenamento",
+          "Quanto mi sono allenato questa settimana?",
+          "Respirazione quadrata"
+        ]
+      },
+      "nl-nl": {
+        "name": "Trainingscoach",
+        "description": "Oefeningen thuis, begeleid met je stem en met bewegende plaatjes: stoelgymnastiek, elastiek, gewichten, evenwicht, rekken, staande training, kantoorpauze, ochtendgymnastiek en rustige ademhaling, met de jamband erbij als je wilt. Geen sportschool nodig.",
+        "examples": [
+          "Laten we stoelgymnastiek doen",
+          "Ochtendgymnastiek met funk",
+          "Kantoorpauze",
+          "Verras me met een training",
+          "Hoeveel heb ik deze week getraind?",
+          "Vierkantsademhaling"
+        ]
+      },
+      "pt-br": {
+        "name": "Treinador",
+        "description": "Exerc\u00edcios em casa, guiados por voz e com imagens animadas: gin\u00e1stica na cadeira, el\u00e1stico, pesos, equil\u00edbrio, alongamentos, treino em p\u00e9, pausa no escrit\u00f3rio, gin\u00e1stica da manh\u00e3 e respira\u00e7\u00e3o calma, com a jam band tocando se quiser. Sem academia.",
+        "examples": [
+          "Vamos fazer gin\u00e1stica na cadeira",
+          "Gin\u00e1stica da manh\u00e3 com funk",
+          "Pausa no escrit\u00f3rio",
+          "Surpreenda-me com um treino",
+          "Quanto treinei esta semana?",
+          "Respira\u00e7\u00e3o quadrada"
+        ]
+      },
+      "pt-pt": {
+        "name": "Treinador",
+        "description": "Exerc\u00edcios em casa, guiados por voz e com imagens animadas: gin\u00e1stica na cadeira, el\u00e1stico, pesos, equil\u00edbrio, alongamentos, treino em p\u00e9, pausa no escrit\u00f3rio, gin\u00e1stica da manh\u00e3 e respira\u00e7\u00e3o calma, com a jam band a tocar se quiser. Sem gin\u00e1sio.",
+        "examples": [
+          "Vamos fazer gin\u00e1stica na cadeira",
+          "Gin\u00e1stica da manh\u00e3 com funk",
+          "Pausa no escrit\u00f3rio",
+          "Surpreenda-me com um treino",
+          "Quanto treinei esta semana?",
+          "Respira\u00e7\u00e3o quadrada"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-01T22:01:14Z",
+    "last_updated": "2026-12-01T22:49:57.125518Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "compat": {
+      "badge_id": "ovos-skill-exercise-coach.emkay-voice",
+      "channels": {}
+    }
+  },
+  {
     "id": "andlo-ovos-skill-fairytales",
     "skill_id": "ovos-skill-fairytales.andlo",
     "name": "Fairy Tales",
@@ -9073,7 +9284,32 @@
     "is_recently_updated": false,
     "compat": {
       "badge_id": "ovos-skill-home.emkay-voice",
-      "channels": {}
+      "channels": {
+        "stable": {
+          "label": "\u2717 doesn't load",
+          "state": "fail",
+          "level": 1,
+          "version_tested": "0.1.0a1",
+          "tested_at": "2026-12-01T19:53:42+00:00",
+          "channel_pinned": false
+        },
+        "testing": {
+          "label": "\u2713 loads",
+          "state": "pass",
+          "level": 2,
+          "version_tested": "0.1.0a1",
+          "tested_at": "2026-12-01T19:53:17+00:00",
+          "channel_pinned": false
+        },
+        "alpha": {
+          "label": "\u2713 loads",
+          "state": "pass",
+          "level": 2,
+          "version_tested": "0.1.0a1",
+          "tested_at": "2026-12-01T19:53:29+00:00",
+          "channel_pinned": false
+        }
+      }
     }
   },
   {
@@ -9635,27 +9871,28 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "compat": {
-      "badge_id": "thalovant-skill-interaction-modes",
+      "badge_id": "thalovant-skill-interaction-modes.thalovant",
       "channels": {
         "stable": {
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-11T09:51:04+00:00",
+          "tested_at": "2026-12-01T19:54:49+00:00",
           "channel_pinned": false
         },
         "testing": {
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-11-11T09:50:42+00:00",
+          "tested_at": "2026-12-01T19:54:03+00:00",
           "channel_pinned": false
         },
         "alpha": {
-          "label": "\u2717 doesn't install",
-          "state": "fail",
-          "level": 0,
-          "tested_at": "2026-11-28T10:51:07+00:00",
+          "label": "\u2713 loads",
+          "state": "pass",
+          "level": 2,
+          "version_tested": "0.1.13",
+          "tested_at": "2026-12-01T19:53:43+00:00",
           "channel_pinned": false
         }
       }
@@ -19698,7 +19935,7 @@
     "archived": false,
     "author": "MenneBos",
     "tier": 2,
-    "component_type": "Solver Plugin",
+    "component_type": "Persona",
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
@@ -21137,7 +21374,7 @@
     "archived": false,
     "author": "NeonGeckoCom",
     "tier": 2,
-    "component_type": "Video Plugin",
+    "component_type": "Web Plugin",
     "type_group": "Plugin",
     "stars": 0,
     "forks": 1,
@@ -39770,7 +40007,7 @@
     "icon_color": null,
     "source": "https://github.com/NeonJarbas/ovos-vlc-plugin",
     "package_name": "ovos-media-plugin-vlc",
-    "pypi_version": "0.2.1a1",
+    "pypi_version": "1.0.0a1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "NeonJarbas",
@@ -39801,9 +40038,9 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2022-08-05T12:02:19Z",
-    "last_updated": "2026-09-02T18:39:11.210608Z",
+    "last_updated": "2026-11-27T04:00:56.952035Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-voice-embeddings-plugin",
