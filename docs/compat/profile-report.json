@@ -1,6 +1,6 @@
 {
  "schema": "ovos-profile-report/1",
- "generated_at": "2026-12-01T20:06:21+00:00",
+ "generated_at": "2026-12-03T03:18:52+00:00",
  "channels": {
   "stable": {
    "run_at": "2026-11-27T13:30:40+00:00",
@@ -431,6 +431,50 @@
      "source": "OVOS installer extra skills: ovos-core[skills-media], ovos-skill-icanhazdadjokes",
      "entries": [
       {
+       "runtime_id": "ovos-skill-calculator.andlo",
+       "store_id": "emkay-voice-ovos-skill-calculator",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
+       "runtime_id": "ovos-skill-convert.andlo",
+       "store_id": "emkay-voice-ovos-skill-convert",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
+       "runtime_id": "ovos-skill-geography.andlo",
+       "store_id": "emkay-voice-ovos-skill-geography",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
+       "runtime_id": "ovos-skill-geometry.andlo",
+       "store_id": "emkay-voice-ovos-skill-geometry",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
        "runtime_id": "ovos-skill-count.openvoiceos",
        "store_id": "OpenVoiceOS-ovos-skill-count",
        "kind": "skill",
@@ -528,23 +572,23 @@
       }
      ],
      "summary": {
-      "total": 7,
-      "in_store": 7,
+      "total": 11,
+      "in_store": 11,
       "loads": 7,
       "fails": 0,
       "not_testable": 0,
-      "untested": 0,
+      "untested": 4,
       "not_in_store": 0,
       "routes": 0,
       "gold": 0
      },
      "cumulative": {
-      "total": 34,
-      "in_store": 34,
+      "total": 38,
+      "in_store": 38,
       "loads": 26,
       "fails": 0,
       "not_testable": 8,
-      "untested": 0,
+      "untested": 4,
       "not_in_store": 0,
       "routes": 0,
       "gold": 0
@@ -572,161 +616,53 @@
        "in_profile": false
       },
       {
-       "runtime_id": "ovos-skill-calculator.andlo",
-       "store_id": "andlo-ovos-skill-calculator",
+       "runtime_id": "andlo-ovos-skill-calculator",
+       "store_id": null,
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ loads · 2/14 golden",
-       "level": 2,
-       "version": "0.0.5",
-       "tested_at": "2026-11-20T10:28:49+00:00",
-       "golden": {
-        "hit": 2,
-        "counted": 14,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 9,
-          "hit": 1
-         },
-         "en-US": {
-          "counted": 14,
-          "hit": 2
-         }
-        }
-       },
-       "klondike": {
-        "hit": 2,
-        "counted": 16
-       },
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
        "gold": false,
        "note": "arithmetic",
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-convert.andlo",
-       "store_id": "andlo-ovos-skill-convert",
+       "runtime_id": "andlo-ovos-skill-convert",
+       "store_id": null,
        "kind": "skill",
-       "state": "pass",
-       "label": "✓ 8/8 golden",
-       "level": 3,
-       "version": "0.0.11",
-       "tested_at": "2026-11-20T10:29:54+00:00",
-       "golden": {
-        "hit": 8,
-        "counted": 8,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 5,
-          "hit": 5
-         },
-         "de-DE": {
-          "counted": 6,
-          "hit": 6
-         },
-         "en-US": {
-          "counted": 8,
-          "hit": 8
-         },
-         "es-ES": {
-          "counted": 6,
-          "hit": 6
-         }
-        }
-       },
-       "klondike": {
-        "hit": 8,
-        "counted": 8
-       },
-       "gold": true,
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false,
        "note": "unit conversion",
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-geography.andlo",
-       "store_id": "andlo-ovos-skill-geography",
+       "runtime_id": "andlo-ovos-skill-geography",
+       "store_id": null,
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ loads · 6/13 golden",
-       "level": 2,
-       "version": "0.0.7",
-       "tested_at": "2026-11-17T11:06:35+00:00",
-       "golden": {
-        "hit": 6,
-        "counted": 13,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 14,
-          "hit": 5
-         },
-         "de-DE": {
-          "counted": 13,
-          "hit": 4
-         },
-         "en-US": {
-          "counted": 13,
-          "hit": 6
-         },
-         "es-ES": {
-          "counted": 14,
-          "hit": 2
-         }
-        }
-       },
-       "klondike": {
-        "hit": 6,
-        "counted": 14
-       },
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
        "gold": false,
        "note": "geography facts (offline)",
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-geometry.andlo",
-       "store_id": "andlo-ovos-skill-geometry",
+       "runtime_id": "andlo-ovos-skill-geometry",
+       "store_id": null,
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ loads · 4/13 golden",
-       "level": 2,
-       "version": "0.0.6",
-       "tested_at": "2026-11-20T10:29:13+00:00",
-       "golden": {
-        "hit": 4,
-        "counted": 13,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 12,
-          "hit": 3
-         },
-         "de-DE": {
-          "counted": 12,
-          "hit": 3
-         },
-         "en-US": {
-          "counted": 13,
-          "hit": 4
-         },
-         "fr-FR": {
-          "counted": 12,
-          "hit": 2
-         }
-        }
-       },
-       "klondike": {
-        "hit": 4,
-        "counted": 13
-       },
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
        "gold": false,
        "note": "geometry terms and formulas",
        "in_profile": true
@@ -1140,32 +1076,32 @@
      ],
      "summary": {
       "total": 25,
-      "in_store": 23,
-      "loads": 21,
+      "in_store": 19,
+      "loads": 17,
       "fails": 1,
       "not_testable": 1,
       "untested": 0,
-      "not_in_store": 2,
-      "routes": 3,
-      "gold": 3
+      "not_in_store": 6,
+      "routes": 2,
+      "gold": 2
      },
      "cumulative": {
-      "total": 57,
+      "total": 61,
       "in_store": 55,
-      "loads": 47,
+      "loads": 43,
       "fails": 0,
       "not_testable": 8,
-      "untested": 0,
-      "not_in_store": 2,
-      "routes": 3,
-      "gold": 3
+      "untested": 4,
+      "not_in_store": 6,
+      "routes": 2,
+      "gold": 2
      }
     }
    ]
   },
   "testing": {
-   "run_at": "2026-12-01T20:06:21+00:00",
-   "klondike_run_at": "2026-11-30T14:24:16+00:00",
+   "run_at": "2026-12-03T03:18:52+00:00",
+   "klondike_run_at": "2026-12-03T03:18:52+00:00",
    "pipeline_not_loaded": [
     "ovos-m2v-pipeline-high"
    ],
@@ -1302,6 +1238,46 @@
         "reaches": 0,
         "takes": 0
        }
+      },
+      {
+       "runtime_id": "ovos-skill-jamband.emkay-voice",
+       "store_id": "emkay-voice-ovos-skill-jamband",
+       "kind": "skill",
+       "state": "pass",
+       "label": "✓ 3/3 golden",
+       "level": 3,
+       "version": "0.2.0",
+       "tested_at": "2026-11-22T10:17:06+00:00",
+       "golden": {
+        "hit": 3,
+        "counted": 3,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "da-DK": {
+          "counted": 3,
+          "hit": 3
+         },
+         "de-DE": {
+          "counted": 2,
+          "hit": 1
+         },
+         "en-US": {
+          "counted": 3,
+          "hit": 3
+         },
+         "fr-FR": {
+          "counted": 2,
+          "hit": 1
+         }
+        }
+       },
+       "klondike": {
+        "hit": 2,
+        "counted": 3
+       },
+       "gold": false
       },
       {
        "runtime_id": "ovos-skill-alerts.openvoiceos",
@@ -1591,25 +1567,25 @@
       }
      ],
      "summary": {
-      "total": 29,
-      "in_store": 29,
-      "loads": 27,
+      "total": 30,
+      "in_store": 30,
+      "loads": 28,
       "fails": 1,
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 0,
+      "routes": 1,
       "gold": 0
      },
      "cumulative": {
-      "total": 29,
-      "in_store": 29,
-      "loads": 27,
+      "total": 30,
+      "in_store": 30,
+      "loads": 28,
       "fails": 1,
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 0,
+      "routes": 1,
       "gold": 0
      }
     },
@@ -1619,6 +1595,50 @@
      "builds_on": "default",
      "source": "OVOS installer extra skills: ovos-core[skills-media], ovos-skill-icanhazdadjokes",
      "entries": [
+      {
+       "runtime_id": "ovos-skill-calculator.andlo",
+       "store_id": "emkay-voice-ovos-skill-calculator",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
+       "runtime_id": "ovos-skill-convert.andlo",
+       "store_id": "emkay-voice-ovos-skill-convert",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
+       "runtime_id": "ovos-skill-geography.andlo",
+       "store_id": "emkay-voice-ovos-skill-geography",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
+       "runtime_id": "ovos-skill-geometry.andlo",
+       "store_id": "emkay-voice-ovos-skill-geometry",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
       {
        "runtime_id": "ovos-skill-icanhazdadjokes.openvoiceos",
        "store_id": "OpenVoiceOS-ovos-skill-icanhazdadjokes",
@@ -1704,25 +1724,25 @@
       }
      ],
      "summary": {
-      "total": 6,
-      "in_store": 6,
+      "total": 10,
+      "in_store": 10,
       "loads": 3,
       "fails": 3,
       "not_testable": 0,
-      "untested": 0,
+      "untested": 4,
       "not_in_store": 0,
       "routes": 0,
       "gold": 0
      },
      "cumulative": {
-      "total": 35,
-      "in_store": 35,
-      "loads": 30,
+      "total": 40,
+      "in_store": 40,
+      "loads": 31,
       "fails": 4,
       "not_testable": 1,
-      "untested": 0,
+      "untested": 4,
       "not_in_store": 0,
-      "routes": 0,
+      "routes": 1,
       "gold": 0
      }
     },
@@ -1752,161 +1772,53 @@
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-calculator.andlo",
-       "store_id": "andlo-ovos-skill-calculator",
+       "runtime_id": "andlo-ovos-skill-calculator",
+       "store_id": null,
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ loads · 2/16 golden",
-       "level": 2,
-       "version": "0.0.5",
-       "tested_at": "2026-11-20T10:28:49+00:00",
-       "golden": {
-        "hit": 2,
-        "counted": 16,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 9,
-          "hit": 1
-         },
-         "en-US": {
-          "counted": 16,
-          "hit": 2
-         }
-        }
-       },
-       "klondike": {
-        "hit": 2,
-        "counted": 16
-       },
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
        "gold": false,
        "note": "arithmetic",
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-convert.andlo",
-       "store_id": "andlo-ovos-skill-convert",
+       "runtime_id": "andlo-ovos-skill-convert",
+       "store_id": null,
        "kind": "skill",
-       "state": "pass",
-       "label": "✓ 8/8 golden",
-       "level": 3,
-       "version": "0.0.11",
-       "tested_at": "2026-11-20T10:27:34+00:00",
-       "golden": {
-        "hit": 8,
-        "counted": 8,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 5,
-          "hit": 5
-         },
-         "de-DE": {
-          "counted": 6,
-          "hit": 6
-         },
-         "en-US": {
-          "counted": 8,
-          "hit": 8
-         },
-         "es-ES": {
-          "counted": 6,
-          "hit": 6
-         }
-        }
-       },
-       "klondike": {
-        "hit": 8,
-        "counted": 8
-       },
-       "gold": true,
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false,
        "note": "unit conversion",
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-geography.andlo",
-       "store_id": "andlo-ovos-skill-geography",
+       "runtime_id": "andlo-ovos-skill-geography",
+       "store_id": null,
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ loads · 6/14 golden",
-       "level": 2,
-       "version": "0.0.7",
-       "tested_at": "2026-11-17T11:05:55+00:00",
-       "golden": {
-        "hit": 6,
-        "counted": 14,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 14,
-          "hit": 5
-         },
-         "de-DE": {
-          "counted": 13,
-          "hit": 4
-         },
-         "en-US": {
-          "counted": 14,
-          "hit": 6
-         },
-         "es-ES": {
-          "counted": 14,
-          "hit": 2
-         }
-        }
-       },
-       "klondike": {
-        "hit": 4,
-        "counted": 13
-       },
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
        "gold": false,
        "note": "geography facts (offline)",
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-geometry.andlo",
-       "store_id": "andlo-ovos-skill-geometry",
+       "runtime_id": "andlo-ovos-skill-geometry",
+       "store_id": null,
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ loads · 4/12 golden",
-       "level": 2,
-       "version": "0.0.6",
-       "tested_at": "2026-11-20T10:29:04+00:00",
-       "golden": {
-        "hit": 4,
-        "counted": 12,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 12,
-          "hit": 3
-         },
-         "de-DE": {
-          "counted": 12,
-          "hit": 3
-         },
-         "en-US": {
-          "counted": 12,
-          "hit": 4
-         },
-         "fr-FR": {
-          "counted": 12,
-          "hit": 2
-         }
-        }
-       },
-       "klondike": {
-        "hit": 2,
-        "counted": 13
-       },
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
        "gold": false,
        "note": "geometry terms and formulas",
        "in_profile": true
@@ -2316,32 +2228,32 @@
      ],
      "summary": {
       "total": 25,
-      "in_store": 23,
-      "loads": 22,
+      "in_store": 19,
+      "loads": 18,
       "fails": 1,
       "not_testable": 0,
       "untested": 0,
-      "not_in_store": 2,
-      "routes": 4,
-      "gold": 4
+      "not_in_store": 6,
+      "routes": 3,
+      "gold": 3
      },
      "cumulative": {
-      "total": 59,
-      "in_store": 57,
-      "loads": 52,
+      "total": 64,
+      "in_store": 58,
+      "loads": 49,
       "fails": 4,
       "not_testable": 1,
-      "untested": 0,
-      "not_in_store": 2,
+      "untested": 4,
+      "not_in_store": 6,
       "routes": 4,
-      "gold": 4
+      "gold": 3
      }
     }
    ]
   },
   "alpha": {
-   "run_at": "2026-12-01T20:06:21+00:00",
-   "klondike_run_at": "2026-11-30T14:24:16+00:00",
+   "run_at": "2026-12-03T03:18:52+00:00",
+   "klondike_run_at": "2026-12-03T03:18:52+00:00",
    "pipeline_not_loaded": [],
    "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt",
    "profiles": [
@@ -2444,14 +2356,14 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.38.1a1",
-       "tested_at": "2026-11-28T10:51:07+00:00",
+       "version": "0.38.1a5",
+       "tested_at": "2026-12-03T01:02:38+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 22,
+        "reaches": 20,
         "takes": 5,
         "examples": [
          {
@@ -2551,8 +2463,8 @@
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 361,
-        "takes": 13,
+        "reaches": 362,
+        "takes": 14,
         "examples": [
          {
           "from": "OpenVoiceOS-ovos-skill-date-time",
@@ -2626,6 +2538,38 @@
        }
       },
       {
+       "runtime_id": "ovos-skill-jamband.emkay-voice",
+       "store_id": "emkay-voice-ovos-skill-jamband",
+       "kind": "skill",
+       "state": "pass",
+       "label": "✓ 3/3 golden",
+       "level": 3,
+       "version": "0.2.0",
+       "tested_at": "2026-11-28T10:51:47+00:00",
+       "golden": {
+        "hit": 3,
+        "counted": 3,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "da-DK": {
+          "counted": 3,
+          "hit": 3
+         },
+         "en-US": {
+          "counted": 3,
+          "hit": 3
+         }
+        }
+       },
+       "klondike": {
+        "hit": 2,
+        "counted": 3
+       },
+       "gold": false
+      },
+      {
        "runtime_id": "ovos-skill-alerts.openvoiceos",
        "store_id": "OpenVoiceOS-ovos-skill-alerts",
        "kind": "skill",
@@ -2648,8 +2592,8 @@
         }
        },
        "klondike": {
-        "hit": 52,
-        "counted": 55
+        "hit": 51,
+        "counted": 54
        },
        "gold": true
       },
@@ -3023,25 +2967,25 @@
       }
      ],
      "summary": {
-      "total": 29,
-      "in_store": 29,
-      "loads": 28,
+      "total": 30,
+      "in_store": 30,
+      "loads": 29,
       "fails": 0,
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 5,
+      "routes": 6,
       "gold": 6
      },
      "cumulative": {
-      "total": 29,
-      "in_store": 29,
-      "loads": 28,
+      "total": 30,
+      "in_store": 30,
+      "loads": 29,
       "fails": 0,
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 5,
+      "routes": 6,
       "gold": 6
      }
     },
@@ -3051,6 +2995,50 @@
      "builds_on": "default",
      "source": "OVOS installer extra skills: ovos-core[skills-media], ovos-skill-icanhazdadjokes",
      "entries": [
+      {
+       "runtime_id": "ovos-skill-calculator.andlo",
+       "store_id": "emkay-voice-ovos-skill-calculator",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
+       "runtime_id": "ovos-skill-convert.andlo",
+       "store_id": "emkay-voice-ovos-skill-convert",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
+       "runtime_id": "ovos-skill-geography.andlo",
+       "store_id": "emkay-voice-ovos-skill-geography",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
+      {
+       "runtime_id": "ovos-skill-geometry.andlo",
+       "store_id": "emkay-voice-ovos-skill-geometry",
+       "kind": "skill",
+       "state": "untested",
+       "label": "untested",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false
+      },
       {
        "runtime_id": "ovos-skill-icanhazdadjokes.openvoiceos",
        "store_id": "OpenVoiceOS-ovos-skill-icanhazdadjokes",
@@ -3136,25 +3124,25 @@
       }
      ],
      "summary": {
-      "total": 6,
-      "in_store": 6,
+      "total": 10,
+      "in_store": 10,
       "loads": 2,
       "fails": 4,
       "not_testable": 0,
-      "untested": 0,
+      "untested": 4,
       "not_in_store": 0,
       "routes": 0,
       "gold": 0
      },
      "cumulative": {
-      "total": 35,
-      "in_store": 35,
-      "loads": 30,
+      "total": 40,
+      "in_store": 40,
+      "loads": 31,
       "fails": 4,
       "not_testable": 1,
-      "untested": 0,
+      "untested": 4,
       "not_in_store": 0,
-      "routes": 5,
+      "routes": 6,
       "gold": 6
      }
     },
@@ -3184,138 +3172,54 @@
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-calculator.andlo",
-       "store_id": "andlo-ovos-skill-calculator",
+       "runtime_id": "andlo-ovos-skill-calculator",
+       "store_id": null,
        "kind": "skill",
-       "state": "pass",
-       "label": "✓ 16/16 golden",
-       "level": 3,
-       "version": "0.0.5",
-       "tested_at": "2026-11-28T10:51:23+00:00",
-       "golden": {
-        "hit": 16,
-        "counted": 16,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 9,
-          "hit": 9
-         },
-         "en-US": {
-          "counted": 16,
-          "hit": 16
-         }
-        }
-       },
-       "klondike": {
-        "hit": 16,
-        "counted": 16
-       },
-       "gold": true,
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false,
        "note": "arithmetic",
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-convert.andlo",
-       "store_id": "andlo-ovos-skill-convert",
+       "runtime_id": "andlo-ovos-skill-convert",
+       "store_id": null,
        "kind": "skill",
-       "state": "pass",
-       "label": "✓ 8/8 golden",
-       "level": 3,
-       "version": "0.0.11",
-       "tested_at": "2026-11-28T11:21:33+00:00",
-       "golden": {
-        "hit": 8,
-        "counted": 8,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 5,
-          "hit": 5
-         },
-         "en-US": {
-          "counted": 8,
-          "hit": 8
-         }
-        }
-       },
-       "klondike": {
-        "hit": 8,
-        "counted": 8
-       },
-       "gold": true,
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false,
        "note": "unit conversion",
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-geography.andlo",
-       "store_id": "andlo-ovos-skill-geography",
+       "runtime_id": "andlo-ovos-skill-geography",
+       "store_id": null,
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ 13/14 golden",
-       "level": 3,
-       "version": "0.0.7",
-       "tested_at": "2026-11-28T11:05:55+00:00",
-       "golden": {
-        "hit": 13,
-        "counted": 14,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 14,
-          "hit": 13
-         },
-         "en-US": {
-          "counted": 14,
-          "hit": 13
-         }
-        }
-       },
-       "klondike": {
-        "hit": 13,
-        "counted": 14
-       },
-       "gold": true,
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false,
        "note": "geography facts (offline)",
        "in_profile": true
       },
       {
-       "runtime_id": "ovos-skill-geometry.andlo",
-       "store_id": "andlo-ovos-skill-geometry",
+       "runtime_id": "andlo-ovos-skill-geometry",
+       "store_id": null,
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ 11/13 golden",
-       "level": 3,
-       "version": "0.0.6",
-       "tested_at": "2026-11-28T11:06:18+00:00",
-       "golden": {
-        "hit": 11,
-        "counted": 13,
-        "langs": [
-         "en-US"
-        ],
-        "by_lang": {
-         "da-DK": {
-          "counted": 12,
-          "hit": 11
-         },
-         "en-US": {
-          "counted": 13,
-          "hit": 11
-         }
-        }
-       },
-       "klondike": {
-        "hit": 11,
-        "counted": 13
-       },
-       "gold": true,
+       "state": "not_in_store",
+       "label": "not in the store",
+       "level": null,
+       "golden": null,
+       "klondike": null,
+       "gold": false,
        "note": "geometry terms and formulas",
        "in_profile": true
       },
@@ -3795,25 +3699,25 @@
      ],
      "summary": {
       "total": 25,
-      "in_store": 23,
-      "loads": 22,
+      "in_store": 19,
+      "loads": 18,
       "fails": 1,
       "not_testable": 0,
       "untested": 0,
-      "not_in_store": 2,
-      "routes": 12,
-      "gold": 12
+      "not_in_store": 6,
+      "routes": 8,
+      "gold": 8
      },
      "cumulative": {
-      "total": 59,
-      "in_store": 57,
-      "loads": 52,
+      "total": 64,
+      "in_store": 58,
+      "loads": 49,
       "fails": 4,
       "not_testable": 1,
-      "untested": 0,
-      "not_in_store": 2,
-      "routes": 17,
-      "gold": 18
+      "untested": 4,
+      "not_in_store": 6,
+      "routes": 14,
+      "gold": 14
      }
     }
    ]
