@@ -151,7 +151,11 @@ function renderInstall(skill) {
   const notes = asArray(skill.setup_notes);
   const fields = asArray(skill.settings_fields);
   const other = notPipInstallable(skill);
-  if (!install && !other && !notes.length && !fields.length) return "";
+  // its own control-panel page (controlpanel.json, #77)
+  const page = skill.settings === "page"
+    ? `<div class="facts-list"><div class="fact-row"><span class="fact-icon">🧩</span><span>Brings its own page to the control panel <span class="fact-detail">(<code>controlpanel.json</code>)</span></span></div></div>`
+    : "";
+  if (!install && !other && !notes.length && !fields.length && !page) return "";
 
   const notesHtml = notes.map((s) => `
     <div class="setup-section">
@@ -166,6 +170,7 @@ function renderInstall(skill) {
 
   return section(install ? "Install" : "Setup", `
     ${other}
+    ${page}
     ${install ? `
       <div class="install-box">
         <div class="install-label">${escapeHtml(install.label)}</div>

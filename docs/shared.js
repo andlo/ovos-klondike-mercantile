@@ -144,6 +144,11 @@ function renderBadges(skill) {
   if (skill.requires_api_key) {
     badges.push(`<span class="badge badge-key">API key</span>`);
   }
+  // what it offers besides its intents (crawler's detect_settings_and_gui, #77)
+  const settings = SETTINGS_META[skill.settings];
+  if (settings) badges.push(`<span class="badge badge-type" title="${escapeHtml(settings.title)}">${settings.label}</span>`);
+  const gui = GUI_META[skill.gui];
+  if (gui) badges.push(`<span class="badge badge-type" title="${escapeHtml(gui.title)}">${gui.label}</span>`);
   if (skill.component_type !== "Infrastructure") {
     // "Not on PyPI"/"No release" imply a gap in something that was
     // supposed to be installable - doesn't apply to Infrastructure
@@ -167,6 +172,15 @@ function renderBadges(skill) {
   }
   return badges.join("");
 }
+
+const SETTINGS_META = {
+  page: { label: "Control panel page", title: "Brings its own page to ovos-control-panel (controlpanel.json)" },
+  fields: { label: "Settings", title: "Has settings the control panel can show (settingsmeta.json)" },
+};
+const GUI_META = {
+  own: { label: "Own GUI", title: "Ships its own GUI pages (.qml)" },
+  basic: { label: "Uses the screen", title: "Shows text or pictures through OVOS' shared GUI pages" },
+};
 
 // Channel test results (compat field from the crawler, built from
 // docs/compat/results.json by the Channel compat tests workflow). One small

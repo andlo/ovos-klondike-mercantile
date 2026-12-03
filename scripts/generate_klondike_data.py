@@ -35,6 +35,7 @@ skill.json, since most of what this store now covers isn't a skill:
   topic alone isn't proof of anything.
 """
 import base64
+import functools
 import json
 import re
 import subprocess
@@ -528,6 +529,41 @@ def fetch_settings_fields(full_name, package_name=None):
                 "label": field.get("label") or name,
             })
     return fields
+
+
+#: a skill using OVOS' shared GUI pages: self.gui.show_text/show_image/
+#: show_page/..., or setting GUI values (self.gui["x"] = ...)
+GUI_CODE = re.compile(r"\bgui\.show_\w+\(|\bgui\.(?:show|send_event|clear)\b|\bgui\[[\"']")
+NOT_CODE = re.compile(r"(^|/)(tests?|docs?|examples?|\.github)/", re.I)
+
+
+def detect_settings_and_gui(full_name, branch, package_name, component_type, settings_fields):
+    """(settings, gui) from the repo's files (andlo/ovos-klondike-mercantile#77).
+
+    settings: "page" when it ships a controlpanel.json (its own page in
+    ovos-control-panel, which can also write a plugin's own config), "fields"
+    when it only has a settingsmeta.json, else None.
+    gui: "own" when it ships its own GUI pages (.qml), "basic" when a skill's
+    code uses OVOS' shared pages (show_text, show_image, gui values ...),
+    else None. Costs the tree listing (shared with the icon) and, only for a
+    skill without .qml, its __init__.py."""
+    items = repo_tree(full_name, branch) or []
+    files = [i["path"] for i in items if i.get("type") == "blob" and not NOT_CODE.search(i["path"])]
+    names = {f.rsplit("/", 1)[-1].lower() for f in files}
+    if "controlpanel.json" in names:
+        settings = "page"
+    elif settings_fields or "settingsmeta.json" in names or "settingsmeta.yaml" in names:
+        settings = "fields"
+    else:
+        settings = None
+    if any(f.lower().endswith(".qml") for f in files):
+        gui = "own"
+    elif component_type == "Skill":
+        code = fetch_file_with_package_fallback(full_name, "__init__.py", package_name) or ""
+        gui = "basic" if GUI_CODE.search(code) else None
+    else:
+        gui = None
+    return settings, gui
 
 
 def requires_api_key_from_settings(settings_fields):
@@ -1081,11 +1117,18 @@ def icon_score(path, top_dirs):
     return score
 
 
-def icon_from_tree(full_name, branch):
+@functools.lru_cache(maxsize=8)
+def repo_tree(full_name, branch):
+    """The repo's whole file list (git tree, recursive), fetched once per
+    repo and run - the icon, the settings and the GUI checks all use it."""
     tree = gh_ok("api", f"repos/{full_name}/git/trees/{branch}?recursive=1")
-    if not tree:
+    return tree.get("tree", []) if tree else None
+
+
+def icon_from_tree(full_name, branch):
+    items = repo_tree(full_name, branch)
+    if not items:
         return None
-    items = tree.get("tree", [])
     top_dirs = {i["path"].lower() for i in items if i.get("type") == "tree" and "/" not in i["path"]}
     return raw_url(full_name, branch, pick_icon_path(items, top_dirs)) if pick_icon_path(items, top_dirs) else None
 
@@ -1186,6 +1229,8 @@ def build_entry(full_name, repo, skill_json, tier, component_type, package_name_
     # Fetched for both Skills and Plugins - plugins commonly have
     # real configurable settings too (API keys, endpoints, etc).
     settings_fields = fetch_settings_fields(full_name, package_name)
+    settings, gui = detect_settings_and_gui(full_name, repo.get("default_branch") or "main",
+                                            package_name, component_type, settings_fields)
 
     # Locale/language listing used to be gated on component_type ==
     # "Skill", on the assumption that plugins/tools don't ship
@@ -1263,6 +1308,8 @@ def build_entry(full_name, repo, skill_json, tier, component_type, package_name_
         "connectivity": connectivity,
         "requires_api_key": requires_api_key_from_settings(settings_fields),
         "settings_fields": settings_fields,
+        "settings": settings,
+        "gui": gui,
         "setup_notes": setup_notes,
         "languages": languages,
         "locale_content": locale_content,

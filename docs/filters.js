@@ -6,6 +6,12 @@
 // filtered view can be shared or bookmarked.
 // Needs shared.js (escapeHtml, asArray, languageLabel, matchesCompatFilter).
 
+/** "settings:page", "settings:any", "gui:own" or "gui:any" against a skill. */
+function hasMatches(s, v) {
+  const [key, want] = v.split(":");
+  return want === "any" ? Boolean(s[key]) : s[key] === want;
+}
+
 const TIER_LABELS = { 1: "Looks Complete", 2: "Incomplete", 3: "Inferred, Unconfirmed" };
 
 const COMPAT_OPTIONS = [
@@ -59,6 +65,15 @@ const FACETS = [
     options: () => COMPAT_OPTIONS.map(([value, label]) => ({ value, label })),
     test: (s, v) => matchesCompatFilter(s, v),
     limit: 20,
+  },
+  {
+    id: "has", label: "Has",
+    help: "Read from the repo's files: controlpanel.json, settingsmeta.json, .qml pages and GUI calls.",
+    options: (list) => [
+      ["settings:page", "Control panel page"], ["settings:any", "Settings"],
+      ["gui:own", "Own GUI"], ["gui:any", "Uses the screen"],
+    ].filter(([v]) => list.some((s) => hasMatches(s, v))).map(([value, label]) => ({ value, label })),
+    test: (s, v) => hasMatches(s, v),
   },
   {
     id: "tier", label: "Status",
