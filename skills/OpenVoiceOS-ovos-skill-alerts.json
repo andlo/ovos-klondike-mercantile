@@ -43,7 +43,7 @@
   "type_group": "Skill",
   "stars": 2,
   "forks": 5,
-  "open_issues": 11,
+  "open_issues": 18,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": true,
@@ -51,7 +51,14 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
-  "setup_notes": [],
+  "settings": null,
+  "gui": "own",
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-skill-alerts\n\nRemove the Mycroft alarm, reminder and timer skills first. Their intents collide with this skill."
+    }
+  ],
   "languages": [
     "ca-es",
     "cs-cz",
@@ -466,6 +473,7 @@
   "last_updated": "2025-12-15T00:19:54.660158Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.13.3a4",
   "compat": {
     "badge_id": "ovos-skill-alerts.openvoiceos",
     "channels": {
@@ -498,6 +506,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.13.3a4"
+  }
 }

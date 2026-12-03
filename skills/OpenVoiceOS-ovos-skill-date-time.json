@@ -33,8 +33,8 @@
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 1,
-  "forks": 10,
-  "open_issues": 13,
+  "forks": 11,
+  "open_issues": 19,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": true,
@@ -48,10 +48,12 @@
       "label": "Show digital clock when idle"
     }
   ],
+  "settings": "fields",
+  "gui": "own",
   "setup_notes": [
     {
-      "heading": "Configuration",
-      "content": "You can adjust the skill's behavior in the `settings.json` file.\n\nThe skill includes 2 sound files, `\"casio-watch.wav\"` and `\"clock-chime.mp3\"`, to signal when the hour changes.\n\nBelow is an example configuration file with explanations for each option.\n\n{\n    \"play_hour_chime\": true,\n    \"hour_sound\": \"clock-chime.mp3\"\n}\n\n- **`play_hour_chime`**: (boolean) Turns the hourly chime on or off. If `true`, the skill plays an audio chime at the start of every hour. The default is `false`.\n- **`hour_sound`**: (string) Sets the path to the audio file for the hourly chime. By default, it points to `casio-watch.wav` in the `res` folder. You can set it to the path of any audio file you prefer."
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-skill-date-time\n\nOVOS loads the skill through the `opm.skill` entry point `ovos-skill-date-time.openvoiceos`."
     }
   ],
   "languages": [
@@ -351,6 +353,7 @@
   "last_updated": "2025-07-31T23:27:32.507067Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "1.13.0a1",
   "compat": {
     "badge_id": "ovos-skill-date-time.openvoiceos",
     "channels": {
@@ -383,6 +386,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "1.13.0a1"
+  }
 }

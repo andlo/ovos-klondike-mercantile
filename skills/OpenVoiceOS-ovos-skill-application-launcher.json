@@ -34,14 +34,12 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-skill-application-launcher"
-    },
-    {
-      "heading": "Configuration via `settings.json`",
-      "content": "To customize the behavior of the Application Launcher skill, you can modify the following options in the `settings.json` file:\n\n| Option                   | Type                   | Default Value                             | Description                                                                                                                        |\n|--------------------------|------------------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|\n| `aliases`                | `Dict[str, List[str]]` | `{\"kcalc\": [\"calculator\"]}`               | Defines application aliases. Use application names from the `.desktop` file as keys and a list of speech-friendl\u2026"
+      "content": "pip install ovos-skill-application-launcher\n\nThis skill only understands \"open/launch/close &lt;application&gt;\" voice\ncommands and speaks the result; it does no OS-level work itself. Launching,\nclosing and checking whether an application is running all happen over the\nmessage bus, handled by the\n[ovos-PHAL-plugin-app-launcher](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-app-launcher)\nPHAL plugin. Without that plugin installed and running, the skill still\nmatches your utterances but can't actually do anything -- it tells you the\nlauncher service isn't available. See that plugin's README for the settings\nthat control which applications it finds and how it launches/closes them\n(desktop-file scanning, aliases, `wmctrl`, etc).\n\nBecause the skill only talks to the PHAL plugin over the bus,\u2026"
     }
   ],
   "languages": [
@@ -200,6 +198,7 @@
   "last_updated": "2025-06-08T21:48:08.498840Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.14.0a1",
   "compat": {
     "badge_id": "ovos-skill-application-launcher.openvoiceos",
     "channels": {
@@ -232,6 +231,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.14.0a1"
+  }
 }
