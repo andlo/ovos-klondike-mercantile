@@ -683,6 +683,50 @@ def pypi_info(package_name):
         return None, [], None
 
 
+def pypi_versions(package_name):
+    """(version, latest) on PyPI now: PyPI's own version (`info.version`: the
+    newest final release when there is one) and the newest release with
+    files, pre-releases included - what a device on OVOS' alpha channel
+    runs. (None, None) when it can't be told."""
+    from packaging.version import InvalidVersion, Version
+    try:
+        req = urllib.request.Request(f"https://pypi.org/pypi/{package_name}/json",
+                                     headers={"User-Agent": "ovos-klondike-mercantile"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.load(resp)
+    except Exception:  # noqa: BLE001 - keep what the entry has
+        return None, None
+    newest = None
+    for text, files in (data.get("releases") or {}).items():
+        if not files or all(f.get("yanked") for f in files):
+            continue
+        try:
+            v = Version(text)
+        except InvalidVersion:
+            continue
+        if newest is None or v > newest[0]:
+            newest = (v, text)
+    return data["info"]["version"], newest[1] if newest else None
+
+
+def refresh_pypi_versions(entries, workers=16):
+    """Every entry's PyPI versions, every run: one cheap request each (no
+    GitHub API), so a new release shows the same night instead of when the
+    entry's rotation slot comes up again (could be several runs away)."""
+    from concurrent.futures import ThreadPoolExecutor
+    todo = [e for e in entries if e.get("package_name") and e.get("on_pypi")]
+    with ThreadPoolExecutor(workers) as pool:
+        found = list(pool.map(lambda e: pypi_versions(e["package_name"]), todo))
+    changed = 0
+    for entry, (version, latest) in zip(todo, found):
+        if version and entry.get("pypi_version") != version:
+            entry["pypi_version"] = version
+            changed += 1
+        if latest:
+            entry["pypi_latest"] = latest
+    return changed
+
+
 def latest_github_release(full_name):
     """Tag of the newest published GitHub release, pre-releases included.
 
@@ -1530,6 +1574,10 @@ def main():
     for entry in merged_entries.values():
         if entry.get("languages"):
             entry["languages"] = sorted(set(lang.lower() for lang in entry["languages"]))
+
+    # PyPI versions for every entry, not only those reprocessed this run
+    changed = refresh_pypi_versions(list(merged_entries.values()))
+    print(f"PyPI versions refreshed for every entry ({changed} changed)")
 
     entries = sorted(merged_entries.values(), key=lambda e: (e["name"] or "").lower())
     # Channel test results (skill-compat.yml) are the source of truth for
