@@ -206,6 +206,31 @@
   "is_recently_updated": false,
   "compat": {
     "badge_id": "ovos-skill-exercise-coach.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a17",
+        "tested_at": "2026-12-03T01:03:47+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a17",
+        "tested_at": "2026-12-03T01:02:55+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a17",
+        "tested_at": "2026-12-03T01:02:17+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }
