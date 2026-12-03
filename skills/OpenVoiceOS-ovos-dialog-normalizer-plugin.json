@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 4,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -36,7 +36,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-dialog-normalizer-plugin"
+      "content": "The plugin needs Python 3.11 or later. text2spoken publishes alpha releases, so pip needs the `--pre` option:\n\npip install --pre ovos-dialog-normalizer-plugin\n\nTo install from a source checkout, run this command in the checkout:\n\npip install --pre ."
     },
     {
       "heading": "Configuration",

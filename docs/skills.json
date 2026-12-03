@@ -2735,8 +2735,8 @@
     "is_recently_updated": false
   },
   {
-    "id": "andlo-ovos-skill-calculator",
-    "skill_id": "ovos-skill-calculator.andlo",
+    "id": "emkay-voice-ovos-skill-calculator",
+    "skill_id": "ovos-skill-calculator.emkay-voice",
     "name": "Calculator",
     "description": "A basic calculator - add, subtract, multiply, divide, percentages, squares, square roots. Fully offline.",
     "examples": [
@@ -2748,18 +2748,19 @@
       "calculator",
       "math",
       "arithmetic",
-      "utility"
+      "utility",
+      "emkay"
     ],
     "category": "Utility",
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-calculator/main/icon.png",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png",
     "icon_source": "skill.json",
     "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-calculator",
+    "source": "https://github.com/emkay-voice/ovos-skill-calculator",
     "package_name": "ovos-skill-calculator",
     "pypi_version": "0.0.5",
     "license": "Apache-2.0",
     "archived": false,
-    "author": "andlo",
+    "author": "emkay-voice",
     "tier": 1,
     "component_type": "Skill",
     "type_group": "Skill",
@@ -2780,11 +2781,30 @@
       }
     ],
     "languages": [
+      "ca-es",
       "da-dk",
+      "de-de",
       "en-us",
-      "kab"
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "kab",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
     ],
     "locale_content": {
+      "ca-es": {
+        "name": "Calculadora",
+        "description": "Una calculadora - c\u00e0lculs, percentatges, quadrats i arrels amb la veu. Totalment fora de l\u00ednia.",
+        "examples": [
+          "quant fa 15 per 23",
+          "quina \u00e9s l'arrel quadrada de 144",
+          "quant \u00e9s el 20 per cent de 150"
+        ]
+      },
       "da-dk": {
         "name": "Lommeregner",
         "description": "En basal lommeregner - plus, minus, gange, dividere, procent, kvadrat, kvadratrod. Fuldst\u00e6ndig offline.",
@@ -2792,6 +2812,86 @@
           "hvad er 15 gange 23",
           "hvad er kvadratroden af 144",
           "hvad er 20 procent af 150"
+        ]
+      },
+      "de-de": {
+        "name": "Taschenrechner",
+        "description": "Ein Taschenrechner - rechnen, Prozent, Quadrat und Wurzel per Stimme. Vollst\u00e4ndig offline.",
+        "examples": [
+          "was ist 15 mal 23",
+          "was ist die wurzel aus 144",
+          "was sind 20 prozent von 150"
+        ]
+      },
+      "es-es": {
+        "name": "Calculadora",
+        "description": "Una calculadora - operaciones, porcentajes, cuadrados y ra\u00edces por voz. Totalmente sin conexi\u00f3n.",
+        "examples": [
+          "cu\u00e1nto es 15 por 23",
+          "cu\u00e1l es la ra\u00edz cuadrada de 144",
+          "cu\u00e1nto es el 20 por ciento de 150"
+        ]
+      },
+      "eu-es": {
+        "name": "Kalkulagailua",
+        "description": "Kalkulagailu bat - kalkuluak, ehunekoak, karratuak eta erroak ahotsez. Konexiorik gabe.",
+        "examples": [
+          "zenbat da 15 bider 23",
+          "zein da 144 zenbakiaren erro karratua"
+        ]
+      },
+      "fr-fr": {
+        "name": "Calculatrice",
+        "description": "Une calculatrice - calculs, pourcentages, carr\u00e9s et racines \u00e0 la voix. Enti\u00e8rement hors ligne.",
+        "examples": [
+          "combien font 15 fois 23",
+          "quelle est la racine carr\u00e9e de 144",
+          "combien font 20 pour cent de 150"
+        ]
+      },
+      "gl-es": {
+        "name": "Calculadora",
+        "description": "Unha calculadora - contas, porcentaxes, cadrados e ra\u00edces coa voz. Totalmente sen conexi\u00f3n.",
+        "examples": [
+          "canto \u00e9 15 por 23",
+          "cal \u00e9 a ra\u00edz cadrada de 144",
+          "canto \u00e9 o 20 por cento de 150"
+        ]
+      },
+      "it-it": {
+        "name": "Calcolatrice",
+        "description": "Una calcolatrice - calcoli, percentuali, quadrati e radici a voce. Completamente offline.",
+        "examples": [
+          "quanto fa 15 per 23",
+          "qual \u00e8 la radice quadrata di 144",
+          "quanto \u00e8 il 20 per cento di 150"
+        ]
+      },
+      "nl-nl": {
+        "name": "Rekenmachine",
+        "description": "Een rekenmachine - rekenen, procenten, kwadraten en wortels met je stem. Volledig offline.",
+        "examples": [
+          "hoeveel is 15 keer 23",
+          "wat is de wortel van 144",
+          "hoeveel is 20 procent van 150"
+        ]
+      },
+      "pt-br": {
+        "name": "Calculadora",
+        "description": "Uma calculadora - contas, porcentagens, quadrados e ra\u00edzes por voz. Totalmente offline.",
+        "examples": [
+          "quanto \u00e9 15 vezes 23",
+          "qual \u00e9 a raiz quadrada de 144",
+          "quanto \u00e9 20 por cento de 150"
+        ]
+      },
+      "pt-pt": {
+        "name": "Calculadora",
+        "description": "Uma calculadora - contas, percentagens, quadrados e ra\u00edzes por voz. Totalmente offline.",
+        "examples": [
+          "quanto \u00e9 15 vezes 23",
+          "qual \u00e9 a raiz quadrada de 144",
+          "quanto \u00e9 20 por cento de 150"
         ]
       }
     },
@@ -2801,45 +2901,8 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "compat": {
-      "badge_id": "ovos-skill-calculator.andlo",
-      "channels": {
-        "stable": {
-          "label": "\u2713 loads \u00b7 2/14 golden",
-          "state": "warn",
-          "level": 2,
-          "version_tested": "0.0.5",
-          "tested_at": "2026-11-20T10:28:49+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 2,
-            "counted": 14
-          }
-        },
-        "testing": {
-          "label": "\u2713 loads \u00b7 2/16 golden",
-          "state": "warn",
-          "level": 2,
-          "version_tested": "0.0.5",
-          "tested_at": "2026-11-20T10:28:49+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 2,
-            "counted": 16
-          }
-        },
-        "alpha": {
-          "label": "\u2713 16/16 golden",
-          "state": "pass",
-          "level": 3,
-          "version_tested": "0.0.5",
-          "tested_at": "2026-11-28T10:51:23+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 16,
-            "counted": 16
-          }
-        }
-      }
+      "badge_id": "ovos-skill-calculator.emkay-voice",
+      "channels": {}
     }
   },
   {
@@ -4083,6 +4146,231 @@
     "last_updated": "2026-05-15T10:38:54Z",
     "is_new_repo": false,
     "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-dance-teacher",
+    "skill_id": "ovos-skill-dance-teacher.emkay-voice",
+    "name": "Dance Teacher",
+    "description": "Learn to dance at home, by voice: footprints that light up on the beat, a dancing figure and Emkay counting the dance's own counts, with the jam band playing the music. Waltz, cha-cha, swing, salsa and a line dance to start with.",
+    "examples": [
+      "teach me the waltz",
+      "let's dance the cha-cha",
+      "show me how to dance salsa",
+      "teach me the line dance",
+      "what dances do you know?",
+      "mirror it",
+      "just the feet",
+      "again"
+    ],
+    "tags": [
+      "dance",
+      "music",
+      "fun",
+      "exercise"
+    ],
+    "category": "Music",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-dance-teacher/main/icon.png",
+    "icon_source": "repo",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-dance-teacher",
+    "package_name": "ovos-skill-dance-teacher",
+    "pypi_version": "0.1.0a12",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Professor de ball",
+        "description": "Apr\u00e8n a ballar a casa, amb la veu: petjades que s'encenen al ritme, una figura que balla i l'Emkay comptant els temps del ball, mentre la jam band toca la m\u00fasica. Per comen\u00e7ar, vals, txa-txa-txa, swing, salsa i un ball en l\u00ednia.",
+        "examples": [
+          "ensenya'm el vals",
+          "ballem el txa-txa-txa",
+          "mostra'm com es balla la salsa",
+          "ensenya'm el ball en l\u00ednia",
+          "quins balls saps?",
+          "mirall",
+          "nom\u00e9s els peus",
+          "un altre cop"
+        ]
+      },
+      "da-dk": {
+        "name": "Dansetr\u00e6ner",
+        "description": "L\u00e6r at danse derhjemme med stemmen: fodspor der lyser op i takt, en dansende figur og Emkay, der t\u00e6ller dansens egne tal, mens jambandet spiller musikken. Vals, cha-cha-cha, swing, salsa og en linedance til at begynde med.",
+        "examples": [
+          "l\u00e6r mig vals",
+          "lad os danse cha-cha-cha",
+          "vis mig hvordan man danser salsa",
+          "l\u00e6r mig linedance",
+          "hvilke danse kan du?",
+          "spejlvend",
+          "kun f\u00f8dderne",
+          "igen"
+        ]
+      },
+      "de-de": {
+        "name": "Tanzlehrer",
+        "description": "Tanzen lernen zu Hause, mit der Stimme: Fu\u00dfspuren, die im Takt aufleuchten, eine tanzende Figur und Emkay, der die Schritte z\u00e4hlt, w\u00e4hrend die Jam Band die Musik spielt. Zum Anfang Walzer, Cha-Cha-Cha, Swing, Salsa und ein Line Dance.",
+        "examples": [
+          "bring mir Walzer bei",
+          "lass uns Cha-Cha-Cha tanzen",
+          "zeig mir wie man Salsa tanzt",
+          "bring mir Line Dance bei",
+          "welche T\u00e4nze kannst du?",
+          "spiegeln",
+          "nur die F\u00fc\u00dfe",
+          "noch mal"
+        ]
+      },
+      "es-es": {
+        "name": "Profesor de baile",
+        "description": "Aprende a bailar en casa, con la voz: huellas que se iluminan al ritmo, una figura que baila y Emkay contando los tiempos del baile, mientras la jam band toca la m\u00fasica. Para empezar, vals, chachach\u00e1, swing, salsa y un baile en l\u00ednea.",
+        "examples": [
+          "ens\u00e9\u00f1ame el vals",
+          "vamos a bailar chachach\u00e1",
+          "mu\u00e9strame c\u00f3mo se baila la salsa",
+          "ens\u00e9\u00f1ame el baile en l\u00ednea",
+          "\u00bfqu\u00e9 bailes sabes?",
+          "espejo",
+          "solo los pies",
+          "otra vez"
+        ]
+      },
+      "eu-es": {
+        "name": "Dantza irakaslea",
+        "description": "Ikasi etxean dantzatzen, ahotsarekin: erritmoan pizten diren oinatzak, dantzan ari den irudi bat eta Emkay dantzaren denborak zenbatzen, jam bandak musika jotzen duen bitartean. Hasteko, baltsa, txa-txa-txa, swinga, salsa eta lerroko dantza bat.",
+        "examples": [
+          "irakatsi baltsa",
+          "dantza dezagun txa-txa-txa",
+          "erakutsi salsa nola dantzatzen den",
+          "irakatsi lerroko dantza",
+          "zein dantza dakizkizu?",
+          "ispilua",
+          "oinak bakarrik",
+          "berriro"
+        ]
+      },
+      "fr-fr": {
+        "name": "Professeur de danse",
+        "description": "Apprendre \u00e0 danser \u00e0 la maison, \u00e0 la voix : des empreintes qui s'allument en rythme, une figure qui danse et Emkay qui compte les temps de la danse, pendant que le jam band joue la musique. Pour commencer, valse, cha-cha-cha, swing, salsa et une line dance.",
+        "examples": [
+          "apprends-moi la valse",
+          "dansons le cha-cha-cha",
+          "montre-moi comment danser la salsa",
+          "apprends-moi la line dance",
+          "quelles danses connais-tu ?",
+          "miroir",
+          "juste les pieds",
+          "encore"
+        ]
+      },
+      "gl-es": {
+        "name": "Profesor de baile",
+        "description": "Aprende a bailar na casa, coa voz: pegadas que se acenden ao ritmo, unha figura que baila e Emkay contando os tempos do baile, mentres a jam band toca a m\u00fasica. Para comezar, valsa, chachach\u00e1, swing, salsa e un baile en li\u00f1a.",
+        "examples": [
+          "ens\u00edname a valsa",
+          "imos bailar chachach\u00e1",
+          "am\u00f3same como se baila a salsa",
+          "ens\u00edname o baile en li\u00f1a",
+          "que bailes sabes?",
+          "espello",
+          "s\u00f3 os p\u00e9s",
+          "outra vez"
+        ]
+      },
+      "it-it": {
+        "name": "Maestro di ballo",
+        "description": "Imparare a ballare a casa, con la voce: impronte che si illuminano a tempo, una figura che balla ed Emkay che conta i tempi del ballo, mentre la jam band suona la musica. Per cominciare valzer, cha cha cha, swing, salsa e un line dance.",
+        "examples": [
+          "insegnami il valzer",
+          "balliamo il cha cha cha",
+          "fammi vedere come si balla la salsa",
+          "insegnami il line dance",
+          "quali balli conosci?",
+          "specchio",
+          "solo i piedi",
+          "ancora"
+        ]
+      },
+      "nl-nl": {
+        "name": "Dansleraar",
+        "description": "Thuis leren dansen, met je stem: voetstappen die oplichten op de tel, een dansend poppetje en Emkay die de tellen van de dans telt, terwijl de jamband de muziek speelt. Om te beginnen wals, cha-cha-cha, swing, salsa en een line dance.",
+        "examples": [
+          "leer me de wals",
+          "laten we de cha-cha-cha dansen",
+          "laat zien hoe je salsa danst",
+          "leer me de line dance",
+          "welke dansen ken je?",
+          "spiegel het",
+          "alleen de voeten",
+          "opnieuw"
+        ]
+      },
+      "pt-br": {
+        "name": "Professor de dan\u00e7a",
+        "description": "Aprenda a dan\u00e7ar em casa, com a voz: pegadas que acendem no ritmo, uma figura dan\u00e7ando e Emkay contando os tempos da dan\u00e7a, enquanto a jam band toca a m\u00fasica. Para come\u00e7ar, valsa, ch\u00e1-ch\u00e1-ch\u00e1, swing, salsa e uma dan\u00e7a em linha.",
+        "examples": [
+          "me ensine a valsa",
+          "vamos dan\u00e7ar ch\u00e1-ch\u00e1-ch\u00e1",
+          "me mostre como se dan\u00e7a salsa",
+          "me ensine a dan\u00e7a em linha",
+          "que dan\u00e7as voc\u00ea sabe?",
+          "espelho",
+          "s\u00f3 os p\u00e9s",
+          "de novo"
+        ]
+      },
+      "pt-pt": {
+        "name": "Professor de dan\u00e7a",
+        "description": "Aprende a dan\u00e7ar em casa, com a voz: pegadas que se acendem ao ritmo, uma figura a dan\u00e7ar e o Emkay a contar os tempos da dan\u00e7a, enquanto a jam band toca a m\u00fasica. Para come\u00e7ar, valsa, ch\u00e1-ch\u00e1-ch\u00e1, swing, salsa e uma dan\u00e7a em linha.",
+        "examples": [
+          "ensina-me a valsa",
+          "vamos dan\u00e7ar ch\u00e1-ch\u00e1-ch\u00e1",
+          "mostra-me como se dan\u00e7a salsa",
+          "ensina-me a dan\u00e7a em linha",
+          "que dan\u00e7as sabes?",
+          "espelho",
+          "s\u00f3 os p\u00e9s",
+          "de novo"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-02T15:00:12Z",
+    "last_updated": "2026-12-02T21:55:29.177883Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "compat": {
+      "badge_id": "ovos-skill-dance-teacher.emkay-voice",
+      "channels": {}
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-date-time",
@@ -6490,8 +6778,8 @@
     }
   },
   {
-    "id": "andlo-ovos-skill-geography",
-    "skill_id": "ovos-skill-geography.andlo",
+    "id": "emkay-voice-ovos-skill-geography",
+    "skill_id": "ovos-skill-geography.emkay-voice",
     "name": "Geography",
     "description": "Geography facts - capitals, continents, borders, area, currency, and language for 194 UN member states. Fully offline.",
     "examples": [
@@ -6508,18 +6796,19 @@
       "reference",
       "capitals",
       "countries",
-      "information"
+      "information",
+      "emkay"
     ],
     "category": "Information",
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geography/main/icon.png",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png",
     "icon_source": "skill.json",
     "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-geography",
+    "source": "https://github.com/emkay-voice/ovos-skill-geography",
     "package_name": "ovos-skill-geography",
     "pypi_version": "0.0.7",
     "license": "Apache-2.0",
     "archived": false,
-    "author": "andlo",
+    "author": "emkay-voice",
     "tier": 1,
     "component_type": "Skill",
     "type_group": "Skill",
@@ -6532,7 +6821,13 @@
     "pipeline": null,
     "connectivity": "offline",
     "requires_api_key": false,
-    "settings_fields": [],
+    "settings_fields": [
+      {
+        "name": "show_pictures",
+        "type": "checkbox",
+        "label": "Show pictures on the screen"
+      }
+    ],
     "setup_notes": [
       {
         "heading": "Install",
@@ -6540,14 +6835,33 @@
       }
     ],
     "languages": [
+      "ca-es",
       "da-dk",
       "de-de",
       "en-us",
       "es-es",
+      "eu-es",
       "fr-fr",
-      "kab"
+      "gl-es",
+      "it-it",
+      "kab",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
     ],
     "locale_content": {
+      "ca-es": {
+        "name": "Geografia",
+        "description": "Dades de geografia - capitals, continents, fronteres, superf\u00edcie, moneda i lleng\u00fces dels 194 estats membres de l'ONU. Totalment fora de l\u00ednia.",
+        "examples": [
+          "quina \u00e9s la capital de Fran\u00e7a",
+          "a quin continent \u00e9s Kenya",
+          "quins pa\u00efsos fan frontera amb Alemanya",
+          "que gran \u00e9s el Brasil",
+          "quina moneda fa servir el Jap\u00f3",
+          "parla'm de l'Afganistan"
+        ]
+      },
       "da-dk": {
         "name": "Geografi",
         "description": "Geografiske fakta - hovedst\u00e6der, kontinenter, gr\u00e6nser, areal, valuta og sprog for 194 FN-medlemslande. Fuldst\u00e6ndig offline.",
@@ -6587,6 +6901,17 @@
           "h\u00e1blame de Afganist\u00e1n"
         ]
       },
+      "eu-es": {
+        "name": "Geografia",
+        "description": "Geografiako datuak - NBEko 194 estatu kideen hiriburuak, kontinenteak, mugak, azalera, moneta eta hizkuntzak. Konexiorik gabe.",
+        "examples": [
+          "zein da Frantzia herrialdearen hiriburua",
+          "zein kontinentetan dago Kenya",
+          "zein herrialderekin du muga Alemania herrialdeak",
+          "zein handia da Brasil",
+          "zein moneta erabiltzen du Japonia herrialdeak"
+        ]
+      },
       "fr-fr": {
         "name": "G\u00e9ographie",
         "description": "Faits g\u00e9ographiques - capitales, continents, fronti\u00e8res, superficie, monnaie et langue pour 194 \u00c9tats membres de l'ONU. Enti\u00e8rement hors ligne.",
@@ -6599,6 +6924,66 @@
           "quelle langue parle-t-on en \u00c9gypte",
           "parle-moi de l'Afghanistan"
         ]
+      },
+      "gl-es": {
+        "name": "Xeograf\u00eda",
+        "description": "Datos de xeograf\u00eda - capitais, continentes, fronteiras, superficie, moeda e linguas dos 194 estados membros da ONU. Totalmente sen conexi\u00f3n.",
+        "examples": [
+          "cal \u00e9 a capital de Francia",
+          "en que continente est\u00e1 Kenya",
+          "que pa\u00edses fan fronteira con Alema\u00f1a",
+          "que grande \u00e9 o Brasil",
+          "que moeda usa Xap\u00f3n",
+          "f\u00e1lame de Afganist\u00e1n"
+        ]
+      },
+      "it-it": {
+        "name": "Geografia",
+        "description": "Fatti di geografia - capitali, continenti, confini, superficie, valuta e lingue dei 194 stati membri dell'ONU. Completamente offline.",
+        "examples": [
+          "qual \u00e8 la capitale della Francia",
+          "in quale continente si trova il Kenya",
+          "quali paesi confinano con la Germania",
+          "quanto \u00e8 grande il Brasile",
+          "quale valuta usa il Giappone",
+          "parlami dell'Afghanistan"
+        ]
+      },
+      "nl-nl": {
+        "name": "Aardrijkskunde",
+        "description": "Feiten over aardrijkskunde - hoofdsteden, werelddelen, grenzen, oppervlakte, munteenheid en talen van de 194 lidstaten van de VN. Volledig offline.",
+        "examples": [
+          "wat is de hoofdstad van Frankrijk",
+          "in welk werelddeel ligt Kenia",
+          "welke landen grenzen aan Duitsland",
+          "hoe groot is Brazili\u00eb",
+          "welke munt gebruikt Japan",
+          "vertel me over Afghanistan"
+        ]
+      },
+      "pt-br": {
+        "name": "Geografia",
+        "description": "Fatos de geografia - capitais, continentes, fronteiras, \u00e1rea, moeda e idiomas dos 194 estados membros da ONU. Totalmente offline.",
+        "examples": [
+          "qual \u00e9 a capital da Fran\u00e7a",
+          "em que continente fica o Qu\u00eania",
+          "que pa\u00edses fazem fronteira com a Alemanha",
+          "qual \u00e9 a \u00e1rea do Brasil",
+          "que moeda usa o Jap\u00e3o",
+          "me fale sobre o Afeganist\u00e3o"
+        ]
+      },
+      "pt-pt": {
+        "name": "Geografia",
+        "description": "Factos de geografia - capitais, continentes, fronteiras, \u00e1rea, moeda e l\u00ednguas dos 194 estados membros da ONU. Totalmente offline.",
+        "examples": [
+          "qual \u00e9 a capital da Fran\u00e7a",
+          "em que continente fica o Qu\u00e9nia",
+          "que pa\u00edses fazem fronteira com a Alemanha",
+          "qual \u00e9 a \u00e1rea do Brasil",
+          "que moeda usa o Jap\u00e3o",
+          "fala-me do Afeganist\u00e3o"
+        ]
       }
     },
     "in_ovos_localize": false,
@@ -6607,56 +6992,21 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "compat": {
-      "badge_id": "ovos-skill-geography.andlo",
-      "channels": {
-        "stable": {
-          "label": "\u2713 loads \u00b7 6/13 golden",
-          "state": "warn",
-          "level": 2,
-          "version_tested": "0.0.7",
-          "tested_at": "2026-11-17T11:06:35+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 6,
-            "counted": 13
-          }
-        },
-        "testing": {
-          "label": "\u2713 loads \u00b7 6/14 golden",
-          "state": "warn",
-          "level": 2,
-          "version_tested": "0.0.7",
-          "tested_at": "2026-11-17T11:05:55+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 6,
-            "counted": 14
-          }
-        },
-        "alpha": {
-          "label": "\u2713 13/14 golden",
-          "state": "warn",
-          "level": 3,
-          "version_tested": "0.0.7",
-          "tested_at": "2026-11-28T11:05:55+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 13,
-            "counted": 14
-          }
-        }
-      }
+      "badge_id": "ovos-skill-geography.emkay-voice",
+      "channels": {}
     }
   },
   {
-    "id": "andlo-ovos-skill-geography-practice",
-    "skill_id": "ovos-skill-geography-practice.andlo",
+    "id": "emkay-voice-ovos-skill-geography-practice",
+    "skill_id": "ovos-skill-geography-practice.emkay-voice",
     "name": "Geography Practice",
     "description": "Geography practice - quizzes and teach-then-practice for capitals, continents, and country borders across 194 UN member states. Fully offline.",
     "examples": [
       "quiz me on capitals",
       "quiz me on continents",
       "quiz me on country borders",
+      "quiz me on flags",
+      "quiz me on the map",
       "teach me about Europe",
       "quiz me on what you taught me"
     ],
@@ -6665,18 +7015,19 @@
       "education",
       "capitals",
       "quiz",
-      "kids"
+      "kids",
+      "emkay"
     ],
     "category": "Education",
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geography-practice/main/icon.png",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png",
     "icon_source": "skill.json",
     "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-geography-practice",
+    "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
     "package_name": "ovos-skill-geography-practice",
     "pypi_version": "0.0.6",
-    "license": "GPL-3.0",
+    "license": "Apache-2.0",
     "archived": false,
-    "author": "andlo",
+    "author": "emkay-voice",
     "tier": 1,
     "component_type": "Skill",
     "type_group": "Skill",
@@ -6689,7 +7040,13 @@
     "pipeline": null,
     "connectivity": "offline",
     "requires_api_key": false,
-    "settings_fields": [],
+    "settings_fields": [
+      {
+        "name": "show_pictures",
+        "type": "checkbox",
+        "label": "Show pictures on the screen"
+      }
+    ],
     "setup_notes": [
       {
         "heading": "Install",
@@ -6697,13 +7054,31 @@
       }
     ],
     "languages": [
+      "ca-es",
       "da-dk",
       "de-de",
       "en-us",
       "es-es",
-      "fr-fr"
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
     ],
     "locale_content": {
+      "ca-es": {
+        "name": "Pr\u00e0ctica de geografia",
+        "description": "Pr\u00e0ctica de geografia - q\u00fcestionaris i lli\u00e7ons sobre capitals, continents i fronteres dels 194 estats membres de l'ONU, amb mapes i banderes a la pantalla. Totalment fora de l\u00ednia.",
+        "examples": [
+          "fes-me un q\u00fcestionari de capitals",
+          "fes-me un q\u00fcestionari de continents",
+          "fes-me un q\u00fcestionari del mapa",
+          "fes-me un q\u00fcestionari de banderes",
+          "ensenya'm Europa"
+        ]
+      },
       "da-dk": {
         "name": "Geografitr\u00e6ning",
         "description": "Geografitr\u00e6ning - quizzer og undervisning i hovedst\u00e6der, kontinenter og landegr\u00e6nser for 194 FN-medlemslande. Fuldst\u00e6ndig offline.",
@@ -6711,6 +7086,8 @@
           "quiz mig i hovedst\u00e6der",
           "quiz mig i kontinenter",
           "quiz mig i landegr\u00e6nser",
+          "quiz mig i flag",
+          "quiz mig i kortet",
           "l\u00e6r mig om Europa",
           "quiz mig i det du l\u00e6rte mig"
         ]
@@ -6722,6 +7099,8 @@
           "quiz mich zu hauptst\u00e4dten",
           "quiz mich zu kontinenten",
           "quiz mich zu landesgrenzen",
+          "quiz mich zu flaggen",
+          "quiz mich zur karte",
           "bring mir etwas \u00fcber Europa bei",
           "quiz mich zu dem was du mir beigebracht hast"
         ]
@@ -6733,8 +7112,21 @@
           "preg\u00fantame sobre capitales",
           "preg\u00fantame sobre continentes",
           "preg\u00fantame sobre fronteras",
+          "preg\u00fantame sobre banderas",
+          "preg\u00fantame sobre el mapa",
           "ens\u00e9\u00f1ame sobre Europa",
           "preg\u00fantame sobre lo que me ense\u00f1aste"
+        ]
+      },
+      "eu-es": {
+        "name": "Geografia praktikatu",
+        "description": "Geografia praktikatu - NBEko 194 estatu kideen hiriburu, kontinente eta mugen galdetegiak eta ikasgaiak, mapak eta banderak pantailan. Konexiorik gabe.",
+        "examples": [
+          "egin hiriburuen galdetegi bat",
+          "egin kontinenteen galdetegi bat",
+          "egin maparen galdetegi bat",
+          "egin banderen galdetegi bat",
+          "irakatsi Europa"
         ]
       },
       "fr-fr": {
@@ -6744,8 +7136,65 @@
           "interroge-moi sur les capitales",
           "interroge-moi sur les continents",
           "interroge-moi sur les fronti\u00e8res",
+          "interroge-moi sur les drapeaux",
+          "interroge-moi sur la carte",
           "apprends-moi l'Europe",
           "interroge-moi sur ce que tu m'as appris"
+        ]
+      },
+      "gl-es": {
+        "name": "Pr\u00e1ctica de xeograf\u00eda",
+        "description": "Pr\u00e1ctica de xeograf\u00eda - cuestionarios e lecci\u00f3ns sobre capitais, continentes e fronteiras dos 194 estados membros da ONU, con mapas e bandeiras na pantalla. Totalmente sen conexi\u00f3n.",
+        "examples": [
+          "faime un cuestionario de capitais",
+          "faime un cuestionario de continentes",
+          "faime un cuestionario do mapa",
+          "faime un cuestionario de bandeiras",
+          "ens\u00edname Europa"
+        ]
+      },
+      "it-it": {
+        "name": "Esercizi di geografia",
+        "description": "Esercizi di geografia - quiz e lezioni su capitali, continenti e confini dei 194 stati membri dell'ONU, con mappe e bandiere sullo schermo. Completamente offline.",
+        "examples": [
+          "fammi un quiz sulle capitali",
+          "fammi un quiz sui continenti",
+          "fammi un quiz sulla mappa",
+          "fammi un quiz sulle bandiere",
+          "insegnami l'Europa"
+        ]
+      },
+      "nl-nl": {
+        "name": "Aardrijkskunde oefenen",
+        "description": "Aardrijkskunde oefenen - quizzen en lessen over hoofdsteden, werelddelen en grenzen van de 194 lidstaten van de VN, met kaarten en vlaggen op het scherm. Volledig offline.",
+        "examples": [
+          "overhoor me over hoofdsteden",
+          "overhoor me over werelddelen",
+          "quiz me over de kaart",
+          "quiz me over vlaggen",
+          "leer me over Europa"
+        ]
+      },
+      "pt-br": {
+        "name": "Pr\u00e1tica de geografia",
+        "description": "Pr\u00e1tica de geografia - quizzes e li\u00e7\u00f5es sobre capitais, continentes e fronteiras dos 194 estados membros da ONU, com mapas e bandeiras na tela. Totalmente offline.",
+        "examples": [
+          "me fa\u00e7a um quiz de capitais",
+          "me fa\u00e7a um quiz de continentes",
+          "me fa\u00e7a um quiz do mapa",
+          "me fa\u00e7a um quiz de bandeiras",
+          "me ensine sobre a Europa"
+        ]
+      },
+      "pt-pt": {
+        "name": "Pr\u00e1tica de geografia",
+        "description": "Pr\u00e1tica de geografia - quizzes e li\u00e7\u00f5es sobre capitais, continentes e fronteiras dos 194 estados membros da ONU, com mapas e bandeiras no ecr\u00e3. Totalmente offline.",
+        "examples": [
+          "faz-me um quiz de capitais",
+          "faz-me um quiz de continentes",
+          "faz-me um quiz do mapa",
+          "faz-me um quiz de bandeiras",
+          "ensina-me sobre a Europa"
         ]
       }
     },
@@ -6755,51 +7204,13 @@
     "is_new_repo": false,
     "is_recently_updated": false,
     "compat": {
-      "badge_id": "ovos-skill-geography-practice.andlo",
-      "channels": {
-        "stable": {
-          "label": "\u2713 8/10 golden",
-          "state": "warn",
-          "level": 3,
-          "version_tested": "0.0.6",
-          "tested_at": "2026-10-04T11:13:09+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 8,
-            "counted": 10
-          }
-        },
-        "testing": {
-          "label": "\u2713 8/10 golden",
-          "state": "warn",
-          "level": 3,
-          "version_tested": "0.0.6",
-          "tested_at": "2026-10-04T10:48:58+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 8,
-            "counted": 10
-          }
-        },
-        "alpha": {
-          "label": "\u2713 12/12 golden \u00b7 stops",
-          "state": "pass",
-          "level": 3,
-          "stop": "stops",
-          "version_tested": "0.0.6",
-          "tested_at": "2026-11-28T11:06:07+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 12,
-            "counted": 12
-          }
-        }
-      }
+      "badge_id": "ovos-skill-geography-practice.emkay-voice",
+      "channels": {}
     }
   },
   {
-    "id": "andlo-ovos-skill-geometry",
-    "skill_id": "ovos-skill-geometry.andlo",
+    "id": "emkay-voice-ovos-skill-geometry",
+    "skill_id": "ovos-skill-geometry.emkay-voice",
     "name": "Geometry",
     "description": "Geometry knowledge - shape and term definitions, formulas, and applied calculations for rectangles, squares, triangles, circles, and the Pythagorean theorem. Fully offline.",
     "examples": [
@@ -6814,18 +7225,19 @@
       "reference",
       "math",
       "shapes",
-      "information"
+      "information",
+      "emkay"
     ],
     "category": "Information",
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geometry/main/icon.png",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry/main/icon.png",
     "icon_source": "skill.json",
     "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-geometry",
+    "source": "https://github.com/emkay-voice/ovos-skill-geometry",
     "package_name": "ovos-skill-geometry",
     "pypi_version": "0.0.6",
     "license": "Apache-2.0",
     "archived": false,
-    "author": "andlo",
+    "author": "emkay-voice",
     "tier": 1,
     "component_type": "Skill",
     "type_group": "Skill",
@@ -6838,7 +7250,13 @@
     "pipeline": null,
     "connectivity": "offline",
     "requires_api_key": false,
-    "settings_fields": [],
+    "settings_fields": [
+      {
+        "name": "show_pictures",
+        "type": "checkbox",
+        "label": "Show pictures on the screen"
+      }
+    ],
     "setup_notes": [
       {
         "heading": "Install",
@@ -6846,13 +7264,30 @@
       }
     ],
     "languages": [
+      "ca-es",
       "da-dk",
       "de-de",
       "en-us",
       "es-es",
-      "fr-fr"
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
     ],
     "locale_content": {
+      "ca-es": {
+        "name": "Geometria",
+        "description": "Coneixements de geometria - definicions de figures i termes, f\u00f3rmules i c\u00e0lculs per a rectangles, quadrats, triangles, cercles i el teorema de Pit\u00e0gores. Totalment fora de l\u00ednia.",
+        "examples": [
+          "qu\u00e8 \u00e9s un rombe",
+          "quina \u00e9s l'\u00e0rea d'un rectangle de llargada 5 i amplada 3",
+          "quina \u00e9s la hipotenusa d'un triangle rectangle amb catets 3 i 4",
+          "qu\u00e8 \u00e9s el teorema de pit\u00e0gores"
+        ]
+      },
       "da-dk": {
         "name": "Geometri",
         "description": "Geometrisk viden - definitioner af former og begreber, formler, og udregninger for rektangler, kvadrater, trekanter, cirkler og pythagoras' s\u00e6tning. Fuldst\u00e6ndig offline.",
@@ -6886,6 +7321,15 @@
           "cu\u00e1l es el teorema de pit\u00e1goras"
         ]
       },
+      "eu-es": {
+        "name": "Geometria",
+        "description": "Geometriako ezagutza - irudien eta terminoen definizioak, formulak eta kalkuluak laukizuzen, karratu, triangelu, zirkulu eta Pitagorasen teoremarako. Konexiorik gabe.",
+        "examples": [
+          "zer da erronboa",
+          "zein da 5 luzera eta 3 zabalera dituen laukizuzen baten azalera",
+          "zer da pitagorasen teorema"
+        ]
+      },
       "fr-fr": {
         "name": "G\u00e9om\u00e9trie",
         "description": "Connaissances en g\u00e9om\u00e9trie - d\u00e9finitions des formes et termes, formules et calculs pour rectangles, carr\u00e9s, triangles, cercles et le th\u00e9or\u00e8me de Pythagore. Enti\u00e8rement hors ligne.",
@@ -6896,6 +7340,56 @@
           "quelle est l'hypot\u00e9nuse d'un triangle rectangle avec des c\u00f4t\u00e9s 3 et 4",
           "quel est le th\u00e9or\u00e8me de pythagore"
         ]
+      },
+      "gl-es": {
+        "name": "Xeometr\u00eda",
+        "description": "Co\u00f1ecementos de xeometr\u00eda - definici\u00f3ns de figuras e termos, f\u00f3rmulas e c\u00e1lculos para rect\u00e1ngulos, cadrados, tri\u00e1ngulos, c\u00edrculos e o teorema de Pit\u00e1goras. Totalmente sen conexi\u00f3n.",
+        "examples": [
+          "que \u00e9 un rombo",
+          "cal \u00e9 a \u00e1rea dun rect\u00e1ngulo de longo 5 e ancho 3",
+          "cal \u00e9 a hipotenusa dun tri\u00e1ngulo rect\u00e1ngulo con catetos 3 e 4",
+          "que \u00e9 o teorema de pit\u00e1goras"
+        ]
+      },
+      "it-it": {
+        "name": "Geometria",
+        "description": "Conoscenze di geometria - definizioni di figure e termini, formule e calcoli per rettangoli, quadrati, triangoli, cerchi e il teorema di Pitagora. Completamente offline.",
+        "examples": [
+          "cos'\u00e8 un rombo",
+          "qual \u00e8 l'area di un rettangolo con lunghezza 5 e larghezza 3",
+          "qual \u00e8 l'ipotenusa di un triangolo rettangolo con cateti 3 e 4",
+          "cos'\u00e8 il teorema di pitagora"
+        ]
+      },
+      "nl-nl": {
+        "name": "Meetkunde",
+        "description": "Kennis van meetkunde - definities van figuren en begrippen, formules en berekeningen voor rechthoeken, vierkanten, driehoeken, cirkels en de stelling van Pythagoras. Volledig offline.",
+        "examples": [
+          "wat is een ruit",
+          "wat is de oppervlakte van een rechthoek met lengte 5 en breedte 3",
+          "wat is de schuine zijde van een rechthoekige driehoek met rechthoekszijden 3 en 4",
+          "wat is de stelling van pythagoras"
+        ]
+      },
+      "pt-br": {
+        "name": "Geometria",
+        "description": "Conhecimentos de geometria - defini\u00e7\u00f5es de figuras e termos, f\u00f3rmulas e c\u00e1lculos para ret\u00e2ngulos, quadrados, tri\u00e2ngulos, c\u00edrculos e o teorema de Pit\u00e1goras. Totalmente offline.",
+        "examples": [
+          "o que \u00e9 um losango",
+          "qual \u00e9 a \u00e1rea de um ret\u00e2ngulo com comprimento 5 e largura 3",
+          "qual \u00e9 a hipotenusa de um tri\u00e2ngulo ret\u00e2ngulo com catetos 3 e 4",
+          "o que \u00e9 o teorema de pit\u00e1goras"
+        ]
+      },
+      "pt-pt": {
+        "name": "Geometria",
+        "description": "Conhecimentos de geometria - defini\u00e7\u00f5es de figuras e termos, f\u00f3rmulas e c\u00e1lculos para ret\u00e2ngulos, quadrados, tri\u00e2ngulos, c\u00edrculos e o teorema de Pit\u00e1goras. Totalmente offline.",
+        "examples": [
+          "o que \u00e9 um losango",
+          "qual \u00e9 a \u00e1rea de um ret\u00e2ngulo com comprimento 5 e largura 3",
+          "qual \u00e9 a hipotenusa de um tri\u00e2ngulo ret\u00e2ngulo com catetos 3 e 4",
+          "o que \u00e9 o teorema de pit\u00e1goras"
+        ]
       }
     },
     "in_ovos_localize": false,
@@ -6904,56 +7398,20 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "compat": {
-      "badge_id": "ovos-skill-geometry.andlo",
-      "channels": {
-        "stable": {
-          "label": "\u2713 loads \u00b7 4/13 golden",
-          "state": "warn",
-          "level": 2,
-          "version_tested": "0.0.6",
-          "tested_at": "2026-11-20T10:29:13+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 4,
-            "counted": 13
-          }
-        },
-        "testing": {
-          "label": "\u2713 loads \u00b7 4/12 golden",
-          "state": "warn",
-          "level": 2,
-          "version_tested": "0.0.6",
-          "tested_at": "2026-11-20T10:29:04+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 4,
-            "counted": 12
-          }
-        },
-        "alpha": {
-          "label": "\u2713 11/13 golden",
-          "state": "warn",
-          "level": 3,
-          "version_tested": "0.0.6",
-          "tested_at": "2026-11-28T11:06:18+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 11,
-            "counted": 13
-          }
-        }
-      }
+      "badge_id": "ovos-skill-geometry.emkay-voice",
+      "channels": {}
     }
   },
   {
-    "id": "andlo-ovos-skill-geometry-practice",
-    "skill_id": "ovos-skill-geometry-practice.andlo",
+    "id": "emkay-voice-ovos-skill-geometry-practice",
+    "skill_id": "ovos-skill-geometry-practice.emkay-voice",
     "name": "Geometry Practice",
     "description": "Geometry practice - quizzes and teach-then-practice for glossary terms, formulas, and Pythagoras' theorem. Fully offline.",
     "examples": [
       "quiz me on geometry terms",
       "quiz me on area and perimeter",
       "quiz me on pythagoras",
+      "quiz me on figures",
       "teach me about terms",
       "quiz me on what you taught me"
     ],
@@ -6961,18 +7419,19 @@
       "geometry",
       "education",
       "math",
-      "quiz"
+      "quiz",
+      "emkay"
     ],
     "category": "Education",
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geometry-practice/main/icon.png",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geometry-practice/main/icon.png",
     "icon_source": "skill.json",
     "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-geometry-practice",
+    "source": "https://github.com/emkay-voice/ovos-skill-geometry-practice",
     "package_name": "ovos-skill-geometry-practice",
     "pypi_version": "0.0.4",
-    "license": "GPL-3.0",
+    "license": "Apache-2.0",
     "archived": false,
-    "author": "andlo",
+    "author": "emkay-voice",
     "tier": 1,
     "component_type": "Skill",
     "type_group": "Skill",
@@ -6985,7 +7444,13 @@
     "pipeline": null,
     "connectivity": "offline",
     "requires_api_key": false,
-    "settings_fields": [],
+    "settings_fields": [
+      {
+        "name": "show_pictures",
+        "type": "checkbox",
+        "label": "Show pictures on the screen"
+      }
+    ],
     "setup_notes": [
       {
         "heading": "Install",
@@ -6993,13 +7458,31 @@
       }
     ],
     "languages": [
+      "ca-es",
       "da-dk",
       "de-de",
       "en-us",
       "es-es",
-      "fr-fr"
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
     ],
     "locale_content": {
+      "ca-es": {
+        "name": "Pr\u00e0ctica de geometria",
+        "description": "Pr\u00e0ctica de geometria - q\u00fcestionaris i lli\u00e7ons sobre termes, f\u00f3rmules i el teorema de Pit\u00e0gores, amb les figures a la pantalla. Totalment fora de l\u00ednia.",
+        "examples": [
+          "fes-me un q\u00fcestionari de termes de geometria",
+          "fes-me un q\u00fcestionari d'\u00e0rea i per\u00edmetre",
+          "fes-me un q\u00fcestionari de pit\u00e0gores",
+          "fes-me un q\u00fcestionari de figures",
+          "ensenya'm termes"
+        ]
+      },
       "da-dk": {
         "name": "Geometritr\u00e6ning",
         "description": "Geometritr\u00e6ning - quizzer og undervisning i begreber, formler og pythagoras' s\u00e6tning. Fuldst\u00e6ndig offline.",
@@ -7007,6 +7490,7 @@
           "quiz mig i geometribegreber",
           "quiz mig i areal og omkreds",
           "quiz mig i pythagoras",
+          "quiz mig i figurer",
           "l\u00e6r mig om termer",
           "quiz mig i det du l\u00e6rte mig"
         ]
@@ -7018,6 +7502,7 @@
           "quiz mich zu geometriebegriffen",
           "quiz mich zu fl\u00e4che und umfang",
           "quiz mich zu pythagoras",
+          "quiz mich zu figuren",
           "bring mir etwas \u00fcber begriffe bei",
           "quiz mich zu dem was du mir beigebracht hast"
         ]
@@ -7029,8 +7514,19 @@
           "preg\u00fantame sobre t\u00e9rminos de geometr\u00eda",
           "preg\u00fantame sobre \u00e1rea y per\u00edmetro",
           "preg\u00fantame sobre pit\u00e1goras",
+          "preg\u00fantame sobre figuras",
           "ens\u00e9\u00f1ame sobre t\u00e9rminos",
           "preg\u00fantame sobre lo que me ense\u00f1aste"
+        ]
+      },
+      "eu-es": {
+        "name": "Geometria praktikatu",
+        "description": "Geometria praktikatu - terminoen, formulen eta Pitagorasen teoremaren galdetegiak eta ikasgaiak, irudiak pantailan. Konexiorik gabe.",
+        "examples": [
+          "egin geometriako terminoen galdetegi bat",
+          "egin pitagorasen galdetegi bat",
+          "egin irudien galdetegi bat",
+          "irakatsi terminoak"
         ]
       },
       "fr-fr": {
@@ -7040,8 +7536,64 @@
           "interroge-moi sur les termes de g\u00e9om\u00e9trie",
           "interroge-moi sur l'aire et le p\u00e9rim\u00e8tre",
           "interroge-moi sur pythagore",
+          "interroge-moi sur les figures",
           "apprends-moi les termes",
           "interroge-moi sur ce que tu m'as appris"
+        ]
+      },
+      "gl-es": {
+        "name": "Pr\u00e1ctica de xeometr\u00eda",
+        "description": "Pr\u00e1ctica de xeometr\u00eda - cuestionarios e lecci\u00f3ns sobre termos, f\u00f3rmulas e o teorema de Pit\u00e1goras, coas figuras na pantalla. Totalmente sen conexi\u00f3n.",
+        "examples": [
+          "faime un cuestionario de termos de xeometr\u00eda",
+          "faime un cuestionario de \u00e1rea e per\u00edmetro",
+          "faime un cuestionario de pit\u00e1goras",
+          "faime un cuestionario de figuras",
+          "ens\u00edname termos"
+        ]
+      },
+      "it-it": {
+        "name": "Esercizi di geometria",
+        "description": "Esercizi di geometria - quiz e lezioni su termini, formule e teorema di Pitagora, con le figure sullo schermo. Completamente offline.",
+        "examples": [
+          "fammi un quiz sui termini di geometria",
+          "fammi un quiz su area e perimetro",
+          "fammi un quiz su pitagora",
+          "fammi un quiz sulle figure",
+          "insegnami i termini"
+        ]
+      },
+      "nl-nl": {
+        "name": "Meetkunde oefenen",
+        "description": "Meetkunde oefenen - quizzen en lessen over begrippen, formules en de stelling van Pythagoras, met de figuren op het scherm. Volledig offline.",
+        "examples": [
+          "overhoor me over meetkundige begrippen",
+          "overhoor me over oppervlakte en omtrek",
+          "overhoor me over pythagoras",
+          "quiz me over figuren",
+          "leer me begrippen"
+        ]
+      },
+      "pt-br": {
+        "name": "Pr\u00e1tica de geometria",
+        "description": "Pr\u00e1tica de geometria - quizzes e li\u00e7\u00f5es sobre termos, f\u00f3rmulas e o teorema de Pit\u00e1goras, com as figuras na tela. Totalmente offline.",
+        "examples": [
+          "me fa\u00e7a um quiz de termos de geometria",
+          "me fa\u00e7a um quiz de \u00e1rea e per\u00edmetro",
+          "me fa\u00e7a um quiz de pit\u00e1goras",
+          "me fa\u00e7a um quiz de figuras",
+          "me ensine termos"
+        ]
+      },
+      "pt-pt": {
+        "name": "Pr\u00e1tica de geometria",
+        "description": "Pr\u00e1tica de geometria - quizzes e li\u00e7\u00f5es sobre termos, f\u00f3rmulas e o teorema de Pit\u00e1goras, com as figuras no ecr\u00e3. Totalmente offline.",
+        "examples": [
+          "faz-me um quiz de termos de geometria",
+          "faz-me um quiz de \u00e1rea e per\u00edmetro",
+          "faz-me um quiz de pit\u00e1goras",
+          "faz-me um quiz de figuras",
+          "ensina-me termos"
         ]
       }
     },
@@ -7051,47 +7603,8 @@
     "is_new_repo": false,
     "is_recently_updated": false,
     "compat": {
-      "badge_id": "ovos-skill-geometry-practice.andlo",
-      "channels": {
-        "stable": {
-          "label": "\u2713 10/12 golden \u00b7 stops",
-          "state": "warn",
-          "level": 3,
-          "stop": "stops",
-          "version_tested": "0.0.4",
-          "tested_at": "2026-10-04T11:13:32+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 10,
-            "counted": 12
-          }
-        },
-        "testing": {
-          "label": "\u2713 10/12 golden \u00b7 stops",
-          "state": "warn",
-          "level": 3,
-          "stop": "stops",
-          "version_tested": "0.0.4",
-          "tested_at": "2026-10-04T10:49:18+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 10,
-            "counted": 12
-          }
-        },
-        "alpha": {
-          "label": "\u2713 9/9 golden",
-          "state": "pass",
-          "level": 3,
-          "version_tested": "0.0.4",
-          "tested_at": "2026-11-28T11:06:31+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 9,
-            "counted": 9
-          }
-        }
-      }
+      "badge_id": "ovos-skill-geometry-practice.emkay-voice",
+      "channels": {}
     }
   },
   {
@@ -12485,8 +12998,8 @@
     "is_recently_updated": false
   },
   {
-    "id": "andlo-ovos-skill-math-practice",
-    "skill_id": "ovos-skill-math-practice.andlo",
+    "id": "emkay-voice-ovos-skill-math-practice",
+    "skill_id": "ovos-skill-math-practice.emkay-voice",
     "name": "Math Practice",
     "description": "Math practice for kids - counting, times table recitation, and interactive quizzes across addition, subtraction, multiplication, division, and percentages. Fully offline.",
     "examples": [
@@ -12505,18 +13018,19 @@
       "education",
       "times tables",
       "quiz",
-      "kids"
+      "kids",
+      "emkay"
     ],
     "category": "Education",
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-math-practice/main/icon.png",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-practice/main/icon.png",
     "icon_source": "skill.json",
     "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-math-practice",
+    "source": "https://github.com/emkay-voice/ovos-skill-math-practice",
     "package_name": "ovos-skill-math-practice",
     "pypi_version": "0.0.9",
-    "license": "GPL-3.0",
+    "license": "Apache-2.0",
     "archived": false,
-    "author": "andlo",
+    "author": "emkay-voice",
     "tier": 1,
     "component_type": "Skill",
     "type_group": "Skill",
@@ -12529,7 +13043,13 @@
     "pipeline": null,
     "connectivity": "offline",
     "requires_api_key": false,
-    "settings_fields": [],
+    "settings_fields": [
+      {
+        "name": "show_pictures",
+        "type": "checkbox",
+        "label": "Show pictures on the screen"
+      }
+    ],
     "setup_notes": [
       {
         "heading": "Install",
@@ -12537,10 +13057,31 @@
       }
     ],
     "languages": [
+      "ca-es",
       "da-dk",
-      "en-us"
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
     ],
     "locale_content": {
+      "ca-es": {
+        "name": "Pr\u00e0ctica de matem\u00e0tiques",
+        "description": "Pr\u00e0ctica de matem\u00e0tiques per a nens - comptar, recitar les taules i q\u00fcestionaris de suma, resta, multiplicaci\u00f3, divisi\u00f3 i percentatges, amb una pissarra a la pantalla. Totalment fora de l\u00ednia.",
+        "examples": [
+          "compta fins a deu",
+          "digues la taula del 5",
+          "fes-me un q\u00fcestionari de la taula del 3",
+          "fes-me un q\u00fcestionari de percentatges",
+          "fes-me un q\u00fcestionari de mates"
+        ]
+      },
       "da-dk": {
         "name": "Regnetr\u00e6ning",
         "description": "Regnetr\u00e6ning til b\u00f8rn - t\u00e6lle, tabel-recitation, og interaktive quizzer i plus, minus, gange, division og procent. Fuldst\u00e6ndig offline.",
@@ -12555,6 +13096,111 @@
           "quiz mig i decimaltal i addition",
           "quiz mig i det hele"
         ]
+      },
+      "de-de": {
+        "name": "Mathe \u00fcben",
+        "description": "Mathe \u00fcben f\u00fcr Kinder - z\u00e4hlen, das Einmaleins aufsagen und Quizze zu Addition, Subtraktion, Multiplikation, Division und Prozent, mit einer Tafel auf dem Bildschirm. Vollst\u00e4ndig offline.",
+        "examples": [
+          "z\u00e4hl bis zehn",
+          "sag das 5er einmaleins",
+          "quiz mich zum 3er einmaleins",
+          "quiz mich zu prozent",
+          "quiz mich zum sch\u00e4tzen",
+          "gib mir ein mathe quiz"
+        ]
+      },
+      "es-es": {
+        "name": "Pr\u00e1ctica de matem\u00e1ticas",
+        "description": "Pr\u00e1ctica de matem\u00e1ticas para ni\u00f1os - contar, recitar las tablas y quizzes de suma, resta, multiplicaci\u00f3n, divisi\u00f3n y porcentajes, con una pizarra en la pantalla. Totalmente sin conexi\u00f3n.",
+        "examples": [
+          "cuenta hasta diez",
+          "di la tabla del 5",
+          "preg\u00fantame la tabla del 3",
+          "preg\u00fantame porcentajes",
+          "preg\u00fantame sobre estimaci\u00f3n",
+          "hazme un quiz de matem\u00e1ticas"
+        ]
+      },
+      "eu-es": {
+        "name": "Matematika praktikatu",
+        "description": "Matematika praktikatu haurrentzat - zenbatu, biderketa taulak errezitatu eta batuketa, kenketa, biderketa, zatiketa eta ehunekoen galdetegiak, arbel bat pantailan. Konexiorik gabe.",
+        "examples": [
+          "zenbatu hamar arte",
+          "esan 5aren biderketa taula",
+          "egin matematika galdetegi bat",
+          "egin estimazio galdetegi bat"
+        ]
+      },
+      "fr-fr": {
+        "name": "Entra\u00eenement aux maths",
+        "description": "Entra\u00eenement aux maths pour les enfants - compter, r\u00e9citer les tables et des quiz d'addition, de soustraction, de multiplication, de division et de pourcentages, avec un tableau \u00e0 l'\u00e9cran. Enti\u00e8rement hors ligne.",
+        "examples": [
+          "compte jusqu'\u00e0 dix",
+          "dis la table de 5",
+          "interroge-moi sur la table de 3",
+          "interroge-moi sur les pourcentages",
+          "interroge-moi sur l'estimation",
+          "fais-moi un quiz de maths"
+        ]
+      },
+      "gl-es": {
+        "name": "Pr\u00e1ctica de matem\u00e1ticas",
+        "description": "Pr\u00e1ctica de matem\u00e1ticas para nenos - contar, recitar as t\u00e1boas e cuestionarios de suma, resta, multiplicaci\u00f3n, divisi\u00f3n e porcentaxes, cun encerado na pantalla. Totalmente sen conexi\u00f3n.",
+        "examples": [
+          "conta ata dez",
+          "di a t\u00e1boa do 5",
+          "faime un cuestionario da t\u00e1boa do 3",
+          "faime un cuestionario de porcentaxes",
+          "faime un cuestionario de matem\u00e1ticas"
+        ]
+      },
+      "it-it": {
+        "name": "Esercizi di matematica",
+        "description": "Esercizi di matematica per bambini - contare, recitare le tabelline e quiz di addizione, sottrazione, moltiplicazione, divisione e percentuali, con una lavagna sullo schermo. Completamente offline.",
+        "examples": [
+          "conta fino a dieci",
+          "di' la tabellina del 5",
+          "fammi un quiz sulla tabellina del 3",
+          "fammi un quiz di percentuali",
+          "fammi un quiz di stima",
+          "fammi un quiz di matematica"
+        ]
+      },
+      "nl-nl": {
+        "name": "Rekenen oefenen",
+        "description": "Rekenen oefenen voor kinderen - tellen, tafels opzeggen en quizzen met optellen, aftrekken, vermenigvuldigen, delen en procenten, met een schoolbord op het scherm. Volledig offline.",
+        "examples": [
+          "tel tot tien",
+          "zeg de tafel van 5",
+          "overhoor me met de tafel van 3",
+          "overhoor me met procenten",
+          "overhoor me met schatten",
+          "geef me een rekenquiz"
+        ]
+      },
+      "pt-br": {
+        "name": "Pr\u00e1tica de matem\u00e1tica",
+        "description": "Pr\u00e1tica de matem\u00e1tica para crian\u00e7as - contar, recitar a tabuada e quizzes de adi\u00e7\u00e3o, subtra\u00e7\u00e3o, multiplica\u00e7\u00e3o, divis\u00e3o e porcentagens, com um quadro na tela. Totalmente offline.",
+        "examples": [
+          "conte at\u00e9 dez",
+          "diga a tabuada do 5",
+          "me fa\u00e7a um quiz da tabuada do 3",
+          "me fa\u00e7a um quiz de porcentagens",
+          "me fa\u00e7a um quiz de estimativa",
+          "me fa\u00e7a um quiz de matem\u00e1tica"
+        ]
+      },
+      "pt-pt": {
+        "name": "Pr\u00e1tica de matem\u00e1tica",
+        "description": "Pr\u00e1tica de matem\u00e1tica para crian\u00e7as - contar, dizer a tabuada e quizzes de adi\u00e7\u00e3o, subtra\u00e7\u00e3o, multiplica\u00e7\u00e3o, divis\u00e3o e percentagens, com um quadro no ecr\u00e3. Totalmente offline.",
+        "examples": [
+          "conta at\u00e9 dez",
+          "diz a tabuada do 5",
+          "faz-me um quiz da tabuada do 3",
+          "faz-me um quiz de percentagens",
+          "faz-me um quiz de estimativa",
+          "faz-me um quiz de matem\u00e1tica"
+        ]
       }
     },
     "in_ovos_localize": false,
@@ -12563,47 +13209,8 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "compat": {
-      "badge_id": "ovos-skill-math-practice.andlo",
-      "channels": {
-        "stable": {
-          "label": "\u2713 loads \u00b7 24/33 golden",
-          "state": "warn",
-          "level": 2,
-          "stop": "stops",
-          "version_tested": "0.0.9",
-          "tested_at": "2026-11-20T10:29:14+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 24,
-            "counted": 33
-          }
-        },
-        "testing": {
-          "label": "\u2713 loads \u00b7 21/33 golden",
-          "state": "warn",
-          "level": 2,
-          "stop": "stops",
-          "version_tested": "0.0.9",
-          "tested_at": "2026-11-20T10:27:19+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 21,
-            "counted": 33
-          }
-        },
-        "alpha": {
-          "label": "\u2713 32/33 golden",
-          "state": "warn",
-          "level": 3,
-          "version_tested": "0.0.9",
-          "tested_at": "2026-11-28T10:50:59+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 32,
-            "counted": 33
-          }
-        }
-      }
+      "badge_id": "ovos-skill-math-practice.emkay-voice",
+      "channels": {}
     }
   },
   {
@@ -16094,7 +16701,7 @@
     "archived": false,
     "author": "OpenVoiceOS",
     "tier": 1,
-    "component_type": "Chat Plugin",
+    "component_type": "Memory Plugin",
     "type_group": "Plugin",
     "stars": 1,
     "forks": 0,
@@ -16294,7 +16901,7 @@
     "type_group": "Tool",
     "stars": 4,
     "forks": 9,
-    "open_issues": 22,
+    "open_issues": 26,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -16910,9 +17517,9 @@
     "tier": null,
     "component_type": "Infrastructure",
     "type_group": "Infrastructure",
-    "stars": 1,
-    "forks": 6,
-    "open_issues": 42,
+    "stars": 2,
+    "forks": 7,
+    "open_issues": 43,
     "on_pypi": false,
     "has_release": false,
     "in_ovos_store": false,
@@ -16925,7 +17532,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2024-12-22T18:14:53Z",
-    "last_updated": "2026-11-21T14:16:47Z",
+    "last_updated": "2026-11-30T20:07:54Z",
     "is_new_repo": false,
     "is_recently_updated": true
   },
@@ -17160,7 +17767,7 @@
     "archived": true,
     "author": "OpenVoiceOS",
     "tier": 1,
-    "component_type": "Solver Plugin",
+    "component_type": "G2P Plugin",
     "type_group": "Plugin",
     "stars": 3,
     "forks": 6,
@@ -17535,7 +18142,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-control-panel",
     "package_name": "ovos-control-panel",
-    "pypi_version": "0.0.1a103",
+    "pypi_version": "0.0.1a104",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -17568,7 +18175,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-10T17:37:33Z",
-    "last_updated": "2026-11-23T10:05:02.231150Z",
+    "last_updated": "2026-12-01T20:49:50.029194Z",
     "is_new_repo": false,
     "is_recently_updated": true
   },
@@ -17740,9 +18347,9 @@
     "tier": 1,
     "component_type": "Pipeline Plugin",
     "type_group": "Plugin",
-    "stars": 303,
-    "forks": 32,
-    "open_issues": 16,
+    "stars": 304,
+    "forks": 33,
+    "open_issues": 29,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -17883,7 +18490,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 8,
-    "open_issues": 8,
+    "open_issues": 11,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -18055,7 +18662,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 1,
-    "open_issues": 4,
+    "open_issues": 2,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -18066,7 +18673,7 @@
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install ovos-dialog-normalizer-plugin"
+        "content": "The plugin needs Python 3.11 or later. text2spoken publishes alpha releases, so pip needs the `--pre` option:\n\npip install --pre ovos-dialog-normalizer-plugin\n\nTo install from a source checkout, run this command in the checkout:\n\npip install --pre ."
       },
       {
         "heading": "Configuration",
@@ -18176,9 +18783,9 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2022-05-07T17:20:53Z",
-    "last_updated": "2026-11-25T02:20:44Z",
+    "last_updated": "2026-12-01T23:51:51Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "BurakTaskk-ovos-docker-2",
@@ -18392,7 +18999,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2023-06-24T15:44:23Z",
-    "last_updated": "2026-11-23T14:27:47Z",
+    "last_updated": "2026-11-26T15:19:49Z",
     "is_new_repo": false,
     "is_recently_updated": true
   },
@@ -21449,6 +22056,72 @@
     "is_recently_updated": false
   },
   {
+    "id": "emkay-voice-ovos-media-provider-ha-music",
+    "skill_id": null,
+    "name": "ovos-media-provider-ha-music",
+    "description": "Music Assistant through Home Assistant for OpenVoiceOS: \"play Kim Larsen in the living room\" searches Music Assistant and plays on its speakers - no address or token to type, it uses the link to Home Assistant the device already has",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "home-assistant",
+      "media-provider",
+      "music-assistant",
+      "ocp",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-media-provider-ha-music",
+    "package_name": "ovos-media-provider-ha-music",
+    "pypi_version": "0.1.0a4",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Provider Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [
+      {
+        "heading": "Install",
+        "content": "pip install ovos-media-provider-ha-music\n\nIt comes with Emkay and Emkay Home."
+      }
+    ],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-02T21:12:27Z",
+    "last_updated": "2026-12-02T21:54:13.178754Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "OpenVoiceOS-ovos-media-provider-mass",
     "skill_id": null,
     "name": "ovos-media-provider-mass",
@@ -21921,54 +22594,6 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-12-01T14:45:41Z",
     "last_updated": "2025-03-19T13:41:58.251600Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
-    "id": "OpenVoiceOS-ovos-messagebus-chat-plugin",
-    "skill_id": null,
-    "name": "ovos-messagebus-chat-plugin",
-    "description": "OVOS ChatEngine plugin (opm.agents.chat) that proxies turns through the OVOS messagebus",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-messagebus-chat-plugin",
-    "package_name": "ovos-messagebus-chat-plugin",
-    "pypi_version": "0.1.3a1",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 1,
-    "component_type": "Chat Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 2,
-    "on_pypi": true,
-    "has_release": true,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "setup_notes": [
-      {
-        "heading": "Installation",
-        "content": "pip install ovos-messagebus-chat-plugin"
-      },
-      {
-        "heading": "Configuration",
-        "content": "| Key            | Type | Default                     | Notes                                                                    |\n|----------------|------|-----------------------------|--------------------------------------------------------------------------|\n| `autoconnect`  | bool | `False`                     | Open an internal `MessageBusClient` on init.                              |\n| `host`         | str  | `127.0.0.1`                 | OVOS messagebus host (only used with `autoconnect`).                      |\n| `port`         | int  | `8181`                      | OVOS messagebus port (only used with `autoconnect`).                      |\n| `timeout`      | int  | `30`                        | Per-utterance wait, refreshed on every `speak` to allow multi-speak.       |\n| `source\u2026"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-05-18T16:19:42Z",
-    "last_updated": "2026-08-31T12:35:13.223217Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -23357,7 +23982,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 5,
-    "open_issues": 3,
+    "open_issues": 4,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -32865,25 +33490,31 @@
     "is_recently_updated": false
   },
   {
-    "id": "andlo-ovos-skill-science-practice",
+    "id": "emkay-voice-ovos-skill-science-practice",
     "skill_id": null,
     "name": "ovos-skill-science-practice",
-    "description": "Design doc: a science-facts and quiz skill idea, with offline data sourcing investigated (periodic table, solar system, physical constants)",
+    "description": "Idea: science practice for OpenVoiceOS - facts and quizzes on the periodic table, the solar system and more. Design document, not a working skill yet.",
     "examples": [],
     "tags": [
+      "education",
+      "emkay",
+      "idea",
       "openvoiceos",
-      "ovos"
+      "ovos",
+      "ovos-skill",
+      "quiz",
+      "science"
     ],
-    "category": "Other",
+    "category": "Education",
     "icon": null,
     "icon_source": null,
     "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-science-practice",
+    "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
     "package_name": null,
     "pypi_version": null,
-    "license": "GPL-3.0",
+    "license": "Apache-2.0",
     "archived": false,
-    "author": "andlo",
+    "author": "emkay-voice",
     "tier": null,
     "component_type": "Infrastructure",
     "type_group": "Infrastructure",
@@ -32894,7 +33525,7 @@
     "has_release": false,
     "in_ovos_store": false,
     "pipeline": null,
-    "connectivity": "offline",
+    "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
     "setup_notes": [],
@@ -32902,7 +33533,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T19:34:27Z",
-    "last_updated": "2026-08-16T19:59:16Z",
+    "last_updated": "2026-12-02T19:13:41Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -33383,25 +34014,31 @@
     }
   },
   {
-    "id": "andlo-ovos-skill-trivia-quiz",
+    "id": "emkay-voice-ovos-skill-trivia-quiz",
     "skill_id": null,
     "name": "ovos-skill-trivia-quiz",
-    "description": "Design doc: a general-knowledge trivia quiz/game skill idea - hybrid offline/online architecture following ovos-skill-sound-like's own precedent",
+    "description": "Idea: a trivia quiz game for OpenVoiceOS. Design document, not a working skill yet.",
     "examples": [],
     "tags": [
+      "emkay",
+      "game",
+      "idea",
       "openvoiceos",
-      "ovos"
+      "ovos",
+      "ovos-skill",
+      "quiz",
+      "trivia"
     ],
     "category": "Other",
     "icon": null,
     "icon_source": null,
     "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-trivia-quiz",
+    "source": "https://github.com/emkay-voice/ovos-skill-trivia-quiz",
     "package_name": null,
     "pypi_version": null,
-    "license": "GPL-3.0",
+    "license": "Apache-2.0",
     "archived": false,
-    "author": "andlo",
+    "author": "emkay-voice",
     "tier": null,
     "component_type": "Infrastructure",
     "type_group": "Infrastructure",
@@ -33412,7 +34049,7 @@
     "has_release": false,
     "in_ovos_store": false,
     "pipeline": null,
-    "connectivity": "offline",
+    "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
     "setup_notes": [],
@@ -33420,7 +34057,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T19:49:22Z",
-    "last_updated": "2026-08-16T19:49:27Z",
+    "last_updated": "2026-12-02T19:13:43Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -33584,6 +34221,143 @@
     "in_ovos_localize": false,
     "repo_created_at": "2025-01-22T08:34:01Z",
     "last_updated": "2025-01-22T09:31:11Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-water-break-example",
+    "skill_id": null,
+    "name": "ovos-skill-water-break-example",
+    "description": "Water break \u2013 an Emkay Blocks example: Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-water-break-example",
+    "package_name": "ovos-skill-water-break-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "ja m'he begut l'aigua"
+        ]
+      },
+      "da-dk": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "jeg har drukket mit vand"
+        ]
+      },
+      "de-de": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "ich habe mein wasser getrunken"
+        ]
+      },
+      "es-es": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "ya me he bebido el agua"
+        ]
+      },
+      "eu-es": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "ura edan dut"
+        ]
+      },
+      "fr-fr": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "j'ai bu mon eau"
+        ]
+      },
+      "gl-es": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "xa beb\u00edn a mi\u00f1a auga"
+        ]
+      },
+      "it-it": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "ho bevuto la mia acqua"
+        ]
+      },
+      "nl-nl": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "ik heb mijn water gedronken"
+        ]
+      },
+      "pt-br": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "eu bebi minha \u00e1gua"
+        ]
+      },
+      "pt-pt": {
+        "name": "Water break",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "examples": [
+          "j\u00e1 bebi a minha \u00e1gua"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-02T19:21:04Z",
+    "last_updated": "2026-12-02T19:21:23Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -46781,8 +47555,8 @@
     }
   },
   {
-    "id": "andlo-ovos-skill-convert",
-    "skill_id": "ovos-skill-convert.andlo",
+    "id": "emkay-voice-ovos-skill-convert",
+    "skill_id": "ovos-skill-convert.emkay-voice",
     "name": "Unit Converter",
     "description": "Local, offline unit conversion - no cloud dependency, no API key. Covers length, mass, temperature, time, speed, area, volume, angle, density, pressure, force, energy, power, torque, acceleration, concentration, computer, and flow.",
     "examples": [
@@ -46795,18 +47569,19 @@
       "utility",
       "converter",
       "units",
-      "measurement"
+      "measurement",
+      "emkay"
     ],
     "category": "Utility",
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-convert/main/icon.png",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-convert/main/icon.png",
     "icon_source": "skill.json",
     "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-convert",
+    "source": "https://github.com/emkay-voice/ovos-skill-convert",
     "package_name": "ovos-skill-convert",
     "pypi_version": "0.0.11",
     "license": "Apache-2.0",
     "archived": false,
-    "author": "andlo",
+    "author": "emkay-voice",
     "tier": 1,
     "component_type": "Skill",
     "type_group": "Skill",
@@ -46827,17 +47602,30 @@
       }
     ],
     "languages": [
+      "ca-es",
       "da-dk",
       "de-de",
       "en-us",
       "es-es",
+      "eu-es",
       "fr-fr",
+      "gl-es",
       "it-it",
       "kab",
       "nl-nl",
+      "pt-br",
       "pt-pt"
     ],
     "locale_content": {
+      "ca-es": {
+        "name": "Convertidor d'unitats",
+        "description": "Un convertidor d'unitats - longitud, pes, volum, temperatura, velocitat i m\u00e9s, amb la veu. Totalment fora de l\u00ednia.",
+        "examples": [
+          "converteix 5 quil\u00f2metres a metres",
+          "quants grams s\u00f3n 2 quilos",
+          "qu\u00e8 s\u00f3n 30 graus celsius en fahrenheit"
+        ]
+      },
       "da-dk": {
         "name": "Enhedskonverter",
         "description": "Lokal, offline enhedskonvertering - ingen cloud-afh\u00e6ngighed, ingen API-n\u00f8gle. D\u00e6kker l\u00e6ngde, masse, temperatur, tid, hastighed, areal, volumen, vinkel, densitet, tryk, kraft, energi, effekt, moment, acceleration, koncentration, computer og flow.",
@@ -46864,12 +47652,29 @@
           "cu\u00e1ntos pies son 2 metros"
         ]
       },
+      "eu-es": {
+        "name": "Unitate bihurgailua",
+        "description": "Unitate bihurgailu bat - luzera, pisua, bolumena, tenperatura, abiadura eta gehiago, ahotsez. Konexiorik gabe.",
+        "examples": [
+          "bihurtu 5 kilometro metro unitatera",
+          "zenbat gramo dira 2 kilo"
+        ]
+      },
       "fr-fr": {
         "name": "Convertisseur d'unit\u00e9s",
         "description": "Conversion d'unit\u00e9s locale et hors ligne - aucune d\u00e9pendance au cloud, aucune cl\u00e9 API. Premi\u00e8re version traduite automatiquement, pas encore v\u00e9rifi\u00e9e par un locuteur natif.",
         "examples": [
           "convertis 10 centim\u00e8tres en pouces",
           "combien de pieds font 2 m\u00e8tres"
+        ]
+      },
+      "gl-es": {
+        "name": "Conversor de unidades",
+        "description": "Un conversor de unidades - lonxitude, peso, volume, temperatura, velocidade e m\u00e1is, coa voz. Totalmente sen conexi\u00f3n.",
+        "examples": [
+          "converte 5 quil\u00f3metros a metros",
+          "cantos gramos son 2 quilos",
+          "que son 30 graos celsius en fahrenheit"
         ]
       },
       "it-it": {
@@ -46888,6 +47693,15 @@
           "hoeveel voet is 2 meter"
         ]
       },
+      "pt-br": {
+        "name": "Conversor de unidades",
+        "description": "Um conversor de unidades - comprimento, peso, volume, temperatura, velocidade e mais, por voz. Totalmente offline.",
+        "examples": [
+          "converta 5 quil\u00f4metros para metros",
+          "quantos gramas s\u00e3o 2 quilos",
+          "quanto \u00e9 30 graus celsius em fahrenheit"
+        ]
+      },
       "pt-pt": {
         "name": "Conversor de unidades",
         "description": "Convers\u00e3o de unidades local e offline - sem depend\u00eancia da cloud, sem chave de API. Primeiro rascunho traduzido automaticamente, ainda n\u00e3o verificado por um falante nativo.",
@@ -46903,45 +47717,8 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "compat": {
-      "badge_id": "ovos-skill-convert.andlo",
-      "channels": {
-        "stable": {
-          "label": "\u2713 8/8 golden",
-          "state": "pass",
-          "level": 3,
-          "version_tested": "0.0.11",
-          "tested_at": "2026-11-20T10:29:54+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 8,
-            "counted": 8
-          }
-        },
-        "testing": {
-          "label": "\u2713 8/8 golden",
-          "state": "pass",
-          "level": 3,
-          "version_tested": "0.0.11",
-          "tested_at": "2026-11-20T10:27:34+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 8,
-            "counted": 8
-          }
-        },
-        "alpha": {
-          "label": "\u2713 8/8 golden",
-          "state": "pass",
-          "level": 3,
-          "version_tested": "0.0.11",
-          "tested_at": "2026-11-28T11:21:33+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 8,
-            "counted": 8
-          }
-        }
-      }
+      "badge_id": "ovos-skill-convert.emkay-voice",
+      "channels": {}
     }
   },
   {

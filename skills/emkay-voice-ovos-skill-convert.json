@@ -1,6 +1,6 @@
 {
-  "id": "andlo-ovos-skill-convert",
-  "skill_id": "ovos-skill-convert.andlo",
+  "id": "emkay-voice-ovos-skill-convert",
+  "skill_id": "ovos-skill-convert.emkay-voice",
   "name": "Unit Converter",
   "description": "Local, offline unit conversion - no cloud dependency, no API key. Covers length, mass, temperature, time, speed, area, volume, angle, density, pressure, force, energy, power, torque, acceleration, concentration, computer, and flow.",
   "examples": [
@@ -13,18 +13,19 @@
     "utility",
     "converter",
     "units",
-    "measurement"
+    "measurement",
+    "emkay"
   ],
   "category": "Utility",
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-convert/main/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-convert/main/icon.png",
   "icon_source": "skill.json",
   "icon_color": null,
-  "source": "https://github.com/andlo/ovos-skill-convert",
+  "source": "https://github.com/emkay-voice/ovos-skill-convert",
   "package_name": "ovos-skill-convert",
   "pypi_version": "0.0.11",
   "license": "Apache-2.0",
   "archived": false,
-  "author": "andlo",
+  "author": "emkay-voice",
   "tier": 1,
   "component_type": "Skill",
   "type_group": "Skill",
@@ -45,17 +46,30 @@
     }
   ],
   "languages": [
+    "ca-es",
     "da-dk",
     "de-de",
     "en-us",
     "es-es",
+    "eu-es",
     "fr-fr",
+    "gl-es",
     "it-it",
     "kab",
     "nl-nl",
+    "pt-br",
     "pt-pt"
   ],
   "locale_content": {
+    "ca-es": {
+      "name": "Convertidor d'unitats",
+      "description": "Un convertidor d'unitats - longitud, pes, volum, temperatura, velocitat i m\u00e9s, amb la veu. Totalment fora de l\u00ednia.",
+      "examples": [
+        "converteix 5 quil\u00f2metres a metres",
+        "quants grams s\u00f3n 2 quilos",
+        "qu\u00e8 s\u00f3n 30 graus celsius en fahrenheit"
+      ]
+    },
     "da-dk": {
       "name": "Enhedskonverter",
       "description": "Lokal, offline enhedskonvertering - ingen cloud-afh\u00e6ngighed, ingen API-n\u00f8gle. D\u00e6kker l\u00e6ngde, masse, temperatur, tid, hastighed, areal, volumen, vinkel, densitet, tryk, kraft, energi, effekt, moment, acceleration, koncentration, computer og flow.",
@@ -82,12 +96,29 @@
         "cu\u00e1ntos pies son 2 metros"
       ]
     },
+    "eu-es": {
+      "name": "Unitate bihurgailua",
+      "description": "Unitate bihurgailu bat - luzera, pisua, bolumena, tenperatura, abiadura eta gehiago, ahotsez. Konexiorik gabe.",
+      "examples": [
+        "bihurtu 5 kilometro metro unitatera",
+        "zenbat gramo dira 2 kilo"
+      ]
+    },
     "fr-fr": {
       "name": "Convertisseur d'unit\u00e9s",
       "description": "Conversion d'unit\u00e9s locale et hors ligne - aucune d\u00e9pendance au cloud, aucune cl\u00e9 API. Premi\u00e8re version traduite automatiquement, pas encore v\u00e9rifi\u00e9e par un locuteur natif.",
       "examples": [
         "convertis 10 centim\u00e8tres en pouces",
         "combien de pieds font 2 m\u00e8tres"
+      ]
+    },
+    "gl-es": {
+      "name": "Conversor de unidades",
+      "description": "Un conversor de unidades - lonxitude, peso, volume, temperatura, velocidade e m\u00e1is, coa voz. Totalmente sen conexi\u00f3n.",
+      "examples": [
+        "converte 5 quil\u00f3metros a metros",
+        "cantos gramos son 2 quilos",
+        "que son 30 graos celsius en fahrenheit"
       ]
     },
     "it-it": {
@@ -106,6 +137,15 @@
         "hoeveel voet is 2 meter"
       ]
     },
+    "pt-br": {
+      "name": "Conversor de unidades",
+      "description": "Um conversor de unidades - comprimento, peso, volume, temperatura, velocidade e mais, por voz. Totalmente offline.",
+      "examples": [
+        "converta 5 quil\u00f4metros para metros",
+        "quantos gramas s\u00e3o 2 quilos",
+        "quanto \u00e9 30 graus celsius em fahrenheit"
+      ]
+    },
     "pt-pt": {
       "name": "Conversor de unidades",
       "description": "Convers\u00e3o de unidades local e offline - sem depend\u00eancia da cloud, sem chave de API. Primeiro rascunho traduzido automaticamente, ainda n\u00e3o verificado por um falante nativo.",
@@ -121,44 +161,7 @@
   "is_new_repo": false,
   "is_recently_updated": true,
   "compat": {
-    "badge_id": "ovos-skill-convert.andlo",
-    "channels": {
-      "stable": {
-        "label": "\u2713 8/8 golden",
-        "state": "pass",
-        "level": 3,
-        "version_tested": "0.0.11",
-        "tested_at": "2026-11-20T10:29:54+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 8,
-          "counted": 8
-        }
-      },
-      "testing": {
-        "label": "\u2713 8/8 golden",
-        "state": "pass",
-        "level": 3,
-        "version_tested": "0.0.11",
-        "tested_at": "2026-11-20T10:27:34+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 8,
-          "counted": 8
-        }
-      },
-      "alpha": {
-        "label": "\u2713 8/8 golden",
-        "state": "pass",
-        "level": 3,
-        "version_tested": "0.0.11",
-        "tested_at": "2026-11-28T11:21:33+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 8,
-          "counted": 8
-        }
-      }
-    }
+    "badge_id": "ovos-skill-convert.emkay-voice",
+    "channels": {}
   }
 }

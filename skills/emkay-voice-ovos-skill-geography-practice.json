@@ -1,0 +1,212 @@
+{
+  "id": "emkay-voice-ovos-skill-geography-practice",
+  "skill_id": "ovos-skill-geography-practice.emkay-voice",
+  "name": "Geography Practice",
+  "description": "Geography practice - quizzes and teach-then-practice for capitals, continents, and country borders across 194 UN member states. Fully offline.",
+  "examples": [
+    "quiz me on capitals",
+    "quiz me on continents",
+    "quiz me on country borders",
+    "quiz me on flags",
+    "quiz me on the map",
+    "teach me about Europe",
+    "quiz me on what you taught me"
+  ],
+  "tags": [
+    "geography",
+    "education",
+    "capitals",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "category": "Education",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography-practice/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
+  "package_name": "ovos-skill-geography-practice",
+  "pypi_version": "0.0.6",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": "offline",
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "show_pictures",
+      "type": "checkbox",
+      "label": "Show pictures on the screen"
+    }
+  ],
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-geography-practice"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nl-nl",
+    "pt-br",
+    "pt-pt"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Pr\u00e0ctica de geografia",
+      "description": "Pr\u00e0ctica de geografia - q\u00fcestionaris i lli\u00e7ons sobre capitals, continents i fronteres dels 194 estats membres de l'ONU, amb mapes i banderes a la pantalla. Totalment fora de l\u00ednia.",
+      "examples": [
+        "fes-me un q\u00fcestionari de capitals",
+        "fes-me un q\u00fcestionari de continents",
+        "fes-me un q\u00fcestionari del mapa",
+        "fes-me un q\u00fcestionari de banderes",
+        "ensenya'm Europa"
+      ]
+    },
+    "da-dk": {
+      "name": "Geografitr\u00e6ning",
+      "description": "Geografitr\u00e6ning - quizzer og undervisning i hovedst\u00e6der, kontinenter og landegr\u00e6nser for 194 FN-medlemslande. Fuldst\u00e6ndig offline.",
+      "examples": [
+        "quiz mig i hovedst\u00e6der",
+        "quiz mig i kontinenter",
+        "quiz mig i landegr\u00e6nser",
+        "quiz mig i flag",
+        "quiz mig i kortet",
+        "l\u00e6r mig om Europa",
+        "quiz mig i det du l\u00e6rte mig"
+      ]
+    },
+    "de-de": {
+      "name": "Geografietraining",
+      "description": "Geografietraining - Quiz und Lehr-dann-\u00fcben f\u00fcr Hauptst\u00e4dte, Kontinente und Landesgrenzen f\u00fcr 194 UN-Mitgliedstaaten. Vollst\u00e4ndig offline.",
+      "examples": [
+        "quiz mich zu hauptst\u00e4dten",
+        "quiz mich zu kontinenten",
+        "quiz mich zu landesgrenzen",
+        "quiz mich zu flaggen",
+        "quiz mich zur karte",
+        "bring mir etwas \u00fcber Europa bei",
+        "quiz mich zu dem was du mir beigebracht hast"
+      ]
+    },
+    "es-es": {
+      "name": "Entrenamiento de geograf\u00eda",
+      "description": "Entrenamiento de geograf\u00eda - cuestionarios y aprendizaje de capitales, continentes y fronteras de 194 estados miembros de la ONU. Totalmente sin conexi\u00f3n.",
+      "examples": [
+        "preg\u00fantame sobre capitales",
+        "preg\u00fantame sobre continentes",
+        "preg\u00fantame sobre fronteras",
+        "preg\u00fantame sobre banderas",
+        "preg\u00fantame sobre el mapa",
+        "ens\u00e9\u00f1ame sobre Europa",
+        "preg\u00fantame sobre lo que me ense\u00f1aste"
+      ]
+    },
+    "eu-es": {
+      "name": "Geografia praktikatu",
+      "description": "Geografia praktikatu - NBEko 194 estatu kideen hiriburu, kontinente eta mugen galdetegiak eta ikasgaiak, mapak eta banderak pantailan. Konexiorik gabe.",
+      "examples": [
+        "egin hiriburuen galdetegi bat",
+        "egin kontinenteen galdetegi bat",
+        "egin maparen galdetegi bat",
+        "egin banderen galdetegi bat",
+        "irakatsi Europa"
+      ]
+    },
+    "fr-fr": {
+      "name": "Entra\u00eenement de g\u00e9ographie",
+      "description": "Entra\u00eenement de g\u00e9ographie - quiz et apprentissage des capitales, continents et fronti\u00e8res de 194 \u00c9tats membres de l'ONU. Enti\u00e8rement hors ligne.",
+      "examples": [
+        "interroge-moi sur les capitales",
+        "interroge-moi sur les continents",
+        "interroge-moi sur les fronti\u00e8res",
+        "interroge-moi sur les drapeaux",
+        "interroge-moi sur la carte",
+        "apprends-moi l'Europe",
+        "interroge-moi sur ce que tu m'as appris"
+      ]
+    },
+    "gl-es": {
+      "name": "Pr\u00e1ctica de xeograf\u00eda",
+      "description": "Pr\u00e1ctica de xeograf\u00eda - cuestionarios e lecci\u00f3ns sobre capitais, continentes e fronteiras dos 194 estados membros da ONU, con mapas e bandeiras na pantalla. Totalmente sen conexi\u00f3n.",
+      "examples": [
+        "faime un cuestionario de capitais",
+        "faime un cuestionario de continentes",
+        "faime un cuestionario do mapa",
+        "faime un cuestionario de bandeiras",
+        "ens\u00edname Europa"
+      ]
+    },
+    "it-it": {
+      "name": "Esercizi di geografia",
+      "description": "Esercizi di geografia - quiz e lezioni su capitali, continenti e confini dei 194 stati membri dell'ONU, con mappe e bandiere sullo schermo. Completamente offline.",
+      "examples": [
+        "fammi un quiz sulle capitali",
+        "fammi un quiz sui continenti",
+        "fammi un quiz sulla mappa",
+        "fammi un quiz sulle bandiere",
+        "insegnami l'Europa"
+      ]
+    },
+    "nl-nl": {
+      "name": "Aardrijkskunde oefenen",
+      "description": "Aardrijkskunde oefenen - quizzen en lessen over hoofdsteden, werelddelen en grenzen van de 194 lidstaten van de VN, met kaarten en vlaggen op het scherm. Volledig offline.",
+      "examples": [
+        "overhoor me over hoofdsteden",
+        "overhoor me over werelddelen",
+        "quiz me over de kaart",
+        "quiz me over vlaggen",
+        "leer me over Europa"
+      ]
+    },
+    "pt-br": {
+      "name": "Pr\u00e1tica de geografia",
+      "description": "Pr\u00e1tica de geografia - quizzes e li\u00e7\u00f5es sobre capitais, continentes e fronteiras dos 194 estados membros da ONU, com mapas e bandeiras na tela. Totalmente offline.",
+      "examples": [
+        "me fa\u00e7a um quiz de capitais",
+        "me fa\u00e7a um quiz de continentes",
+        "me fa\u00e7a um quiz do mapa",
+        "me fa\u00e7a um quiz de bandeiras",
+        "me ensine sobre a Europa"
+      ]
+    },
+    "pt-pt": {
+      "name": "Pr\u00e1tica de geografia",
+      "description": "Pr\u00e1tica de geografia - quizzes e li\u00e7\u00f5es sobre capitais, continentes e fronteiras dos 194 estados membros da ONU, com mapas e bandeiras no ecr\u00e3. Totalmente offline.",
+      "examples": [
+        "faz-me um quiz de capitais",
+        "faz-me um quiz de continentes",
+        "faz-me um quiz do mapa",
+        "faz-me um quiz de bandeiras",
+        "ensina-me sobre a Europa"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-08-16T19:34:38Z",
+  "last_updated": "2026-10-01T10:10:21.472667Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "compat": {
+    "badge_id": "ovos-skill-geography-practice.emkay-voice",
+    "channels": {}
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "emkay-voice-ovos-skill-math-practice",
+  "skill_id": "ovos-skill-math-practice.emkay-voice",
+  "name": "Math Practice",
+  "description": "Math practice for kids - counting, times table recitation, and interactive quizzes across addition, subtraction, multiplication, division, and percentages. Fully offline.",
+  "examples": [
+    "count to ten",
+    "say the 5 times table",
+    "quiz me on the 3 times table",
+    "quiz me on percentages",
+    "quiz me on hard addition",
+    "quiz me on mixed operators",
+    "quiz me on estimation",
+    "quiz me on decimal addition",
+    "give me a full math quiz"
+  ],
+  "tags": [
+    "math",
+    "education",
+    "times tables",
+    "quiz",
+    "kids",
+    "emkay"
+  ],
+  "category": "Education",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-practice/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-math-practice",
+  "package_name": "ovos-skill-math-practice",
+  "pypi_version": "0.0.9",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 0,
+  "open_issues": 1,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": "offline",
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "show_pictures",
+      "type": "checkbox",
+      "label": "Show pictures on the screen"
+    }
+  ],
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-math-practice"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nl-nl",
+    "pt-br",
+    "pt-pt"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Pr\u00e0ctica de matem\u00e0tiques",
+      "description": "Pr\u00e0ctica de matem\u00e0tiques per a nens - comptar, recitar les taules i q\u00fcestionaris de suma, resta, multiplicaci\u00f3, divisi\u00f3 i percentatges, amb una pissarra a la pantalla. Totalment fora de l\u00ednia.",
+      "examples": [
+        "compta fins a deu",
+        "digues la taula del 5",
+        "fes-me un q\u00fcestionari de la taula del 3",
+        "fes-me un q\u00fcestionari de percentatges",
+        "fes-me un q\u00fcestionari de mates"
+      ]
+    },
+    "da-dk": {
+      "name": "Regnetr\u00e6ning",
+      "description": "Regnetr\u00e6ning til b\u00f8rn - t\u00e6lle, tabel-recitation, og interaktive quizzer i plus, minus, gange, division og procent. Fuldst\u00e6ndig offline.",
+      "examples": [
+        "t\u00e6l til ti",
+        "sig 5 tabellen",
+        "quiz mig i 3 tabellen",
+        "quiz mig i procent",
+        "quiz mig i sv\u00e6r division",
+        "quiz mig i blandede regnearter",
+        "quiz mig i estimering",
+        "quiz mig i decimaltal i addition",
+        "quiz mig i det hele"
+      ]
+    },
+    "de-de": {
+      "name": "Mathe \u00fcben",
+      "description": "Mathe \u00fcben f\u00fcr Kinder - z\u00e4hlen, das Einmaleins aufsagen und Quizze zu Addition, Subtraktion, Multiplikation, Division und Prozent, mit einer Tafel auf dem Bildschirm. Vollst\u00e4ndig offline.",
+      "examples": [
+        "z\u00e4hl bis zehn",
+        "sag das 5er einmaleins",
+        "quiz mich zum 3er einmaleins",
+        "quiz mich zu prozent",
+        "quiz mich zum sch\u00e4tzen",
+        "gib mir ein mathe quiz"
+      ]
+    },
+    "es-es": {
+      "name": "Pr\u00e1ctica de matem\u00e1ticas",
+      "description": "Pr\u00e1ctica de matem\u00e1ticas para ni\u00f1os - contar, recitar las tablas y quizzes de suma, resta, multiplicaci\u00f3n, divisi\u00f3n y porcentajes, con una pizarra en la pantalla. Totalmente sin conexi\u00f3n.",
+      "examples": [
+        "cuenta hasta diez",
+        "di la tabla del 5",
+        "preg\u00fantame la tabla del 3",
+        "preg\u00fantame porcentajes",
+        "preg\u00fantame sobre estimaci\u00f3n",
+        "hazme un quiz de matem\u00e1ticas"
+      ]
+    },
+    "eu-es": {
+      "name": "Matematika praktikatu",
+      "description": "Matematika praktikatu haurrentzat - zenbatu, biderketa taulak errezitatu eta batuketa, kenketa, biderketa, zatiketa eta ehunekoen galdetegiak, arbel bat pantailan. Konexiorik gabe.",
+      "examples": [
+        "zenbatu hamar arte",
+        "esan 5aren biderketa taula",
+        "egin matematika galdetegi bat",
+        "egin estimazio galdetegi bat"
+      ]
+    },
+    "fr-fr": {
+      "name": "Entra\u00eenement aux maths",
+      "description": "Entra\u00eenement aux maths pour les enfants - compter, r\u00e9citer les tables et des quiz d'addition, de soustraction, de multiplication, de division et de pourcentages, avec un tableau \u00e0 l'\u00e9cran. Enti\u00e8rement hors ligne.",
+      "examples": [
+        "compte jusqu'\u00e0 dix",
+        "dis la table de 5",
+        "interroge-moi sur la table de 3",
+        "interroge-moi sur les pourcentages",
+        "interroge-moi sur l'estimation",
+        "fais-moi un quiz de maths"
+      ]
+    },
+    "gl-es": {
+      "name": "Pr\u00e1ctica de matem\u00e1ticas",
+      "description": "Pr\u00e1ctica de matem\u00e1ticas para nenos - contar, recitar as t\u00e1boas e cuestionarios de suma, resta, multiplicaci\u00f3n, divisi\u00f3n e porcentaxes, cun encerado na pantalla. Totalmente sen conexi\u00f3n.",
+      "examples": [
+        "conta ata dez",
+        "di a t\u00e1boa do 5",
+        "faime un cuestionario da t\u00e1boa do 3",
+        "faime un cuestionario de porcentaxes",
+        "faime un cuestionario de matem\u00e1ticas"
+      ]
+    },
+    "it-it": {
+      "name": "Esercizi di matematica",
+      "description": "Esercizi di matematica per bambini - contare, recitare le tabelline e quiz di addizione, sottrazione, moltiplicazione, divisione e percentuali, con una lavagna sullo schermo. Completamente offline.",
+      "examples": [
+        "conta fino a dieci",
+        "di' la tabellina del 5",
+        "fammi un quiz sulla tabellina del 3",
+        "fammi un quiz di percentuali",
+        "fammi un quiz di stima",
+        "fammi un quiz di matematica"
+      ]
+    },
+    "nl-nl": {
+      "name": "Rekenen oefenen",
+      "description": "Rekenen oefenen voor kinderen - tellen, tafels opzeggen en quizzen met optellen, aftrekken, vermenigvuldigen, delen en procenten, met een schoolbord op het scherm. Volledig offline.",
+      "examples": [
+        "tel tot tien",
+        "zeg de tafel van 5",
+        "overhoor me met de tafel van 3",
+        "overhoor me met procenten",
+        "overhoor me met schatten",
+        "geef me een rekenquiz"
+      ]
+    },
+    "pt-br": {
+      "name": "Pr\u00e1tica de matem\u00e1tica",
+      "description": "Pr\u00e1tica de matem\u00e1tica para crian\u00e7as - contar, recitar a tabuada e quizzes de adi\u00e7\u00e3o, subtra\u00e7\u00e3o, multiplica\u00e7\u00e3o, divis\u00e3o e porcentagens, com um quadro na tela. Totalmente offline.",
+      "examples": [
+        "conte at\u00e9 dez",
+        "diga a tabuada do 5",
+        "me fa\u00e7a um quiz da tabuada do 3",
+        "me fa\u00e7a um quiz de porcentagens",
+        "me fa\u00e7a um quiz de estimativa",
+        "me fa\u00e7a um quiz de matem\u00e1tica"
+      ]
+    },
+    "pt-pt": {
+      "name": "Pr\u00e1tica de matem\u00e1tica",
+      "description": "Pr\u00e1tica de matem\u00e1tica para crian\u00e7as - contar, dizer a tabuada e quizzes de adi\u00e7\u00e3o, subtra\u00e7\u00e3o, multiplica\u00e7\u00e3o, divis\u00e3o e percentagens, com um quadro no ecr\u00e3. Totalmente offline.",
+      "examples": [
+        "conta at\u00e9 dez",
+        "diz a tabuada do 5",
+        "faz-me um quiz da tabuada do 3",
+        "faz-me um quiz de percentagens",
+        "faz-me um quiz de estimativa",
+        "faz-me um quiz de matem\u00e1tica"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-08-16T18:31:58Z",
+  "last_updated": "2026-11-19T22:37:51.477960Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
+  "compat": {
+    "badge_id": "ovos-skill-math-practice.emkay-voice",
+    "channels": {}
+  }
+}
