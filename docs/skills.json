@@ -951,7 +951,7 @@
     "last_updated": "2025-12-15T00:19:54.660158Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.13.3a4",
+    "pypi_latest": "0.13.4a1",
     "compat": {
       "badge_id": "ovos-skill-alerts.openvoiceos",
       "channels": {
@@ -4767,7 +4767,7 @@
     "last_updated": "2025-07-31T23:27:32.507067Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.13.0a1",
+    "pypi_latest": "1.13.0a2",
     "compat": {
       "badge_id": "ovos-skill-date-time.openvoiceos",
       "channels": {
@@ -9714,7 +9714,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-home",
     "package_name": "ovos-skill-home",
-    "pypi_version": "0.1.0a1",
+    "pypi_version": "0.1.0a3",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -9930,7 +9930,7 @@
         }
       }
     },
-    "pypi_latest": "0.1.0a1"
+    "pypi_latest": "0.1.0a3"
   },
   {
     "id": "emkay-voice-ovos-skill-horoscope-readings",
@@ -14388,6 +14388,221 @@
     "pypi_latest": "0.1.0a6"
   },
   {
+    "id": "emkay-voice-my",
+    "skill_id": null,
+    "name": "my",
+    "description": "My Emkay (my.emkay.ai): all your Emkays as one \u2013 their skills, settings and memories. Only in your browser: no account, no server of ours.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "multi-device",
+      "openvoiceos",
+      "ovos",
+      "privacy",
+      "sync"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/my/main/site/icon.svg",
+    "icon_source": "repo",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/my",
+    "package_name": null,
+    "pypi_version": null,
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": null,
+    "component_type": "Infrastructure",
+    "type_group": "Infrastructure",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-03T13:02:06Z",
+    "last_updated": "2026-12-03T21:52:18Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-my-devices",
+    "skill_id": "ovos-skill-my-devices.emkay-voice",
+    "name": "My devices",
+    "description": "Ask the assistant about the other devices it shares with: sync now, when it last did, and which devices it is together with.",
+    "examples": [
+      "Sync with my other devices",
+      "When did you last sync?",
+      "Which devices are you together with?"
+    ],
+    "tags": [
+      "sync",
+      "devices",
+      "emkay"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-devices/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-my-devices",
+    "package_name": "ovos-skill-my-devices",
+    "pypi_version": "0.0.1a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Els meus dispositius",
+        "description": "Pregunta a l'assistent pels altres dispositius amb qu\u00e8 comparteix: sincronitzar ara, quan ho va fer per \u00faltima vegada i amb quins dispositius est\u00e0.",
+        "examples": [
+          "Sincronitza't amb els meus altres dispositius",
+          "Quan et vas sincronitzar per \u00faltima vegada?",
+          "Amb quins dispositius est\u00e0s?"
+        ]
+      },
+      "da-dk": {
+        "name": "Mine enheder",
+        "description": "Sp\u00f8rg assistenten om de andre enheder, den deler med: synk nu, hvorn\u00e5r den sidst gjorde det, og hvilke enheder den er sammen med.",
+        "examples": [
+          "Synkroniser med mine andre enheder",
+          "Hvorn\u00e5r har du sidst synkroniseret?",
+          "Hvilke enheder er du sammen med?"
+        ]
+      },
+      "de-de": {
+        "name": "Meine Ger\u00e4te",
+        "description": "Frag den Assistenten nach den anderen Ger\u00e4ten, mit denen er teilt: jetzt abgleichen, wann zuletzt, und mit welchen Ger\u00e4ten er zusammen ist.",
+        "examples": [
+          "Gleich mit meinen anderen Ger\u00e4ten ab",
+          "Wann hast du zuletzt abgeglichen?",
+          "Mit welchen Ger\u00e4ten bist du zusammen?"
+        ]
+      },
+      "es-es": {
+        "name": "Mis dispositivos",
+        "description": "Pregunta al asistente por los otros dispositivos con los que comparte: sincronizar ahora, cu\u00e1ndo lo hizo por \u00faltima vez y con qu\u00e9 dispositivos est\u00e1.",
+        "examples": [
+          "Sincron\u00edzate con mis otros dispositivos",
+          "\u00bfCu\u00e1ndo te sincronizaste por \u00faltima vez?",
+          "\u00bfCon qu\u00e9 dispositivos est\u00e1s?"
+        ]
+      },
+      "eu-es": {
+        "name": "Nire gailuak",
+        "description": "Galdetu laguntzaileari partekatzen duen beste gailuei buruz: sinkronizatu orain, noiz egin zuen azkenekoz eta zein gailurekin dagoen.",
+        "examples": [
+          "Sinkronizatu nire beste gailuekin",
+          "Noiz sinkronizatu zinen azkenekoz?",
+          "Zein gailurekin zaude?"
+        ]
+      },
+      "fr-fr": {
+        "name": "Mes appareils",
+        "description": "Demande \u00e0 l'assistant des nouvelles des autres appareils avec lesquels il partage : synchroniser maintenant, quand il l'a fait la derni\u00e8re fois, et avec quels appareils il est.",
+        "examples": [
+          "Synchronise-toi avec mes autres appareils",
+          "Quand t'es-tu synchronis\u00e9 pour la derni\u00e8re fois ?",
+          "Avec quels appareils es-tu ?"
+        ]
+      },
+      "gl-es": {
+        "name": "Os meus dispositivos",
+        "description": "Preg\u00fantalle ao asistente polos outros dispositivos cos que comparte: sincronizar agora, cando o fixo por \u00faltima vez e con que dispositivos est\u00e1.",
+        "examples": [
+          "Sincron\u00edzate cos meus outros dispositivos",
+          "Cando te sincronizaches por \u00faltima vez?",
+          "Con que dispositivos est\u00e1s?"
+        ]
+      },
+      "it-it": {
+        "name": "I miei dispositivi",
+        "description": "Chiedi all'assistente degli altri dispositivi con cui condivide: sincronizza ora, quando l'ha fatto l'ultima volta e con quali dispositivi \u00e8.",
+        "examples": [
+          "Sincronizzati con i miei altri dispositivi",
+          "Quando ti sei sincronizzato l'ultima volta?",
+          "Con quali dispositivi sei?"
+        ]
+      },
+      "nl-nl": {
+        "name": "Mijn apparaten",
+        "description": "Vraag de assistent naar de andere apparaten waarmee hij deelt: nu synchroniseren, wanneer hij dat het laatst deed, en met welke apparaten hij samen is.",
+        "examples": [
+          "Synchroniseer met mijn andere apparaten",
+          "Wanneer heb je het laatst gesynchroniseerd?",
+          "Met welke apparaten ben je samen?"
+        ]
+      },
+      "pt-br": {
+        "name": "Meus dispositivos",
+        "description": "Pergunte ao assistente sobre os outros dispositivos com que ele compartilha: sincronizar agora, quando fez isso pela \u00faltima vez e com quais dispositivos ele est\u00e1.",
+        "examples": [
+          "Sincroniza com meus outros dispositivos",
+          "Quando voc\u00ea sincronizou pela \u00faltima vez?",
+          "Com quais dispositivos voc\u00ea est\u00e1?"
+        ]
+      },
+      "pt-pt": {
+        "name": "Os meus dispositivos",
+        "description": "Pergunta ao assistente pelos outros dispositivos com que partilha: sincronizar agora, quando o fez da \u00faltima vez, e com que dispositivos est\u00e1.",
+        "examples": [
+          "Sincroniza-te com os meus outros dispositivos",
+          "Quando te sincronizaste pela \u00faltima vez?",
+          "Com que dispositivos est\u00e1s?"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-03T13:07:23Z",
+    "last_updated": "2026-12-03T13:23:51.628038Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.0.1a1",
+    "compat": {
+      "badge_id": "ovos-skill-my-devices.emkay-voice",
+      "channels": {}
+    }
+  },
+  {
     "id": "OpenVoiceOS-mycroft-classic-listener",
     "skill_id": null,
     "name": "mycroft-classic-listener",
@@ -17094,7 +17309,7 @@
     "last_updated": "2026-03-11T17:10:05.188945Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "2.3.1a1"
+    "pypi_latest": "2.3.1a2"
   },
   {
     "id": "emkay-voice-ovos-audio-plugin-browser",
@@ -18327,7 +18542,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-control-panel",
     "package_name": "ovos-control-panel",
-    "pypi_version": "0.0.1a104",
+    "pypi_version": "0.0.1a105",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -18363,7 +18578,7 @@
     "last_updated": "2026-12-01T20:49:50.029194Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "0.0.1a104"
+    "pypi_latest": "0.0.1a105"
   },
   {
     "id": "andlo-ovos-control-panel-mark1",
@@ -18607,7 +18822,7 @@
         }
       }
     },
-    "pypi_latest": "3.7.5a4"
+    "pypi_latest": "3.7.11a2"
   },
   {
     "id": "OpenVoiceOS-ovos-coreferee-plugin",
@@ -18712,7 +18927,7 @@
     "last_updated": "2026-07-21T12:30:09.910817Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.41.8a2"
+    "pypi_latest": "0.41.9a3"
   },
   {
     "id": "OpenVoiceOS-ovos-ddg-plugin",
@@ -19035,7 +19250,7 @@
     "last_updated": "2025-11-05T00:57:01.408074Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "3.7.5a4"
+    "pypi_latest": "3.7.11a2"
   },
   {
     "id": "BurakTaskk-ovos-docker-3",
@@ -19091,7 +19306,7 @@
     "last_updated": "2025-11-05T00:57:01.408074Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "3.7.5a4"
+    "pypi_latest": "3.7.11a2"
   },
   {
     "id": "OpenVoiceOS-ovos-docker-stt",
@@ -21237,7 +21452,7 @@
     "last_updated": "2026-03-04T03:17:36.005766Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.38.1a5"
+    "pypi_latest": "0.38.1a6"
   },
   {
     "id": "OpenVoiceOS-ovos-ma-player",
@@ -21568,7 +21783,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-media",
     "package_name": "ovos-media",
-    "pypi_version": "4.2.1a1",
+    "pypi_version": "4.2.2a7",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -21605,7 +21820,7 @@
     "last_updated": "2026-12-02T19:21:37.609865Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "4.2.1a1"
+    "pypi_latest": "4.2.2a7"
   },
   {
     "id": "OpenVoiceOS-ovos-media-classifier",
@@ -21712,7 +21927,7 @@
     "last_updated": "2025-11-05T01:07:37.933719Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.0.0a1"
+    "pypi_latest": "1.0.0a2"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-cli",
@@ -21727,7 +21942,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-cli",
     "package_name": "ovos-media-plugin-cli",
-    "pypi_version": "1.0.0a1",
+    "pypi_version": "1.0.1a1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -21761,7 +21976,7 @@
     "last_updated": "2026-11-27T03:29:21.764094Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "1.0.0a1"
+    "pypi_latest": "1.0.1a1"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-ffplay",
@@ -21933,7 +22148,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-mpv",
     "package_name": "ovos-media-plugin-mpv",
-    "pypi_version": "2.0.0a1",
+    "pypi_version": "2.0.0a2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -21963,7 +22178,7 @@
     "last_updated": "2026-11-27T03:05:15.868036Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "2.0.0a1"
+    "pypi_latest": "2.0.0a2"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-qt5",
@@ -22070,7 +22285,7 @@
     "last_updated": "2025-11-05T01:22:05.263016Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.0.0a1"
+    "pypi_latest": "1.0.0a2"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-vlc",
@@ -22088,7 +22303,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-vlc",
     "package_name": "ovos-media-plugin-vlc",
-    "pypi_version": "1.0.0a1",
+    "pypi_version": "1.0.0a2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -22122,7 +22337,7 @@
     "last_updated": "2026-11-27T04:00:56.952035Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "1.0.0a1"
+    "pypi_latest": "1.0.0a2"
   },
   {
     "id": "NeonGeckoCom-ovos-media-plugin-webbrowser",
@@ -22331,6 +22546,57 @@
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0a4"
+  },
+  {
+    "id": "OpenVoiceOS-ovos-media-provider-local",
+    "skill_id": null,
+    "name": "ovos-media-provider-local",
+    "description": "OVOS MediaProvider plugin for a local file-system media library (replaces ovos-skill-local-media)",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/OpenVoiceOS/ovos-media-provider-local",
+    "package_name": "ovos-media-provider-local",
+    "pypi_version": "0.0.1a5",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "OpenVoiceOS",
+    "tier": 1,
+    "component_type": "Provider Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Install",
+        "content": "pip install ovos-media-provider-local"
+      },
+      {
+        "heading": "Configure",
+        "content": "Per-provider settings live under `media_providers` in `mycroft.conf`, keyed\nby the provider's entry-point name:\n\n{\n  \"media_providers\": {\n    \"local\": {\n      \"paths\": [\"~/Music\", \"~/Videos\", \"/mnt/media\"],\n      \"max_results\": 10,\n      \"min_confidence\": 0.3\n    }\n  }\n}\n\n| Key | Default | Description |\n|---|---|---|\n| `paths` | `$XDG_MUSIC_DIR`/`~/Music`, `$XDG_VIDEOS_DIR`/`~/Videos` | Directories scanned recursively for media files. |\n| `max_results` | `10` | Maximum number of matching files returned per search. |\n| `min_confidence` | `0.3` | Files scoring below this are dropped from the results. |\n\nSet `\"enabled\": false` to disable without uninstalling."
+      }
+    ],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-08-13T18:47:32Z",
+    "last_updated": "2026-09-02T18:40:52.274749Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.0.1a5"
   },
   {
     "id": "OpenVoiceOS-ovos-media-provider-mass",
@@ -23195,7 +23461,7 @@
     "last_updated": "2026-08-13T16:19:32.364255Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.32.0a4"
+    "pypi_latest": "0.32.1a3"
   },
   {
     "id": "OpenVoiceOS-ovos-ocp-audio-plugin",
@@ -23263,7 +23529,7 @@
     "last_updated": "2026-03-04T17:17:05.717803Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.3.15a1"
+    "pypi_latest": "1.3.16a1"
   },
   {
     "id": "OpenVoiceOS-ovos-ocp-bandcamp-plugin",
@@ -24573,7 +24839,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-phal-plugin-browser",
     "package_name": "ovos-phal-plugin-browser",
-    "pypi_version": "0.1.0a11",
+    "pypi_version": "0.1.0a12",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -24616,7 +24882,7 @@
     "last_updated": "2026-11-23T09:46:13.463899Z",
     "is_new_repo": true,
     "is_recently_updated": true,
-    "pypi_latest": "0.1.0a11"
+    "pypi_latest": "0.1.0a12"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-camera",
@@ -26065,6 +26331,79 @@
     "pypi_latest": "0.1.7a3"
   },
   {
+    "id": "emkay-voice-ovos-PHAL-plugin-peers",
+    "skill_id": null,
+    "name": "ovos-PHAL-plugin-peers",
+    "description": "OpenVoiceOS devices that each think for themselves but borrow from each other what they can't do - the home's lights, a MIDI keyboard - on the LAN only, with no server and no STUN. Made for Emkay and Emkay Home.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "home-automation",
+      "multi-device",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "privacy",
+      "webrtc"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-peers",
+    "package_name": "ovos-PHAL-plugin-peers",
+    "pypi_version": "0.0.1a10",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "PHAL Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": "lan",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Configuration",
+        "content": "In mycroft.conf under `PHAL.ovos-PHAL-plugin-peers`:\n\n| key | default | |\n|---|---|---|\n| `offer` | `[]` | what this device lends: presets (`\"ovos.home\"`) or the `ns` of a custom offer |\n| `offer_groups` | preset's | `{\"ovos.home\": [\"read\", \"control\"]}`: what the others may do with it |\n| `custom_offers` | `[]` | `{\"ns\", \"title\", \"requests\": {\"read\": [...], \"control\": [...]}, \"events\": [...]}` |\n| `borrow` | all | `{\"ovos.home\": {\"enabled\": true, \"from\": null}}` |\n| `interval` | `30` | seconds between looks at the groups' storage (2 while connecting) |\n| `timeout` | `5` | seconds a request may take on the lending device |\n\nEmkay Home with the home lends it with `\"offer\": [\"ovos.home\"]`. A device\nwith `ovos-PHAL-plugin-home` installed has its own home and borrows none.\n\nThe house's secret i\u2026"
+      },
+      {
+        "heading": "Install",
+        "content": "pip install \"ovos-PHAL-plugin-peers[webrtc]\"     # a normal OVOS: connects with aiortc\npip install ovos-PHAL-plugin-peers               # Emkay in a browser brings its own connector"
+      }
+    ],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-03T13:37:34Z",
+    "last_updated": "2026-12-03T22:15:18.535176Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.0.1a10"
+  },
+  {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-pulseaudio",
     "skill_id": null,
     "name": "ovos-PHAL-plugin-pulseaudio",
@@ -26161,6 +26500,74 @@
     "last_updated": "2026-11-22T11:31:51Z",
     "is_new_repo": true,
     "is_recently_updated": true
+  },
+  {
+    "id": "emkay-voice-ovos-PHAL-plugin-sync",
+    "skill_id": null,
+    "name": "ovos-PHAL-plugin-sync",
+    "description": "Several OpenVoiceOS devices that are one assistant: settings, skills and what skills remember, shared through a storage you choose and sealed with a secret only your devices know. Made for Emkay (\"My Emkay\").",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "multi-device",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "privacy",
+      "sync"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-PHAL-plugin-sync/dev/res/icon.svg",
+    "icon_source": "repo",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-sync",
+    "package_name": "ovos-PHAL-plugin-sync",
+    "pypi_version": "0.0.1a9",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "PHAL Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Configuration",
+        "content": "In mycroft.conf under `PHAL.ovos-PHAL-plugin-sync` \u2013 this device's own, never\nshared. The page writes it.\n\n| key | default | |\n|---|---|---|\n| `interval` | `60` | seconds between looks at the storage (a change here is written within seconds) |\n| `share_settings` | `true` | the skills' settings |\n| `share_config` | `true` | the keys in `config_keys` |\n| `follow_orders` | `true` | install and uninstall skills when ordered to from my.emkay.ai |\n| `config_keys` | language, location, units, formats | which mycroft.conf keys travel |\n| `local_settings` | `[]` | `skill_id:key` or `*:key`: settings kept to this device |\n| `keep_days` | `400` | events older than this are let go |\n| `join_url` | `\"\"` | makes the join code a link: Emkay sets `https://app.emkay.ai/#join=`, so scanning the QR code with\u2026"
+      }
+    ],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-03T11:39:34Z",
+    "last_updated": "2026-12-03T21:52:55.306243Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.0.1a9"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-system",
@@ -28376,7 +28783,7 @@
     "last_updated": "2025-06-15T23:21:29.596074Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.7.2a1",
+    "pypi_latest": "0.7.3a1",
     "compat": {
       "badge_id": "ovos-skill-count.openvoiceos",
       "channels": {
@@ -34061,6 +34468,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Setup",
@@ -34759,6 +35168,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Installation",
@@ -35008,6 +35419,7 @@
     "last_updated": "2025-06-08T22:32:49.328946Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.19.1a1",
     "compat": {
       "badge_id": "ovos-skill-wikipedia.openvoiceos",
       "channels": {
@@ -35040,8 +35452,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.19.1a1"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-wolfie",
@@ -35087,6 +35498,8 @@
         "label": "your api key, if not using proxy"
       }
     ],
+    "settings": "fields",
+    "gui": "own",
     "setup_notes": [
       {
         "heading": "Installation",
@@ -35308,6 +35721,7 @@
     "last_updated": "2025-06-08T22:33:04.764467Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.13.0a2",
     "compat": {
       "badge_id": "ovos-skill-wolfie.openvoiceos",
       "channels": {
@@ -35336,8 +35750,7 @@
           "channel_pinned": true
         }
       }
-    },
-    "pypi_latest": "0.13.0a2"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-wordnet",
@@ -35364,7 +35777,7 @@
     "type_group": "Skill",
     "stars": 1,
     "forks": 3,
-    "open_issues": 7,
+    "open_issues": 6,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -35372,6 +35785,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Installation",
@@ -35706,6 +36121,7 @@
     "last_updated": "2025-11-05T00:46:07.599718Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.15.0a1",
     "compat": {
       "badge_id": "ovos-skill-wordnet.openvoiceos",
       "channels": {
@@ -35738,8 +36154,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.15.0a1"
+    }
   },
   {
     "id": "iBreve-ovos-skill-workwell-orchestrator",
@@ -35821,6 +36236,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "de-de",
@@ -35872,6 +36289,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -35915,6 +36334,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -35959,6 +36380,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -36012,6 +36435,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -36122,6 +36547,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -36260,6 +36687,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -36304,6 +36733,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -36348,6 +36779,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "\ud83d\udce5 Install",
@@ -36385,7 +36818,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-spec-tools",
     "package_name": "ovos-spec-tools",
-    "pypi_version": "1.17.2a1",
+    "pypi_version": "1.18.0a1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -36394,7 +36827,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 2,
-    "open_issues": 8,
+    "open_issues": 6,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -36402,10 +36835,12 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install ovos-spec-tools            # core\npip install ovos-spec-tools[langcodes] # adds the smart language fallback\n\nRequires Python 3.11+."
+        "content": "uv pip install --prerelease=allow ovos-spec-tools\n\nThe `langcodes` extra adds the full CLDR language distance. Python 3.11 or later."
       }
     ],
     "languages": [
@@ -36415,10 +36850,10 @@
     "locale_content": {},
     "in_ovos_localize": true,
     "repo_created_at": "2026-05-22T10:53:04Z",
-    "last_updated": "2026-11-19T19:28:01.675166Z",
+    "last_updated": "2026-12-03T13:54:30.921705Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
-    "pypi_latest": "1.17.2a1"
+    "is_recently_updated": false,
+    "pypi_latest": "1.18.0a1"
   },
   {
     "id": "OscillateLabsLLC-ovos-speech-servers",
@@ -36503,6 +36938,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -36548,6 +36985,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Check your setup",
@@ -36560,7 +36999,7 @@
     "repo_created_at": "2026-10-07T13:01:02Z",
     "last_updated": "2026-11-02T03:56:56Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "timonvanhasselt-ovos-stt-plugin-apple",
@@ -36641,6 +37080,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -36750,6 +37191,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -36806,6 +37249,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -36862,6 +37307,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Installation",
@@ -36960,7 +37407,7 @@
     "archived": false,
     "author": "OpenVoiceOS",
     "tier": 1,
-    "component_type": "STT Plugin",
+    "component_type": "Audio Plugin",
     "type_group": "Plugin",
     "stars": 5,
     "forks": 5,
@@ -36972,6 +37419,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37029,6 +37478,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37085,6 +37536,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -37131,6 +37584,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -37177,6 +37632,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -37272,6 +37729,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37328,6 +37787,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -37366,7 +37827,7 @@
     "type_group": "Plugin",
     "stars": 5,
     "forks": 1,
-    "open_issues": 11,
+    "open_issues": 6,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -37374,14 +37835,16 @@
     "connectivity": "offline",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "To install the plugin, use `pip`. You also need to ensure the backend dependencies are installed.\n\npip install ovos-stt-plugin-onnx-asr\n\nTo run this plugin as a standalone server in a container, see\n[docs/docker.md](docs/docker.md) and [docs/deployment.md](docs/deployment.md).\nFor which model families load and how, see [docs/models.md](docs/models.md)."
+        "content": "To install the plugin, use `pip`. Name a runtime extra, because `onnx-asr`\nships no inference runtime by default:\n\npip install ovos-stt-plugin-onnx-asr[cpu]\n\n`[cpu]` brings `onnxruntime`. For a GPU box use `[gpu]`, which brings\n`onnxruntime-gpu` instead. Install exactly one of the two: see\n[GPU acceleration](#gpu-acceleration). The model downloader\n(`huggingface-hub`) comes with the plugin itself. With no runtime extra the\nentry point cannot load: `ovos-plugin-manager` logs\n`Failed to load plugin entry point ...: No module named 'onnxruntime'` and\nanswers `None`, so the STT module looks absent.\n\nTo run this plugin as a standalone server in a container, see\n[docs/docker.md](docs/docker.md) and [docs/deployment.md](docs/deployment.md).\nFor which model families load and how, see [docs/models.\u2026"
       },
       {
         "heading": "Configuration",
-        "content": "Configure the plugin in your `mycroft.conf` or user config.\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-onnx-asr\",\n    \"ovos-stt-plugin-onnx-asr\": {\n      \"model\": \"nemo-canary-1b-v2\",\n      \"quantization\": \"int8\"\n    }\n  }\n}\n\n\n### Per-language model resolution\n\nThe plugin ships a built-in best-model-per-language registry (`defaults.LANG_DEFAULTS`, ~90 languages \u2014 dedicated fine-tunes from the [OpenVoiceOS/stt-asr-onnx](https://huggingface.co/collections/OpenVoiceOS/stt-asr-onnx) collection, with parakeet-tdt-0.6b-v3 and whisper-base as multilingual coverage). Whisper ONNX exports are supported like any other model. The model for a request's language resolves in this order, trying the full BCP-47 tag before the nearest usable tag at each level:\n\n1. `lang2model` in the plugin config\n2. `ON\u2026"
+        "content": "Configure the plugin in your `mycroft.conf` or user config.\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-onnx-asr\",\n    \"ovos-stt-plugin-onnx-asr\": {\n      \"model\": \"nemo-canary-1b-v2\",\n      \"quantization\": \"int8\"\n    }\n  }\n}\n\n\n### Per-language model resolution\n\nThe plugin ships a built-in best-model-per-language registry (`defaults.LANG_DEFAULTS`, the languages that it lists \u2014 dedicated fine-tunes from the [OpenVoiceOS/stt-asr-onnx](https://huggingface.co/collections/OpenVoiceOS/stt-asr-onnx) collection, with parakeet-tdt-0.6b-v3 and whisper-base as multilingual coverage). Whisper ONNX exports are supported like any other model. The model for a request's language resolves in this order, trying the full BCP-47 tag before the nearest usable tag at each level:\n\n1. `lang2model` in the plugin\u2026"
       }
     ],
     "languages": [],
@@ -37391,7 +37854,7 @@
     "last_updated": "2026-01-31T18:18:34.239003Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.6.2a2"
+    "pypi_latest": "1.0.0a1"
   },
   {
     "id": "OpenVoiceOS-ovos-stt-plugin-pocketsphinx",
@@ -37431,6 +37894,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37488,6 +37953,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37543,6 +38010,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37598,6 +38067,8 @@
     "connectivity": "offline",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37652,6 +38123,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37708,6 +38181,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37763,6 +38238,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37890,6 +38367,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -37945,6 +38424,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -38046,6 +38527,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -38088,7 +38571,7 @@
     "archived": false,
     "author": "OpenVoiceOS",
     "tier": 1,
-    "component_type": "STT Plugin",
+    "component_type": "Audio Plugin",
     "type_group": "Plugin",
     "stars": 2,
     "forks": 6,
@@ -38100,6 +38583,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -38200,6 +38685,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -38241,6 +38728,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -38280,6 +38769,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -38327,6 +38818,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -38371,6 +38864,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Installation",
@@ -38399,9 +38894,9 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2025-04-14T14:22:06Z",
-    "last_updated": "2026-11-07T16:10:30Z",
+    "last_updated": "2026-12-03T16:10:47Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-translate-plugin-deepl",
@@ -38437,6 +38932,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "add this to one of the configuration files (eg ~./config/mycroft/mycroft.conf)",
@@ -38485,6 +38982,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -38536,6 +39035,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -40675,7 +41176,7 @@
     "last_updated": "2026-03-11T04:28:57.691708Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.15.7a3"
+    "pypi_latest": "0.15.10a1"
   },
   {
     "id": "OpenVoiceOS-ovos-utterance-corrections-plugin",
@@ -40843,7 +41344,7 @@
     "last_updated": "2026-04-17T16:14:20.154307Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.3.4a2"
+    "pypi_latest": "0.3.5a1"
   },
   {
     "id": "suvanbanerjee-ovos-vad-plugin-energy",
@@ -41231,7 +41732,7 @@
     "icon_color": null,
     "source": "https://github.com/NeonJarbas/ovos-vlc-plugin",
     "package_name": "ovos-media-plugin-vlc",
-    "pypi_version": "1.0.0a1",
+    "pypi_version": "1.0.0a2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "NeonJarbas",
@@ -41265,7 +41766,7 @@
     "last_updated": "2026-11-27T04:00:56.952035Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "1.0.0a1"
+    "pypi_latest": "1.0.0a2"
   },
   {
     "id": "OpenVoiceOS-ovos-voice-embeddings-plugin",
@@ -41610,7 +42111,7 @@
     "last_updated": "2025-11-09T17:11:25.044222Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "9.10.1a1"
+    "pypi_latest": "9.10.4a1"
   },
   {
     "id": "OpenVoiceOS-ovos-ww-auto-synth-dataset",
@@ -42160,7 +42661,7 @@
     "last_updated": "2026-09-30T18:47:46.408845Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.18.1a2"
+    "pypi_latest": "0.18.3a1"
   },
   {
     "id": "OpenVoiceOS-ovos-ww-plugin-wakewordlab",
@@ -42555,7 +43056,7 @@
     "last_updated": "2026-07-02T19:04:40.495071Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.12.1a1"
+    "pypi_latest": "1.13.0a1"
   },
   {
     "id": "suzhiba-ovostock",
@@ -45989,6 +46490,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "en-us",
@@ -46227,6 +46730,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "da-dk",
@@ -46301,7 +46806,7 @@
     "type_group": "Skill",
     "stars": 2,
     "forks": 3,
-    "open_issues": 2,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -46309,6 +46814,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -46482,6 +46989,7 @@
     "last_updated": "2025-06-08T22:03:28.960882Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.10.0a8",
     "compat": {
       "badge_id": "ovos-skill-speedtest.openvoiceos",
       "channels": {
@@ -46511,8 +47019,7 @@
           "channel_pinned": true
         }
       }
-    },
-    "pypi_latest": "0.10.0a8"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-spelling",
@@ -46550,6 +47057,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -46732,6 +47241,7 @@
     "last_updated": "2025-02-27T20:14:15.350702Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.13.2a2",
     "compat": {
       "badge_id": "skill-ovos-spelling.openvoiceos",
       "channels": {
@@ -46764,8 +47274,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.13.2a2"
+    }
   },
   {
     "id": "OpenVoiceOS-status",
@@ -47920,6 +48429,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -48645,6 +49156,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -48721,29 +49234,24 @@
           "volumen til lav",
           "lydstyrken til h\u00f8j",
           "indstille lydstyrken til maksimum",
-          "indstille lydstyrken til maksimum",
           "sl\u00e5 mute til",
           "lydstyrke lav",
           "h\u00f8j lydstyrke",
           "lydstyrke til h\u00f8jt niveau",
           "maksimal lydstyrke",
-          "indstill volumen til medium",
+          "indstil volumen til medium",
           "genopret lydstyrken",
           "medium volumen",
           "volumen h\u00f8j",
           "sl\u00e5 lyden fra",
           "sl\u00e5 lyden til",
-          "sl\u00e5 lyden til",
           "volumen til h\u00f8j",
           "max volumen",
           "nulstil lydstyrken",
-          "indstill lydstyrken til standard",
-          "indstill lydstyrken til standard",
+          "indstil lydstyrken til standard",
           "lav lydstyrke",
-          "h\u00f8j lydstyrke",
           "volumen lav",
           "stum",
-          "sl\u00e5 lyden til",
           "topvolumen"
         ]
       },
@@ -49277,6 +49785,7 @@
     "last_updated": "2025-06-08T21:49:17.322939Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.12.5a1",
     "compat": {
       "badge_id": "ovos-skill-volume.openvoiceos",
       "channels": {
@@ -49314,8 +49823,7 @@
         "partly": 0,
         "doesnt_work": 0
       }
-    },
-    "pypi_latest": "0.12.5a1"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-wallpapers",
@@ -49998,6 +50506,8 @@
         "label": "Interstellar Art"
       }
     ],
+    "settings": "fields",
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -50213,6 +50723,7 @@
     "last_updated": "2024-12-04T22:37:11.430893Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "2.8.1a2",
     "compat": {
       "badge_id": "skill-ovos-wallpapers.openvoiceos",
       "channels": {
@@ -50246,8 +50757,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "2.8.1a2"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-weather",
@@ -50297,7 +50807,7 @@
     "type_group": "Skill",
     "stars": 3,
     "forks": 10,
-    "open_issues": 14,
+    "open_issues": 31,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": true,
@@ -50311,10 +50821,12 @@
         "label": "Temperature units"
       }
     ],
+    "settings": "fields",
+    "gui": "own",
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "Install the skill with pip:\n\npip install ovos-skill-weather\n\nAn [OVOS](https://github.com/OpenVoiceOS) instance loads it automatically through the\n[`opm.skill`](https://github.com/OpenVoiceOS/OVOS-plugin-manager) entry point."
+        "content": "uv pip install --prerelease=allow ovos-skill-weather\n\nOVOS loads the skill through the `opm.skill` entry point `ovos-skill-weather.openvoiceos`."
       }
     ],
     "languages": [
@@ -50893,6 +51405,7 @@
     "last_updated": "2025-07-30T16:46:48.043142Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "1.5.9a3",
     "compat": {
       "badge_id": "ovos-skill-weather.openvoiceos",
       "channels": {
@@ -50921,8 +51434,7 @@
           "channel_pinned": true
         }
       }
-    },
-    "pypi_latest": "1.5.9a3"
+    }
   },
   {
     "id": "andlo-ovos-skill-white-noise",
@@ -51289,8 +51801,8 @@
     "archived": false,
     "author": "OpenVoiceOS",
     "tier": 1,
-    "component_type": "Skill",
-    "type_group": "Skill",
+    "component_type": "Persona",
+    "type_group": "Plugin",
     "stars": 4,
     "forks": 8,
     "open_issues": 3,
@@ -51301,6 +51813,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -51470,35 +51984,6 @@
     "last_updated": "2025-06-08T22:04:04.795081Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "compat": {
-      "badge_id": "ovos-skill-wikihow.openvoiceos",
-      "channels": {
-        "stable": {
-          "label": "\u2713 loads",
-          "state": "pass",
-          "level": 2,
-          "version_tested": "0.3.3",
-          "tested_at": "2026-10-04T11:17:21+00:00",
-          "channel_pinned": true
-        },
-        "testing": {
-          "label": "\u2713 loads",
-          "state": "pass",
-          "level": 2,
-          "version_tested": "0.3.3",
-          "tested_at": "2026-10-04T10:57:35+00:00",
-          "channel_pinned": true
-        },
-        "alpha": {
-          "label": "\u2713 loads",
-          "state": "pass",
-          "level": 2,
-          "version_tested": "0.7.3a3",
-          "tested_at": "2026-11-28T11:37:28+00:00",
-          "channel_pinned": true
-        }
-      }
-    },
     "pypi_latest": "0.7.3a3"
   },
   {
@@ -51540,6 +52025,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -51724,6 +52211,7 @@
     "last_updated": "2026-05-12T22:56:55.036266Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.8.0a2",
     "compat": {
       "badge_id": "ovos-skill-word-of-the-day.openvoiceos",
       "channels": {
@@ -51756,8 +52244,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.8.0a2"
+    }
   },
   {
     "id": "andlo-ovos-skill-worldtales",
@@ -51979,6 +52466,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "de-de",
@@ -52037,7 +52526,7 @@
     "last_updated": "2026-03-11T04:28:57.691708Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.15.7a3"
+    "pypi_latest": "0.15.10a1"
   },
   {
     "id": "OpenVoiceOS-ZZZ-ovos_enclosure",

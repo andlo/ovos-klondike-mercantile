@@ -46,7 +46,7 @@
   "type_group": "Skill",
   "stars": 3,
   "forks": 10,
-  "open_issues": 14,
+  "open_issues": 31,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": true,
@@ -60,10 +60,12 @@
       "label": "Temperature units"
     }
   ],
+  "settings": "fields",
+  "gui": "own",
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "Install the skill with pip:\n\npip install ovos-skill-weather\n\nAn [OVOS](https://github.com/OpenVoiceOS) instance loads it automatically through the\n[`opm.skill`](https://github.com/OpenVoiceOS/OVOS-plugin-manager) entry point."
+      "content": "uv pip install --prerelease=allow ovos-skill-weather\n\nOVOS loads the skill through the `opm.skill` entry point `ovos-skill-weather.openvoiceos`."
     }
   ],
   "languages": [
@@ -642,6 +644,7 @@
   "last_updated": "2025-07-30T16:46:48.043142Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "1.5.9a3",
   "compat": {
     "badge_id": "ovos-skill-weather.openvoiceos",
     "channels": {
@@ -670,6 +673,5 @@
         "channel_pinned": true
       }
     }
-  },
-  "pypi_latest": "1.5.9a3"
+  }
 }

@@ -26,7 +26,7 @@
   "type_group": "Plugin",
   "stars": 5,
   "forks": 1,
-  "open_issues": 11,
+  "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -34,14 +34,16 @@
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "To install the plugin, use `pip`. You also need to ensure the backend dependencies are installed.\n\npip install ovos-stt-plugin-onnx-asr\n\nTo run this plugin as a standalone server in a container, see\n[docs/docker.md](docs/docker.md) and [docs/deployment.md](docs/deployment.md).\nFor which model families load and how, see [docs/models.md](docs/models.md)."
+      "content": "To install the plugin, use `pip`. Name a runtime extra, because `onnx-asr`\nships no inference runtime by default:\n\npip install ovos-stt-plugin-onnx-asr[cpu]\n\n`[cpu]` brings `onnxruntime`. For a GPU box use `[gpu]`, which brings\n`onnxruntime-gpu` instead. Install exactly one of the two: see\n[GPU acceleration](#gpu-acceleration). The model downloader\n(`huggingface-hub`) comes with the plugin itself. With no runtime extra the\nentry point cannot load: `ovos-plugin-manager` logs\n`Failed to load plugin entry point ...: No module named 'onnxruntime'` and\nanswers `None`, so the STT module looks absent.\n\nTo run this plugin as a standalone server in a container, see\n[docs/docker.md](docs/docker.md) and [docs/deployment.md](docs/deployment.md).\nFor which model families load and how, see [docs/models.\u2026"
     },
     {
       "heading": "Configuration",
-      "content": "Configure the plugin in your `mycroft.conf` or user config.\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-onnx-asr\",\n    \"ovos-stt-plugin-onnx-asr\": {\n      \"model\": \"nemo-canary-1b-v2\",\n      \"quantization\": \"int8\"\n    }\n  }\n}\n\n\n### Per-language model resolution\n\nThe plugin ships a built-in best-model-per-language registry (`defaults.LANG_DEFAULTS`, ~90 languages \u2014 dedicated fine-tunes from the [OpenVoiceOS/stt-asr-onnx](https://huggingface.co/collections/OpenVoiceOS/stt-asr-onnx) collection, with parakeet-tdt-0.6b-v3 and whisper-base as multilingual coverage). Whisper ONNX exports are supported like any other model. The model for a request's language resolves in this order, trying the full BCP-47 tag before the nearest usable tag at each level:\n\n1. `lang2model` in the plugin config\n2. `ON\u2026"
+      "content": "Configure the plugin in your `mycroft.conf` or user config.\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-onnx-asr\",\n    \"ovos-stt-plugin-onnx-asr\": {\n      \"model\": \"nemo-canary-1b-v2\",\n      \"quantization\": \"int8\"\n    }\n  }\n}\n\n\n### Per-language model resolution\n\nThe plugin ships a built-in best-model-per-language registry (`defaults.LANG_DEFAULTS`, the languages that it lists \u2014 dedicated fine-tunes from the [OpenVoiceOS/stt-asr-onnx](https://huggingface.co/collections/OpenVoiceOS/stt-asr-onnx) collection, with parakeet-tdt-0.6b-v3 and whisper-base as multilingual coverage). Whisper ONNX exports are supported like any other model. The model for a request's language resolves in this order, trying the full BCP-47 tag before the nearest usable tag at each level:\n\n1. `lang2model` in the plugin\u2026"
     }
   ],
   "languages": [],
@@ -51,5 +53,5 @@
   "last_updated": "2026-01-31T18:18:34.239003Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.6.2a2"
+  "pypi_latest": "1.0.0a1"
 }
