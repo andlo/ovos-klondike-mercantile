@@ -210,8 +210,47 @@
   "is_new_repo": false,
   "is_recently_updated": true,
   "compat": {
-    "badge_id": "ovos-skill-math-practice.emkay-voice",
-    "channels": {}
+    "badge_id": "ovos-skill-math-practice.andlo",
+    "channels": {
+      "stable": {
+        "label": "\u2713 loads \u00b7 24/33 golden",
+        "state": "warn",
+        "level": 2,
+        "stop": "stops",
+        "version_tested": "0.0.9",
+        "tested_at": "2026-12-04T04:20:19+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 24,
+          "counted": 33
+        }
+      },
+      "testing": {
+        "label": "\u2713 loads \u00b7 24/33 golden",
+        "state": "warn",
+        "level": 2,
+        "stop": "stops",
+        "version_tested": "0.0.9",
+        "tested_at": "2026-12-04T04:12:02+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 24,
+          "counted": 33
+        }
+      },
+      "alpha": {
+        "label": "\u2713 32/33 golden",
+        "state": "warn",
+        "level": 3,
+        "version_tested": "0.0.9",
+        "tested_at": "2026-12-04T03:35:09+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 32,
+          "counted": 33
+        }
+      }
+    }
   },
   "pypi_latest": "0.1.0a1"
 }

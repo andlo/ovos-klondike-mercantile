@@ -161,8 +161,45 @@
   "is_new_repo": false,
   "is_recently_updated": true,
   "compat": {
-    "badge_id": "ovos-skill-convert.emkay-voice",
-    "channels": {}
+    "badge_id": "ovos-skill-convert.andlo",
+    "channels": {
+      "stable": {
+        "label": "\u2713 8/8 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.0.11",
+        "tested_at": "2026-12-04T04:21:45+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 8,
+          "counted": 8
+        }
+      },
+      "testing": {
+        "label": "\u2713 8/8 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.0.11",
+        "tested_at": "2026-12-04T04:13:12+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 8,
+          "counted": 8
+        }
+      },
+      "alpha": {
+        "label": "\u2713 8/8 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.0.11",
+        "tested_at": "2026-12-04T04:03:02+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 8,
+          "counted": 8
+        }
+      }
+    }
   },
   "pypi_latest": "0.1.0a2"
 }

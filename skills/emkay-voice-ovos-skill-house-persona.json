@@ -1,0 +1,180 @@
+{
+  "id": "emkay-voice-ovos-skill-house-persona",
+  "skill_id": "ovos-skill-house-persona.emkay-voice",
+  "name": "The house's assistant",
+  "description": "When the assistant doesn't know, it asks the house's assistant \u2013 a larger model the house runs. Off until you turn it on; the text of what you asked goes to the house.",
+  "examples": [
+    "Write a short poem about autumn",
+    "What should I cook with leeks and potatoes?",
+    "Explain black holes like I'm ten"
+  ],
+  "tags": [
+    "persona",
+    "llm",
+    "fallback",
+    "house",
+    "emkay"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-persona/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-house-persona",
+  "package_name": "ovos-skill-house-persona",
+  "pypi_version": "0.0.1a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "label_switch",
+      "type": "label",
+      "label": "Turned on and off where the device chooses where to think (peers' borrowing of ovos.persona). The text of what you asked goes to the house."
+    },
+    {
+      "name": "persona",
+      "type": "text",
+      "label": "The house's persona to ask (empty: the first the house has)"
+    }
+  ],
+  "settings": "fields",
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nl-nl",
+    "pt-br",
+    "pt-pt"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "L'assistent de la casa",
+      "description": "Quan l'assistent no ho sap, pregunta a l'assistent de la casa: un model m\u00e9s gran que executa la casa. Desactivat fins que l'activis; el text del que has preguntat s'envia a la casa.",
+      "examples": [
+        "Escriu un poema curt sobre la tardor",
+        "Qu\u00e8 puc cuinar amb porros i patates?",
+        "Explica'm els forats negres com si tingu\u00e9s deu anys"
+      ]
+    },
+    "da-dk": {
+      "name": "Husets assistent",
+      "description": "N\u00e5r assistenten ikke ved det, sp\u00f8rger den husets assistent \u2013 en st\u00f8rre model, huset k\u00f8rer. Sl\u00e5et fra, til du sl\u00e5r den til; teksten af det, du spurgte om, sendes til huset.",
+      "examples": [
+        "Skriv et kort digt om efter\u00e5ret",
+        "Hvad kan jeg lave med porrer og kartofler?",
+        "Forklar sorte huller, som om jeg er ti"
+      ]
+    },
+    "de-de": {
+      "name": "Der Assistent des Hauses",
+      "description": "Wenn der Assistent etwas nicht wei\u00df, fragt er den Assistenten des Hauses \u2013 ein gr\u00f6\u00dferes Modell, das das Haus ausf\u00fchrt. Aus, bis du es einschaltest; der Text deiner Frage geht an das Haus.",
+      "examples": [
+        "Schreib ein kurzes Gedicht \u00fcber den Herbst",
+        "Was kann ich mit Lauch und Kartoffeln kochen?",
+        "Erkl\u00e4r mir schwarze L\u00f6cher, als w\u00e4re ich zehn"
+      ]
+    },
+    "es-es": {
+      "name": "El asistente de la casa",
+      "description": "Cuando el asistente no lo sabe, pregunta al asistente de la casa: un modelo m\u00e1s grande que ejecuta la casa. Desactivado hasta que lo actives; el texto de lo que preguntaste se env\u00eda a la casa.",
+      "examples": [
+        "Escribe un poema corto sobre el oto\u00f1o",
+        "\u00bfQu\u00e9 puedo cocinar con puerros y patatas?",
+        "Expl\u00edcame los agujeros negros como si tuviera diez a\u00f1os"
+      ]
+    },
+    "eu-es": {
+      "name": "Etxeko laguntzailea",
+      "description": "Laguntzaileak ez dakienean, etxeko laguntzaileari galdetzen dio: etxeak exekutatzen duen eredu handiago bati. Itzalita dago piztu arte; galdetu duzunaren testua etxera bidaltzen da.",
+      "examples": [
+        "Idatzi udazkenari buruzko poema labur bat",
+        "Zer prestatu dezaket porru eta patatekin?",
+        "Azaldu zulo beltzak hamar urte izango banitu bezala"
+      ]
+    },
+    "fr-fr": {
+      "name": "L'assistant de la maison",
+      "description": "Quand l'assistant ne sait pas, il demande \u00e0 l'assistant de la maison \u2013 un mod\u00e8le plus grand que la maison fait tourner. D\u00e9sactiv\u00e9 tant que tu ne l'actives pas ; le texte de ta question est envoy\u00e9 \u00e0 la maison.",
+      "examples": [
+        "\u00c9cris un petit po\u00e8me sur l'automne",
+        "Que cuisiner avec des poireaux et des pommes de terre ?",
+        "Explique les trous noirs comme si j'avais dix ans"
+      ]
+    },
+    "gl-es": {
+      "name": "O asistente da casa",
+      "description": "Cando o asistente non o sabe, preg\u00fantalle ao asistente da casa: un modelo m\u00e1is grande que executa a casa. Desactivado ata que o actives; o texto do que preguntaches env\u00edase \u00e1 casa.",
+      "examples": [
+        "Escribe un poema curto sobre o outono",
+        "Que podo coci\u00f1ar con porros e patacas?",
+        "Expl\u00edcame os buratos negros coma se tivese dez anos"
+      ]
+    },
+    "it-it": {
+      "name": "L'assistente della casa",
+      "description": "Quando l'assistente non lo sa, chiede all'assistente della casa: un modello pi\u00f9 grande eseguito dalla casa. Spento finch\u00e9 non lo accendi; il testo della tua domanda viene inviato alla casa.",
+      "examples": [
+        "Scrivi una breve poesia sull'autunno",
+        "Cosa posso cucinare con porri e patate?",
+        "Spiegami i buchi neri come se avessi dieci anni"
+      ]
+    },
+    "nl-nl": {
+      "name": "De assistent van het huis",
+      "description": "Als de assistent het niet weet, vraagt hij het aan de assistent van het huis \u2013 een groter model dat het huis draait. Uit totdat je het aanzet; de tekst van je vraag gaat naar het huis.",
+      "examples": [
+        "Schrijf een kort gedicht over de herfst",
+        "Wat kan ik koken met prei en aardappelen?",
+        "Leg zwarte gaten uit alsof ik tien ben"
+      ]
+    },
+    "pt-br": {
+      "name": "O assistente da casa",
+      "description": "Quando o assistente n\u00e3o sabe, ele pergunta ao assistente da casa \u2013 um modelo maior que a casa executa. Desligado at\u00e9 voc\u00ea ligar; o texto do que voc\u00ea perguntou \u00e9 enviado para a casa.",
+      "examples": [
+        "Escreva um poema curto sobre o outono",
+        "O que posso cozinhar com alho-por\u00f3 e batatas?",
+        "Me explique buracos negros como se eu tivesse dez anos"
+      ]
+    },
+    "pt-pt": {
+      "name": "O assistente da casa",
+      "description": "Quando o assistente n\u00e3o sabe, pergunta ao assistente da casa \u2013 um modelo maior que a casa executa. Desligado at\u00e9 o ligares; o texto do que perguntaste \u00e9 enviado para a casa.",
+      "examples": [
+        "Escreve um pequeno poema sobre o outono",
+        "O que posso cozinhar com alho-franc\u00eas e batatas?",
+        "Explica-me os buracos negros como se eu tivesse dez anos"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-04T09:40:37Z",
+  "last_updated": "2026-12-04T11:36:53.029968Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.0.1a1",
+  "compat": {
+    "badge_id": "ovos-skill-house-persona.emkay-voice",
+    "channels": {}
+  }
+}

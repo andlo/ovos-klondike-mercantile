@@ -220,7 +220,32 @@
   "is_recently_updated": false,
   "compat": {
     "badge_id": "ovos-skill-dance-teacher.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a12",
+        "tested_at": "2026-12-04T04:18:29+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a12",
+        "tested_at": "2026-12-04T04:12:07+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a12",
+        "tested_at": "2026-12-04T03:34:04+00:00",
+        "channel_pinned": false
+      }
+    }
   },
   "pypi_latest": "0.1.0a12"
 }

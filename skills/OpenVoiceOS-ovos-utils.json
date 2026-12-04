@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-utils",
   "skill_id": null,
   "name": "ovos-utils",
-  "description": "`ovos-utils` is a shared utility library for the OpenVoiceOS ecosystem. It provides",
+  "description": "covers: what ovos-utils is, how to install it, and where each topic is documented",
   "examples": [],
   "tags": [
     "core",
@@ -32,10 +32,12 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-utils"
+      "content": "Python 3.9 or later.\n\nuv pip install --prerelease=allow ovos-utils"
     }
   ],
   "languages": [],

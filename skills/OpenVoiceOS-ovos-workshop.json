@@ -22,7 +22,7 @@
   "type_group": "Tool",
   "stars": 7,
   "forks": 18,
-  "open_issues": 31,
+  "open_issues": 35,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -30,6 +30,8 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -37,7 +39,7 @@
     },
     {
       "heading": "Configuration",
-      "content": "Key settings a skill can accept in its `settings.json`:\n\n| Key | Default | Description |\n|-----|---------|-------------|\n| `ask_yesno_plugin` | `ovos-solver-yes-no-plugin` | YesNoEngine plugin used by `ask_yesno()` |\n| `ask_selection_plugin` | `ovos-option-matcher-fuzzy-plugin` | OptionMatcherEngine plugin used by `ask_selection()` |\n\nBoth keys can also be set system-wide under the `skills` block in `mycroft.conf`."
+      "content": "Key settings a skill can accept in its `settings.json`:\n\n| Key | Default | Description |\n|-----|---------|-------------|\n| `ask_yesno_plugin` | `ovos-yes-no-plugin` | YesNoEngine plugin used by `ask_yesno()` |\n| `ask_selection_plugin` | `ovos-option-matcher-fuzzy-plugin` | OptionMatcherEngine plugin used by `ask_selection()` |\n\nBoth keys can also be set system-wide under the `skills` block in `mycroft.conf`."
     }
   ],
   "languages": [
