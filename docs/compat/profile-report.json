@@ -1,10 +1,10 @@
 {
  "schema": "ovos-profile-report/1",
- "generated_at": "2026-12-04T05:49:51+00:00",
+ "generated_at": "2026-12-05T13:38:58+00:00",
  "channels": {
   "stable": {
    "run_at": "2026-12-04T05:49:51+00:00",
-   "klondike_run_at": "2026-12-04T05:49:51+00:00",
+   "klondike_run_at": "2026-12-05T13:38:58+00:00",
    "pipeline_not_loaded": [],
    "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-stable.txt",
    "profiles": [
@@ -710,7 +710,7 @@
         }
        },
        "klondike": {
-        "hit": 6,
+        "hit": 4,
         "counted": 6
        },
        "gold": false,
@@ -1056,8 +1056,8 @@
    ]
   },
   "testing": {
-   "run_at": "2026-12-04T05:49:51+00:00",
-   "klondike_run_at": "2026-12-04T05:49:51+00:00",
+   "run_at": "2026-12-05T13:38:58+00:00",
+   "klondike_run_at": "2026-12-05T13:38:58+00:00",
    "pipeline_not_loaded": [
     "ovos-m2v-pipeline-high"
    ],
@@ -2124,8 +2124,8 @@
    ]
   },
   "alpha": {
-   "run_at": "2026-12-04T05:49:51+00:00",
-   "klondike_run_at": "2026-12-04T05:49:51+00:00",
+   "run_at": "2026-12-05T13:38:58+00:00",
+   "klondike_run_at": "2026-12-05T13:38:58+00:00",
    "pipeline_not_loaded": [],
    "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt",
    "profiles": [
@@ -2143,13 +2143,13 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.6.8a1",
-       "tested_at": "2026-12-04T03:34:58+00:00",
+       "tested_at": "2026-12-05T11:10:04+00:00",
        "golden": null,
        "klondike": null,
-       "gold": false,
+       "gold": true,
        "pipeline_route": {
         "measured": true,
-        "reaches": 0,
+        "reaches": 1,
         "takes": 0
        }
       },
@@ -2160,8 +2160,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "1.1.20a1",
-       "tested_at": "2026-12-04T03:35:11+00:00",
+       "version": "1.1.21a1",
+       "tested_at": "2026-12-05T11:10:22+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2178,8 +2178,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "3.7.11a2",
-       "tested_at": "2026-12-04T03:35:18+00:00",
+       "version": "3.7.12a1",
+       "tested_at": "2026-12-05T11:10:30+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2228,15 +2228,15 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.38.1a6",
-       "tested_at": "2026-12-04T04:04:43+00:00",
+       "version": "0.38.2a1",
+       "tested_at": "2026-12-05T11:42:43+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 24,
-        "takes": 2,
+        "reaches": 18,
+        "takes": 5,
         "examples": [
          {
           "from": "OpenVoiceOS-ovos-skill-alerts",
@@ -2245,28 +2245,28 @@
           "utterance": "change my 8 am alarm to 9"
          },
          {
+          "from": "emkay-voice-ovos-skill-geography",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-date-time.openvoiceos",
+          "utterance": "what do you know about France"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-geometry",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-hello-world.openvoiceos",
+          "utterance": "what is a angle"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-geometry",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-hello-world.openvoiceos",
+          "utterance": "what is hypotenuse"
+         },
+         {
           "from": "OpenVoiceOS-ovos-skill-wallpapers",
           "kind": "wrong_intent",
           "taken_by": "skill-ovos-wallpapers.openvoiceos",
           "utterance": "change wall paper about something"
-         },
-         {
-          "from": "OpenVoiceOS-ovos-skill-wallpapers",
-          "kind": "wrong_intent",
-          "taken_by": "skill-ovos-wallpapers.openvoiceos",
-          "utterance": "change wall paper for something"
-         },
-         {
-          "from": "OpenVoiceOS-ovos-skill-wallpapers",
-          "kind": "wrong_intent",
-          "taken_by": "skill-ovos-wallpapers.openvoiceos",
-          "utterance": "change wall paper to something"
-         },
-         {
-          "from": "OpenVoiceOS-ovos-skill-wallpapers",
-          "kind": "wrong_intent",
-          "taken_by": "skill-ovos-wallpapers.openvoiceos",
-          "utterance": "change wall paper with something"
          }
         ]
        }
@@ -2279,7 +2279,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.5.8a1",
-       "tested_at": "2026-12-04T03:54:27+00:00",
+       "tested_at": "2026-12-05T11:11:48+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2329,14 +2329,28 @@
        "label": "✓ loads",
        "level": 2,
        "version": "2.3.3a1",
-       "tested_at": "2026-12-04T03:54:34+00:00",
+       "tested_at": "2026-12-05T11:11:57+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 262,
-        "takes": 6
+        "reaches": 361,
+        "takes": 17,
+        "examples": [
+         {
+          "from": "emkay-voice-ovos-skill-math-practice",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-count.openvoiceos",
+          "utterance": "count to 7"
+         },
+         {
+          "from": "OpenVoiceOS-ovos-skill-screenshot",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-date-time.openvoiceos",
+          "utterance": "grab a screenshot in 5 seconds"
+         }
+        ]
        }
       },
       {
@@ -2346,8 +2360,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.9.0a36",
-       "tested_at": "2026-12-04T04:04:51+00:00",
+       "version": "0.9.3a1",
+       "tested_at": "2026-12-05T11:42:53+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2396,8 +2410,8 @@
        "state": "warn",
        "label": "✓ 52/55 golden",
        "level": 3,
-       "version": "0.13.4a1",
-       "tested_at": "2026-12-04T03:34:54+00:00",
+       "version": "0.13.5a1",
+       "tested_at": "2026-12-05T11:09:30+00:00",
        "golden": {
         "hit": 52,
         "counted": 55,
@@ -2425,7 +2439,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.2a7",
-       "tested_at": "2026-12-04T03:34:32+00:00",
+       "tested_at": "2026-12-05T11:09:27+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2438,7 +2452,7 @@
        "label": "needs device",
        "level": 1,
        "version": "0.9.4a1",
-       "tested_at": "2026-12-04T03:35:10+00:00",
+       "tested_at": "2026-12-05T11:09:39+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2450,8 +2464,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.7.3a1",
-       "tested_at": "2026-12-04T03:54:51+00:00",
+       "version": "0.7.3a2",
+       "tested_at": "2026-12-05T11:34:41+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2463,8 +2477,8 @@
        "state": "warn",
        "label": "✓ 4/5 golden",
        "level": 3,
-       "version": "1.13.0a2",
-       "tested_at": "2026-12-04T03:34:13+00:00",
+       "version": "1.13.2a1",
+       "tested_at": "2026-12-05T11:09:31+00:00",
        "golden": {
         "hit": 4,
         "counted": 5,
@@ -2479,10 +2493,10 @@
         }
        },
        "klondike": {
-        "hit": 4,
-        "counted": 5
+        "hit": 3,
+        "counted": 4
        },
-       "gold": true
+       "gold": false
       },
       {
        "runtime_id": "ovos-skill-ddg.openvoiceos",
@@ -2491,8 +2505,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.6.0a4",
-       "tested_at": "2026-12-04T03:56:46+00:00",
+       "version": "0.7.0a1",
+       "tested_at": "2026-12-05T11:36:08+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2505,7 +2519,7 @@
        "label": "✓ 2/2 golden",
        "level": 3,
        "version": "0.5.1a2",
-       "tested_at": "2026-12-04T04:01:23+00:00",
+       "tested_at": "2026-12-05T11:40:22+00:00",
        "golden": {
         "hit": 2,
         "counted": 2,
@@ -2533,7 +2547,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.0a6",
-       "tested_at": "2026-12-04T03:35:55+00:00",
+       "tested_at": "2026-12-05T11:11:38+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2546,7 +2560,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.3.2a1",
-       "tested_at": "2026-12-04T03:58:16+00:00",
+       "tested_at": "2026-12-05T11:36:18+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2559,7 +2573,7 @@
        "label": "✓ 4/4 golden",
        "level": 3,
        "version": "0.6.0a2",
-       "tested_at": "2026-12-04T03:58:29+00:00",
+       "tested_at": "2026-12-05T11:36:26+00:00",
        "golden": {
         "hit": 4,
         "counted": 4,
@@ -2591,7 +2605,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.9.0a6",
-       "tested_at": "2026-12-04T03:35:45+00:00",
+       "tested_at": "2026-12-05T11:11:26+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2604,7 +2618,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.12.3a1",
-       "tested_at": "2026-12-04T03:34:25+00:00",
+       "tested_at": "2026-12-05T11:10:18+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2617,7 +2631,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.11.1a3",
-       "tested_at": "2026-12-04T03:58:43+00:00",
+       "tested_at": "2026-12-05T11:39:39+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2630,7 +2644,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.1.0a1",
-       "tested_at": "2026-12-04T03:34:19+00:00",
+       "tested_at": "2026-12-05T11:09:12+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2643,7 +2657,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "2.0.2a8",
-       "tested_at": "2026-12-04T04:01:00+00:00",
+       "tested_at": "2026-12-05T11:38:39+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2656,7 +2670,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.10.0a8",
-       "tested_at": "2026-12-04T04:03:29+00:00",
+       "tested_at": "2026-12-05T11:39:55+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2669,7 +2683,7 @@
        "label": "✓ 10/10 golden",
        "level": 3,
        "version": "0.13.2a2",
-       "tested_at": "2026-12-04T04:01:05+00:00",
+       "tested_at": "2026-12-05T11:40:05+00:00",
        "golden": {
         "hit": 10,
         "counted": 10,
@@ -2677,11 +2691,11 @@
          "en-US"
         ],
         "by_lang": {
-         "da-DK": {
+         "ca-ES": {
           "counted": 3,
           "hit": 3
          },
-         "de-DE": {
+         "da-DK": {
           "counted": 3,
           "hit": 3
          },
@@ -2704,8 +2718,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.12.5a1",
-       "tested_at": "2026-12-04T04:02:49+00:00",
+       "version": "0.13.0a1",
+       "tested_at": "2026-12-05T11:42:25+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2717,8 +2731,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "1.5.9a3",
-       "tested_at": "2026-12-04T04:03:51+00:00",
+       "version": "1.5.9a5",
+       "tested_at": "2026-12-05T11:44:03+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2731,7 +2745,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.3a3",
-       "tested_at": "2026-12-04T04:12:34+00:00",
+       "tested_at": "2026-12-05T11:43:03+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2740,25 +2754,29 @@
        "runtime_id": "ovos-skill-wikipedia.openvoiceos",
        "store_id": "OpenVoiceOS-ovos-skill-wikipedia",
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ 10/11 golden",
+       "state": "pass",
+       "label": "✓ 11/11 golden",
        "level": 3,
        "version": "0.19.1a1",
-       "tested_at": "2026-12-04T03:58:02+00:00",
+       "tested_at": "2026-12-05T11:39:05+00:00",
        "golden": {
-        "hit": 10,
+        "hit": 11,
         "counted": 11,
         "langs": [
          "en-US"
         ],
         "by_lang": {
+         "ca-ES": {
+          "counted": 5,
+          "hit": 4
+         },
          "da-DK": {
           "counted": 5,
-          "hit": 2
+          "hit": 4
          },
          "en-US": {
           "counted": 11,
-          "hit": 10
+          "hit": 11
          }
         }
        },
@@ -2776,7 +2794,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.13.0a2",
-       "tested_at": "2026-12-04T03:58:18+00:00",
+       "tested_at": "2026-12-05T11:39:19+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2819,7 +2837,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.27.0a1",
-       "tested_at": "2026-12-04T03:34:38+00:00",
+       "tested_at": "2026-12-05T11:09:23+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2833,7 +2851,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.2.16a1",
-       "tested_at": "2026-12-04T04:04:58+00:00",
+       "tested_at": "2026-12-05T11:43:03+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2847,7 +2865,7 @@
        "label": "✗ doesn't load",
        "level": 1,
        "version": "0.4.10a4",
-       "tested_at": "2026-12-04T04:05:07+00:00",
+       "tested_at": "2026-12-05T11:43:13+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2861,7 +2879,7 @@
        "label": "✗ doesn't load",
        "level": 1,
        "version": "0.1.6a8",
-       "tested_at": "2026-12-04T04:05:14+00:00",
+       "tested_at": "2026-12-05T11:42:44+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2875,7 +2893,7 @@
        "label": "✗ doesn't load",
        "level": 1,
        "version": "0.1.6a9",
-       "tested_at": "2026-12-04T04:05:21+00:00",
+       "tested_at": "2026-12-05T11:42:53+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2889,7 +2907,7 @@
        "label": "✗ doesn't load",
        "level": 1,
        "version": "0.1.10a3",
-       "tested_at": "2026-12-04T04:05:28+00:00",
+       "tested_at": "2026-12-05T11:43:29+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2932,14 +2950,28 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.3.2",
-       "tested_at": "2026-12-04T03:36:15+00:00",
+       "tested_at": "2026-12-05T11:11:04+00:00",
        "golden": null,
        "klondike": null,
-       "gold": true,
+       "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 17,
-        "takes": 0
+        "reaches": 15,
+        "takes": 2,
+        "examples": [
+         {
+          "from": "emkay-voice-ovos-skill-arxiv-papers",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "read me a paper from arxiv"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-arxiv-papers",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "read me a research paper from the arxiv"
+         }
+        ]
        },
        "in_profile": true
       },
@@ -3016,7 +3048,7 @@
        "label": "✓ 4/5 golden · stops",
        "level": 3,
        "version": "0.0.5",
-       "tested_at": "2026-12-04T03:35:20+00:00",
+       "tested_at": "2026-12-05T11:09:59+00:00",
        "golden": {
         "hit": 4,
         "counted": 5,
@@ -3024,6 +3056,10 @@
          "en-US"
         ],
         "by_lang": {
+         "da-DK": {
+          "counted": 5,
+          "hit": 4
+         },
          "en-US": {
           "counted": 5,
           "hit": 4
@@ -3059,7 +3095,7 @@
        "label": "✓ 6/6 golden",
        "level": 3,
        "version": "0.0.2",
-       "tested_at": "2026-12-04T03:33:56+00:00",
+       "tested_at": "2026-12-05T11:09:14+00:00",
        "golden": {
         "hit": 6,
         "counted": 6,
@@ -3093,7 +3129,7 @@
        "label": "✓ 2/2 golden · stops",
        "level": 3,
        "version": "0.1.8",
-       "tested_at": "2026-12-04T03:34:50+00:00",
+       "tested_at": "2026-12-05T11:09:56+00:00",
        "golden": {
         "hit": 2,
         "counted": 2,
@@ -3123,7 +3159,7 @@
        "label": "✓ loads · 0/6 golden",
        "level": 2,
        "version": "0.0.4",
-       "tested_at": "2026-12-04T03:59:05+00:00",
+       "tested_at": "2026-12-05T11:39:39+00:00",
        "golden": {
         "hit": 0,
         "counted": 6,
@@ -3157,7 +3193,7 @@
        "label": "✓ 3/3 golden",
        "level": 3,
        "version": "0.0.3",
-       "tested_at": "2026-12-04T04:03:18+00:00",
+       "tested_at": "2026-12-05T11:39:46+00:00",
        "golden": {
         "hit": 3,
         "counted": 3,
@@ -3191,7 +3227,7 @@
        "label": "✓ 6/6 golden",
        "level": 3,
        "version": "0.0.4",
-       "tested_at": "2026-12-04T04:02:53+00:00",
+       "tested_at": "2026-12-05T11:41:52+00:00",
        "golden": {
         "hit": 6,
         "counted": 6,
@@ -3225,7 +3261,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.4a1",
-       "tested_at": "2026-12-04T03:35:59+00:00",
+       "tested_at": "2026-12-05T11:10:49+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3239,8 +3275,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.8.3a2",
-       "tested_at": "2026-12-04T03:33:51+00:00",
+       "version": "0.9.0a1",
+       "tested_at": "2026-12-05T11:09:03+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3255,7 +3291,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.10.4a1",
-       "tested_at": "2026-12-04T04:01:49+00:00",
+       "tested_at": "2026-12-05T11:40:37+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3270,7 +3306,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.2.5",
-       "tested_at": "2026-12-04T03:59:25+00:00",
+       "tested_at": "2026-12-05T11:39:59+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3285,7 +3321,7 @@
        "label": "✓ 1/1 golden",
        "level": 3,
        "version": "0.8.1a1",
-       "tested_at": "2026-12-04T03:34:39+00:00",
+       "tested_at": "2026-12-05T11:10:30+00:00",
        "golden": {
         "hit": 1,
         "counted": 1,
@@ -3311,11 +3347,11 @@
        "runtime_id": "ovos-skill-laugh.openvoiceos",
        "store_id": "OpenVoiceOS-ovos-skill-laugh",
        "kind": "skill",
-       "state": "warn",
-       "label": "✓ loads · 14/17 langs",
+       "state": "pass",
+       "label": "✓ loads",
        "level": 2,
-       "version": "2.0.0a7",
-       "tested_at": "2026-12-04T03:58:53+00:00",
+       "version": "2.1.1a1",
+       "tested_at": "2026-12-05T11:36:43+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3330,7 +3366,7 @@
        "label": "✓ 96/96 golden",
        "level": 3,
        "version": "0.7.4a1",
-       "tested_at": "2026-12-04T03:33:43+00:00",
+       "tested_at": "2026-12-05T11:09:08+00:00",
        "golden": {
         "hit": 96,
         "counted": 96,
@@ -3364,7 +3400,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.6.3a1",
-       "tested_at": "2026-12-04T03:34:28+00:00",
+       "tested_at": "2026-12-05T11:09:29+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3378,7 +3414,7 @@
        "state": "fail",
        "label": "✗ doesn't install",
        "level": 0,
-       "tested_at": "2026-12-04T04:00:55+00:00",
+       "tested_at": "2026-12-05T11:38:38+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3392,8 +3428,8 @@
        "state": "warn",
        "label": "✓ loads · 7/10 golden",
        "level": 2,
-       "version": "0.8.0a2",
-       "tested_at": "2026-12-04T04:12:50+00:00",
+       "version": "0.8.0a3",
+       "tested_at": "2026-12-05T11:42:31+00:00",
        "golden": {
         "hit": 7,
         "counted": 10,
@@ -3401,6 +3437,10 @@
          "en-US"
         ],
         "by_lang": {
+         "da-DK": {
+          "counted": 9,
+          "hit": 6
+         },
          "en-US": {
           "counted": 10,
           "hit": 7
@@ -3423,7 +3463,7 @@
        "label": "✓ 5/5 golden",
        "level": 3,
        "version": "0.15.0a1",
-       "tested_at": "2026-12-04T03:58:31+00:00",
+       "tested_at": "2026-12-05T11:39:30+00:00",
        "golden": {
         "hit": 5,
         "counted": 5,
@@ -3453,7 +3493,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.4.8",
-       "tested_at": "2026-12-04T04:01:33+00:00",
+       "tested_at": "2026-12-05T11:40:14+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3470,7 +3510,7 @@
       "untested": 0,
       "not_in_store": 6,
       "routes": 8,
-      "gold": 8
+      "gold": 7
      },
      "cumulative": {
       "total": 59,
@@ -3481,7 +3521,7 @@
       "untested": 0,
       "not_in_store": 6,
       "routes": 14,
-      "gold": 14
+      "gold": 13
      }
     }
    ]
