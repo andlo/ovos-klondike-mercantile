@@ -19,7 +19,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-365tomorrows-stories",
   "package_name": "ovos-skill-365tomorrows-stories",
-  "pypi_version": "0.1.8",
+  "pypi_version": "0.2.0",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -142,19 +142,18 @@
         }
       },
       "alpha": {
-        "label": "\u2713 2/2 golden \u00b7 stops",
-        "state": "pass",
-        "level": 3,
-        "stop": "stops",
+        "label": "\u2713 loads \u00b7 0/2 golden",
+        "state": "warn",
+        "level": 2,
         "version_tested": "0.1.8",
-        "tested_at": "2026-12-04T03:34:29+00:00",
+        "tested_at": "2026-12-05T11:09:11+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 2,
+          "hit": 0,
           "counted": 2
         }
       }
     }
   },
-  "pypi_latest": "0.2.0a1"
+  "pypi_latest": "0.2.0"
 }

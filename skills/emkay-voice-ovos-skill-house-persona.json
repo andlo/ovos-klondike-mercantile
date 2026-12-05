@@ -175,6 +175,31 @@
   "pypi_latest": "0.0.1a1",
   "compat": {
     "badge_id": "ovos-skill-house-persona.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.0.1a1",
+        "tested_at": "2026-12-05T11:55:42+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.0.1a1",
+        "tested_at": "2026-12-05T11:45:23+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.0.1a1",
+        "tested_at": "2026-12-05T11:40:28+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

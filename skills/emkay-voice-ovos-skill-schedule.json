@@ -18,7 +18,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-schedule",
   "package_name": "ovos-skill-schedule",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0",
   "license": "NOASSERTION",
   "archived": false,
   "author": "emkay-voice",
@@ -158,9 +158,42 @@
   "last_updated": "2026-12-04T18:17:46.419266Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
+  "pypi_latest": "0.1.0",
   "compat": {
-    "badge_id": "emkay-voice-ovos-skill-schedule",
-    "channels": {}
+    "badge_id": "ovos-skill-schedule.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a1",
+        "tested_at": "2026-12-05T11:55:24+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 3/3 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.0a1",
+        "tested_at": "2026-12-05T11:45:09+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 3,
+          "counted": 3
+        }
+      },
+      "alpha": {
+        "label": "\u2713 3/3 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.0a1",
+        "tested_at": "2026-12-05T11:38:47+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 3,
+          "counted": 3
+        }
+      }
+    }
   }
 }

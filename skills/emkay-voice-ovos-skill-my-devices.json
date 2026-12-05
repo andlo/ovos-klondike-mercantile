@@ -19,7 +19,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-my-devices",
   "package_name": "ovos-skill-my-devices",
-  "pypi_version": "0.0.1a1",
+  "pypi_version": "0.1.0",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -159,9 +159,34 @@
   "last_updated": "2026-12-03T13:23:51.628038Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a1",
+  "pypi_latest": "0.1.0",
   "compat": {
     "badge_id": "ovos-skill-my-devices.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.0.1a1",
+        "tested_at": "2026-12-05T11:54:29+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.0.1a1",
+        "tested_at": "2026-12-05T11:44:24+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.0.1a1",
+        "tested_at": "2026-12-05T11:10:06+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }
