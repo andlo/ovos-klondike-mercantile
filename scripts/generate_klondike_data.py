@@ -1067,12 +1067,18 @@ def raw_url(full_name, branch, path):
     return f"https://raw.githubusercontent.com/{full_name}/{branch}/{quote(path)}"
 
 
-def icon_from_readme(readme_text):
-    """(url, card_color) from a Mycroft-style README header icon, or (None, None)."""
+def icon_from_readme(readme_text, full_name=None, branch="main"):
+    """(url, card_color) from a Mycroft-style README header icon, or (None, None).
+    A path relative to the repo (<img src='icon.png' card_color=...>, as
+    emkay-voice's READMEs have it) is made a raw GitHub URL when the repo is
+    known."""
     head = "\n".join((readme_text or "").splitlines()[:8])
     for tag in README_IMG.findall(head):
         attrs = {m.group(1).lower(): next(g for g in m.groups()[1:] if g is not None) for m in IMG_ATTR.finditer(tag)}
         src = attrs.get("src", "")
+        if (full_name and src and not src.startswith(("http://", "https://", "data:", "/", "#"))
+                and ".." not in src and ":" not in src.split("/")[0]):
+            src = raw_url(full_name, branch, src)
         if not src.startswith("http") or NOT_ICON_URL.search(src) or not ICON_IMAGE.search(src.split("?")[0]):
             continue
         color = attrs.get("card_color")
@@ -1161,7 +1167,7 @@ def resolve_icon(full_name, branch, declared, readme_text, tree_lookup=None):
             return normalize_icon_url(declared), "skill.json", None
         if declared and not declared.startswith(("data:", "/")) and ".." not in declared:
             return raw_url(full_name, branch, declared), "skill.json", None
-    url, color = icon_from_readme(readme_text)
+    url, color = icon_from_readme(readme_text, full_name, branch)
     if url:
         return normalize_icon_url(url), "readme", color
     url = tree_lookup(full_name, branch)

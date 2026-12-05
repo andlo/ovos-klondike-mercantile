@@ -33,6 +33,15 @@ check("badges are never icons", g.icon_from_readme(badges) == (None, None))
 check("a bad colour is dropped",
       g.icon_from_readme("<img src='https://x.org/logo.png' card_color='red;background:url(x)'>") == ("https://x.org/logo.png", None))
 
+relative = "# <img src='icon.png' card_color='#0058A3' width='50' height='50' style='vertical-align:bottom'/> x\n"
+check("a relative README header icon becomes a raw URL, with its colour",
+      g.resolve_icon(REPO, "main", None, relative, no_tree)
+      == ("https://raw.githubusercontent.com/andlo/ovos-skill-x/main/icon.png", "readme", "#0058A3"))
+check("without the repo a relative README icon is not guessed",
+      g.icon_from_readme(relative) == (None, None))
+check("a path out of the repo is never taken",
+      g.icon_from_readme("<img src='../x/icon.png' card_color='#000000'>", REPO) == (None, None))
+
 top = {"res", "ovos_skill_x"}
 check("icon.png at the root", g.icon_score("icon.png", top) is not None)
 check("logo beats a deeper icon", g.icon_score("logo.svg", top) > g.icon_score("res/icon/stop.svg", top))
