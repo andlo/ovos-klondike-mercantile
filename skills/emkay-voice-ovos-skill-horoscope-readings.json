@@ -37,6 +37,8 @@
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -50,8 +52,10 @@
     "es-es",
     "fr-fr",
     "it-it",
+    "nb-no",
     "nl-nl",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "da-dk": {
@@ -78,6 +82,14 @@
       "name": "Oroscopo (fornitore)",
       "description": "Legge ad alta voce l'oroscopo zodiacale del giorno. Fornitore per ovos-common-reading-pipeline-plugin. Nessuna interfaccia vocale autonoma."
     },
+    "nb-no": {
+      "name": "Horoskop (leverand\u00f8r)",
+      "description": "Leser dagens horoskop for stjernetegnene h\u00f8yt. Leverand\u00f8r til ovos-common-reading-pipeline-plugin. Ingen egen stemmegrensesnitt.",
+      "examples": [
+        "Les horoskopet for l\u00f8ven",
+        "Les v\u00e6rens horoskop"
+      ]
+    },
     "nl-nl": {
       "name": "Horoscoop (aanbieder)",
       "description": "Leest de dagelijkse sterrenbeeldhoroscoop hardop voor. Aanbieder voor ovos-common-reading-pipeline-plugin. Geen zelfstandige spraakinterface."
@@ -85,13 +97,22 @@
     "pt-pt": {
       "name": "Hor\u00f3scopo (fornecedor)",
       "description": "L\u00ea em voz alta o hor\u00f3scopo di\u00e1rio do zod\u00edaco. Fornecedor para ovos-common-reading-pipeline-plugin. Sem interface de voz aut\u00f3noma."
+    },
+    "sv-se": {
+      "name": "Horoskop (leverant\u00f6r)",
+      "description": "L\u00e4ser upp dagens horoskop f\u00f6r stj\u00e4rntecknen. Leverant\u00f6r till ovos-common-reading-pipeline-plugin. Inget eget r\u00f6stgr\u00e4nssnitt.",
+      "examples": [
+        "L\u00e4s horoskopet f\u00f6r lejonet",
+        "L\u00e4s v\u00e4duren horoskop"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-07-22T15:31:53Z",
-  "last_updated": "2026-10-01T10:34:03.656014Z",
+  "last_updated": "2026-12-05T23:14:18.428452Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.2.1",
   "compat": {
     "badge_id": "ovos-skill-horoscope-readings.andlo",
     "channels": {
@@ -132,6 +153,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.2.1"
+  }
 }

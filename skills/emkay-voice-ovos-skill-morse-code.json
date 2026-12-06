@@ -35,6 +35,8 @@
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Install",
@@ -43,7 +45,9 @@
   ],
   "languages": [
     "da-dk",
-    "en-us"
+    "en-us",
+    "nb-no",
+    "sv-se"
   ],
   "locale_content": {
     "da-dk": {
@@ -53,13 +57,30 @@
         "hvordan siger man SOS p\u00e5 morse",
         "spil hello world p\u00e5 morse"
       ]
+    },
+    "nb-no": {
+      "name": "Morsekode",
+      "description": "Koder tekst til morsekode, spilt som genererte pip. Helt offline, ingenting tas opp.",
+      "examples": [
+        "hvordan sier man SOS p\u00e5 morse",
+        "spill hello world p\u00e5 morse"
+      ]
+    },
+    "sv-se": {
+      "name": "Morsekod",
+      "description": "Kodar text till morsekod, spelad som genererade pip. Helt offline, inget spelas in.",
+      "examples": [
+        "hur s\u00e4ger man SOS p\u00e5 morse",
+        "spela hello world p\u00e5 morse"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T17:15:18Z",
-  "last_updated": "2026-11-22T11:36:14.667571Z",
+  "last_updated": "2026-12-05T23:14:29.707455Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.2.2",
   "compat": {
     "badge_id": "ovos-skill-morse-code.emkay-voice",
     "channels": {
@@ -96,6 +117,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.2.2"
+  }
 }

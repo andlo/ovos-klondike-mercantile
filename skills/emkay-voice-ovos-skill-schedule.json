@@ -13,9 +13,9 @@
     "timetable"
   ],
   "category": "Other",
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-schedule/main/icon.svg",
-  "icon_source": "repo",
-  "icon_color": null,
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-schedule/main/icon.png",
+  "icon_source": "readme",
+  "icon_color": "#8D6E63",
   "source": "https://github.com/emkay-voice/ovos-skill-schedule",
   "package_name": "ovos-skill-schedule",
   "pypi_version": "0.1.1",
@@ -48,9 +48,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -125,6 +127,15 @@
         "Quando finisce la mamma sabato?"
       ]
     },
+    "nb-no": {
+      "name": "Timeplaner",
+      "description": "Timeplaner med stemmen: skoleuka, vakter, trening. Hva har Emil i morgen, n\u00e5r begynner han, n\u00e5r har han fri.",
+      "examples": [
+        "Hva har Emil i morgen?",
+        "N\u00e5r begynner Emil p\u00e5 mandag?",
+        "N\u00e5r har mamma fri p\u00e5 l\u00f8rdag?"
+      ]
+    },
     "nl-nl": {
       "name": "Roosters",
       "description": "Roosters met je stem: de schoolweek, diensten, training. Wat heeft Emil morgen, hoe laat begint hij, wanneer is hij klaar.",
@@ -151,12 +162,21 @@
         "A que horas come\u00e7a o Emil na segunda?",
         "Quando acaba a m\u00e3e no s\u00e1bado?"
       ]
+    },
+    "sv-se": {
+      "name": "Scheman",
+      "description": "Scheman med r\u00f6sten: skolveckan, arbetspass, tr\u00e4ning. Vad har Emil i morgon, n\u00e4r b\u00f6rjar han, n\u00e4r slutar han.",
+      "examples": [
+        "Vad har Emil i morgon?",
+        "N\u00e4r b\u00f6rjar Emil p\u00e5 m\u00e5ndag?",
+        "N\u00e4r slutar mamma p\u00e5 l\u00f6rdag?"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-04T18:10:55Z",
-  "last_updated": "2026-12-04T18:17:46.419266Z",
-  "is_new_repo": false,
+  "last_updated": "2026-12-05T23:14:04.011074Z",
+  "is_new_repo": true,
   "is_recently_updated": false,
   "pypi_latest": "0.1.1",
   "compat": {

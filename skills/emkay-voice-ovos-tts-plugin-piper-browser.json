@@ -17,9 +17,9 @@
     "webassembly"
   ],
   "category": "Other",
-  "icon": null,
-  "icon_source": null,
-  "icon_color": null,
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tts-plugin-piper-browser/main/icon.png",
+  "icon_source": "readme",
+  "icon_color": "#000000",
   "source": "https://github.com/emkay-voice/ovos-tts-plugin-piper-browser",
   "package_name": "ovos-tts-plugin-piper-browser",
   "pypi_version": "0.1.1",
@@ -39,10 +39,12 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": "page",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Config",
-      "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan and Basque. English is\n`en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and\nMycroft's before it.\n\nThe first time, the voice downloads (tens of MB) and the plugin fails that\nsentence so `fallback_module` says it. With `\"wait_for_download\": true` it\nwaits for the voice instead; for when there is no network to fall back on\n(Emkay's \"local only\" mode sets it).\n\nIn the [control panel](https://github\u2026"
+      "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan, Basque, Swedish and Norwegian\nBokm\u00e5l. English is\n`en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and\nMycroft's before it.\n\nThe first time, the voice downloads (tens of MB) and the plugin fails that\nsentence so `fallback_module` says it. With `\"wait_for_download\": true` it\nwaits for the voice instead; for when there is no network to fall back on\n(Emkay's \"local only\" mode sets it).\n\n**Slower o\u2026"
     }
   ],
   "languages": [
@@ -55,15 +57,17 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-16T13:28:15Z",
-  "last_updated": "2026-11-22T20:29:22.404581Z",
+  "last_updated": "2026-12-05T23:10:40.807705Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
   "pypi_latest": "0.1.1"
 }

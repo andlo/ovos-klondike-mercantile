@@ -14,9 +14,9 @@
     "todo"
   ],
   "category": "Other",
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-lists/main/icon.svg",
-  "icon_source": "repo",
-  "icon_color": null,
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-lists/main/icon.png",
+  "icon_source": "readme",
+  "icon_color": "#7CB342",
   "source": "https://github.com/emkay-voice/ovos-skill-lists",
   "package_name": "ovos-skill-lists",
   "pypi_version": "0.1.1",
@@ -49,9 +49,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -134,6 +136,16 @@
         "Che liste ho?"
       ]
     },
+    "nb-no": {
+      "name": "Lister",
+      "description": "Handlelisten og alle andre lister med stemmen: skriv p\u00e5, h\u00f8r hva som st\u00e5r, ta av igjen. Dine egne p\u00e5 alle enhetene dine, eller familiens felles.",
+      "examples": [
+        "Sett melk og br\u00f8d p\u00e5 handlelisten",
+        "Hva st\u00e5r det p\u00e5 handlelisten?",
+        "Ta melk av listen",
+        "Hvilke lister har jeg?"
+      ]
+    },
     "nl-nl": {
       "name": "Lijsten",
       "description": "De boodschappenlijst en elke andere lijst met je stem: erop zetten, horen wat erop staat, er weer af halen. Die van jou op al je apparaten, of de gedeelde van het gezin.",
@@ -163,12 +175,22 @@
         "Tira o leite da lista",
         "Que listas tenho?"
       ]
+    },
+    "sv-se": {
+      "name": "Listor",
+      "description": "Ink\u00f6pslistan och alla andra listor med r\u00f6sten: skriv upp, h\u00f6r vad som st\u00e5r, stryk igen. Dina egna p\u00e5 alla dina enheter, eller familjens gemensamma.",
+      "examples": [
+        "S\u00e4tt mj\u00f6lk och br\u00f6d p\u00e5 ink\u00f6pslistan",
+        "Vad st\u00e5r det p\u00e5 ink\u00f6pslistan?",
+        "Ta bort mj\u00f6lk fr\u00e5n listan",
+        "Vilka listor har jag?"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-04T17:29:19Z",
-  "last_updated": "2026-12-04T17:48:01.800630Z",
-  "is_new_repo": false,
+  "last_updated": "2026-12-05T23:13:29.157767Z",
+  "is_new_repo": true,
   "is_recently_updated": false,
   "pypi_latest": "0.1.1",
   "compat": {

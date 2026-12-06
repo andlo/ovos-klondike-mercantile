@@ -34,7 +34,7 @@
   "type_group": "Skill",
   "stars": 0,
   "forks": 0,
-  "open_issues": 0,
+  "open_issues": 1,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -42,6 +42,8 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -58,9 +60,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -167,6 +171,19 @@
         "Quali luci sono accese"
       ]
     },
+    "nb-no": {
+      "name": "Hjemmet",
+      "description": "Hjemmet ditt med stemmen: lys, varme, gardiner og hva som skjer i huset \u2013 alle merker i ett hjem, og alt blir i huset. Sp\u00f8r hvilken n\u00e5r to ting heter det samme, og sier fra n\u00e5r det er vann eller r\u00f8yk.",
+      "examples": [
+        "Sl\u00e5 p\u00e5 st\u00e5lampen",
+        "Slukk lyset",
+        "Demp stua til 30 prosent",
+        "Sett varmen p\u00e5 soverommet til 21 grader",
+        "Hva er temperaturen p\u00e5 kj\u00f8kkenet",
+        "Lukk rullegardinene",
+        "Hvilke lamper er p\u00e5"
+      ]
+    },
     "nl-nl": {
       "name": "Thuis",
       "description": "Je huis met je stem: lampen, verwarming, zonwering en wat er in huis gebeurt \u2013 alle merken in \u00e9\u00e9n huis, en alles blijft in huis. Vraagt welke als twee dingen dezelfde naam hebben, en waarschuwt bij water of rook.",
@@ -205,13 +222,27 @@
         "Fecha os estores",
         "Que luzes est\u00e3o acesas"
       ]
+    },
+    "sv-se": {
+      "name": "Hemmet",
+      "description": "Ditt hem med r\u00f6sten: ljus, v\u00e4rme, gardiner och vad som h\u00e4nder i huset \u2013 alla m\u00e4rken i ett hem, och allt stannar i huset. Fr\u00e5gar vilken n\u00e4r tv\u00e5 saker heter likadant, och s\u00e4ger till n\u00e4r det \u00e4r vatten eller r\u00f6k.",
+      "examples": [
+        "T\u00e4nd golvlampan",
+        "Sl\u00e4ck ljuset",
+        "D\u00e4mpa vardagsrummet till 30 procent",
+        "S\u00e4tt v\u00e4rmen i sovrummet till 21 grader",
+        "Vad \u00e4r temperaturen i k\u00f6ket",
+        "St\u00e4ng rullgardinerna",
+        "Vilka lampor \u00e4r t\u00e4nda"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-30T21:33:19Z",
-  "last_updated": "2026-11-30T21:40:30.568504Z",
-  "is_new_repo": false,
+  "last_updated": "2026-12-05T23:14:12.899597Z",
+  "is_new_repo": true,
   "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-home.emkay-voice",
     "channels": {
@@ -240,6 +271,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.1"
+  }
 }

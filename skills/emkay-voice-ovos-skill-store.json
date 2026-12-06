@@ -7,13 +7,14 @@
   "tags": [
     "emkay",
     "openvoiceos",
+    "ovos",
     "ovos-skill",
     "skill-store",
     "voice-assistant"
   ],
   "category": "Other",
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-store/main/res/icon.svg",
-  "icon_source": "repo",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-store/main/res/icon.png",
+  "icon_source": "readme",
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-store",
   "package_name": "ovos-skill-store",
@@ -40,6 +41,8 @@
       "label": "Store URLs, comma-separated"
     }
   ],
+  "settings": "page",
+  "gui": "basic",
   "setup_notes": [],
   "languages": [
     "ca-es",
@@ -51,9 +54,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -128,6 +133,15 @@
         "Consigliami qualche skill"
       ]
     },
+    "nb-no": {
+      "name": "Skill-butikk",
+      "description": "Finn og installer skills med stemmen, fra \u00e9n eller flere skill-butikker; skjermen viser hver av dem med ikon og hva du kan si til den.",
+      "examples": [
+        "Finn en skill for v\u00e6ret",
+        "Installer vitse-skillen",
+        "Anbefal noen skills"
+      ]
+    },
     "nl-nl": {
       "name": "Skillwinkel",
       "description": "Skills zoeken en installeren met je stem, uit een of meer skillwinkels; het scherm toont elke met icoon en wat je ertegen kunt zeggen.",
@@ -154,13 +168,23 @@
         "Instala a skill de anedotas",
         "Recomenda-me algumas skills"
       ]
+    },
+    "sv-se": {
+      "name": "Skillbutik",
+      "description": "Hitta och installera skills med r\u00f6sten, fr\u00e5n en eller flera skillbutiker; sk\u00e4rmen visar var och en med ikon och vad du kan s\u00e4ga till den.",
+      "examples": [
+        "Hitta en skill f\u00f6r v\u00e4dret",
+        "Installera sk\u00e4mt-skillen",
+        "Rekommendera n\u00e5gra skills"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-16T22:28:39Z",
-  "last_updated": "2026-11-22T18:06:11.717048Z",
+  "last_updated": "2026-12-05T23:13:34.308848Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-store.emkay-voice",
     "channels": {
@@ -189,6 +213,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.1"
+  }
 }

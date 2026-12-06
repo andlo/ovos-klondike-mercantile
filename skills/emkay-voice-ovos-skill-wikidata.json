@@ -37,6 +37,8 @@
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Install",
@@ -53,9 +55,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "da-dk": {
@@ -66,13 +70,32 @@
         "hvor ligger eiffelt\u00e5rnet",
         "hvad er hovedstaden i frankrig"
       ]
+    },
+    "nb-no": {
+      "name": "Wikidata",
+      "description": "Korte, aktuelle fakta fra Wikidata: hvem som leder et land, hovedsteder, innbyggertall, bursdager, hvor steder ligger.",
+      "examples": [
+        "hvem er statsminister i norge",
+        "hvor ligger eiffelt\u00e5rnet",
+        "hva er hovedstaden i frankrike"
+      ]
+    },
+    "sv-se": {
+      "name": "Wikidata",
+      "description": "Korta, aktuella fakta fr\u00e5n Wikidata: vem som leder ett land, huvudst\u00e4der, inv\u00e5narantal, f\u00f6delsedagar, var platser ligger.",
+      "examples": [
+        "vem \u00e4r statsminister i sverige",
+        "var ligger eiffeltornet",
+        "vad \u00e4r huvudstaden i frankrike"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-19T21:10:22Z",
-  "last_updated": "2026-11-22T11:37:00.126721Z",
+  "last_updated": "2026-12-05T23:12:39.509784Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-wikidata.emkay-voice",
     "channels": {
@@ -101,6 +124,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.1"
+  }
 }

@@ -49,6 +49,8 @@
       "label": "Read the catalogs again every (hours)"
     }
   ],
+  "settings": "page",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -62,8 +64,10 @@
     "es-es",
     "fr-fr",
     "it-it",
+    "nb-no",
     "nl-nl",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "da-dk": {
@@ -102,6 +106,14 @@
         "leggimi un libro"
       ]
     },
+    "nb-no": {
+      "name": "OPDS-b\u00f8ker",
+      "description": "Leser b\u00f8ker h\u00f8yt fra e-bokkataloger - hvilken som helst OPDS-katalog, eller en str\u00f8m med b\u00f8ker som Standard Ebooks' nye utgivelser.",
+      "examples": [
+        "les boka ...",
+        "les en bok"
+      ]
+    },
     "nl-nl": {
       "name": "OPDS-boeken",
       "description": "Leest boeken voor uit e-bookcatalogi - elke OPDS-catalogus of een feed met boeken.",
@@ -115,13 +127,22 @@
       "examples": [
         "l\u00ea-me um livro"
       ]
+    },
+    "sv-se": {
+      "name": "OPDS-b\u00f6cker",
+      "description": "L\u00e4ser upp b\u00f6cker fr\u00e5n e-bokskataloger - vilken OPDS-katalog som helst, eller ett fl\u00f6de med b\u00f6cker som Standard Ebooks nya utg\u00e5vor.",
+      "examples": [
+        "l\u00e4s boken ...",
+        "l\u00e4s en bok"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-21T14:45:20Z",
-  "last_updated": "2026-11-22T11:36:46.130466Z",
+  "last_updated": "2026-12-05T23:14:23.374783Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-opds-books.emkay-voice",
     "channels": {
@@ -150,6 +171,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.1"
+  }
 }

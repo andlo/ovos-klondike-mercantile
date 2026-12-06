@@ -51,6 +51,8 @@
       "label": "Show pictures on the screen"
     }
   ],
+  "settings": "fields",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -67,9 +69,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -167,6 +171,18 @@
         "fammi un quiz di matematica"
       ]
     },
+    "nb-no": {
+      "name": "Matte\u00f8ving",
+      "description": "Matte\u00f8ving for barn - telle, si gangetabeller og quizer om addisjon, subtraksjon, multiplikasjon, divisjon og prosent, med en tavle p\u00e5 skjermen. Helt offline.",
+      "examples": [
+        "tell til ti",
+        "si 5 gangen",
+        "quiz meg i 3 gangen",
+        "quiz meg i prosent",
+        "quiz meg i overslag",
+        "gi meg en mattequiz"
+      ]
+    },
     "nl-nl": {
       "name": "Rekenen oefenen",
       "description": "Rekenen oefenen voor kinderen - tellen, tafels opzeggen en quizzen met optellen, aftrekken, vermenigvuldigen, delen en procenten, met een schoolbord op het scherm. Volledig offline.",
@@ -202,13 +218,26 @@
         "faz-me um quiz de estimativa",
         "faz-me um quiz de matem\u00e1tica"
       ]
+    },
+    "sv-se": {
+      "name": "Matte\u00f6vning",
+      "description": "Matte\u00f6vning f\u00f6r barn - r\u00e4kna, s\u00e4ga multiplikationstabeller och fr\u00e5gesporter om addition, subtraktion, multiplikation, division och procent, med en tavla p\u00e5 sk\u00e4rmen. Helt offline.",
+      "examples": [
+        "r\u00e4kna till tio",
+        "s\u00e4g 5 tabellen",
+        "f\u00f6rh\u00f6r mig p\u00e5 3 tabellen",
+        "f\u00f6rh\u00f6r mig p\u00e5 procent",
+        "f\u00f6rh\u00f6r mig p\u00e5 \u00f6verslagsr\u00e4kning",
+        "ge mig en mattefr\u00e5gesport"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T18:31:58Z",
-  "last_updated": "2026-11-19T22:37:51.477960Z",
+  "last_updated": "2026-12-05T23:14:34.441630Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-math-practice.andlo",
     "channels": {
@@ -251,6 +280,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.1.1"
+  }
 }

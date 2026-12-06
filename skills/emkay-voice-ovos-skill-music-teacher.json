@@ -11,6 +11,11 @@
     "tune my bass",
     "music lesson",
     "next lesson",
+    "what is reggae music",
+    "what key is this song in",
+    "teach me to read music",
+    "train my ear",
+    "teach me to sing",
     "what can you teach me"
   ],
   "tags": [
@@ -19,7 +24,11 @@
     "education",
     "piano",
     "guitar",
-    "bass"
+    "bass",
+    "rhythm",
+    "sheet-music",
+    "ear-training",
+    "singing"
   ],
   "category": "Music",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-music-teacher/main/icon.png",
@@ -44,6 +53,8 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": "page",
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Install",
@@ -60,9 +71,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -76,6 +89,11 @@
         "afina el meu baix",
         "classe de m\u00fasica",
         "seg\u00fcent lli\u00e7\u00f3",
+        "quin tipus de m\u00fasica \u00e9s el reggae",
+        "en quina tonalitat \u00e9s aquesta can\u00e7\u00f3",
+        "ensenya'm a llegir m\u00fasica",
+        "entrena la meva orella",
+        "ensenya'm a cantar",
         "qu\u00e8 em pots ensenyar"
       ]
     },
@@ -90,6 +108,11 @@
         "stem min bas",
         "musiktime",
         "n\u00e6ste lektion",
+        "hvad er reggae for en musik",
+        "hvilken toneart er den her sang i",
+        "l\u00e6r mig at l\u00e6se noder",
+        "tr\u00e6n mit \u00f8re",
+        "l\u00e6r mig at synge",
         "hvad kan du l\u00e6re mig"
       ]
     },
@@ -104,6 +127,11 @@
         "stimm meinen Bass",
         "Musikstunde",
         "n\u00e4chste Lektion",
+        "was f\u00fcr Musik ist Reggae",
+        "in welcher Tonart ist dieses Lied",
+        "bring mir Noten lesen bei",
+        "trainiere mein Geh\u00f6r",
+        "bring mir singen bei",
         "was kannst du mir beibringen"
       ]
     },
@@ -118,6 +146,11 @@
         "afina mi bajo",
         "clase de m\u00fasica",
         "siguiente lecci\u00f3n",
+        "qu\u00e9 tipo de m\u00fasica es el reggae",
+        "en qu\u00e9 tonalidad est\u00e1 esta canci\u00f3n",
+        "ens\u00e9\u00f1ame a leer m\u00fasica",
+        "entrena mi o\u00eddo",
+        "ens\u00e9\u00f1ame a cantar",
         "qu\u00e9 me puedes ense\u00f1ar"
       ]
     },
@@ -132,6 +165,11 @@
         "afinatu nire baxua",
         "musika eskola",
         "hurrengo ikasgaia",
+        "zer musika mota da reggaea",
+        "zein tonutan dago abesti hau",
+        "irakatsi musika irakurtzen",
+        "entrenatu nire belarria",
+        "irakatsi abesten",
         "zer irakats diezadakezu"
       ]
     },
@@ -146,6 +184,11 @@
         "accorde ma basse",
         "le\u00e7on de musique",
         "le\u00e7on suivante",
+        "parle-moi du style reggae",
+        "dans quelle tonalit\u00e9 est cette chanson",
+        "apprends-moi \u00e0 lire la musique",
+        "entra\u00eene mon oreille",
+        "apprends-moi \u00e0 chanter",
         "qu'est-ce que tu peux m'apprendre"
       ]
     },
@@ -160,6 +203,11 @@
         "afina o meu baixo",
         "clase de m\u00fasica",
         "seguinte lecci\u00f3n",
+        "que tipo de m\u00fasica \u00e9 o reggae",
+        "en que tonalidade est\u00e1 esta canci\u00f3n",
+        "ens\u00edname a ler m\u00fasica",
+        "adestra o meu o\u00eddo",
+        "ens\u00edname a cantar",
         "que me podes ensinar"
       ]
     },
@@ -174,7 +222,31 @@
         "accorda il mio basso",
         "lezione di musica",
         "prossima lezione",
+        "che tipo di musica \u00e8 il reggae",
+        "in che tonalit\u00e0 \u00e8 questa canzone",
+        "insegnami a leggere la musica",
+        "allena il mio orecchio",
+        "insegnami a cantare",
         "cosa mi puoi insegnare"
+      ]
+    },
+    "nb-no": {
+      "name": "Musikkl\u00e6rer",
+      "description": "Piano-, gitar- og bassundervisning: skalaer, akkorder, enkle sanger og jam. Vist p\u00e5 skjermen med tangenter eller b\u00e5nd og fingre, spilt for deg, og s\u00e5 lytter den mens du spiller - gjennom mikrofonen, eller helt presist gjennom et MIDI-keyboard - og sier hva som var riktig, eller den f\u00f8rste feilen. L\u00e6r en sang et stykke om gangen, og spill den s\u00e5 med bandet; jam med bandet p\u00e5 skift; stem gitaren eller bassen din. Et kurs for hvert instrument husker hvor du har kommet.",
+      "examples": [
+        "l\u00e6r meg c-dur-skalaen p\u00e5 piano",
+        "hvordan tar jeg a-moll p\u00e5 gitar",
+        "l\u00e6r meg Ode til gleden p\u00e5 piano",
+        "l\u00e6r meg \u00e5 jamme en blues i a p\u00e5 gitar",
+        "stem bassen min",
+        "musikktime",
+        "neste leksjon",
+        "hva er reggae for slags musikk",
+        "hvilken toneart g\u00e5r denne sangen i",
+        "l\u00e6r meg \u00e5 lese noter",
+        "tren \u00f8ret mitt",
+        "l\u00e6r meg \u00e5 synge",
+        "hva kan du l\u00e6re meg"
       ]
     },
     "nl-nl": {
@@ -188,6 +260,11 @@
         "stem mijn bas",
         "muziekles",
         "volgende les",
+        "wat voor muziek is reggae",
+        "in welke toonsoort is dit liedje",
+        "leer me noten lezen",
+        "train mijn gehoor",
+        "leer me zingen",
         "wat kun je me leren"
       ]
     },
@@ -202,6 +279,11 @@
         "afina meu baixo",
         "aula de m\u00fasica",
         "pr\u00f3xima aula",
+        "que tipo de m\u00fasica \u00e9 reggae",
+        "em que tom est\u00e1 esta m\u00fasica",
+        "me ensina a ler m\u00fasica",
+        "treine meu ouvido",
+        "me ensina a cantar",
         "o que voc\u00ea pode me ensinar"
       ]
     },
@@ -216,15 +298,40 @@
         "afina o meu baixo",
         "aula de m\u00fasica",
         "pr\u00f3xima aula",
+        "que tipo de m\u00fasica \u00e9 o reggae",
+        "em que tom est\u00e1 esta m\u00fasica",
+        "ensina-me a ler m\u00fasica",
+        "treina o meu ouvido",
+        "ensina-me a cantar",
         "o que me podes ensinar"
+      ]
+    },
+    "sv-se": {
+      "name": "Musikl\u00e4rare",
+      "description": "Piano-, gitarr- och baslektioner: skalor, ackord, enkla l\u00e5tar och jam. Visat p\u00e5 sk\u00e4rmen med tangenter eller band och fingrar, spelat f\u00f6r dig, och sedan lyssnar den medan du spelar - genom mikrofonen, eller helt exakt genom ett MIDI-keyboard - och s\u00e4ger vad som var r\u00e4tt, eller det f\u00f6rsta felet. L\u00e4r dig en l\u00e5t en del i taget, och spela den sedan med bandet; jamma med bandet i tur och ordning; st\u00e4m din gitarr eller bas. En kurs f\u00f6r varje instrument kommer ih\u00e5g var du \u00e4r.",
+      "examples": [
+        "l\u00e4r mig c-dur-skalan p\u00e5 piano",
+        "hur tar jag a-moll p\u00e5 gitarr",
+        "l\u00e4r mig Ode till gl\u00e4djen p\u00e5 piano",
+        "l\u00e4r mig att jamma en blues i a p\u00e5 gitarr",
+        "st\u00e4m min bas",
+        "musiklektion",
+        "n\u00e4sta lektion",
+        "vad \u00e4r reggae f\u00f6r musik",
+        "vilken tonart g\u00e5r den h\u00e4r l\u00e5ten i",
+        "l\u00e4r mig att l\u00e4sa noter",
+        "tr\u00e4na mitt \u00f6ra",
+        "l\u00e4r mig att sjunga",
+        "vad kan du l\u00e4ra mig"
       ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-21T16:16:56Z",
-  "last_updated": "2026-11-22T20:51:01.755257Z",
+  "last_updated": "2026-12-05T23:22:00.698351Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-music-teacher.emkay-voice",
     "channels": {
@@ -261,6 +368,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.1.1"
+  }
 }

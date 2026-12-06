@@ -1,48 +1,248 @@
 {
   "id": "emkay-voice-ovos-skill-trivia-quiz",
-  "skill_id": null,
-  "name": "ovos-skill-trivia-quiz",
-  "description": "Idea: a trivia quiz game for OpenVoiceOS. Design document, not a working skill yet.",
-  "examples": [],
+  "skill_id": "ovos-skill-trivia-quiz.emkay-voice",
+  "name": "Trivia Quiz",
+  "description": "Trivia Quiz - a game of general knowledge: art, books, music, geography, nature and more, ten questions with three options each. Fully offline.",
+  "examples": [
+    "start a trivia quiz",
+    "let's play trivia",
+    "quiz me on art trivia",
+    "quiz me on geography trivia",
+    "music trivia",
+    "trivia about Emkay"
+  ],
   "tags": [
-    "emkay",
-    "game",
-    "idea",
-    "openvoiceos",
-    "ovos",
-    "ovos-skill",
+    "trivia",
     "quiz",
-    "trivia"
+    "game",
+    "general knowledge",
+    "family",
+    "emkay"
   ],
   "category": "Other",
-  "icon": null,
-  "icon_source": null,
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png",
+  "icon_source": "skill.json",
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-trivia-quiz",
-  "package_name": null,
-  "pypi_version": null,
+  "package_name": "ovos-skill-trivia-quiz",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
-  "tier": null,
-  "component_type": "Infrastructure",
-  "type_group": "Infrastructure",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
-  "on_pypi": false,
-  "has_release": false,
+  "on_pypi": true,
+  "has_release": true,
   "in_ovos_store": false,
   "pipeline": null,
-  "connectivity": null,
+  "connectivity": "offline",
   "requires_api_key": false,
-  "settings_fields": [],
-  "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "settings_fields": [
+    {
+      "name": "questions_per_round",
+      "type": "number",
+      "label": "Questions per round"
+    },
+    {
+      "name": "show_pictures",
+      "type": "checkbox",
+      "label": "Show the questions on the screen"
+    }
+  ],
+  "settings": "fields",
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-trivia-quiz"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Trivial",
+      "description": "Trivial - un joc de cultura general: art, llibres, m\u00fasica, geografia, natura i m\u00e9s, deu preguntes amb tres opcions cadascuna. Completament fora de l\u00ednia.",
+      "examples": [
+        "comen\u00e7a un q\u00fcestionari",
+        "juguem al trivial",
+        "trivial d'art",
+        "trivial de geografia",
+        "trivial de m\u00fasica",
+        "trivial d'emkay"
+      ]
+    },
+    "da-dk": {
+      "name": "Trivia Quiz",
+      "description": "Trivia Quiz - et spil om almen viden: kunst, b\u00f8ger, musik, geografi, natur og meget mere, ti sp\u00f8rgsm\u00e5l med tre svarmuligheder. Fuldst\u00e6ndig offline.",
+      "examples": [
+        "start en trivia quiz",
+        "lad os spille trivia",
+        "trivia om kunst",
+        "trivia om geografi",
+        "musik trivia",
+        "trivia om Emkay"
+      ]
+    },
+    "de-de": {
+      "name": "Trivia-Quiz",
+      "description": "Trivia-Quiz - ein Spiel rund ums Allgemeinwissen: Kunst, B\u00fccher, Musik, Geografie, Natur und mehr, zehn Fragen mit je drei Antworten. Komplett offline.",
+      "examples": [
+        "starte ein trivia quiz",
+        "lass uns trivia spielen",
+        "trivia \u00fcber kunst",
+        "trivia \u00fcber geografie",
+        "musik trivia",
+        "trivia \u00fcber emkay"
+      ]
+    },
+    "es-es": {
+      "name": "Trivial",
+      "description": "Trivial - un juego de cultura general: arte, libros, m\u00fasica, geograf\u00eda, naturaleza y m\u00e1s, diez preguntas con tres opciones cada una. Totalmente sin conexi\u00f3n.",
+      "examples": [
+        "empieza un trivial",
+        "juguemos al trivial",
+        "trivial de arte",
+        "trivial de geograf\u00eda",
+        "trivial de m\u00fasica",
+        "trivial de emkay"
+      ]
+    },
+    "eu-es": {
+      "name": "Triviala",
+      "description": "Triviala - kultura orokorreko jokoa: artea, liburuak, musika, geografia, natura eta gehiago, hamar galdera hiru aukerarekin. Guztiz lineaz kanpo.",
+      "examples": [
+        "hasi galdetegi bat",
+        "jolas dezagun trivialean",
+        "artea triviala",
+        "geografia triviala",
+        "musika triviala",
+        "emkay triviala"
+      ]
+    },
+    "fr-fr": {
+      "name": "Quiz de culture g\u00e9n\u00e9rale",
+      "description": "Quiz de culture g\u00e9n\u00e9rale - un jeu sur l'art, les livres, la musique, la g\u00e9ographie, la nature et plus encore, dix questions \u00e0 trois choix. Enti\u00e8rement hors ligne.",
+      "examples": [
+        "lance un quiz",
+        "jouons au quiz",
+        "trivia sur l'art",
+        "trivia sur la g\u00e9ographie",
+        "trivia sur la musique",
+        "trivia sur emkay"
+      ]
+    },
+    "gl-es": {
+      "name": "Trivial",
+      "description": "Trivial - un xogo de cultura xeral: arte, libros, m\u00fasica, xeograf\u00eda, natureza e m\u00e1is, dez preguntas con tres opci\u00f3ns cada unha. Totalmente sen conexi\u00f3n.",
+      "examples": [
+        "comeza un cuestionario",
+        "xoguemos ao trivial",
+        "trivial de arte",
+        "trivial de xeograf\u00eda",
+        "trivial de m\u00fasica",
+        "trivial de emkay"
+      ]
+    },
+    "it-it": {
+      "name": "Quiz di cultura generale",
+      "description": "Quiz di cultura generale - un gioco su arte, libri, musica, geografia, natura e altro, dieci domande con tre risposte ciascuna. Completamente offline.",
+      "examples": [
+        "inizia un quiz",
+        "giochiamo a quiz",
+        "trivia su arte",
+        "trivia su geografia",
+        "trivia su musica",
+        "trivia su emkay"
+      ]
+    },
+    "nb-no": {
+      "name": "Quiz",
+      "description": "Quiz - et spill om allmennkunnskap: kunst, b\u00f8ker, musikk, geografi, natur og mer, ti sp\u00f8rsm\u00e5l med tre svaralternativer hver. Helt offline.",
+      "examples": [
+        "start en quiz",
+        "la oss spille quiz",
+        "quiz om kunst",
+        "quiz om geografi",
+        "musikk quiz",
+        "quiz om Emkay"
+      ]
+    },
+    "nl-nl": {
+      "name": "Trivia Quiz",
+      "description": "Trivia Quiz - een spel over algemene kennis: kunst, boeken, muziek, aardrijkskunde, natuur en meer, tien vragen met elk drie antwoorden. Volledig offline.",
+      "examples": [
+        "start een trivia quiz",
+        "laten we trivia spelen",
+        "trivia over kunst",
+        "trivia over aardrijkskunde",
+        "muziek trivia",
+        "trivia over emkay"
+      ]
+    },
+    "pt-br": {
+      "name": "Quiz de conhecimentos gerais",
+      "description": "Quiz de conhecimentos gerais - um jogo sobre arte, livros, m\u00fasica, geografia, natureza e mais, dez perguntas com tr\u00eas op\u00e7\u00f5es cada. Totalmente offline.",
+      "examples": [
+        "comece um quiz",
+        "vamos jogar quiz",
+        "trivia sobre arte",
+        "trivia sobre geografia",
+        "trivia sobre m\u00fasica",
+        "trivia sobre emkay"
+      ]
+    },
+    "pt-pt": {
+      "name": "Quiz de cultura geral",
+      "description": "Quiz de cultura geral - um jogo sobre arte, livros, m\u00fasica, geografia, natureza e mais, dez perguntas com tr\u00eas op\u00e7\u00f5es cada. Totalmente offline.",
+      "examples": [
+        "come\u00e7a um quiz",
+        "vamos jogar ao quiz",
+        "trivia sobre arte",
+        "trivia sobre geografia",
+        "trivia sobre m\u00fasica",
+        "trivia sobre emkay"
+      ]
+    },
+    "sv-se": {
+      "name": "Fr\u00e5gesport",
+      "description": "Fr\u00e5gesport - ett spel om allm\u00e4nbildning: konst, b\u00f6cker, musik, geografi, natur och mer, tio fr\u00e5gor med tre svarsalternativ var. Helt offline.",
+      "examples": [
+        "starta en fr\u00e5gesport",
+        "nu spelar vi fr\u00e5gesport",
+        "fr\u00e5gesport om konst",
+        "fr\u00e5gesport om geografi",
+        "musik fr\u00e5gesport",
+        "fr\u00e5gesport om Emkay"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T19:49:22Z",
-  "last_updated": "2026-12-02T19:13:43Z",
+  "last_updated": "2026-12-05T23:13:48.991072Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
+  "compat": {
+    "badge_id": "ovos-skill-trivia-quiz.emkay-voice",
+    "channels": {}
+  }
 }

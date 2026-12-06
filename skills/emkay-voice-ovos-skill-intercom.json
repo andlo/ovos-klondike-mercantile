@@ -50,6 +50,8 @@
       "label": "Household code"
     }
   ],
+  "settings": "page",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Setup",
@@ -66,7 +68,9 @@
     "en-us",
     "es-es",
     "fr-fr",
-    "kab"
+    "kab",
+    "nb-no",
+    "sv-se"
   ],
   "locale_content": {
     "da-dk": {
@@ -108,13 +112,34 @@
         "envoie un message \u00e0 chambre",
         "envoie un message \u00e0 la chambre disant le d\u00eener est pr\u00eat"
       ]
+    },
+    "nb-no": {
+      "name": "Intercom",
+      "description": "Intercom p\u00e5 det lokale nettverket - send en talt melding til en navngitt OVOS-enhet p\u00e5 samme nettverk. Helt offline, ingen internett trengs. Bare tale, kj\u00f8rer aldri kommandoer p\u00e5 mottakerenheten.",
+      "examples": [
+        "sett intercom-navn til stua",
+        "sett intercom-kode til fire sju to ni",
+        "send en melding til soverommet",
+        "send en melding til soverommet og si maten er klar"
+      ]
+    },
+    "sv-se": {
+      "name": "Intercom",
+      "description": "Intercom i det lokala n\u00e4tverket - skicka ett talat meddelande till en namngiven OVOS-enhet p\u00e5 samma n\u00e4tverk. Helt offline, inget internet beh\u00f6vs. Bara tal, k\u00f6r aldrig kommandon p\u00e5 den mottagande enheten.",
+      "examples": [
+        "st\u00e4ll in intercom-namn till vardagsrummet",
+        "st\u00e4ll in intercom-kod till fyra sju tv\u00e5 nio",
+        "skicka ett meddelande till sovrummet",
+        "skicka ett meddelande till sovrummet och s\u00e4g maten \u00e4r klar"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-18T14:51:17Z",
-  "last_updated": "2026-10-01T18:37:47.198820Z",
+  "last_updated": "2026-12-05T23:14:15.111779Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.2.1",
   "compat": {
     "badge_id": "ovos-skill-intercom.andlo",
     "channels": {
@@ -155,6 +180,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.2.1"
+  }
 }

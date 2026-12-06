@@ -615,7 +615,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-adventure",
     "package_name": "ovos-skill-adventure",
-    "pypi_version": "0.1.0a2",
+    "pypi_version": "0.1.0a6",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -840,7 +840,7 @@
     "last_updated": "2026-12-05T22:42:50.510556Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0a2",
+    "pypi_latest": "0.1.0a6",
     "compat": {
       "badge_id": "ovos-skill-adventure.emkay-voice",
       "channels": {}
@@ -10665,7 +10665,7 @@
     "type_group": "Skill",
     "stars": 0,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -10673,6 +10673,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -10689,9 +10691,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -10798,6 +10802,19 @@
           "Quali luci sono accese"
         ]
       },
+      "nb-no": {
+        "name": "Hjemmet",
+        "description": "Hjemmet ditt med stemmen: lys, varme, gardiner og hva som skjer i huset \u2013 alle merker i ett hjem, og alt blir i huset. Sp\u00f8r hvilken n\u00e5r to ting heter det samme, og sier fra n\u00e5r det er vann eller r\u00f8yk.",
+        "examples": [
+          "Sl\u00e5 p\u00e5 st\u00e5lampen",
+          "Slukk lyset",
+          "Demp stua til 30 prosent",
+          "Sett varmen p\u00e5 soverommet til 21 grader",
+          "Hva er temperaturen p\u00e5 kj\u00f8kkenet",
+          "Lukk rullegardinene",
+          "Hvilke lamper er p\u00e5"
+        ]
+      },
       "nl-nl": {
         "name": "Thuis",
         "description": "Je huis met je stem: lampen, verwarming, zonwering en wat er in huis gebeurt \u2013 alle merken in \u00e9\u00e9n huis, en alles blijft in huis. Vraagt welke als twee dingen dezelfde naam hebben, en waarschuwt bij water of rook.",
@@ -10836,13 +10853,27 @@
           "Fecha os estores",
           "Que luzes est\u00e3o acesas"
         ]
+      },
+      "sv-se": {
+        "name": "Hemmet",
+        "description": "Ditt hem med r\u00f6sten: ljus, v\u00e4rme, gardiner och vad som h\u00e4nder i huset \u2013 alla m\u00e4rken i ett hem, och allt stannar i huset. Fr\u00e5gar vilken n\u00e4r tv\u00e5 saker heter likadant, och s\u00e4ger till n\u00e4r det \u00e4r vatten eller r\u00f6k.",
+        "examples": [
+          "T\u00e4nd golvlampan",
+          "Sl\u00e4ck ljuset",
+          "D\u00e4mpa vardagsrummet till 30 procent",
+          "S\u00e4tt v\u00e4rmen i sovrummet till 21 grader",
+          "Vad \u00e4r temperaturen i k\u00f6ket",
+          "St\u00e4ng rullgardinerna",
+          "Vilka lampor \u00e4r t\u00e4nda"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-30T21:33:19Z",
-    "last_updated": "2026-11-30T21:40:30.568504Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T23:14:12.899597Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-home.emkay-voice",
       "channels": {
@@ -10871,8 +10902,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.1"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-horoscope-readings",
@@ -10913,6 +10943,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -10926,8 +10958,10 @@
       "es-es",
       "fr-fr",
       "it-it",
+      "nb-no",
       "nl-nl",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "da-dk": {
@@ -10954,6 +10988,14 @@
         "name": "Oroscopo (fornitore)",
         "description": "Legge ad alta voce l'oroscopo zodiacale del giorno. Fornitore per ovos-common-reading-pipeline-plugin. Nessuna interfaccia vocale autonoma."
       },
+      "nb-no": {
+        "name": "Horoskop (leverand\u00f8r)",
+        "description": "Leser dagens horoskop for stjernetegnene h\u00f8yt. Leverand\u00f8r til ovos-common-reading-pipeline-plugin. Ingen egen stemmegrensesnitt.",
+        "examples": [
+          "Les horoskopet for l\u00f8ven",
+          "Les v\u00e6rens horoskop"
+        ]
+      },
       "nl-nl": {
         "name": "Horoscoop (aanbieder)",
         "description": "Leest de dagelijkse sterrenbeeldhoroscoop hardop voor. Aanbieder voor ovos-common-reading-pipeline-plugin. Geen zelfstandige spraakinterface."
@@ -10961,13 +11003,22 @@
       "pt-pt": {
         "name": "Hor\u00f3scopo (fornecedor)",
         "description": "L\u00ea em voz alta o hor\u00f3scopo di\u00e1rio do zod\u00edaco. Fornecedor para ovos-common-reading-pipeline-plugin. Sem interface de voz aut\u00f3noma."
+      },
+      "sv-se": {
+        "name": "Horoskop (leverant\u00f6r)",
+        "description": "L\u00e4ser upp dagens horoskop f\u00f6r stj\u00e4rntecknen. Leverant\u00f6r till ovos-common-reading-pipeline-plugin. Inget eget r\u00f6stgr\u00e4nssnitt.",
+        "examples": [
+          "L\u00e4s horoskopet f\u00f6r lejonet",
+          "L\u00e4s v\u00e4duren horoskop"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-22T15:31:53Z",
-    "last_updated": "2026-10-01T10:34:03.656014Z",
+    "last_updated": "2026-12-05T23:14:18.428452Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.2.1",
     "compat": {
       "badge_id": "ovos-skill-horoscope-readings.andlo",
       "channels": {
@@ -11008,8 +11059,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.1"
+    }
   },
   {
     "id": "RaptorBlingx-HumanEnerDIA",
@@ -11806,6 +11856,8 @@
         "label": "Household code"
       }
     ],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Setup",
@@ -11822,7 +11874,9 @@
       "en-us",
       "es-es",
       "fr-fr",
-      "kab"
+      "kab",
+      "nb-no",
+      "sv-se"
     ],
     "locale_content": {
       "da-dk": {
@@ -11864,13 +11918,34 @@
           "envoie un message \u00e0 chambre",
           "envoie un message \u00e0 la chambre disant le d\u00eener est pr\u00eat"
         ]
+      },
+      "nb-no": {
+        "name": "Intercom",
+        "description": "Intercom p\u00e5 det lokale nettverket - send en talt melding til en navngitt OVOS-enhet p\u00e5 samme nettverk. Helt offline, ingen internett trengs. Bare tale, kj\u00f8rer aldri kommandoer p\u00e5 mottakerenheten.",
+        "examples": [
+          "sett intercom-navn til stua",
+          "sett intercom-kode til fire sju to ni",
+          "send en melding til soverommet",
+          "send en melding til soverommet og si maten er klar"
+        ]
+      },
+      "sv-se": {
+        "name": "Intercom",
+        "description": "Intercom i det lokala n\u00e4tverket - skicka ett talat meddelande till en namngiven OVOS-enhet p\u00e5 samma n\u00e4tverk. Helt offline, inget internet beh\u00f6vs. Bara tal, k\u00f6r aldrig kommandon p\u00e5 den mottagande enheten.",
+        "examples": [
+          "st\u00e4ll in intercom-namn till vardagsrummet",
+          "st\u00e4ll in intercom-kod till fyra sju tv\u00e5 nio",
+          "skicka ett meddelande till sovrummet",
+          "skicka ett meddelande till sovrummet och s\u00e4g maten \u00e4r klar"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-18T14:51:17Z",
-    "last_updated": "2026-10-01T18:37:47.198820Z",
+    "last_updated": "2026-12-05T23:14:15.111779Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.2.1",
     "compat": {
       "badge_id": "ovos-skill-intercom.andlo",
       "channels": {
@@ -11911,8 +11986,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.1"
+    }
   },
   {
     "id": "aka0kuro-ovos-skill-invidious",
@@ -12290,13 +12364,14 @@
     "id": "emkay-voice-ovos-skill-jamband",
     "skill_id": "ovos-skill-jamband.emkay-voice",
     "name": "Jam Band",
-    "description": "A band you lead with your voice: ask for drums, then bass, then the whole band - in swing, blues, rock, funk, disco, reggae, bossa or tango. Give it a melody (hum it, play it, say the notes, or pick a tune everybody knows), ask for solos and breaks, let Emkay build a jam with you - or make one all by itself. Save your jams and play them again. Played by the device's MIDI instrument.",
+    "description": "A band you lead with your voice: ask for drums, then bass, then the whole band - in swing, blues, rock, funk, disco, reggae, bossa or tango. It plays for dancing too: waltz, Viennese waltz, polka, cha-cha, salsa, rumba, country and quadrille. Give it a melody (hum it, play it, say the notes, or pick a tune everybody knows), ask for solos and breaks, let Emkay build a jam with you - or make one all by itself. Save your jams and play them again. Played by the device's MIDI instrument.",
     "examples": [
       "let's jam",
       "jam a blues in E",
       "add the bass",
       "a sax solo",
       "a reggae over Fr\u00e8re Jacques",
+      "a waltz over Daisy Bell",
       "here's my melody",
       "help me make a jam",
       "surprise me",
@@ -12307,7 +12382,8 @@
       "music",
       "jam",
       "band",
-      "fun"
+      "fun",
+      "dance"
     ],
     "category": "Music",
     "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-jamband/main/icon.png",
@@ -12324,7 +12400,7 @@
     "type_group": "Skill",
     "stars": 0,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -12332,6 +12408,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -12348,20 +12426,23 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
         "name": "Banda de jam",
-        "description": "Una banda que dirigeixes amb la veu: demana bateria, despr\u00e9s baix, despr\u00e9s tota la banda - swing, blues, rock, funk, disco, reggae, bossa o tango. Dona-li una melodia (taral\u00b7lejada, tocada, dient les notes o una can\u00e7\u00f3 que tothom coneix), demana solos i breaks, deixa que l'Emkay construeixi una jam amb tu - o que en faci una tot sol. Desa les teves jams i torna-les a tocar. La toca l'instrument MIDI del dispositiu.",
+        "description": "Una banda que dirigeixes amb la veu: demana bateria, despr\u00e9s baix, despr\u00e9s tota la banda - swing, blues, rock, funk, disco, reggae, bossa o tango. Tamb\u00e9 toca per ballar: vals, vals vien\u00e8s, polka, txa-txa-txa, salsa, rumba, country i quadrilla. Dona-li una melodia (taral\u00b7lejada, tocada, dient les notes o una can\u00e7\u00f3 que tothom coneix), demana solos i breaks, deixa que l'Emkay construeixi una jam amb tu - o que en faci una tot sol. Desa les teves jams i torna-les a tocar. La toca l'instrument MIDI del dispositiu.",
         "examples": [
           "fem una jam",
           "un blues en mi",
           "afegeix el baix",
           "un solo de saxo",
           "un reggae sobre Frare Jaume",
+          "una polka sobre Frare Jaume",
           "aqu\u00ed tens la meva melodia",
           "ajuda'm a fer una jam",
           "sorpr\u00e8n-me",
@@ -12371,13 +12452,14 @@
       },
       "da-dk": {
         "name": "Jamband",
-        "description": "Et band, du dirigerer med stemmen: bed om trommer, s\u00e5 bas, s\u00e5 hele bandet - i swing, blues, rock, funk, disco, reggae, bossa eller tango. Giv det en melodi (nyn den, spil den, sig tonerne, eller v\u00e6lg en melodi alle kender), bed om soloer og breaks, lad Emkay bygge et jam med dig - eller lave et helt selv. Gem dine jams og spil dem igen. Spillet af enhedens MIDI-instrument.",
+        "description": "Et band, du dirigerer med stemmen: bed om trommer, s\u00e5 bas, s\u00e5 hele bandet - i swing, blues, rock, funk, disco, reggae, bossa eller tango. Det spiller ogs\u00e5 til dans: vals, wienervals, polka, cha-cha-cha, salsa, rumba, country og kvadrille. Giv det en melodi (nyn den, spil den, sig tonerne, eller v\u00e6lg en melodi alle kender), bed om soloer og breaks, lad Emkay bygge et jam med dig - eller lave et helt selv. Gem dine jams og spil dem igen. Spillet af enhedens MIDI-instrument.",
         "examples": [
           "lad os jamme",
           "jam en blues i e",
           "s\u00e6t bassen ind",
           "en sax-solo",
           "en reggae over Mester Jakob",
+          "en polka over Mester Jakob",
           "her er min melodi",
           "hj\u00e6lp mig med at lave et jam",
           "overrask mig",
@@ -12387,13 +12469,14 @@
       },
       "de-de": {
         "name": "Jamband",
-        "description": "Eine Band, die du mit der Stimme leitest: erst Schlagzeug, dann Bass, dann die ganze Band - Swing, Blues, Rock, Funk, Disco, Reggae, Bossa oder Tango. Gib ihr eine Melodie (summen, spielen, Noten sagen oder ein bekanntes Lied w\u00e4hlen), w\u00fcnsch dir Soli und Breaks, lass Emkay mit dir eine Jam bauen - oder ganz allein eine machen. Speichere deine Jams und spiel sie wieder. Gespielt vom MIDI-Instrument des Ger\u00e4ts.",
+        "description": "Eine Band, die du mit der Stimme leitest: erst Schlagzeug, dann Bass, dann die ganze Band - Swing, Blues, Rock, Funk, Disco, Reggae, Bossa oder Tango. Sie spielt auch zum Tanzen: Walzer, Wiener Walzer, Polka, Cha-Cha-Cha, Salsa, Rumba, Country und Quadrille. Gib ihr eine Melodie (summen, spielen, Noten sagen oder ein bekanntes Lied w\u00e4hlen), w\u00fcnsch dir Soli und Breaks, lass Emkay mit dir eine Jam bauen - oder ganz allein eine machen. Speichere deine Jams und spiel sie wieder. Gespielt vom MIDI-Instrument des Ger\u00e4ts.",
         "examples": [
           "lass uns jammen",
           "jam einen Blues in E",
           "Bass dazu",
           "ein Saxofon-Solo",
           "ein Reggae \u00fcber Bruder Jakob",
+          "eine Polka \u00fcber Bruder Jakob",
           "hier ist meine Melodie",
           "hilf mir eine Jam zu bauen",
           "\u00fcberrasch mich",
@@ -12403,13 +12486,14 @@
       },
       "es-es": {
         "name": "Banda de jam",
-        "description": "Una banda que diriges con la voz: pide bater\u00eda, luego bajo, luego toda la banda - swing, blues, rock, funk, disco, reggae, bossa o tango. Dale una melod\u00eda (tarareada, tocada, diciendo las notas o una canci\u00f3n que todos conocen), pide solos y breaks, deja que Emkay construya una jam contigo - o que haga una \u00e9l solo. Guarda tus jams y vuelve a tocarlas. La toca el instrumento MIDI del dispositivo.",
+        "description": "Una banda que diriges con la voz: pide bater\u00eda, luego bajo, luego toda la banda - swing, blues, rock, funk, disco, reggae, bossa o tango. Tambi\u00e9n toca para bailar: vals, vals vien\u00e9s, polka, chachach\u00e1, salsa, rumba, country y cuadrilla. Dale una melod\u00eda (tarareada, tocada, diciendo las notas o una canci\u00f3n que todos conocen), pide solos y breaks, deja que Emkay construya una jam contigo - o que haga una \u00e9l solo. Guarda tus jams y vuelve a tocarlas. La toca el instrumento MIDI del dispositivo.",
         "examples": [
           "vamos a improvisar",
           "un blues en mi",
           "a\u00f1ade el bajo",
           "un solo de saxo",
           "un reggae sobre Martinillo",
+          "una polka sobre Martinillo",
           "aqu\u00ed est\u00e1 mi melod\u00eda",
           "ay\u00fadame a hacer una jam",
           "sorpr\u00e9ndeme",
@@ -12419,13 +12503,14 @@
       },
       "eu-es": {
         "name": "Jam taldea",
-        "description": "Ahotsarekin zuzentzen duzun taldea: eskatu bateria, gero baxua, gero talde osoa - swing, blues, rock, funk, disco, reggae, bossa edo tango. Eman doinu bat (ahopeka, joz, notak esanez edo denok ezagutzen dugun abesti bat), eskatu bakarkakoak eta breakak, utzi Emkayri zurekin jam bat eraikitzen - edo bakarrik bat egiten. Gorde zure jamak eta jo berriro. Gailuaren MIDI tresnak jotzen du.",
+        "description": "Ahotsarekin zuzentzen duzun taldea: eskatu bateria, gero baxua, gero talde osoa - swing, blues, rock, funk, disco, reggae, bossa edo tango. Dantzatzeko ere jotzen du: baltsa, Vienako baltsa, polka, txa-txa-txa, salsa, rumba, country eta kuadrilla. Eman doinu bat (ahopeka, joz, notak esanez edo denok ezagutzen dugun abesti bat), eskatu bakarkakoak eta breakak, utzi Emkayri zurekin jam bat eraikitzen - edo bakarrik bat egiten. Gorde zure jamak eta jo berriro. Gailuaren MIDI tresnak jotzen du.",
         "examples": [
           "egin dezagun jam bat",
           "blues bat mi-n",
           "gehitu baxua",
           "saxo bakarkako bat",
           "reggae bat Anaia Jakoberen gainean",
+          "polka bat Anaia Jakoberen gainean",
           "hona hemen nire doinua",
           "lagundu jam bat egiten",
           "harritu nazazu",
@@ -12435,13 +12520,14 @@
       },
       "fr-fr": {
         "name": "Jam band",
-        "description": "Un groupe que tu diriges \u00e0 la voix : la batterie, puis la basse, puis tout le groupe - swing, blues, rock, funk, disco, reggae, bossa ou tango. Donne-lui une m\u00e9lodie (fredonn\u00e9e, jou\u00e9e, les notes dites ou un air que tout le monde conna\u00eet), demande des solos et des breaks, laisse Emkay construire un b\u0153uf avec toi - ou en faire un tout seul. Garde tes b\u0153ufs et rejoue-les. Jou\u00e9 par l'instrument MIDI de l'appareil.",
+        "description": "Un groupe que tu diriges \u00e0 la voix : la batterie, puis la basse, puis tout le groupe - swing, blues, rock, funk, disco, reggae, bossa ou tango. Il joue aussi pour danser : valse, valse viennoise, polka, cha-cha-cha, salsa, rumba, country et quadrille. Donne-lui une m\u00e9lodie (fredonn\u00e9e, jou\u00e9e, les notes dites ou un air que tout le monde conna\u00eet), demande des solos et des breaks, laisse Emkay construire un b\u0153uf avec toi - ou en faire un tout seul. Garde tes b\u0153ufs et rejoue-les. Jou\u00e9 par l'instrument MIDI de l'appareil.",
         "examples": [
           "faisons un b\u0153uf",
           "un blues en mi",
           "ajoute la basse",
           "un solo de saxo",
           "un reggae sur Fr\u00e8re Jacques",
+          "une polka sur Fr\u00e8re Jacques",
           "voici ma m\u00e9lodie",
           "aide-moi \u00e0 faire un b\u0153uf",
           "surprends-moi",
@@ -12451,13 +12537,14 @@
       },
       "gl-es": {
         "name": "Banda de jam",
-        "description": "Unha banda que diriximos coa voz: pide bater\u00eda, despois baixo, despois a banda enteira - swing, blues, rock, funk, disco, reggae, bossa ou tango. D\u00e1lle unha melod\u00eda (tarareada, tocada, dicindo as notas ou unha canci\u00f3n que todos co\u00f1ecen), pide solos e breaks, deixa que Emkay constr\u00faa unha jam contigo - ou que faga unha el s\u00f3. Garda as t\u00faas jams e t\u00f3caas outra vez. T\u00f3caa o instrumento MIDI do dispositivo.",
+        "description": "Unha banda que diriximos coa voz: pide bater\u00eda, despois baixo, despois a banda enteira - swing, blues, rock, funk, disco, reggae, bossa ou tango. Tam\u00e9n toca para bailar: valsa, valsa vienesa, polka, chachach\u00e1, salsa, rumba, country e cuadrilla. D\u00e1lle unha melod\u00eda (tarareada, tocada, dicindo as notas ou unha canci\u00f3n que todos co\u00f1ecen), pide solos e breaks, deixa que Emkay constr\u00faa unha jam contigo - ou que faga unha el s\u00f3. Garda as t\u00faas jams e t\u00f3caas outra vez. T\u00f3caa o instrumento MIDI do dispositivo.",
         "examples": [
           "imos improvisar",
           "un blues en mi",
           "engade o baixo",
           "un solo de saxo",
           "un reggae sobre Irm\u00e1n Xacobe",
+          "unha polka sobre Irm\u00e1n Xacobe",
           "aqu\u00ed est\u00e1 a mi\u00f1a melod\u00eda",
           "ax\u00fadame a facer unha jam",
           "sorpr\u00e9ndeme",
@@ -12467,13 +12554,14 @@
       },
       "it-it": {
         "name": "Jam band",
-        "description": "Una band che guidi con la voce: chiedi la batteria, poi il basso, poi tutta la band - swing, blues, rock, funk, disco, reggae, bossa o tango. Dagli una melodia (canticchiata, suonata, dicendo le note o una canzone che tutti conoscono), chiedi assoli e break, lascia che Emkay costruisca una jam con te - o che ne faccia una da solo. Salva le tue jam e risuonale. La suona lo strumento MIDI del dispositivo.",
+        "description": "Una band che guidi con la voce: chiedi la batteria, poi il basso, poi tutta la band - swing, blues, rock, funk, disco, reggae, bossa o tango. Suona anche per ballare: valzer, valzer viennese, polka, cha cha cha, salsa, rumba, country e quadriglia. Dagli una melodia (canticchiata, suonata, dicendo le note o una canzone che tutti conoscono), chiedi assoli e break, lascia che Emkay costruisca una jam con te - o che ne faccia una da solo. Salva le tue jam e risuonale. La suona lo strumento MIDI del dispositivo.",
         "examples": [
           "facciamo una jam",
           "un blues in mi",
           "aggiungi il basso",
           "un assolo di sax",
           "un reggae su Fra Martino",
+          "una polka su Fra Martino",
           "ecco la mia melodia",
           "aiutami a fare una jam",
           "sorprendimi",
@@ -12481,15 +12569,32 @@
           "finiamo"
         ]
       },
+      "nb-no": {
+        "name": "Jamband",
+        "description": "Et band du dirigerer med stemmen: be om trommer, s\u00e5 bass, s\u00e5 hele bandet - i swing, blues, rock, funk, disco, reggae, bossa eller tango. Det spiller ogs\u00e5 til dans: vals, wienervals, polka, cha-cha-cha, salsa, rumba, country og kadrilje. Gi det en melodi (nynn den, spill den, si tonene, eller velg en melodi alle kan), be om soloer og breaks, la Emkay bygge en jam med deg - eller lage en helt selv. Lagre jammene dine og spill dem igjen. Spilt av enhetens MIDI-instrument.",
+        "examples": [
+          "la oss jamme",
+          "jam en blues i e",
+          "legg til bassen",
+          "en solo p\u00e5 saks",
+          "en reggae over Fader Jakob",
+          "her er melodien min",
+          "hjelp meg \u00e5 lage en jam",
+          "overrask meg",
+          "spill jammen min Fredagsblues",
+          "la oss slutte"
+        ]
+      },
       "nl-nl": {
         "name": "Jamband",
-        "description": "Een band die je met je stem leidt: eerst drums, dan bas, dan de hele band - swing, blues, rock, funk, disco, reggae, bossa of tango. Geef hem een melodie (neuri\u00ebn, spelen, de noten zeggen of een bekend liedje kiezen), vraag om solo's en breaks, laat Emkay samen met jou een jam bouwen - of er zelf een maken. Bewaar je jams en speel ze opnieuw. Gespeeld door het MIDI-instrument van het apparaat.",
+        "description": "Een band die je met je stem leidt: eerst drums, dan bas, dan de hele band - swing, blues, rock, funk, disco, reggae, bossa of tango. Hij speelt ook om op te dansen: wals, Weense wals, polka, cha-cha-cha, salsa, rumba, country en quadrille. Geef hem een melodie (neuri\u00ebn, spelen, de noten zeggen of een bekend liedje kiezen), vraag om solo's en breaks, laat Emkay samen met jou een jam bouwen - of er zelf een maken. Bewaar je jams en speel ze opnieuw. Gespeeld door het MIDI-instrument van het apparaat.",
         "examples": [
           "laten we jammen",
           "jam een blues in E",
           "voeg de bas toe",
           "een saxsolo",
           "een reggae over Vader Jacob",
+          "een polka over Vader Jacob",
           "hier is mijn melodie",
           "help me een jam te maken",
           "verras me",
@@ -12499,13 +12604,14 @@
       },
       "pt-br": {
         "name": "Banda de jam",
-        "description": "Uma banda que diriges com a voz: pede bateria, depois baixo, depois a banda toda - swing, blues, rock, funk, disco, reggae, bossa ou tango. D\u00e1-lhe uma melodia (cantarolada, tocada, dizendo as notas ou uma m\u00fasica que todos conhecem), pede solos e breaks, deixa o Emkay construir uma jam contigo - ou fazer uma sozinho. Guarda as tuas jams e toca-as outra vez. Tocada pelo instrumento MIDI do dispositivo.",
+        "description": "Uma banda que diriges com a voz: pede bateria, depois baixo, depois a banda toda - swing, blues, rock, funk, disco, reggae, bossa ou tango. Tamb\u00e9m toca para dan\u00e7ar: valsa, valsa vienense, polka, ch\u00e1-ch\u00e1-ch\u00e1, salsa, rumba, country e quadrilha. D\u00e1-lhe uma melodia (cantarolada, tocada, dizendo as notas ou uma m\u00fasica que todos conhecem), pede solos e breaks, deixa o Emkay construir uma jam contigo - ou fazer uma sozinho. Guarda as tuas jams e toca-as outra vez. Tocada pelo instrumento MIDI do dispositivo.",
         "examples": [
           "vamos improvisar",
           "um blues em mi",
           "junta o baixo",
           "um solo de saxofone",
           "um reggae sobre Frei Jo\u00e3o",
+          "uma polka sobre Frei Jo\u00e3o",
           "aqui est\u00e1 a minha melodia",
           "ajuda-me a fazer uma jam",
           "surpreende-me",
@@ -12515,26 +12621,44 @@
       },
       "pt-pt": {
         "name": "Banda de jam",
-        "description": "Uma banda que diriges com a voz: pede bateria, depois baixo, depois a banda toda - swing, blues, rock, funk, disco, reggae, bossa ou tango. D\u00e1-lhe uma melodia (cantarolada, tocada, dizendo as notas ou uma m\u00fasica que todos conhecem), pede solos e breaks, deixa o Emkay construir uma jam contigo - ou fazer uma sozinho. Guarda as tuas jams e toca-as outra vez. Tocada pelo instrumento MIDI do dispositivo.",
+        "description": "Uma banda que diriges com a voz: pede bateria, depois baixo, depois a banda toda - swing, blues, rock, funk, disco, reggae, bossa ou tango. Tamb\u00e9m toca para dan\u00e7ar: valsa, valsa vienense, polka, ch\u00e1-ch\u00e1-ch\u00e1, salsa, rumba, country e quadrilha. D\u00e1-lhe uma melodia (cantarolada, tocada, dizendo as notas ou uma m\u00fasica que todos conhecem), pede solos e breaks, deixa o Emkay construir uma jam contigo - ou fazer uma sozinho. Guarda as tuas jams e toca-as outra vez. Tocada pelo instrumento MIDI do dispositivo.",
         "examples": [
           "vamos improvisar",
           "um blues em mi",
           "junta o baixo",
           "um solo de saxofone",
           "um reggae sobre Frei Jo\u00e3o",
+          "uma polka sobre Frei Jo\u00e3o",
           "aqui est\u00e1 a minha melodia",
           "ajuda-me a fazer uma jam",
           "surpreende-me",
           "toca a minha jam Blues de sexta",
           "vamos terminar"
         ]
+      },
+      "sv-se": {
+        "name": "Jamband",
+        "description": "Ett band du dirigerar med r\u00f6sten: be om trummor, sedan bas, sedan hela bandet - i swing, blues, rock, funk, disco, reggae, bossa eller tango. Det spelar ocks\u00e5 till dans: vals, wienervals, polka, cha-cha-cha, salsa, rumba, country och kadrilj. Ge det en melodi (nynna den, spela den, s\u00e4g tonerna, eller v\u00e4lj en melodi alla kan), be om solon och breaks, l\u00e5t Emkay bygga ett jam med dig - eller g\u00f6ra ett helt sj\u00e4lv. Spara dina jams och spela dem igen. Spelat av enhetens MIDI-instrument.",
+        "examples": [
+          "nu jammar vi",
+          "jamma en blues i e",
+          "l\u00e4gg till basen",
+          "ett solo p\u00e5 sax",
+          "en reggae \u00f6ver Broder Jakob",
+          "h\u00e4r \u00e4r min melodi",
+          "hj\u00e4lp mig att g\u00f6ra ett jam",
+          "\u00f6verraska mig",
+          "spela mitt jam Fredagsblues",
+          "nu slutar vi"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-21T00:19:16Z",
-    "last_updated": "2026-11-21T15:42:11.339857Z",
+    "last_updated": "2026-12-05T23:07:37.796862Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.3.1",
     "compat": {
       "badge_id": "ovos-skill-jamband.emkay-voice",
       "channels": {
@@ -12571,8 +12695,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.3.1"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-fuster-quotes",
@@ -13238,6 +13361,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -13254,9 +13379,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -13339,6 +13466,16 @@
           "trova una canzone sul Natale"
         ]
       },
+      "nb-no": {
+        "name": "Karaoke",
+        "description": "Synger sanger med enhetens egen stemme, autotunet p\u00e5 melodien med et band bak - eller spiller karaoke for deg, med tekst, akkorder og melodi p\u00e5 skjermen. Kj\u00f8rer p\u00e5 enheten; dine egne .kar-filer er velkomne.",
+        "examples": [
+          "syng Daisy Bell",
+          "karaoke Jingle Bells",
+          "syng en sang",
+          "hvilke sanger kan du synge"
+        ]
+      },
       "nl-nl": {
         "name": "Karaoke",
         "description": "Zingt liedjes met de eigen stem van het apparaat, gestemd op de melodie met een band erachter, of doet karaoke voor jou met tekst, akkoorden en melodie op het scherm. Draait op het apparaat; je eigen .kar-bestanden zijn welkom.",
@@ -13368,13 +13505,24 @@
           "canta uma can\u00e7\u00e3o",
           "procura uma can\u00e7\u00e3o sobre o Natal"
         ]
+      },
+      "sv-se": {
+        "name": "Karaoke",
+        "description": "Sjunger l\u00e5tar med enhetens egen r\u00f6st, autotunad p\u00e5 melodin med ett band bakom - eller spelar karaoke f\u00f6r dig, med text, ackord och melodi p\u00e5 sk\u00e4rmen. K\u00f6rs p\u00e5 enheten; dina egna .kar-filer \u00e4r v\u00e4lkomna.",
+        "examples": [
+          "sjung Daisy Bell",
+          "karaoke Jingle Bells",
+          "sjung en l\u00e5t",
+          "vilka l\u00e5tar kan du sjunga"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-20T19:49:19Z",
-    "last_updated": "2026-11-22T18:06:01.205287Z",
+    "last_updated": "2026-12-05T23:12:45.674149Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.2.2",
     "compat": {
       "badge_id": "ovos-skill-karaoke.emkay-voice",
       "channels": {
@@ -13411,8 +13559,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.2"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-local-media",
@@ -14421,6 +14568,8 @@
         "label": "Show pictures on the screen"
       }
     ],
+    "settings": "fields",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -14437,9 +14586,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -14537,6 +14688,18 @@
           "fammi un quiz di matematica"
         ]
       },
+      "nb-no": {
+        "name": "Matte\u00f8ving",
+        "description": "Matte\u00f8ving for barn - telle, si gangetabeller og quizer om addisjon, subtraksjon, multiplikasjon, divisjon og prosent, med en tavle p\u00e5 skjermen. Helt offline.",
+        "examples": [
+          "tell til ti",
+          "si 5 gangen",
+          "quiz meg i 3 gangen",
+          "quiz meg i prosent",
+          "quiz meg i overslag",
+          "gi meg en mattequiz"
+        ]
+      },
       "nl-nl": {
         "name": "Rekenen oefenen",
         "description": "Rekenen oefenen voor kinderen - tellen, tafels opzeggen en quizzen met optellen, aftrekken, vermenigvuldigen, delen en procenten, met een schoolbord op het scherm. Volledig offline.",
@@ -14572,13 +14735,26 @@
           "faz-me um quiz de estimativa",
           "faz-me um quiz de matem\u00e1tica"
         ]
+      },
+      "sv-se": {
+        "name": "Matte\u00f6vning",
+        "description": "Matte\u00f6vning f\u00f6r barn - r\u00e4kna, s\u00e4ga multiplikationstabeller och fr\u00e5gesporter om addition, subtraktion, multiplikation, division och procent, med en tavla p\u00e5 sk\u00e4rmen. Helt offline.",
+        "examples": [
+          "r\u00e4kna till tio",
+          "s\u00e4g 5 tabellen",
+          "f\u00f6rh\u00f6r mig p\u00e5 3 tabellen",
+          "f\u00f6rh\u00f6r mig p\u00e5 procent",
+          "f\u00f6rh\u00f6r mig p\u00e5 \u00f6verslagsr\u00e4kning",
+          "ge mig en mattefr\u00e5gesport"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T18:31:58Z",
-    "last_updated": "2026-11-19T22:37:51.477960Z",
+    "last_updated": "2026-12-05T23:14:34.441630Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-math-practice.andlo",
       "channels": {
@@ -14621,8 +14797,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.1.1"
+    }
   },
   {
     "id": "emkay-voice-media",
@@ -14883,6 +15058,8 @@
     "connectivity": "offline",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -14891,7 +15068,9 @@
     ],
     "languages": [
       "da-dk",
-      "en-us"
+      "en-us",
+      "nb-no",
+      "sv-se"
     ],
     "locale_content": {
       "da-dk": {
@@ -14901,13 +15080,30 @@
           "hvordan siger man SOS p\u00e5 morse",
           "spil hello world p\u00e5 morse"
         ]
+      },
+      "nb-no": {
+        "name": "Morsekode",
+        "description": "Koder tekst til morsekode, spilt som genererte pip. Helt offline, ingenting tas opp.",
+        "examples": [
+          "hvordan sier man SOS p\u00e5 morse",
+          "spill hello world p\u00e5 morse"
+        ]
+      },
+      "sv-se": {
+        "name": "Morsekod",
+        "description": "Kodar text till morsekod, spelad som genererade pip. Helt offline, inget spelas in.",
+        "examples": [
+          "hur s\u00e4ger man SOS p\u00e5 morse",
+          "spela hello world p\u00e5 morse"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T17:15:18Z",
-    "last_updated": "2026-11-22T11:36:14.667571Z",
+    "last_updated": "2026-12-05T23:14:29.707455Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.2.2",
     "compat": {
       "badge_id": "ovos-skill-morse-code.emkay-voice",
       "channels": {
@@ -14944,8 +15140,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.2"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-moviemaster",
@@ -15420,6 +15615,11 @@
       "tune my bass",
       "music lesson",
       "next lesson",
+      "what is reggae music",
+      "what key is this song in",
+      "teach me to read music",
+      "train my ear",
+      "teach me to sing",
       "what can you teach me"
     ],
     "tags": [
@@ -15428,7 +15628,11 @@
       "education",
       "piano",
       "guitar",
-      "bass"
+      "bass",
+      "rhythm",
+      "sheet-music",
+      "ear-training",
+      "singing"
     ],
     "category": "Music",
     "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-music-teacher/main/icon.png",
@@ -15453,6 +15657,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -15469,9 +15675,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -15485,6 +15693,11 @@
           "afina el meu baix",
           "classe de m\u00fasica",
           "seg\u00fcent lli\u00e7\u00f3",
+          "quin tipus de m\u00fasica \u00e9s el reggae",
+          "en quina tonalitat \u00e9s aquesta can\u00e7\u00f3",
+          "ensenya'm a llegir m\u00fasica",
+          "entrena la meva orella",
+          "ensenya'm a cantar",
           "qu\u00e8 em pots ensenyar"
         ]
       },
@@ -15499,6 +15712,11 @@
           "stem min bas",
           "musiktime",
           "n\u00e6ste lektion",
+          "hvad er reggae for en musik",
+          "hvilken toneart er den her sang i",
+          "l\u00e6r mig at l\u00e6se noder",
+          "tr\u00e6n mit \u00f8re",
+          "l\u00e6r mig at synge",
           "hvad kan du l\u00e6re mig"
         ]
       },
@@ -15513,6 +15731,11 @@
           "stimm meinen Bass",
           "Musikstunde",
           "n\u00e4chste Lektion",
+          "was f\u00fcr Musik ist Reggae",
+          "in welcher Tonart ist dieses Lied",
+          "bring mir Noten lesen bei",
+          "trainiere mein Geh\u00f6r",
+          "bring mir singen bei",
           "was kannst du mir beibringen"
         ]
       },
@@ -15527,6 +15750,11 @@
           "afina mi bajo",
           "clase de m\u00fasica",
           "siguiente lecci\u00f3n",
+          "qu\u00e9 tipo de m\u00fasica es el reggae",
+          "en qu\u00e9 tonalidad est\u00e1 esta canci\u00f3n",
+          "ens\u00e9\u00f1ame a leer m\u00fasica",
+          "entrena mi o\u00eddo",
+          "ens\u00e9\u00f1ame a cantar",
           "qu\u00e9 me puedes ense\u00f1ar"
         ]
       },
@@ -15541,6 +15769,11 @@
           "afinatu nire baxua",
           "musika eskola",
           "hurrengo ikasgaia",
+          "zer musika mota da reggaea",
+          "zein tonutan dago abesti hau",
+          "irakatsi musika irakurtzen",
+          "entrenatu nire belarria",
+          "irakatsi abesten",
           "zer irakats diezadakezu"
         ]
       },
@@ -15555,6 +15788,11 @@
           "accorde ma basse",
           "le\u00e7on de musique",
           "le\u00e7on suivante",
+          "parle-moi du style reggae",
+          "dans quelle tonalit\u00e9 est cette chanson",
+          "apprends-moi \u00e0 lire la musique",
+          "entra\u00eene mon oreille",
+          "apprends-moi \u00e0 chanter",
           "qu'est-ce que tu peux m'apprendre"
         ]
       },
@@ -15569,6 +15807,11 @@
           "afina o meu baixo",
           "clase de m\u00fasica",
           "seguinte lecci\u00f3n",
+          "que tipo de m\u00fasica \u00e9 o reggae",
+          "en que tonalidade est\u00e1 esta canci\u00f3n",
+          "ens\u00edname a ler m\u00fasica",
+          "adestra o meu o\u00eddo",
+          "ens\u00edname a cantar",
           "que me podes ensinar"
         ]
       },
@@ -15583,7 +15826,31 @@
           "accorda il mio basso",
           "lezione di musica",
           "prossima lezione",
+          "che tipo di musica \u00e8 il reggae",
+          "in che tonalit\u00e0 \u00e8 questa canzone",
+          "insegnami a leggere la musica",
+          "allena il mio orecchio",
+          "insegnami a cantare",
           "cosa mi puoi insegnare"
+        ]
+      },
+      "nb-no": {
+        "name": "Musikkl\u00e6rer",
+        "description": "Piano-, gitar- og bassundervisning: skalaer, akkorder, enkle sanger og jam. Vist p\u00e5 skjermen med tangenter eller b\u00e5nd og fingre, spilt for deg, og s\u00e5 lytter den mens du spiller - gjennom mikrofonen, eller helt presist gjennom et MIDI-keyboard - og sier hva som var riktig, eller den f\u00f8rste feilen. L\u00e6r en sang et stykke om gangen, og spill den s\u00e5 med bandet; jam med bandet p\u00e5 skift; stem gitaren eller bassen din. Et kurs for hvert instrument husker hvor du har kommet.",
+        "examples": [
+          "l\u00e6r meg c-dur-skalaen p\u00e5 piano",
+          "hvordan tar jeg a-moll p\u00e5 gitar",
+          "l\u00e6r meg Ode til gleden p\u00e5 piano",
+          "l\u00e6r meg \u00e5 jamme en blues i a p\u00e5 gitar",
+          "stem bassen min",
+          "musikktime",
+          "neste leksjon",
+          "hva er reggae for slags musikk",
+          "hvilken toneart g\u00e5r denne sangen i",
+          "l\u00e6r meg \u00e5 lese noter",
+          "tren \u00f8ret mitt",
+          "l\u00e6r meg \u00e5 synge",
+          "hva kan du l\u00e6re meg"
         ]
       },
       "nl-nl": {
@@ -15597,6 +15864,11 @@
           "stem mijn bas",
           "muziekles",
           "volgende les",
+          "wat voor muziek is reggae",
+          "in welke toonsoort is dit liedje",
+          "leer me noten lezen",
+          "train mijn gehoor",
+          "leer me zingen",
           "wat kun je me leren"
         ]
       },
@@ -15611,6 +15883,11 @@
           "afina meu baixo",
           "aula de m\u00fasica",
           "pr\u00f3xima aula",
+          "que tipo de m\u00fasica \u00e9 reggae",
+          "em que tom est\u00e1 esta m\u00fasica",
+          "me ensina a ler m\u00fasica",
+          "treine meu ouvido",
+          "me ensina a cantar",
           "o que voc\u00ea pode me ensinar"
         ]
       },
@@ -15625,15 +15902,40 @@
           "afina o meu baixo",
           "aula de m\u00fasica",
           "pr\u00f3xima aula",
+          "que tipo de m\u00fasica \u00e9 o reggae",
+          "em que tom est\u00e1 esta m\u00fasica",
+          "ensina-me a ler m\u00fasica",
+          "treina o meu ouvido",
+          "ensina-me a cantar",
           "o que me podes ensinar"
+        ]
+      },
+      "sv-se": {
+        "name": "Musikl\u00e4rare",
+        "description": "Piano-, gitarr- och baslektioner: skalor, ackord, enkla l\u00e5tar och jam. Visat p\u00e5 sk\u00e4rmen med tangenter eller band och fingrar, spelat f\u00f6r dig, och sedan lyssnar den medan du spelar - genom mikrofonen, eller helt exakt genom ett MIDI-keyboard - och s\u00e4ger vad som var r\u00e4tt, eller det f\u00f6rsta felet. L\u00e4r dig en l\u00e5t en del i taget, och spela den sedan med bandet; jamma med bandet i tur och ordning; st\u00e4m din gitarr eller bas. En kurs f\u00f6r varje instrument kommer ih\u00e5g var du \u00e4r.",
+        "examples": [
+          "l\u00e4r mig c-dur-skalan p\u00e5 piano",
+          "hur tar jag a-moll p\u00e5 gitarr",
+          "l\u00e4r mig Ode till gl\u00e4djen p\u00e5 piano",
+          "l\u00e4r mig att jamma en blues i a p\u00e5 gitarr",
+          "st\u00e4m min bas",
+          "musiklektion",
+          "n\u00e4sta lektion",
+          "vad \u00e4r reggae f\u00f6r musik",
+          "vilken tonart g\u00e5r den h\u00e4r l\u00e5ten i",
+          "l\u00e4r mig att l\u00e4sa noter",
+          "tr\u00e4na mitt \u00f6ra",
+          "l\u00e4r mig att sjunga",
+          "vad kan du l\u00e4ra mig"
         ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-21T16:16:56Z",
-    "last_updated": "2026-11-22T20:51:01.755257Z",
+    "last_updated": "2026-12-05T23:22:00.698351Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-music-teacher.emkay-voice",
       "channels": {
@@ -15670,8 +15972,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.1.1"
+    }
   },
   {
     "id": "emkay-voice-my",
@@ -15772,9 +16073,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -15849,6 +16152,15 @@
           "Con quali dispositivi sei?"
         ]
       },
+      "nb-no": {
+        "name": "Mine enheter",
+        "description": "Sp\u00f8r assistenten om de andre enhetene den deler med: synk n\u00e5, n\u00e5r den sist gjorde det, og hvilke enheter den er sammen med.",
+        "examples": [
+          "Synkroniser med mine andre enheter",
+          "N\u00e5r synkroniserte du sist?",
+          "Hvilke enheter er du sammen med?"
+        ]
+      },
       "nl-nl": {
         "name": "Mijn apparaten",
         "description": "Vraag de assistent naar de andere apparaten waarmee hij deelt: nu synchroniseren, wanneer hij dat het laatst deed, en met welke apparaten hij samen is.",
@@ -15875,12 +16187,21 @@
           "Quando te sincronizaste pela \u00faltima vez?",
           "Com que dispositivos est\u00e1s?"
         ]
+      },
+      "sv-se": {
+        "name": "Mina enheter",
+        "description": "Fr\u00e5ga assistenten om de andra enheterna den delar med: synka nu, n\u00e4r den senast gjorde det, och vilka enheter den \u00e4r tillsammans med.",
+        "examples": [
+          "Synkronisera med mina andra enheter",
+          "N\u00e4r synkroniserade du senast?",
+          "Vilka enheter \u00e4r du tillsammans med?"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-03T13:07:23Z",
-    "last_updated": "2026-12-03T13:23:51.628038Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T23:13:48.294491Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.1",
     "compat": {
@@ -16371,6 +16692,8 @@
     "connectivity": "offline",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -16379,7 +16702,9 @@
     ],
     "languages": [
       "da-dk",
-      "en-us"
+      "en-us",
+      "nb-no",
+      "sv-se"
     ],
     "locale_content": {
       "da-dk": {
@@ -16389,13 +16714,30 @@
           "stav Andreas med nato alfabetet",
           "hvordan staver man hej fonetisk"
         ]
+      },
+      "nb-no": {
+        "name": "NATO-alfabetet",
+        "description": "Staver et ord med NATO/ICAO-alfabetet - Alfa, Bravo, Charlie. Helt offline, en ren oppslagstabell.",
+        "examples": [
+          "stav Andreas med nato-alfabetet",
+          "hvordan staver man hei fonetisk"
+        ]
+      },
+      "sv-se": {
+        "name": "NATO-alfabetet",
+        "description": "Stavar ett ord med NATO/ICAO:s fonetiska alfabet - Alfa, Bravo, Charlie. Helt offline, en ren uppslagstabell.",
+        "examples": [
+          "stava Andreas med nato-alfabetet",
+          "hur stavar man hej fonetiskt"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T17:15:21Z",
-    "last_updated": "2026-11-22T11:37:01.657815Z",
+    "last_updated": "2026-12-05T23:14:24.414861Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.2.2",
     "compat": {
       "badge_id": "ovos-skill-nato-alphabet.emkay-voice",
       "channels": {
@@ -16432,8 +16774,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.2"
+    }
   },
   {
     "id": "mikejgray-neon-homeassistant-skill",
@@ -17955,6 +18296,8 @@
         "label": "Read the catalogs again every (hours)"
       }
     ],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -17968,8 +18311,10 @@
       "es-es",
       "fr-fr",
       "it-it",
+      "nb-no",
       "nl-nl",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "da-dk": {
@@ -18008,6 +18353,14 @@
           "leggimi un libro"
         ]
       },
+      "nb-no": {
+        "name": "OPDS-b\u00f8ker",
+        "description": "Leser b\u00f8ker h\u00f8yt fra e-bokkataloger - hvilken som helst OPDS-katalog, eller en str\u00f8m med b\u00f8ker som Standard Ebooks' nye utgivelser.",
+        "examples": [
+          "les boka ...",
+          "les en bok"
+        ]
+      },
       "nl-nl": {
         "name": "OPDS-boeken",
         "description": "Leest boeken voor uit e-bookcatalogi - elke OPDS-catalogus of een feed met boeken.",
@@ -18021,13 +18374,22 @@
         "examples": [
           "l\u00ea-me um livro"
         ]
+      },
+      "sv-se": {
+        "name": "OPDS-b\u00f6cker",
+        "description": "L\u00e4ser upp b\u00f6cker fr\u00e5n e-bokskataloger - vilken OPDS-katalog som helst, eller ett fl\u00f6de med b\u00f6cker som Standard Ebooks nya utg\u00e5vor.",
+        "examples": [
+          "l\u00e4s boken ...",
+          "l\u00e4s en bok"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-21T14:45:20Z",
-    "last_updated": "2026-11-22T11:36:46.130466Z",
+    "last_updated": "2026-12-05T23:14:23.374783Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-opds-books.emkay-voice",
       "channels": {
@@ -18056,8 +18418,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.1"
+    }
   },
   {
     "id": "putnik-OpenVoiceOS-russian",
@@ -18516,6 +18877,73 @@
     "pypi_latest": "0.1.0a1"
   },
   {
+    "id": "emkay-voice-ovos-adventure-plugin-dragons-egg",
+    "skill_id": null,
+    "name": "ovos-adventure-plugin-dragons-egg",
+    "description": "The Dragon's Egg: find the glass, feather and shadow keys, calm a lonely dragon and bring the world's voices home \u2013 a voice adventure for ovos-skill-adventure. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "dragon",
+      "emkay",
+      "game",
+      "interactive-fiction",
+      "openvoiceos",
+      "ovos",
+      "ovos-egg",
+      "ovos-plugin"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#7F1D1D",
+    "source": "https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg",
+    "package_name": "ovos-adventure-plugin-dragons-egg",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T00:07:14Z",
+    "last_updated": "2026-12-06T00:08:16.126388Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
     "id": "emkay-voice-ovos-adventure-plugin-egg-hunt",
     "skill_id": null,
     "name": "ovos-adventure-plugin-egg-hunt",
@@ -18649,6 +19077,73 @@
     "pypi_latest": "0.1.0a1"
   },
   {
+    "id": "emkay-voice-ovos-adventure-plugin-emkays-quest",
+    "skill_id": null,
+    "name": "ovos-adventure-plugin-emkays-quest",
+    "description": "Emkay's Quest: a big fairy-tale adventure \u2013 help old King Mark the First keep Storyland's stories free, with Clumsy Hans, Rumpelstiltskin, Rapunzel, the beanstalk and Wonderland. For ovos-skill-adventure. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "emkay",
+      "fairy-tale",
+      "game",
+      "interactive-fiction",
+      "mycroft",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#4527A0",
+    "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+    "package_name": "ovos-adventure-plugin-emkays-quest",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T00:38:55Z",
+    "last_updated": "2026-12-06T01:52:22.363108Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
     "id": "emkay-voice-ovos-adventure-plugin-hatchery",
     "skill_id": null,
     "name": "ovos-adventure-plugin-hatchery",
@@ -18710,6 +19205,73 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T23:41:07Z",
     "last_updated": "2026-12-05T23:42:06.752049Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
+    "id": "emkay-voice-ovos-adventure-plugin-night-watch",
+    "skill_id": null,
+    "name": "ovos-adventure-plugin-night-watch",
+    "description": "The Night Watch: your first night as a museum guard, and at midnight the exhibits wake up \u2013 a voice adventure for ovos-skill-adventure. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "emkay",
+      "interactive-fiction",
+      "museum",
+      "mycroft",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "voice-game"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#283A7A",
+    "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+    "package_name": "ovos-adventure-plugin-night-watch",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T02:09:10Z",
+    "last_updated": "2026-12-06T02:37:09.475889Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0a1"
@@ -20175,8 +20737,8 @@
     "archived": false,
     "author": "evok3dx",
     "tier": 2,
-    "component_type": "Pipeline Plugin",
-    "type_group": "Plugin",
+    "component_type": "Skill",
+    "type_group": "Skill",
     "stars": 0,
     "forks": 0,
     "open_issues": 0,
@@ -20187,6 +20749,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Before you install",
@@ -20658,7 +21222,7 @@
         }
       }
     },
-    "pypi_latest": "3.7.12a2"
+    "pypi_latest": "3.7.14a1"
   },
   {
     "id": "OpenVoiceOS-ovos-coreferee-plugin",
@@ -20763,7 +21327,7 @@
     "last_updated": "2026-07-21T12:30:09.910817Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.45.1a2"
+    "pypi_latest": "0.45.2a1"
   },
   {
     "id": "OpenVoiceOS-ovos-ddg-plugin",
@@ -21088,7 +21652,7 @@
     "last_updated": "2025-11-05T00:57:01.408074Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "3.7.12a2"
+    "pypi_latest": "3.7.14a1"
   },
   {
     "id": "BurakTaskk-ovos-docker-3",
@@ -21144,7 +21708,7 @@
     "last_updated": "2025-11-05T00:57:01.408074Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "3.7.12a2"
+    "pypi_latest": "3.7.14a1"
   },
   {
     "id": "OpenVoiceOS-ovos-docker-stt",
@@ -23948,7 +24512,7 @@
     "last_updated": "2025-11-05T01:07:37.933719Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.0.0a2"
+    "pypi_latest": "1.0.0a3"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-cli",
@@ -23963,7 +24527,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-cli",
     "package_name": "ovos-media-plugin-cli",
-    "pypi_version": "1.0.1a1",
+    "pypi_version": "1.0.1a2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -23997,7 +24561,7 @@
     "last_updated": "2026-11-27T03:29:21.764094Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "1.0.1a1"
+    "pypi_latest": "1.0.1a2"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-ffplay",
@@ -24169,7 +24733,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-mpv",
     "package_name": "ovos-media-plugin-mpv",
-    "pypi_version": "2.0.1a1",
+    "pypi_version": "2.0.1a2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -24199,7 +24763,7 @@
     "last_updated": "2026-11-27T03:05:15.868036Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "2.0.1a1"
+    "pypi_latest": "2.0.1a2"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-qt5",
@@ -24306,7 +24870,7 @@
     "last_updated": "2025-11-05T01:22:05.263016Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.0.0a2"
+    "pypi_latest": "1.0.0a3"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-vlc",
@@ -24324,7 +24888,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-vlc",
     "package_name": "ovos-media-plugin-vlc",
-    "pypi_version": "1.0.0a2",
+    "pypi_version": "1.0.1a1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -24358,7 +24922,7 @@
     "last_updated": "2026-11-27T04:00:56.952035Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "1.0.0a2"
+    "pypi_latest": "1.0.1a1"
   },
   {
     "id": "NeonGeckoCom-ovos-media-plugin-webbrowser",
@@ -24693,7 +25257,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-media-provider-peer",
     "package_name": "ovos-media-provider-peer",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -24720,7 +25284,7 @@
     "last_updated": "2026-12-05T16:50:28.368487Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OpenVoiceOS-ovos-media-provider-pyradios",
@@ -25546,7 +26110,7 @@
     "last_updated": "2026-08-13T16:19:32.364255Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.0.0a1"
+    "pypi_latest": "4.0.0a1"
   },
   {
     "id": "OpenVoiceOS-ovos-ocp-audio-plugin",
@@ -33187,9 +33751,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-guess-the-number-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-guess-the-number-example",
     "package_name": "ovos-skill-guess-the-number-example",
     "pypi_version": null,
@@ -33209,6 +33773,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -33305,9 +33871,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:33Z",
-    "last_updated": "2026-11-28T22:32:03Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:58:57Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "emkay-voice-ovos-skill-hello-example",
@@ -33324,9 +33890,9 @@
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hello-example/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-hello-example",
     "package_name": "ovos-skill-hello-example",
     "pypi_version": null,
@@ -33346,6 +33912,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -33453,7 +34021,7 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-17T23:09:09Z",
-    "last_updated": "2026-11-22T11:21:10Z",
+    "last_updated": "2026-12-04T18:18:36Z",
     "is_new_repo": true,
     "is_recently_updated": true
   },
@@ -33788,9 +34356,9 @@
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hints-example/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-hints-example",
     "package_name": "ovos-skill-hints-example",
     "pypi_version": null,
@@ -33810,6 +34378,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -33917,7 +34487,7 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T07:30:58Z",
-    "last_updated": "2026-11-22T11:21:12Z",
+    "last_updated": "2026-12-04T18:18:52Z",
     "is_new_repo": true,
     "is_recently_updated": true
   },
@@ -33937,8 +34507,8 @@
     ],
     "category": "Other",
     "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-home-example/main/icon.svg",
-    "icon_source": "repo",
-    "icon_color": null,
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-home-example",
     "package_name": "ovos-skill-home-example",
     "pypi_version": null,
@@ -34057,8 +34627,8 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T21:31:58Z",
     "last_updated": "2026-12-04T21:58:58Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-skill-homescreen",
@@ -34172,9 +34742,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-house-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-house-example",
     "package_name": "ovos-skill-house-example",
     "pypi_version": null,
@@ -34194,6 +34764,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -34323,9 +34895,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:57:27Z",
-    "last_updated": "2026-11-28T22:32:04Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:59:00Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "Meminn-ovos-skill-http-demo",
@@ -34378,12 +34950,13 @@
       "emkay",
       "kiosk",
       "openvoiceos",
+      "ovos",
       "ovos-skill",
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kiosk/main/res/icon.svg",
-    "icon_source": "repo",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kiosk/main/res/icon.png",
+    "icon_source": "readme",
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-kiosk",
     "package_name": "ovos-skill-kiosk",
@@ -34404,6 +34977,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -34415,9 +34990,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -34492,6 +35069,15 @@
           "Installati come app"
         ]
       },
+      "nb-no": {
+        "name": "Kiosk",
+        "description": "En assistent p\u00e5 en skjerm, med stemmen: fullskjerm, hold skjermen p\u00e5, installer som app.",
+        "examples": [
+          "Fullskjerm",
+          "Hold skjermen p\u00e5",
+          "Installer deg som app"
+        ]
+      },
       "nl-nl": {
         "name": "Kiosk",
         "description": "Een assistent op een scherm, met je stem: volledig scherm, scherm aan houden, als app installeren.",
@@ -34518,13 +35104,23 @@
           "Mant\u00e9m o ecr\u00e3 ligado",
           "Instala-te como app"
         ]
+      },
+      "sv-se": {
+        "name": "Kiosk",
+        "description": "En assistent p\u00e5 en sk\u00e4rm, med r\u00f6sten: helsk\u00e4rm, h\u00e5ll sk\u00e4rmen t\u00e4nd, installera som app.",
+        "examples": [
+          "Helsk\u00e4rm",
+          "H\u00e5ll sk\u00e4rmen t\u00e4nd",
+          "Installera dig som app"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T22:36:36Z",
-    "last_updated": "2026-11-22T20:50:34.424808Z",
+    "last_updated": "2026-12-05T23:13:44.339906Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-kiosk.emkay-voice",
       "channels": {
@@ -34553,8 +35149,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.1"
+    }
   },
   {
     "id": "andlo-ovos-skill-language-practice",
@@ -34787,9 +35382,9 @@
       "todo"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-lists/main/icon.svg",
-    "icon_source": "repo",
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-lists/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#7CB342",
     "source": "https://github.com/emkay-voice/ovos-skill-lists",
     "package_name": "ovos-skill-lists",
     "pypi_version": "0.1.1",
@@ -34822,9 +35417,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -34907,6 +35504,16 @@
           "Che liste ho?"
         ]
       },
+      "nb-no": {
+        "name": "Lister",
+        "description": "Handlelisten og alle andre lister med stemmen: skriv p\u00e5, h\u00f8r hva som st\u00e5r, ta av igjen. Dine egne p\u00e5 alle enhetene dine, eller familiens felles.",
+        "examples": [
+          "Sett melk og br\u00f8d p\u00e5 handlelisten",
+          "Hva st\u00e5r det p\u00e5 handlelisten?",
+          "Ta melk av listen",
+          "Hvilke lister har jeg?"
+        ]
+      },
       "nl-nl": {
         "name": "Lijsten",
         "description": "De boodschappenlijst en elke andere lijst met je stem: erop zetten, horen wat erop staat, er weer af halen. Die van jou op al je apparaten, of de gedeelde van het gezin.",
@@ -34936,12 +35543,22 @@
           "Tira o leite da lista",
           "Que listas tenho?"
         ]
+      },
+      "sv-se": {
+        "name": "Listor",
+        "description": "Ink\u00f6pslistan och alla andra listor med r\u00f6sten: skriv upp, h\u00f6r vad som st\u00e5r, stryk igen. Dina egna p\u00e5 alla dina enheter, eller familjens gemensamma.",
+        "examples": [
+          "S\u00e4tt mj\u00f6lk och br\u00f6d p\u00e5 ink\u00f6pslistan",
+          "Vad st\u00e5r det p\u00e5 ink\u00f6pslistan?",
+          "Ta bort mj\u00f6lk fr\u00e5n listan",
+          "Vilka listor har jag?"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T17:29:19Z",
-    "last_updated": "2026-12-04T17:48:01.800630Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T23:13:29.157767Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.1",
     "compat": {
@@ -35128,9 +35745,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-music-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-music-example",
     "package_name": "ovos-skill-music-example",
     "pypi_version": null,
@@ -35150,6 +35767,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -35290,9 +35909,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:52Z",
-    "last_updated": "2026-11-28T22:32:06Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:59:02Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "JoergZ2-ovos-skill-my-foxess-cloud",
@@ -35713,9 +36332,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-nice-to-meet-you-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-nice-to-meet-you-example",
     "package_name": "ovos-skill-nice-to-meet-you-example",
     "pypi_version": null,
@@ -35735,6 +36354,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -35842,9 +36463,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:32Z",
-    "last_updated": "2026-11-28T22:32:08Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:59:04Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "andlo-ovos-skill-note-practice",
@@ -35905,9 +36526,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-number-quiz-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-number-quiz-example",
     "package_name": "ovos-skill-number-quiz-example",
     "pypi_version": null,
@@ -35927,6 +36548,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -36023,9 +36646,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:26Z",
-    "last_updated": "2026-11-28T22:32:09Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:59:06Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "realliljennie-a11y-ovos-skill-nursery-mode",
@@ -36257,9 +36880,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-own-answers-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-own-answers-example",
     "package_name": "ovos-skill-own-answers-example",
     "pypi_version": null,
@@ -36279,6 +36902,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -36397,9 +37022,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:18Z",
-    "last_updated": "2026-11-28T22:32:11Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:59:07Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "emkay-voice-ovos-skill-own-radio-example",
@@ -36416,9 +37041,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-own-radio-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-own-radio-example",
     "package_name": "ovos-skill-own-radio-example",
     "pypi_version": null,
@@ -36438,6 +37063,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -36501,9 +37128,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:57:08Z",
-    "last_updated": "2026-11-28T22:32:13Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:59:09Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "emkay-voice-ovos-skill-pictures-example",
@@ -36520,9 +37147,9 @@
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pictures-example/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-pictures-example",
     "package_name": "ovos-skill-pictures-example",
     "pypi_version": null,
@@ -36542,6 +37169,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -36649,9 +37278,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-18T22:24:11Z",
-    "last_updated": "2026-11-28T12:06:24Z",
+    "last_updated": "2026-12-04T18:18:49Z",
     "is_new_repo": true,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-skill-pokepedia",
@@ -36924,9 +37553,9 @@
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-quiz-example/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-quiz-example",
     "package_name": "ovos-skill-quiz-example",
     "pypi_version": null,
@@ -36946,6 +37575,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -37053,9 +37684,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-18T22:13:41Z",
-    "last_updated": "2026-11-28T12:06:18Z",
+    "last_updated": "2026-12-04T18:18:42Z",
     "is_new_repo": true,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "emkay-voice-ovos-skill-radio-example",
@@ -37072,9 +37703,9 @@
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-radio-example/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-radio-example",
     "package_name": "ovos-skill-radio-example",
     "pypi_version": null,
@@ -37094,6 +37725,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -37201,9 +37834,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T07:51:15Z",
-    "last_updated": "2026-11-28T12:06:33Z",
+    "last_updated": "2026-12-04T18:18:45Z",
     "is_new_repo": true,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-skill-randomness",
@@ -37374,9 +38007,9 @@
       "timetable"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-schedule/main/icon.svg",
-    "icon_source": "repo",
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-schedule/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#8D6E63",
     "source": "https://github.com/emkay-voice/ovos-skill-schedule",
     "package_name": "ovos-skill-schedule",
     "pypi_version": "0.1.1",
@@ -37409,9 +38042,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -37486,6 +38121,15 @@
           "Quando finisce la mamma sabato?"
         ]
       },
+      "nb-no": {
+        "name": "Timeplaner",
+        "description": "Timeplaner med stemmen: skoleuka, vakter, trening. Hva har Emil i morgen, n\u00e5r begynner han, n\u00e5r har han fri.",
+        "examples": [
+          "Hva har Emil i morgen?",
+          "N\u00e5r begynner Emil p\u00e5 mandag?",
+          "N\u00e5r har mamma fri p\u00e5 l\u00f8rdag?"
+        ]
+      },
       "nl-nl": {
         "name": "Roosters",
         "description": "Roosters met je stem: de schoolweek, diensten, training. Wat heeft Emil morgen, hoe laat begint hij, wanneer is hij klaar.",
@@ -37512,12 +38156,21 @@
           "A que horas come\u00e7a o Emil na segunda?",
           "Quando acaba a m\u00e3e no s\u00e1bado?"
         ]
+      },
+      "sv-se": {
+        "name": "Scheman",
+        "description": "Scheman med r\u00f6sten: skolveckan, arbetspass, tr\u00e4ning. Vad har Emil i morgon, n\u00e4r b\u00f6rjar han, n\u00e4r slutar han.",
+        "examples": [
+          "Vad har Emil i morgon?",
+          "N\u00e4r b\u00f6rjar Emil p\u00e5 m\u00e5ndag?",
+          "N\u00e4r slutar mamma p\u00e5 l\u00f6rdag?"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T18:10:55Z",
-    "last_updated": "2026-12-04T18:17:46.419266Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T23:14:04.011074Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.1",
     "compat": {
@@ -37557,54 +38210,6 @@
         }
       }
     }
-  },
-  {
-    "id": "emkay-voice-ovos-skill-science-practice",
-    "skill_id": null,
-    "name": "ovos-skill-science-practice",
-    "description": "Idea: science practice for OpenVoiceOS - facts and quizzes on the periodic table, the solar system and more. Design document, not a working skill yet.",
-    "examples": [],
-    "tags": [
-      "education",
-      "emkay",
-      "idea",
-      "openvoiceos",
-      "ovos",
-      "ovos-skill",
-      "quiz",
-      "science"
-    ],
-    "category": "Education",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
-    "package_name": null,
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": null,
-    "component_type": "Infrastructure",
-    "type_group": "Infrastructure",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "setup_notes": [],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-08-16T19:34:27Z",
-    "last_updated": "2026-12-02T19:13:41Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
   },
   {
     "id": "MenneBos-ovos-skill-skyradio",
@@ -37903,13 +38508,14 @@
     "tags": [
       "emkay",
       "openvoiceos",
+      "ovos",
       "ovos-skill",
       "skill-store",
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-store/main/res/icon.svg",
-    "icon_source": "repo",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-store/main/res/icon.png",
+    "icon_source": "readme",
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-store",
     "package_name": "ovos-skill-store",
@@ -37936,6 +38542,8 @@
         "label": "Store URLs, comma-separated"
       }
     ],
+    "settings": "page",
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -37947,9 +38555,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -38024,6 +38634,15 @@
           "Consigliami qualche skill"
         ]
       },
+      "nb-no": {
+        "name": "Skill-butikk",
+        "description": "Finn og installer skills med stemmen, fra \u00e9n eller flere skill-butikker; skjermen viser hver av dem med ikon og hva du kan si til den.",
+        "examples": [
+          "Finn en skill for v\u00e6ret",
+          "Installer vitse-skillen",
+          "Anbefal noen skills"
+        ]
+      },
       "nl-nl": {
         "name": "Skillwinkel",
         "description": "Skills zoeken en installeren met je stem, uit een of meer skillwinkels; het scherm toont elke met icoon en wat je ertegen kunt zeggen.",
@@ -38050,13 +38669,23 @@
           "Instala a skill de anedotas",
           "Recomenda-me algumas skills"
         ]
+      },
+      "sv-se": {
+        "name": "Skillbutik",
+        "description": "Hitta och installera skills med r\u00f6sten, fr\u00e5n en eller flera skillbutiker; sk\u00e4rmen visar var och en med ikon och vad du kan s\u00e4ga till den.",
+        "examples": [
+          "Hitta en skill f\u00f6r v\u00e4dret",
+          "Installera sk\u00e4mt-skillen",
+          "Rekommendera n\u00e5gra skills"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T22:28:39Z",
-    "last_updated": "2026-11-22T18:06:11.717048Z",
+    "last_updated": "2026-12-05T23:13:34.308848Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-store.emkay-voice",
       "channels": {
@@ -38085,56 +38714,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.1"
-  },
-  {
-    "id": "emkay-voice-ovos-skill-trivia-quiz",
-    "skill_id": null,
-    "name": "ovos-skill-trivia-quiz",
-    "description": "Idea: a trivia quiz game for OpenVoiceOS. Design document, not a working skill yet.",
-    "examples": [],
-    "tags": [
-      "emkay",
-      "game",
-      "idea",
-      "openvoiceos",
-      "ovos",
-      "ovos-skill",
-      "quiz",
-      "trivia"
-    ],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/emkay-voice/ovos-skill-trivia-quiz",
-    "package_name": null,
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": null,
-    "component_type": "Infrastructure",
-    "type_group": "Infrastructure",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "setup_notes": [],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-08-16T19:49:22Z",
-    "last_updated": "2026-12-02T19:13:43Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    }
   },
   {
     "id": "andlo-ovos-skill-unit-practice",
@@ -38316,9 +38896,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-water-break-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-water-break-example",
     "package_name": "ovos-skill-water-break-example",
     "pypi_version": null,
@@ -38338,6 +38918,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -38356,77 +38938,77 @@
     "locale_content": {
       "ca-es": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "ja m'he begut l'aigua"
         ]
       },
       "da-dk": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "jeg har drukket mit vand"
         ]
       },
       "de-de": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "ich habe mein wasser getrunken"
         ]
       },
       "es-es": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "ya me he bebido el agua"
         ]
       },
       "eu-es": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "ura edan dut"
         ]
       },
       "fr-fr": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "j'ai bu mon eau"
         ]
       },
       "gl-es": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "xa beb\u00edn a mi\u00f1a auga"
         ]
       },
       "it-it": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "ho bevuto la mia acqua"
         ]
       },
       "nl-nl": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "ik heb mijn water gedronken"
         ]
       },
       "pt-br": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "eu bebi minha \u00e1gua"
         ]
       },
       "pt-pt": {
         "name": "Water break",
-        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows.",
+        "description": "Every 45 minutes on weekdays, while you're at the device: stand up and drink a glass of water \u2013 with a notification when Emkay is behind other windows. Each glass goes in the logbook, so Emkay can say how many you've had today \u2013 on all your Emkays with My Emkay.",
         "examples": [
           "j\u00e1 bebi a minha \u00e1gua"
         ]
@@ -38434,9 +39016,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-02T19:21:04Z",
-    "last_updated": "2026-12-02T19:21:23Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:59:11Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-skill-wikipedia",
@@ -40121,7 +40703,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-spec-tools",
     "package_name": "ovos-spec-tools",
-    "pypi_version": "1.18.1a1",
+    "pypi_version": "1.18.2a1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -40156,7 +40738,7 @@
     "last_updated": "2026-12-03T13:54:30.921705Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.18.1a1"
+    "pypi_latest": "1.18.2a1"
   },
   {
     "id": "OscillateLabsLLC-ovos-speech-servers",
@@ -40424,9 +41006,9 @@
       "web-speech-api"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-stt-plugin-browser/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-stt-plugin-browser",
     "package_name": "ovos-stt-plugin-browser",
     "pypi_version": "0.1.0",
@@ -40446,6 +41028,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Config",
@@ -40456,9 +41040,9 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T13:28:06Z",
-    "last_updated": "2026-11-22T11:37:05.870426Z",
+    "last_updated": "2026-12-05T11:15:00.700583Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
   {
@@ -41536,9 +42120,9 @@
       "whisper"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-stt-plugin-whisper-browser/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-stt-plugin-whisper-browser",
     "package_name": "ovos-stt-plugin-whisper-browser",
     "pypi_version": "0.1.1",
@@ -41558,6 +42142,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Configuration",
@@ -41574,16 +42160,18 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T18:15:26Z",
-    "last_updated": "2026-11-23T18:18:38.872371Z",
+    "last_updated": "2026-12-05T23:10:58.154102Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.1.1"
   },
   {
@@ -41701,54 +42289,6 @@
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.2a3"
-  },
-  {
-    "id": "FormigTeen-ovos-stt-plugin-wit",
-    "skill_id": null,
-    "name": "ovos-stt-plugin-wit",
-    "description": "OpenVoiceOS companion plugin for OpenVoiceOS STT Server",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/FormigTeen/ovos-stt-plugin-wit",
-    "package_name": "ovos-stt-plugin-wit",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "FormigTeen",
-    "tier": 2,
-    "component_type": "Tool",
-    "type_group": "Tool",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install git+https://github.com/FormigTeen/ovos-stt-plugin-wit"
-      },
-      {
-        "heading": "Configuration",
-        "content": "\"stt\": {\n    \"module\": \"ovos-stt-plugin-wit\",\n    \"ovos-stt-plugin-wit\": {\n        \"key\": \"YOUR-KEY-HERE\"\n    }\n }"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2023-08-04T22:02:36Z",
-    "last_updated": "2024-06-07T00:45:28Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-stt-server",
@@ -42655,9 +43195,9 @@
       "web-speech-api"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tts-plugin-browser/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-tts-plugin-browser",
     "package_name": "ovos-tts-plugin-browser",
     "pypi_version": "0.1.0",
@@ -42677,6 +43217,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Config",
@@ -42687,8 +43229,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-30T19:33:25Z",
-    "last_updated": "2026-11-30T19:38:45.781140Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T11:15:39.780223Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
@@ -42921,55 +43463,6 @@
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.3.5a2"
-  },
-  {
-    "id": "FormigTeen-ovos-tts-plugin-elevenlabs",
-    "skill_id": null,
-    "name": "ovos-tts-plugin-elevenlabs",
-    "description": "OpenVoiceOS companion plugin for OpenVoiceOS TTS Server",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/FormigTeen/ovos-tts-plugin-elevenlabs",
-    "package_name": "ovos-tts-plugin-elevenlabs",
-    "pypi_version": "0.1.0",
-    "license": null,
-    "archived": false,
-    "author": "FormigTeen",
-    "tier": 2,
-    "component_type": "Tool",
-    "type_group": "Tool",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": true,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "online",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install git+https://github.com/FormigTeen/ovos-tts-plugin-elevenlabs.git"
-      },
-      {
-        "heading": "Configuration",
-        "content": "\"tts\": {\n    \"module\": \"ovos-tts-plugin-elevenlabs\",\n    \"ovos-tts-plugin-elevenlabs\": {\n        \"token\": \"YOUR-TOKEN-HERE\",\n        \"model\": \"eleven_multilingual_v1\",\n        \"id\": \"your-voice-id\",\n        \"stability\": 0.5,\n        \"similarity_boost\": 0,\n        \"style\": 0.2\n    }\n }"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2023-07-31T19:52:52Z",
-    "last_updated": "2025-12-16T22:26:55.858505Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
   },
   {
     "id": "reklis-ovos-tts-plugin-elevenlabs",
@@ -43880,9 +44373,9 @@
       "webassembly"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tts-plugin-piper-browser/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-tts-plugin-piper-browser",
     "package_name": "ovos-tts-plugin-piper-browser",
     "pypi_version": "0.1.1",
@@ -43902,10 +44395,12 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Config",
-        "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan and Basque. English is\n`en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and\nMycroft's before it.\n\nThe first time, the voice downloads (tens of MB) and the plugin fails that\nsentence so `fallback_module` says it. With `\"wait_for_download\": true` it\nwaits for the voice instead; for when there is no network to fall back on\n(Emkay's \"local only\" mode sets it).\n\nIn the [control panel](https://github\u2026"
+        "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan, Basque, Swedish and Norwegian\nBokm\u00e5l. English is\n`en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and\nMycroft's before it.\n\nThe first time, the voice downloads (tens of MB) and the plugin fails that\nsentence so `fallback_module` says it. With `\"wait_for_download\": true` it\nwaits for the voice instead; for when there is no network to fall back on\n(Emkay's \"local only\" mode sets it).\n\n**Slower o\u2026"
       }
     ],
     "languages": [
@@ -43918,16 +44413,18 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T13:28:15Z",
-    "last_updated": "2026-11-22T20:29:22.404581Z",
+    "last_updated": "2026-12-05T23:10:40.807705Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.1.1"
   },
   {
@@ -44501,7 +44998,7 @@
     "last_updated": "2026-03-11T04:28:57.691708Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.15.13a2"
+    "pypi_latest": "0.15.15a1"
   },
   {
     "id": "OpenVoiceOS-ovos-utterance-corrections-plugin",
@@ -45077,7 +45574,7 @@
     "icon_color": null,
     "source": "https://github.com/NeonJarbas/ovos-vlc-plugin",
     "package_name": "ovos-media-plugin-vlc",
-    "pypi_version": "1.0.0a2",
+    "pypi_version": "1.0.1a1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "NeonJarbas",
@@ -45111,7 +45608,7 @@
     "last_updated": "2026-11-27T04:00:56.952035Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "1.0.0a2"
+    "pypi_latest": "1.0.1a1"
   },
   {
     "id": "OpenVoiceOS-ovos-voice-embeddings-plugin",
@@ -45466,7 +45963,7 @@
     "last_updated": "2025-11-09T17:11:25.044222Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "9.10.8a1"
+    "pypi_latest": "9.10.10a2"
   },
   {
     "id": "OpenVoiceOS-ovos-ww-auto-synth-dataset",
@@ -46445,7 +46942,7 @@
     "last_updated": "2026-07-02T19:04:40.495071Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.13.0a3"
+    "pypi_latest": "1.13.1a1"
   },
   {
     "id": "suzhiba-ovostock",
@@ -46957,6 +47454,251 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.2.5"
+  },
+  {
+    "id": "emkay-voice-ovos-skill-pixman",
+    "skill_id": "ovos-skill-pixman.emkay-voice",
+    "name": "Pixman",
+    "description": "A maze game by voice: you are Pixman, eating golden dots in a maze while ghosts hunt you. Turn by turn - you move, then the ghosts. With pictures and music. Say \"play Pixman\".",
+    "examples": [
+      "play Pixman",
+      "left",
+      "up",
+      "where are the ghosts",
+      "how many dots are left",
+      "help",
+      "stop playing"
+    ],
+    "tags": [
+      "emkay",
+      "game",
+      "maze",
+      "kids",
+      "arcade"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-pixman",
+    "package_name": "ovos-skill-pixman",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Pixman",
+        "description": "Un joc de laberint amb la veu: ets en Pixman i et menges perles daurades en un laberint mentre els fantasmes et persegueixen. Per torns \u2013 et mous tu i despr\u00e9s els fantasmes. Amb imatges i m\u00fasica. Digues \u00abjuga a Pixman\u00bb.",
+        "examples": [
+          "juga a Pixman",
+          "esquerra",
+          "amunt",
+          "on s\u00f3n els fantasmes",
+          "quantes perles queden",
+          "ajuda",
+          "para el joc"
+        ]
+      },
+      "da-dk": {
+        "name": "Pixman",
+        "description": "Et labyrintspil med stemmen: du er Pixman og spiser gyldne prikker i en labyrint, mens sp\u00f8gelserne jager dig. Tur for tur \u2013 du flytter, s\u00e5 flytter sp\u00f8gelserne. Med billeder og musik. Sig \u00bbspil Pixman\u00ab.",
+        "examples": [
+          "spil Pixman",
+          "venstre",
+          "op",
+          "hvor er sp\u00f8gelserne",
+          "hvor mange prikker er der tilbage",
+          "hj\u00e6lp",
+          "stop spillet"
+        ]
+      },
+      "de-de": {
+        "name": "Pixman",
+        "description": "Ein Labyrinthspiel mit der Stimme: Du bist Pixman und frisst goldene Perlen in einem Labyrinth, w\u00e4hrend die Geister dich jagen. Zug um Zug \u2013 du ziehst, dann die Geister. Mit Bildern und Musik. Sag \u201espiel Pixman\u201c.",
+        "examples": [
+          "spiel Pixman",
+          "links",
+          "oben",
+          "wo sind die Geister",
+          "wie viele Perlen sind noch da",
+          "Hilfe",
+          "Spiel beenden"
+        ]
+      },
+      "es-es": {
+        "name": "Pixman",
+        "description": "Un juego de laberinto con la voz: eres Pixman y te comes perlas doradas en un laberinto mientras los fantasmas te persiguen. Por turnos \u2013 te mueves t\u00fa y luego los fantasmas. Con im\u00e1genes y m\u00fasica. Di \u00abjuega a Pixman\u00bb.",
+        "examples": [
+          "juega a Pixman",
+          "izquierda",
+          "arriba",
+          "d\u00f3nde est\u00e1n los fantasmas",
+          "cu\u00e1ntas perlas quedan",
+          "ayuda",
+          "para el juego"
+        ]
+      },
+      "eu-es": {
+        "name": "Pixman",
+        "description": "Ahotsezko labirinto jokoa: Pixman zara eta urrezko perlak jaten dituzu labirinto batean, mamuek zure atzetik dabiltzan bitartean. Txandaka \u2013 zu mugitzen zara, gero mamuak. Irudiekin eta musikarekin. Esan \u00abjokatu Pixman\u00bb.",
+        "examples": [
+          "jokatu Pixman",
+          "ezkerrera",
+          "gora",
+          "non daude mamuak",
+          "zenbat perla geratzen dira",
+          "laguntza",
+          "gelditu jokoa"
+        ]
+      },
+      "fr-fr": {
+        "name": "Pixman",
+        "description": "Un jeu de labyrinthe \u00e0 la voix : tu es Pixman et tu manges des perles dor\u00e9es dans un labyrinthe pendant que les fant\u00f4mes te chassent. Tour par tour \u2013 tu bouges, puis les fant\u00f4mes. Avec images et musique. Dis \u00ab joue \u00e0 Pixman \u00bb.",
+        "examples": [
+          "joue \u00e0 Pixman",
+          "gauche",
+          "en haut",
+          "o\u00f9 sont les fant\u00f4mes",
+          "combien il reste de perles",
+          "aide",
+          "arr\u00eate le jeu"
+        ]
+      },
+      "gl-es": {
+        "name": "Pixman",
+        "description": "Un xogo de labirinto coa voz: es Pixman e comes perlas douradas nun labirinto mentres as pantasmas te perseguen. Por quendas \u2013 m\u00f3veste ti e despois as pantasmas. Con imaxes e m\u00fasica. Di \u00abxoga a Pixman\u00bb.",
+        "examples": [
+          "xoga a Pixman",
+          "esquerda",
+          "arriba",
+          "onde est\u00e1n as pantasmas",
+          "cantas perlas quedan",
+          "axuda",
+          "para o xogo"
+        ]
+      },
+      "it-it": {
+        "name": "Pixman",
+        "description": "Un gioco del labirinto con la voce: sei Pixman e mangi perle dorate in un labirinto mentre i fantasmi ti danno la caccia. A turni \u2013 ti muovi tu, poi i fantasmi. Con immagini e musica. Di' \u00abgioca a Pixman\u00bb.",
+        "examples": [
+          "gioca a Pixman",
+          "sinistra",
+          "su",
+          "dove sono i fantasmi",
+          "quante perle restano",
+          "aiuto",
+          "ferma il gioco"
+        ]
+      },
+      "nb-no": {
+        "name": "Pixman",
+        "description": "Et labyrintspill med stemmen: du er Pixman og spiser gylne prikker i en labyrint mens sp\u00f8kelsene jager deg. Tur for tur \u2013 du flytter, s\u00e5 flytter sp\u00f8kelsene. Med bilder og musikk. Si \u00abspill Pixman\u00bb.",
+        "examples": [
+          "spill Pixman",
+          "venstre",
+          "opp",
+          "hvor er sp\u00f8kelsene",
+          "hvor mange prikker er igjen",
+          "hjelp",
+          "stopp spillet"
+        ]
+      },
+      "nl-nl": {
+        "name": "Pixman",
+        "description": "Een doolhofspel met je stem: jij bent Pixman en eet gouden bolletjes in een doolhof terwijl de spoken op je jagen. Beurt om beurt \u2013 jij zet, dan de spoken. Met plaatjes en muziek. Zeg \u201espeel Pixman\u201d.",
+        "examples": [
+          "speel Pixman",
+          "links",
+          "omhoog",
+          "waar zijn de spoken",
+          "hoeveel bolletjes zijn er nog",
+          "help",
+          "stop het spel"
+        ]
+      },
+      "pt-br": {
+        "name": "Pixman",
+        "description": "Um jogo de labirinto com a voz: voc\u00ea \u00e9 o Pixman e come p\u00e9rolas douradas num labirinto enquanto os fantasmas te perseguem. Por turnos \u2013 voc\u00ea se move, depois os fantasmas. Com imagens e m\u00fasica. Diga \u00abjogar Pixman\u00bb.",
+        "examples": [
+          "jogar Pixman",
+          "esquerda",
+          "cima",
+          "onde est\u00e3o os fantasmas",
+          "quantas p\u00e9rolas faltam",
+          "ajuda",
+          "parar de jogar"
+        ]
+      },
+      "pt-pt": {
+        "name": "Pixman",
+        "description": "Um jogo de labirinto com a voz: \u00e9s o Pixman e comes p\u00e9rolas douradas num labirinto enquanto os fantasmas te perseguem. Por turnos \u2013 moves-te tu, depois os fantasmas. Com imagens e m\u00fasica. Diga \u00abjogar Pixman\u00bb.",
+        "examples": [
+          "jogar Pixman",
+          "esquerda",
+          "cima",
+          "onde est\u00e3o os fantasmas",
+          "quantas p\u00e9rolas faltam",
+          "ajuda",
+          "parar de jogar"
+        ]
+      },
+      "sv-se": {
+        "name": "Pixman",
+        "description": "Ett labyrintspel med r\u00f6sten: du \u00e4r Pixman och \u00e4ter gyllene prickar i en labyrint medan sp\u00f6kena jagar dig. Tur f\u00f6r tur \u2013 du flyttar, sedan flyttar sp\u00f6kena. Med bilder och musik. S\u00e4g \u201dspela Pixman\u201d.",
+        "examples": [
+          "spela Pixman",
+          "v\u00e4nster",
+          "upp",
+          "var \u00e4r sp\u00f6kena",
+          "hur m\u00e5nga prickar \u00e4r kvar",
+          "hj\u00e4lp",
+          "stoppa spelet"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T02:55:43Z",
+    "last_updated": "2026-12-06T02:57:09.945980Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1",
+    "compat": {
+      "badge_id": "ovos-skill-pixman.emkay-voice",
+      "channels": {}
+    }
   },
   {
     "id": "JarbasHiveMind-poorman_handshake",
@@ -47688,6 +48430,299 @@
     "last_updated": "2026-04-10T06:10:37Z",
     "is_new_repo": false,
     "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-science-practice",
+    "skill_id": "ovos-skill-science-practice.emkay-voice",
+    "name": "Science Practice",
+    "description": "Science practice - the periodic table, the planets, physical constants, atoms, electricity and magnetism, density, sound and light, motion and force, energy and temperature: facts, teaching and quizzes, with pictures on the screen. Fully offline.",
+    "examples": [
+      "quiz me on the periodic table",
+      "quiz me on the planets",
+      "quiz me on physical constants",
+      "teach me the noble gases",
+      "teach me the planets",
+      "what is the symbol for gold",
+      "what is the speed of light",
+      "teach me about electricity",
+      "quiz me on density",
+      "quiz me on what you taught me"
+    ],
+    "tags": [
+      "science",
+      "education",
+      "chemistry",
+      "astronomy",
+      "physics",
+      "quiz",
+      "kids",
+      "emkay"
+    ],
+    "category": "Education",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
+    "package_name": "ovos-skill-science-practice",
+    "pypi_version": "0.1.1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": "offline",
+    "requires_api_key": false,
+    "settings_fields": [
+      {
+        "name": "show_pictures",
+        "type": "checkbox",
+        "label": "Show pictures on the screen"
+      }
+    ],
+    "settings": "fields",
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Install",
+        "content": "pip install ovos-skill-science-practice"
+      }
+    ],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Pr\u00e0ctica de ci\u00e8ncies",
+        "description": "Pr\u00e0ctica de ci\u00e8ncies - la taula peri\u00f2dica, els planetes, les constants f\u00edsiques, els \u00e0toms, l'electricitat i el magnetisme, la densitat, el so i la llum, el moviment i la for\u00e7a, l'energia i la temperatura: dades, lli\u00e7ons i q\u00fcestionaris, amb imatges a la pantalla. Completament fora de l\u00ednia.",
+        "examples": [
+          "pregunta'm sobre la taula peri\u00f2dica",
+          "pregunta'm sobre els planetes",
+          "pregunta'm sobre constants f\u00edsiques",
+          "ensenya'm els gasos nobles",
+          "ensenya'm els planetes",
+          "quin \u00e9s el s\u00edmbol de l'or",
+          "quina \u00e9s la velocitat de la llum",
+          "ensenya'm l'electricitat",
+          "pregunta'm sobre la densitat",
+          "pregunta'm sobre el que m'has ensenyat"
+        ]
+      },
+      "da-dk": {
+        "name": "Naturvidenskabstr\u00e6ning",
+        "description": "Naturvidenskabstr\u00e6ning - det periodiske system, planeterne, fysiske konstanter, atomer, elektricitet og magnetisme, massefylde, lyd og lys, bev\u00e6gelse og kraft, energi og temperatur: fakta, undervisning og quizzer, med billeder p\u00e5 sk\u00e6rmen. Fuldst\u00e6ndig offline.",
+        "examples": [
+          "quiz mig i det periodiske system",
+          "quiz mig i planeterne",
+          "quiz mig i fysiske konstanter",
+          "l\u00e6r mig \u00e6delgasserne",
+          "l\u00e6r mig planeterne",
+          "hvad er symbolet for guld",
+          "hvad er lysets hastighed",
+          "l\u00e6r mig om elektricitet",
+          "quiz mig i massefylde",
+          "quiz mig i det du l\u00e6rte mig"
+        ]
+      },
+      "de-de": {
+        "name": "Naturwissenschaften \u00fcben",
+        "description": "Naturwissenschaften \u00fcben - das Periodensystem, die Planeten, physikalische Konstanten, Atome, Elektrizit\u00e4t und Magnetismus, Dichte, Schall und Licht, Bewegung und Kraft, Energie und Temperatur: Fakten, Lernen und Quiz, mit Bildern auf dem Bildschirm. Komplett offline.",
+        "examples": [
+          "quiz mich zum periodensystem",
+          "quiz mich zu den planeten",
+          "quiz mich zu physikalischen konstanten",
+          "bring mir die edelgase bei",
+          "bring mir die planeten bei",
+          "was ist das symbol f\u00fcr gold",
+          "was ist die lichtgeschwindigkeit",
+          "erkl\u00e4r mir elektrizit\u00e4t",
+          "quiz mich zur dichte",
+          "quiz mich zu dem was du mir beigebracht hast"
+        ]
+      },
+      "es-es": {
+        "name": "Pr\u00e1ctica de ciencias",
+        "description": "Pr\u00e1ctica de ciencias - la tabla peri\u00f3dica, los planetas, las constantes f\u00edsicas, los \u00e1tomos, la electricidad y el magnetismo, la densidad, el sonido y la luz, el movimiento y la fuerza, la energ\u00eda y la temperatura: datos, lecciones y quizzes, con im\u00e1genes en la pantalla. Totalmente sin conexi\u00f3n.",
+        "examples": [
+          "preg\u00fantame sobre la tabla peri\u00f3dica",
+          "preg\u00fantame sobre los planetas",
+          "preg\u00fantame sobre constantes f\u00edsicas",
+          "ens\u00e9\u00f1ame los gases nobles",
+          "ens\u00e9\u00f1ame los planetas",
+          "cu\u00e1l es el s\u00edmbolo del oro",
+          "cu\u00e1l es la velocidad de la luz",
+          "ens\u00e9\u00f1ame sobre la electricidad",
+          "preg\u00fantame sobre la densidad",
+          "preg\u00fantame lo que me ense\u00f1aste"
+        ]
+      },
+      "eu-es": {
+        "name": "Zientzia praktika",
+        "description": "Zientzia praktika - taula periodikoa, planetak, konstante fisikoak, atomoak, elektrizitatea eta magnetismoa, dentsitatea, soinua eta argia, mugimendua eta indarra, energia eta tenperatura: datuak, ikasgaiak eta galdetegiak, irudiekin pantailan. Guztiz lineaz kanpo.",
+        "examples": [
+          "galdetu taula periodikoari buruz",
+          "galdetu planetei buruz",
+          "galdetu konstante fisikoei buruz",
+          "irakatsi gas nobleak",
+          "irakatsi planetak",
+          "zein da urrea elementuaren ikurra",
+          "zein da argiaren abiadura",
+          "irakatsi elektrizitatea",
+          "galdetu dentsitateari buruz",
+          "galdetu irakatsi didazunari buruz"
+        ]
+      },
+      "fr-fr": {
+        "name": "Entra\u00eenement en sciences",
+        "description": "Entra\u00eenement en sciences - le tableau p\u00e9riodique, les plan\u00e8tes, les constantes physiques, les atomes, l'\u00e9lectricit\u00e9 et le magn\u00e9tisme, la masse volumique, le son et la lumi\u00e8re, le mouvement et la force, l'\u00e9nergie et la temp\u00e9rature : faits, le\u00e7ons et quiz, avec des images \u00e0 l'\u00e9cran. Enti\u00e8rement hors ligne.",
+        "examples": [
+          "interroge-moi sur le tableau p\u00e9riodique",
+          "interroge-moi sur les plan\u00e8tes",
+          "interroge-moi sur les constantes physiques",
+          "apprends-moi les gaz nobles",
+          "apprends-moi les plan\u00e8tes",
+          "quel est le symbole de l'or",
+          "quelle est la vitesse de la lumi\u00e8re",
+          "apprends-moi l'\u00e9lectricit\u00e9",
+          "interroge-moi sur la masse volumique",
+          "interroge-moi sur ce que tu m'as appris"
+        ]
+      },
+      "gl-es": {
+        "name": "Pr\u00e1ctica de ciencias",
+        "description": "Pr\u00e1ctica de ciencias - a t\u00e1boa peri\u00f3dica, os planetas, as constantes f\u00edsicas, os \u00e1tomos, a electricidade e o magnetismo, a densidade, o son e a luz, o movemento e a forza, a enerx\u00eda e a temperatura: datos, lecci\u00f3ns e cuestionarios, con imaxes na pantalla. Totalmente sen conexi\u00f3n.",
+        "examples": [
+          "preg\u00fantame sobre a t\u00e1boa peri\u00f3dica",
+          "preg\u00fantame sobre os planetas",
+          "preg\u00fantame sobre constantes f\u00edsicas",
+          "ens\u00edname os gases nobres",
+          "ens\u00edname os planetas",
+          "cal \u00e9 o s\u00edmbolo do ouro",
+          "cal \u00e9 a velocidade da luz",
+          "ens\u00edname a electricidade",
+          "preg\u00fantame sobre a densidade",
+          "preg\u00fantame sobre o que me ensinaches"
+        ]
+      },
+      "it-it": {
+        "name": "Esercizi di scienze",
+        "description": "Esercizi di scienze - la tavola periodica, i pianeti, le costanti fisiche, gli atomi, l'elettricit\u00e0 e il magnetismo, la densit\u00e0, il suono e la luce, il moto e la forza, l'energia e la temperatura: fatti, lezioni e quiz, con immagini sullo schermo. Completamente offline.",
+        "examples": [
+          "fammi un quiz sulla tavola periodica",
+          "fammi un quiz sui pianeti",
+          "fammi un quiz sulle costanti fisiche",
+          "insegnami i gas nobili",
+          "insegnami i pianeti",
+          "qual \u00e8 il simbolo dell'oro",
+          "qual \u00e8 la velocit\u00e0 della luce",
+          "insegnami l'elettricit\u00e0",
+          "fammi un quiz sulla densit\u00e0",
+          "interrogami su quello che mi hai insegnato"
+        ]
+      },
+      "nb-no": {
+        "name": "Naturfags\u00f8ving",
+        "description": "Naturfags\u00f8ving - det periodiske systemet, planetene, fysiske konstanter, atomer, elektrisitet og magnetisme, massetetthet, lyd og lys, bevegelse og kraft, energi og temperatur: fakta, undervisning og quizer, med bilder p\u00e5 skjermen. Helt offline.",
+        "examples": [
+          "l\u00e6r meg om atomer",
+          "quiz meg i grunnstoffene",
+          "quiz meg i planetene",
+          "hva er lysets hastighet",
+          "hvilket grunnstoff har symbolet Fe",
+          "quiz meg i naturfag"
+        ]
+      },
+      "nl-nl": {
+        "name": "Wetenschap oefenen",
+        "description": "Wetenschap oefenen - het periodiek systeem, de planeten, natuurconstanten, atomen, elektriciteit en magnetisme, dichtheid, geluid en licht, beweging en kracht, energie en temperatuur: feiten, lessen en quizzen, met plaatjes op het scherm. Volledig offline.",
+        "examples": [
+          "quiz me over het periodiek systeem",
+          "quiz me over de planeten",
+          "overhoor me over natuurkundige constanten",
+          "leer me de edelgassen",
+          "leer me de planeten",
+          "wat is het symbool van goud",
+          "wat is de lichtsnelheid",
+          "leer me over elektriciteit",
+          "overhoor me over dichtheid",
+          "overhoor me over wat je me geleerd hebt"
+        ]
+      },
+      "pt-br": {
+        "name": "Treino de ci\u00eancias",
+        "description": "Treino de ci\u00eancias - a tabela peri\u00f3dica, os planetas, as constantes f\u00edsicas, os \u00e1tomos, a eletricidade e o magnetismo, a densidade, o som e a luz, o movimento e a for\u00e7a, a energia e a temperatura: fatos, li\u00e7\u00f5es e quizzes, com imagens na tela. Totalmente offline.",
+        "examples": [
+          "me pergunte sobre a tabela peri\u00f3dica",
+          "me pergunte sobre os planetas",
+          "me pergunte sobre constantes f\u00edsicas",
+          "me ensine os gases nobres",
+          "me ensine os planetas",
+          "qual \u00e9 o s\u00edmbolo do ouro",
+          "qual \u00e9 a velocidade da luz",
+          "me ensine sobre eletricidade",
+          "me pergunte sobre densidade",
+          "me pergunte sobre o que voc\u00ea me ensinou"
+        ]
+      },
+      "pt-pt": {
+        "name": "Treino de ci\u00eancias",
+        "description": "Treino de ci\u00eancias - a tabela peri\u00f3dica, os planetas, as constantes f\u00edsicas, os \u00e1tomos, a eletricidade e o magnetismo, a densidade, o som e a luz, o movimento e a for\u00e7a, a energia e a temperatura: factos, li\u00e7\u00f5es e quizzes, com imagens no ecr\u00e3. Totalmente offline.",
+        "examples": [
+          "pergunta-me sobre a tabela peri\u00f3dica",
+          "pergunta-me sobre os planetas",
+          "pergunta-me sobre constantes f\u00edsicas",
+          "ensina-me os gases nobres",
+          "ensina-me os planetas",
+          "qual \u00e9 o s\u00edmbolo do ouro",
+          "qual \u00e9 a velocidade da luz",
+          "ensina-me sobre eletricidade",
+          "pergunta-me sobre densidade",
+          "pergunta-me sobre o que me ensinaste"
+        ]
+      },
+      "sv-se": {
+        "name": "Naturvetenskaps\u00f6vning",
+        "description": "Naturvetenskaps\u00f6vning - periodiska systemet, planeterna, fysikaliska konstanter, atomer, elektricitet och magnetism, densitet, ljud och ljus, r\u00f6relse och kraft, energi och temperatur: fakta, lektioner och fr\u00e5gesporter, med bilder p\u00e5 sk\u00e4rmen. Helt offline.",
+        "examples": [
+          "l\u00e4r mig om atomer",
+          "f\u00f6rh\u00f6r mig p\u00e5 grund\u00e4mnena",
+          "f\u00f6rh\u00f6r mig p\u00e5 planeterna",
+          "vad \u00e4r ljusets hastighet",
+          "vilket grund\u00e4mne har symbolen Fe",
+          "f\u00f6rh\u00f6r mig p\u00e5 naturvetenskap"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-08-16T19:34:27Z",
+    "last_updated": "2026-12-05T23:14:14.026658Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
+    "compat": {
+      "badge_id": "ovos-skill-science-practice.emkay-voice",
+      "channels": {}
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-screenshot",
@@ -50714,6 +51749,274 @@
     }
   },
   {
+    "id": "emkay-voice-ovos-skill-star-patrol",
+    "skill_id": "ovos-skill-star-patrol.emkay-voice",
+    "name": "Star Patrol",
+    "description": "Command the starship Emkay by voice: hunt the Krakons across the galaxy with shields, lasers and torpedoes, and dock at starbases. A voice game after the classic 1971 space game, with a glowing control panel on the screen and music. Say \"play Star Patrol\".",
+    "examples": [
+      "play Star Patrol",
+      "shields 500",
+      "torpedo",
+      "torpedo course 3",
+      "fly up",
+      "course 2.5 warp 1",
+      "long range scan",
+      "nearest base",
+      "status"
+    ],
+    "tags": [
+      "emkay",
+      "game",
+      "space",
+      "strategy",
+      "classic"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-star-patrol/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-star-patrol",
+    "package_name": "ovos-skill-star-patrol",
+    "pypi_version": null,
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Star Patrol",
+        "description": "Comanda la nau Emkay amb la veu: persegueix els Kracons per la gal\u00e0xia amb escuts, l\u00e0ser i torpedes, i atraca a les bases estel\u00b7lars. Un joc de veu inspirat en el cl\u00e0ssic joc espacial de 1971, amb un tauler de control llumin\u00f3s a la pantalla i m\u00fasica. Digues \u00abjuga a Star Patrol\u00bb.",
+        "examples": [
+          "juga a Star Patrol",
+          "escuts 500",
+          "torpede",
+          "torpede rumb 3",
+          "vola amunt",
+          "rumb 2,5 curvatura 1",
+          "esc\u00e0ner de llarg abast",
+          "base m\u00e9s propera",
+          "estat"
+        ]
+      },
+      "da-dk": {
+        "name": "Star Patrol",
+        "description": "Hav kommandoen over rumskibet Emkay med stemmen: jag krakonerne gennem galaksen med skjolde, laser og torpedoer, og l\u00e6g til ved stjernebaser. Et stemmespil efter det klassiske rumspil fra 1971, med et lysende kontrolpanel p\u00e5 sk\u00e6rmen og musik. Sig \u00bbspil Star Patrol\u00ab.",
+        "examples": [
+          "spil Star Patrol",
+          "skjold 500",
+          "torpedo",
+          "torpedo kurs 3",
+          "flyv op",
+          "kurs 2,5 warp 1",
+          "langtr\u00e6k scanner",
+          "n\u00e6rmeste base",
+          "status"
+        ]
+      },
+      "de-de": {
+        "name": "Star Patrol",
+        "description": "Kommandiere das Raumschiff Emkay mit der Stimme: Jage die Krakonen durch die Galaxie mit Schilden, Laser und Torpedos, und docke an Sternenbasen an. Ein Sprachspiel nach dem klassischen Weltraumspiel von 1971, mit einem leuchtenden Kontrollpult auf dem Bildschirm und Musik. Sag \u201espiel Star Patrol\u201c.",
+        "examples": [
+          "spiel Star Patrol",
+          "Schilde 500",
+          "Torpedo",
+          "Torpedo Kurs 3",
+          "flieg hoch",
+          "Kurs 2,5 Warp 1",
+          "Langstreckenscan",
+          "n\u00e4chste Basis",
+          "Status"
+        ]
+      },
+      "es-es": {
+        "name": "Star Patrol",
+        "description": "Manda la nave Emkay con la voz: persigue a los Kracones por la galaxia con escudos, l\u00e1ser y torpedos, y atraca en bases estelares. Un juego de voz inspirado en el cl\u00e1sico juego espacial de 1971, con un panel de control luminoso en la pantalla y m\u00fasica. Di \u00abjuega a Star Patrol\u00bb.",
+        "examples": [
+          "juega a Star Patrol",
+          "escudos 500",
+          "torpedo",
+          "torpedo rumbo 3",
+          "vuela arriba",
+          "rumbo 2,5 curvatura 1",
+          "esc\u00e1ner de largo alcance",
+          "base m\u00e1s cercana",
+          "estado"
+        ]
+      },
+      "eu-es": {
+        "name": "Star Patrol",
+        "description": "Agindu Emkay espazio-ontzia ahotsarekin: ehizatu krakonak galaxian zehar ezkutuekin, laserrarekin eta torpedoekin, eta atrakatu izar baseetan. 1971ko espazio joko klasikoan oinarritutako ahots jokoa, pantailan kontrol panel distiratsu batekin eta musikarekin. Esan \u00abjokatu Star Patrol\u00bb.",
+        "examples": [
+          "jokatu Star Patrol",
+          "ezkutuak 500",
+          "torpedoa",
+          "torpedoa norabidea 3",
+          "hegan egin gora",
+          "norabidea 2,5 warp 1",
+          "irismen luzeko eskanerra",
+          "base hurbilena",
+          "egoera"
+        ]
+      },
+      "fr-fr": {
+        "name": "Star Patrol",
+        "description": "Commande le vaisseau Emkay \u00e0 la voix : chasse les Krakons \u00e0 travers la galaxie avec boucliers, laser et torpilles, et amarre-toi aux bases stellaires. Un jeu vocal d'apr\u00e8s le jeu spatial classique de 1971, avec un tableau de bord lumineux \u00e0 l'\u00e9cran et de la musique. Dis \u00ab joue \u00e0 Star Patrol \u00bb.",
+        "examples": [
+          "joue \u00e0 Star Patrol",
+          "boucliers 500",
+          "torpille",
+          "torpille cap 3",
+          "vole en haut",
+          "cap 2,5 distorsion 1",
+          "scan longue port\u00e9e",
+          "base la plus proche",
+          "\u00e9tat"
+        ]
+      },
+      "gl-es": {
+        "name": "Star Patrol",
+        "description": "Manda a nave Emkay coa voz: persegue os Krac\u00f3ns pola galaxia con escudos, l\u00e1ser e torpedos, e atraca en bases estelares. Un xogo de voz inspirado no cl\u00e1sico xogo espacial de 1971, cun panel de control luminoso na pantalla e m\u00fasica. Di \u00abxoga a Star Patrol\u00bb.",
+        "examples": [
+          "xoga a Star Patrol",
+          "escudos 500",
+          "torpedo",
+          "torpedo rumbo 3",
+          "voa arriba",
+          "rumbo 2,5 curvatura 1",
+          "esc\u00e1ner de longo alcance",
+          "base m\u00e1is pr\u00f3xima",
+          "estado"
+        ]
+      },
+      "it-it": {
+        "name": "Star Patrol",
+        "description": "Comanda l'astronave Emkay con la voce: dai la caccia ai Kraconi nella galassia con scudi, laser e siluri, e attracca alle basi stellari. Un gioco vocale ispirato al classico gioco spaziale del 1971, con un pannello di controllo luminoso sullo schermo e musica. Di' \u00abgioca a Star Patrol\u00bb.",
+        "examples": [
+          "gioca a Star Patrol",
+          "scudi 500",
+          "siluro",
+          "siluro rotta 3",
+          "vola su",
+          "rotta 2,5 curvatura 1",
+          "scansione a lungo raggio",
+          "base pi\u00f9 vicina",
+          "stato"
+        ]
+      },
+      "nb-no": {
+        "name": "Star Patrol",
+        "description": "Ha kommandoen over romskipet Emkay med stemmen: jakt p\u00e5 krakonene gjennom galaksen med skjold, laser og torpedoer, og legg til ved stjernebaser. Et stemmespill etter det klassiske romspillet fra 1971, med et lysende kontrollpanel p\u00e5 skjermen og musikk. Si \u00abspill Star Patrol\u00bb.",
+        "examples": [
+          "spill Star Patrol",
+          "skjold 500",
+          "torpedo",
+          "torpedo kurs 3",
+          "fly opp",
+          "kurs 2,5 warp 1",
+          "langtrekkende skanner",
+          "n\u00e6rmeste base",
+          "status"
+        ]
+      },
+      "nl-nl": {
+        "name": "Star Patrol",
+        "description": "Voer met je stem het bevel over het ruimteschip Emkay: jaag de Krakonen door het sterrenstelsel met schilden, lasers en torpedo's, en meer aan bij sterrenbases. Een stemspel naar het klassieke ruimtespel uit 1971, met een gloeiend bedieningspaneel op het scherm en muziek. Zeg \u201espeel Star Patrol\u201d.",
+        "examples": [
+          "speel Star Patrol",
+          "schilden 500",
+          "torpedo",
+          "torpedo koers 3",
+          "vlieg omhoog",
+          "koers 2,5 warp 1",
+          "langeafstandsscan",
+          "dichtstbijzijnde basis",
+          "status"
+        ]
+      },
+      "pt-br": {
+        "name": "Star Patrol",
+        "description": "Comande a nave Emkay com a voz: persiga os Kracons pela gal\u00e1xia com escudos, laser e torpedos, e atraque em bases estelares. Um jogo de voz inspirado no cl\u00e1ssico jogo espacial de 1971, com um painel de controle luminoso na tela e m\u00fasica. Diga \u00abjogar Star Patrol\u00bb.",
+        "examples": [
+          "jogar Star Patrol",
+          "escudos 500",
+          "torpedo",
+          "torpedo rumo 3",
+          "voe para cima",
+          "rumo 2,5 dobra 1",
+          "scanner de longo alcance",
+          "base mais pr\u00f3xima",
+          "status"
+        ]
+      },
+      "pt-pt": {
+        "name": "Star Patrol",
+        "description": "Comanda a nave Emkay com a voz: persegue os Kracons pela gal\u00e1xia com escudos, laser e torpedos, e atraca em bases estelares. Um jogo de voz inspirado no cl\u00e1ssico jogo espacial de 1971, com um painel de controlo luminoso no ecr\u00e3 e m\u00fasica. Diz \u00abjogar Star Patrol\u00bb.",
+        "examples": [
+          "jogar Star Patrol",
+          "escudos 500",
+          "torpedo",
+          "torpedo rumo 3",
+          "voe para cima",
+          "rumo 2,5 dobra 1",
+          "scanner de longo alcance",
+          "base mais pr\u00f3xima",
+          "status"
+        ]
+      },
+      "sv-se": {
+        "name": "Star Patrol",
+        "description": "Ha bef\u00e4let \u00f6ver rymdskeppet Emkay med r\u00f6sten: jaga krakonerna genom galaxen med sk\u00f6ldar, laser och torpeder, och docka vid stj\u00e4rnbaser. Ett r\u00f6stspel efter det klassiska rymdspelet fr\u00e5n 1971, med en lysande kontrollpanel p\u00e5 sk\u00e4rmen och musik. S\u00e4g \u201dspela Star Patrol\u201d.",
+        "examples": [
+          "spela Star Patrol",
+          "sk\u00f6ld 500",
+          "torped",
+          "torped kurs 3",
+          "flyg upp",
+          "kurs 2,5 warp 1",
+          "l\u00e5ngdistansskanner",
+          "n\u00e4rmaste bas",
+          "status"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T03:14:59Z",
+    "last_updated": "2026-12-06T03:15:07Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "OpenVoiceOS-status",
     "skill_id": null,
     "name": "status",
@@ -50788,7 +52091,7 @@
     ],
     "category": "Other",
     "icon": "https://raw.githubusercontent.com/emkay-voice/store/main/site/icon.svg",
-    "icon_source": "repo",
+    "icon_source": "readme",
     "icon_color": null,
     "source": "https://github.com/emkay-voice/store",
     "package_name": null,
@@ -50800,7 +52103,7 @@
     "component_type": "Infrastructure",
     "type_group": "Infrastructure",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 0,
     "on_pypi": false,
     "has_release": false,
@@ -50809,6 +52112,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -50820,14 +52125,16 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-15T19:13:40Z",
-    "last_updated": "2026-11-28T17:04:32Z",
+    "last_updated": "2026-12-05T20:24:41Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -50871,6 +52178,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -51890,7 +53199,7 @@
     "package_name": "ovos-skill-house-persona",
     "pypi_version": "0.0.1a1",
     "license": "Apache-2.0",
-    "archived": false,
+    "archived": true,
     "author": "emkay-voice",
     "tier": 1,
     "component_type": "Skill",
@@ -52037,38 +53346,9 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T09:40:37Z",
     "last_updated": "2026-12-04T11:36:53.029968Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.0.1a1",
-    "compat": {
-      "badge_id": "ovos-skill-house-persona.emkay-voice",
-      "channels": {
-        "stable": {
-          "label": "\u2717 doesn't load",
-          "state": "fail",
-          "level": 1,
-          "version_tested": "0.0.1a1",
-          "tested_at": "2026-12-05T11:55:42+00:00",
-          "channel_pinned": false
-        },
-        "testing": {
-          "label": "\u2713 loads",
-          "state": "pass",
-          "level": 2,
-          "version_tested": "0.0.1a1",
-          "tested_at": "2026-12-05T11:45:23+00:00",
-          "channel_pinned": false
-        },
-        "alpha": {
-          "label": "\u2713 loads",
-          "state": "pass",
-          "level": 2,
-          "version_tested": "0.0.1a1",
-          "tested_at": "2026-12-05T11:40:28+00:00",
-          "channel_pinned": false
-        }
-      }
-    }
+    "is_new_repo": true,
+    "is_recently_updated": true,
+    "pypi_latest": "0.0.1a1"
   },
   {
     "id": "OpenVoiceOS-ovos-skill-days-in-history",
@@ -52225,6 +53505,254 @@
           "channel_pinned": true
         }
       }
+    }
+  },
+  {
+    "id": "emkay-voice-ovos-skill-trivia-quiz",
+    "skill_id": "ovos-skill-trivia-quiz.emkay-voice",
+    "name": "Trivia Quiz",
+    "description": "Trivia Quiz - a game of general knowledge: art, books, music, geography, nature and more, ten questions with three options each. Fully offline.",
+    "examples": [
+      "start a trivia quiz",
+      "let's play trivia",
+      "quiz me on art trivia",
+      "quiz me on geography trivia",
+      "music trivia",
+      "trivia about Emkay"
+    ],
+    "tags": [
+      "trivia",
+      "quiz",
+      "game",
+      "general knowledge",
+      "family",
+      "emkay"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-trivia-quiz/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-trivia-quiz",
+    "package_name": "ovos-skill-trivia-quiz",
+    "pypi_version": "0.1.1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": "offline",
+    "requires_api_key": false,
+    "settings_fields": [
+      {
+        "name": "questions_per_round",
+        "type": "number",
+        "label": "Questions per round"
+      },
+      {
+        "name": "show_pictures",
+        "type": "checkbox",
+        "label": "Show the questions on the screen"
+      }
+    ],
+    "settings": "fields",
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Install",
+        "content": "pip install ovos-skill-trivia-quiz"
+      }
+    ],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Trivial",
+        "description": "Trivial - un joc de cultura general: art, llibres, m\u00fasica, geografia, natura i m\u00e9s, deu preguntes amb tres opcions cadascuna. Completament fora de l\u00ednia.",
+        "examples": [
+          "comen\u00e7a un q\u00fcestionari",
+          "juguem al trivial",
+          "trivial d'art",
+          "trivial de geografia",
+          "trivial de m\u00fasica",
+          "trivial d'emkay"
+        ]
+      },
+      "da-dk": {
+        "name": "Trivia Quiz",
+        "description": "Trivia Quiz - et spil om almen viden: kunst, b\u00f8ger, musik, geografi, natur og meget mere, ti sp\u00f8rgsm\u00e5l med tre svarmuligheder. Fuldst\u00e6ndig offline.",
+        "examples": [
+          "start en trivia quiz",
+          "lad os spille trivia",
+          "trivia om kunst",
+          "trivia om geografi",
+          "musik trivia",
+          "trivia om Emkay"
+        ]
+      },
+      "de-de": {
+        "name": "Trivia-Quiz",
+        "description": "Trivia-Quiz - ein Spiel rund ums Allgemeinwissen: Kunst, B\u00fccher, Musik, Geografie, Natur und mehr, zehn Fragen mit je drei Antworten. Komplett offline.",
+        "examples": [
+          "starte ein trivia quiz",
+          "lass uns trivia spielen",
+          "trivia \u00fcber kunst",
+          "trivia \u00fcber geografie",
+          "musik trivia",
+          "trivia \u00fcber emkay"
+        ]
+      },
+      "es-es": {
+        "name": "Trivial",
+        "description": "Trivial - un juego de cultura general: arte, libros, m\u00fasica, geograf\u00eda, naturaleza y m\u00e1s, diez preguntas con tres opciones cada una. Totalmente sin conexi\u00f3n.",
+        "examples": [
+          "empieza un trivial",
+          "juguemos al trivial",
+          "trivial de arte",
+          "trivial de geograf\u00eda",
+          "trivial de m\u00fasica",
+          "trivial de emkay"
+        ]
+      },
+      "eu-es": {
+        "name": "Triviala",
+        "description": "Triviala - kultura orokorreko jokoa: artea, liburuak, musika, geografia, natura eta gehiago, hamar galdera hiru aukerarekin. Guztiz lineaz kanpo.",
+        "examples": [
+          "hasi galdetegi bat",
+          "jolas dezagun trivialean",
+          "artea triviala",
+          "geografia triviala",
+          "musika triviala",
+          "emkay triviala"
+        ]
+      },
+      "fr-fr": {
+        "name": "Quiz de culture g\u00e9n\u00e9rale",
+        "description": "Quiz de culture g\u00e9n\u00e9rale - un jeu sur l'art, les livres, la musique, la g\u00e9ographie, la nature et plus encore, dix questions \u00e0 trois choix. Enti\u00e8rement hors ligne.",
+        "examples": [
+          "lance un quiz",
+          "jouons au quiz",
+          "trivia sur l'art",
+          "trivia sur la g\u00e9ographie",
+          "trivia sur la musique",
+          "trivia sur emkay"
+        ]
+      },
+      "gl-es": {
+        "name": "Trivial",
+        "description": "Trivial - un xogo de cultura xeral: arte, libros, m\u00fasica, xeograf\u00eda, natureza e m\u00e1is, dez preguntas con tres opci\u00f3ns cada unha. Totalmente sen conexi\u00f3n.",
+        "examples": [
+          "comeza un cuestionario",
+          "xoguemos ao trivial",
+          "trivial de arte",
+          "trivial de xeograf\u00eda",
+          "trivial de m\u00fasica",
+          "trivial de emkay"
+        ]
+      },
+      "it-it": {
+        "name": "Quiz di cultura generale",
+        "description": "Quiz di cultura generale - un gioco su arte, libri, musica, geografia, natura e altro, dieci domande con tre risposte ciascuna. Completamente offline.",
+        "examples": [
+          "inizia un quiz",
+          "giochiamo a quiz",
+          "trivia su arte",
+          "trivia su geografia",
+          "trivia su musica",
+          "trivia su emkay"
+        ]
+      },
+      "nb-no": {
+        "name": "Quiz",
+        "description": "Quiz - et spill om allmennkunnskap: kunst, b\u00f8ker, musikk, geografi, natur og mer, ti sp\u00f8rsm\u00e5l med tre svaralternativer hver. Helt offline.",
+        "examples": [
+          "start en quiz",
+          "la oss spille quiz",
+          "quiz om kunst",
+          "quiz om geografi",
+          "musikk quiz",
+          "quiz om Emkay"
+        ]
+      },
+      "nl-nl": {
+        "name": "Trivia Quiz",
+        "description": "Trivia Quiz - een spel over algemene kennis: kunst, boeken, muziek, aardrijkskunde, natuur en meer, tien vragen met elk drie antwoorden. Volledig offline.",
+        "examples": [
+          "start een trivia quiz",
+          "laten we trivia spelen",
+          "trivia over kunst",
+          "trivia over aardrijkskunde",
+          "muziek trivia",
+          "trivia over emkay"
+        ]
+      },
+      "pt-br": {
+        "name": "Quiz de conhecimentos gerais",
+        "description": "Quiz de conhecimentos gerais - um jogo sobre arte, livros, m\u00fasica, geografia, natureza e mais, dez perguntas com tr\u00eas op\u00e7\u00f5es cada. Totalmente offline.",
+        "examples": [
+          "comece um quiz",
+          "vamos jogar quiz",
+          "trivia sobre arte",
+          "trivia sobre geografia",
+          "trivia sobre m\u00fasica",
+          "trivia sobre emkay"
+        ]
+      },
+      "pt-pt": {
+        "name": "Quiz de cultura geral",
+        "description": "Quiz de cultura geral - um jogo sobre arte, livros, m\u00fasica, geografia, natureza e mais, dez perguntas com tr\u00eas op\u00e7\u00f5es cada. Totalmente offline.",
+        "examples": [
+          "come\u00e7a um quiz",
+          "vamos jogar ao quiz",
+          "trivia sobre arte",
+          "trivia sobre geografia",
+          "trivia sobre m\u00fasica",
+          "trivia sobre emkay"
+        ]
+      },
+      "sv-se": {
+        "name": "Fr\u00e5gesport",
+        "description": "Fr\u00e5gesport - ett spel om allm\u00e4nbildning: konst, b\u00f6cker, musik, geografi, natur och mer, tio fr\u00e5gor med tre svarsalternativ var. Helt offline.",
+        "examples": [
+          "starta en fr\u00e5gesport",
+          "nu spelar vi fr\u00e5gesport",
+          "fr\u00e5gesport om konst",
+          "fr\u00e5gesport om geografi",
+          "musik fr\u00e5gesport",
+          "fr\u00e5gesport om Emkay"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-08-16T19:49:22Z",
+    "last_updated": "2026-12-05T23:13:48.991072Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
+    "compat": {
+      "badge_id": "ovos-skill-trivia-quiz.emkay-voice",
+      "channels": {}
     }
   },
   {
@@ -52838,6 +54366,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -52932,9 +54462,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-22T16:25:01Z",
-    "last_updated": "2026-09-30T20:40:17.160423Z",
+    "last_updated": "2026-12-05T11:14:28.569350Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.2.0",
     "compat": {
       "badge_id": "ovos-skill-voices-of-tomorrow.andlo",
       "channels": {
@@ -52963,8 +54494,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.2.0"
+    }
   },
   {
     "id": "MohamadKanso-VoiceSafeKit",
@@ -55530,6 +57060,8 @@
     "connectivity": "offline",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -55583,9 +57115,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-17T20:39:40Z",
-    "last_updated": "2026-11-22T11:37:02.305090Z",
+    "last_updated": "2026-12-05T20:04:18.947923Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.2.2",
     "compat": {
       "badge_id": "ovos-skill-wiki-offline.emkay-voice",
       "channels": {
@@ -55614,8 +57147,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.2.2"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-wikidata",
@@ -55656,6 +57188,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -55672,9 +57206,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "da-dk": {
@@ -55685,13 +57221,32 @@
           "hvor ligger eiffelt\u00e5rnet",
           "hvad er hovedstaden i frankrig"
         ]
+      },
+      "nb-no": {
+        "name": "Wikidata",
+        "description": "Korte, aktuelle fakta fra Wikidata: hvem som leder et land, hovedsteder, innbyggertall, bursdager, hvor steder ligger.",
+        "examples": [
+          "hvem er statsminister i norge",
+          "hvor ligger eiffelt\u00e5rnet",
+          "hva er hovedstaden i frankrike"
+        ]
+      },
+      "sv-se": {
+        "name": "Wikidata",
+        "description": "Korta, aktuella fakta fr\u00e5n Wikidata: vem som leder ett land, huvudst\u00e4der, inv\u00e5narantal, f\u00f6delsedagar, var platser ligger.",
+        "examples": [
+          "vem \u00e4r statsminister i sverige",
+          "var ligger eiffeltornet",
+          "vad \u00e4r huvudstaden i frankrike"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T21:10:22Z",
-    "last_updated": "2026-11-22T11:37:00.126721Z",
+    "last_updated": "2026-12-05T23:12:39.509784Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-wikidata.emkay-voice",
       "channels": {
@@ -55720,8 +57275,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.1"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-wikihow",
@@ -56482,7 +58036,7 @@
     "last_updated": "2026-03-11T04:28:57.691708Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.15.13a2"
+    "pypi_latest": "0.15.15a1"
   },
   {
     "id": "andlo-ZZZ-ovos-skill-browser",

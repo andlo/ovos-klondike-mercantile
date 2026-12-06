@@ -36,6 +36,8 @@
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Install",
@@ -44,7 +46,9 @@
   ],
   "languages": [
     "da-dk",
-    "en-us"
+    "en-us",
+    "nb-no",
+    "sv-se"
   ],
   "locale_content": {
     "da-dk": {
@@ -54,13 +58,30 @@
         "stav Andreas med nato alfabetet",
         "hvordan staver man hej fonetisk"
       ]
+    },
+    "nb-no": {
+      "name": "NATO-alfabetet",
+      "description": "Staver et ord med NATO/ICAO-alfabetet - Alfa, Bravo, Charlie. Helt offline, en ren oppslagstabell.",
+      "examples": [
+        "stav Andreas med nato-alfabetet",
+        "hvordan staver man hei fonetisk"
+      ]
+    },
+    "sv-se": {
+      "name": "NATO-alfabetet",
+      "description": "Stavar ett ord med NATO/ICAO:s fonetiska alfabet - Alfa, Bravo, Charlie. Helt offline, en ren uppslagstabell.",
+      "examples": [
+        "stava Andreas med nato-alfabetet",
+        "hur stavar man hej fonetiskt"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T17:15:21Z",
-  "last_updated": "2026-11-22T11:37:01.657815Z",
+  "last_updated": "2026-12-05T23:14:24.414861Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.2.2",
   "compat": {
     "badge_id": "ovos-skill-nato-alphabet.emkay-voice",
     "channels": {
@@ -97,6 +118,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.2.2"
+  }
 }

@@ -8,12 +8,13 @@
     "emkay",
     "kiosk",
     "openvoiceos",
+    "ovos",
     "ovos-skill",
     "voice-assistant"
   ],
   "category": "Other",
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kiosk/main/res/icon.svg",
-  "icon_source": "repo",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kiosk/main/res/icon.png",
+  "icon_source": "readme",
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-kiosk",
   "package_name": "ovos-skill-kiosk",
@@ -34,6 +35,8 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": "page",
+  "gui": null,
   "setup_notes": [],
   "languages": [
     "ca-es",
@@ -45,9 +48,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -122,6 +127,15 @@
         "Installati come app"
       ]
     },
+    "nb-no": {
+      "name": "Kiosk",
+      "description": "En assistent p\u00e5 en skjerm, med stemmen: fullskjerm, hold skjermen p\u00e5, installer som app.",
+      "examples": [
+        "Fullskjerm",
+        "Hold skjermen p\u00e5",
+        "Installer deg som app"
+      ]
+    },
     "nl-nl": {
       "name": "Kiosk",
       "description": "Een assistent op een scherm, met je stem: volledig scherm, scherm aan houden, als app installeren.",
@@ -148,13 +162,23 @@
         "Mant\u00e9m o ecr\u00e3 ligado",
         "Instala-te como app"
       ]
+    },
+    "sv-se": {
+      "name": "Kiosk",
+      "description": "En assistent p\u00e5 en sk\u00e4rm, med r\u00f6sten: helsk\u00e4rm, h\u00e5ll sk\u00e4rmen t\u00e4nd, installera som app.",
+      "examples": [
+        "Helsk\u00e4rm",
+        "H\u00e5ll sk\u00e4rmen t\u00e4nd",
+        "Installera dig som app"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-16T22:36:36Z",
-  "last_updated": "2026-11-22T20:50:34.424808Z",
+  "last_updated": "2026-12-05T23:13:44.339906Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-kiosk.emkay-voice",
     "channels": {
@@ -183,6 +207,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.1"
+  }
 }

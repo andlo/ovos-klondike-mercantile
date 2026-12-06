@@ -1,48 +1,293 @@
 {
   "id": "emkay-voice-ovos-skill-science-practice",
-  "skill_id": null,
-  "name": "ovos-skill-science-practice",
-  "description": "Idea: science practice for OpenVoiceOS - facts and quizzes on the periodic table, the solar system and more. Design document, not a working skill yet.",
-  "examples": [],
+  "skill_id": "ovos-skill-science-practice.emkay-voice",
+  "name": "Science Practice",
+  "description": "Science practice - the periodic table, the planets, physical constants, atoms, electricity and magnetism, density, sound and light, motion and force, energy and temperature: facts, teaching and quizzes, with pictures on the screen. Fully offline.",
+  "examples": [
+    "quiz me on the periodic table",
+    "quiz me on the planets",
+    "quiz me on physical constants",
+    "teach me the noble gases",
+    "teach me the planets",
+    "what is the symbol for gold",
+    "what is the speed of light",
+    "teach me about electricity",
+    "quiz me on density",
+    "quiz me on what you taught me"
+  ],
   "tags": [
+    "science",
     "education",
-    "emkay",
-    "idea",
-    "openvoiceos",
-    "ovos",
-    "ovos-skill",
+    "chemistry",
+    "astronomy",
+    "physics",
     "quiz",
-    "science"
+    "kids",
+    "emkay"
   ],
   "category": "Education",
-  "icon": null,
-  "icon_source": null,
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-science-practice/main/icon.png",
+  "icon_source": "skill.json",
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-science-practice",
-  "package_name": null,
-  "pypi_version": null,
+  "package_name": "ovos-skill-science-practice",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
-  "tier": null,
-  "component_type": "Infrastructure",
-  "type_group": "Infrastructure",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
-  "on_pypi": false,
-  "has_release": false,
+  "on_pypi": true,
+  "has_release": true,
   "in_ovos_store": false,
   "pipeline": null,
-  "connectivity": null,
+  "connectivity": "offline",
   "requires_api_key": false,
-  "settings_fields": [],
-  "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "settings_fields": [
+    {
+      "name": "show_pictures",
+      "type": "checkbox",
+      "label": "Show pictures on the screen"
+    }
+  ],
+  "settings": "fields",
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-science-practice"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Pr\u00e0ctica de ci\u00e8ncies",
+      "description": "Pr\u00e0ctica de ci\u00e8ncies - la taula peri\u00f2dica, els planetes, les constants f\u00edsiques, els \u00e0toms, l'electricitat i el magnetisme, la densitat, el so i la llum, el moviment i la for\u00e7a, l'energia i la temperatura: dades, lli\u00e7ons i q\u00fcestionaris, amb imatges a la pantalla. Completament fora de l\u00ednia.",
+      "examples": [
+        "pregunta'm sobre la taula peri\u00f2dica",
+        "pregunta'm sobre els planetes",
+        "pregunta'm sobre constants f\u00edsiques",
+        "ensenya'm els gasos nobles",
+        "ensenya'm els planetes",
+        "quin \u00e9s el s\u00edmbol de l'or",
+        "quina \u00e9s la velocitat de la llum",
+        "ensenya'm l'electricitat",
+        "pregunta'm sobre la densitat",
+        "pregunta'm sobre el que m'has ensenyat"
+      ]
+    },
+    "da-dk": {
+      "name": "Naturvidenskabstr\u00e6ning",
+      "description": "Naturvidenskabstr\u00e6ning - det periodiske system, planeterne, fysiske konstanter, atomer, elektricitet og magnetisme, massefylde, lyd og lys, bev\u00e6gelse og kraft, energi og temperatur: fakta, undervisning og quizzer, med billeder p\u00e5 sk\u00e6rmen. Fuldst\u00e6ndig offline.",
+      "examples": [
+        "quiz mig i det periodiske system",
+        "quiz mig i planeterne",
+        "quiz mig i fysiske konstanter",
+        "l\u00e6r mig \u00e6delgasserne",
+        "l\u00e6r mig planeterne",
+        "hvad er symbolet for guld",
+        "hvad er lysets hastighed",
+        "l\u00e6r mig om elektricitet",
+        "quiz mig i massefylde",
+        "quiz mig i det du l\u00e6rte mig"
+      ]
+    },
+    "de-de": {
+      "name": "Naturwissenschaften \u00fcben",
+      "description": "Naturwissenschaften \u00fcben - das Periodensystem, die Planeten, physikalische Konstanten, Atome, Elektrizit\u00e4t und Magnetismus, Dichte, Schall und Licht, Bewegung und Kraft, Energie und Temperatur: Fakten, Lernen und Quiz, mit Bildern auf dem Bildschirm. Komplett offline.",
+      "examples": [
+        "quiz mich zum periodensystem",
+        "quiz mich zu den planeten",
+        "quiz mich zu physikalischen konstanten",
+        "bring mir die edelgase bei",
+        "bring mir die planeten bei",
+        "was ist das symbol f\u00fcr gold",
+        "was ist die lichtgeschwindigkeit",
+        "erkl\u00e4r mir elektrizit\u00e4t",
+        "quiz mich zur dichte",
+        "quiz mich zu dem was du mir beigebracht hast"
+      ]
+    },
+    "es-es": {
+      "name": "Pr\u00e1ctica de ciencias",
+      "description": "Pr\u00e1ctica de ciencias - la tabla peri\u00f3dica, los planetas, las constantes f\u00edsicas, los \u00e1tomos, la electricidad y el magnetismo, la densidad, el sonido y la luz, el movimiento y la fuerza, la energ\u00eda y la temperatura: datos, lecciones y quizzes, con im\u00e1genes en la pantalla. Totalmente sin conexi\u00f3n.",
+      "examples": [
+        "preg\u00fantame sobre la tabla peri\u00f3dica",
+        "preg\u00fantame sobre los planetas",
+        "preg\u00fantame sobre constantes f\u00edsicas",
+        "ens\u00e9\u00f1ame los gases nobles",
+        "ens\u00e9\u00f1ame los planetas",
+        "cu\u00e1l es el s\u00edmbolo del oro",
+        "cu\u00e1l es la velocidad de la luz",
+        "ens\u00e9\u00f1ame sobre la electricidad",
+        "preg\u00fantame sobre la densidad",
+        "preg\u00fantame lo que me ense\u00f1aste"
+      ]
+    },
+    "eu-es": {
+      "name": "Zientzia praktika",
+      "description": "Zientzia praktika - taula periodikoa, planetak, konstante fisikoak, atomoak, elektrizitatea eta magnetismoa, dentsitatea, soinua eta argia, mugimendua eta indarra, energia eta tenperatura: datuak, ikasgaiak eta galdetegiak, irudiekin pantailan. Guztiz lineaz kanpo.",
+      "examples": [
+        "galdetu taula periodikoari buruz",
+        "galdetu planetei buruz",
+        "galdetu konstante fisikoei buruz",
+        "irakatsi gas nobleak",
+        "irakatsi planetak",
+        "zein da urrea elementuaren ikurra",
+        "zein da argiaren abiadura",
+        "irakatsi elektrizitatea",
+        "galdetu dentsitateari buruz",
+        "galdetu irakatsi didazunari buruz"
+      ]
+    },
+    "fr-fr": {
+      "name": "Entra\u00eenement en sciences",
+      "description": "Entra\u00eenement en sciences - le tableau p\u00e9riodique, les plan\u00e8tes, les constantes physiques, les atomes, l'\u00e9lectricit\u00e9 et le magn\u00e9tisme, la masse volumique, le son et la lumi\u00e8re, le mouvement et la force, l'\u00e9nergie et la temp\u00e9rature : faits, le\u00e7ons et quiz, avec des images \u00e0 l'\u00e9cran. Enti\u00e8rement hors ligne.",
+      "examples": [
+        "interroge-moi sur le tableau p\u00e9riodique",
+        "interroge-moi sur les plan\u00e8tes",
+        "interroge-moi sur les constantes physiques",
+        "apprends-moi les gaz nobles",
+        "apprends-moi les plan\u00e8tes",
+        "quel est le symbole de l'or",
+        "quelle est la vitesse de la lumi\u00e8re",
+        "apprends-moi l'\u00e9lectricit\u00e9",
+        "interroge-moi sur la masse volumique",
+        "interroge-moi sur ce que tu m'as appris"
+      ]
+    },
+    "gl-es": {
+      "name": "Pr\u00e1ctica de ciencias",
+      "description": "Pr\u00e1ctica de ciencias - a t\u00e1boa peri\u00f3dica, os planetas, as constantes f\u00edsicas, os \u00e1tomos, a electricidade e o magnetismo, a densidade, o son e a luz, o movemento e a forza, a enerx\u00eda e a temperatura: datos, lecci\u00f3ns e cuestionarios, con imaxes na pantalla. Totalmente sen conexi\u00f3n.",
+      "examples": [
+        "preg\u00fantame sobre a t\u00e1boa peri\u00f3dica",
+        "preg\u00fantame sobre os planetas",
+        "preg\u00fantame sobre constantes f\u00edsicas",
+        "ens\u00edname os gases nobres",
+        "ens\u00edname os planetas",
+        "cal \u00e9 o s\u00edmbolo do ouro",
+        "cal \u00e9 a velocidade da luz",
+        "ens\u00edname a electricidade",
+        "preg\u00fantame sobre a densidade",
+        "preg\u00fantame sobre o que me ensinaches"
+      ]
+    },
+    "it-it": {
+      "name": "Esercizi di scienze",
+      "description": "Esercizi di scienze - la tavola periodica, i pianeti, le costanti fisiche, gli atomi, l'elettricit\u00e0 e il magnetismo, la densit\u00e0, il suono e la luce, il moto e la forza, l'energia e la temperatura: fatti, lezioni e quiz, con immagini sullo schermo. Completamente offline.",
+      "examples": [
+        "fammi un quiz sulla tavola periodica",
+        "fammi un quiz sui pianeti",
+        "fammi un quiz sulle costanti fisiche",
+        "insegnami i gas nobili",
+        "insegnami i pianeti",
+        "qual \u00e8 il simbolo dell'oro",
+        "qual \u00e8 la velocit\u00e0 della luce",
+        "insegnami l'elettricit\u00e0",
+        "fammi un quiz sulla densit\u00e0",
+        "interrogami su quello che mi hai insegnato"
+      ]
+    },
+    "nb-no": {
+      "name": "Naturfags\u00f8ving",
+      "description": "Naturfags\u00f8ving - det periodiske systemet, planetene, fysiske konstanter, atomer, elektrisitet og magnetisme, massetetthet, lyd og lys, bevegelse og kraft, energi og temperatur: fakta, undervisning og quizer, med bilder p\u00e5 skjermen. Helt offline.",
+      "examples": [
+        "l\u00e6r meg om atomer",
+        "quiz meg i grunnstoffene",
+        "quiz meg i planetene",
+        "hva er lysets hastighet",
+        "hvilket grunnstoff har symbolet Fe",
+        "quiz meg i naturfag"
+      ]
+    },
+    "nl-nl": {
+      "name": "Wetenschap oefenen",
+      "description": "Wetenschap oefenen - het periodiek systeem, de planeten, natuurconstanten, atomen, elektriciteit en magnetisme, dichtheid, geluid en licht, beweging en kracht, energie en temperatuur: feiten, lessen en quizzen, met plaatjes op het scherm. Volledig offline.",
+      "examples": [
+        "quiz me over het periodiek systeem",
+        "quiz me over de planeten",
+        "overhoor me over natuurkundige constanten",
+        "leer me de edelgassen",
+        "leer me de planeten",
+        "wat is het symbool van goud",
+        "wat is de lichtsnelheid",
+        "leer me over elektriciteit",
+        "overhoor me over dichtheid",
+        "overhoor me over wat je me geleerd hebt"
+      ]
+    },
+    "pt-br": {
+      "name": "Treino de ci\u00eancias",
+      "description": "Treino de ci\u00eancias - a tabela peri\u00f3dica, os planetas, as constantes f\u00edsicas, os \u00e1tomos, a eletricidade e o magnetismo, a densidade, o som e a luz, o movimento e a for\u00e7a, a energia e a temperatura: fatos, li\u00e7\u00f5es e quizzes, com imagens na tela. Totalmente offline.",
+      "examples": [
+        "me pergunte sobre a tabela peri\u00f3dica",
+        "me pergunte sobre os planetas",
+        "me pergunte sobre constantes f\u00edsicas",
+        "me ensine os gases nobres",
+        "me ensine os planetas",
+        "qual \u00e9 o s\u00edmbolo do ouro",
+        "qual \u00e9 a velocidade da luz",
+        "me ensine sobre eletricidade",
+        "me pergunte sobre densidade",
+        "me pergunte sobre o que voc\u00ea me ensinou"
+      ]
+    },
+    "pt-pt": {
+      "name": "Treino de ci\u00eancias",
+      "description": "Treino de ci\u00eancias - a tabela peri\u00f3dica, os planetas, as constantes f\u00edsicas, os \u00e1tomos, a eletricidade e o magnetismo, a densidade, o som e a luz, o movimento e a for\u00e7a, a energia e a temperatura: factos, li\u00e7\u00f5es e quizzes, com imagens no ecr\u00e3. Totalmente offline.",
+      "examples": [
+        "pergunta-me sobre a tabela peri\u00f3dica",
+        "pergunta-me sobre os planetas",
+        "pergunta-me sobre constantes f\u00edsicas",
+        "ensina-me os gases nobres",
+        "ensina-me os planetas",
+        "qual \u00e9 o s\u00edmbolo do ouro",
+        "qual \u00e9 a velocidade da luz",
+        "ensina-me sobre eletricidade",
+        "pergunta-me sobre densidade",
+        "pergunta-me sobre o que me ensinaste"
+      ]
+    },
+    "sv-se": {
+      "name": "Naturvetenskaps\u00f6vning",
+      "description": "Naturvetenskaps\u00f6vning - periodiska systemet, planeterna, fysikaliska konstanter, atomer, elektricitet och magnetism, densitet, ljud och ljus, r\u00f6relse och kraft, energi och temperatur: fakta, lektioner och fr\u00e5gesporter, med bilder p\u00e5 sk\u00e4rmen. Helt offline.",
+      "examples": [
+        "l\u00e4r mig om atomer",
+        "f\u00f6rh\u00f6r mig p\u00e5 grund\u00e4mnena",
+        "f\u00f6rh\u00f6r mig p\u00e5 planeterna",
+        "vad \u00e4r ljusets hastighet",
+        "vilket grund\u00e4mne har symbolen Fe",
+        "f\u00f6rh\u00f6r mig p\u00e5 naturvetenskap"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T19:34:27Z",
-  "last_updated": "2026-12-02T19:13:41Z",
+  "last_updated": "2026-12-05T23:14:14.026658Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
+  "compat": {
+    "badge_id": "ovos-skill-science-practice.emkay-voice",
+    "channels": {}
+  }
 }
