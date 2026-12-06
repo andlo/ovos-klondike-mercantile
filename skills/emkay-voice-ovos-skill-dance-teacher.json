@@ -21,11 +21,11 @@
   ],
   "category": "Music",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-dance-teacher/main/icon.png",
-  "icon_source": "repo",
+  "icon_source": "skill.json",
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-dance-teacher",
   "package_name": "ovos-skill-dance-teacher",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -42,6 +42,8 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": "page",
+  "gui": "basic",
   "setup_notes": [],
   "languages": [
     "ca-es",
@@ -53,9 +55,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -170,6 +174,15 @@
         "ancora"
       ]
     },
+    "nb-no": {
+      "name": "Dansetrener",
+      "description": "L\u00e6r \u00e5 danse hjemme, med fotspor som lyser opp i takt, en dansende figur og Emkay som teller \u2013 vals, cha-cha, swing, salsa, linedans, tango og flere, med jambandet som spiller.",
+      "examples": [
+        "L\u00e6r meg vals",
+        "La oss danse cha-cha",
+        "Hvilke danser kan du?"
+      ]
+    },
     "nl-nl": {
       "name": "Dansleraar",
       "description": "Thuis leren dansen, met je stem: voetstappen die oplichten op de tel, een dansend poppetje en Emkay die de tellen van de dans telt, terwijl de jamband de muziek speelt. Om te beginnen wals, cha-cha-cha, swing, salsa en een line dance.",
@@ -211,13 +224,23 @@
         "s\u00f3 os p\u00e9s",
         "de novo"
       ]
+    },
+    "sv-se": {
+      "name": "Dansl\u00e4rare",
+      "description": "L\u00e4r dig dansa hemma, med fotsp\u00e5r som lyser upp i takt, en dansande figur och Emkay som r\u00e4knar \u2013 vals, cha-cha, swing, salsa, linedans, tango och fler, med jambandet som spelar.",
+      "examples": [
+        "L\u00e4r mig vals",
+        "Nu dansar vi cha-cha",
+        "Vilka danser kan du?"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-02T15:00:12Z",
-  "last_updated": "2026-12-02T21:55:29.177883Z",
-  "is_new_repo": false,
+  "last_updated": "2026-12-05T23:15:26.610511Z",
+  "is_new_repo": true,
   "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-dance-teacher.emkay-voice",
     "channels": {
@@ -246,6 +269,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

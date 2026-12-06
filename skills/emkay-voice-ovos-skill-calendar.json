@@ -13,12 +13,12 @@
     "ovos-skill"
   ],
   "category": "Other",
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calendar/main/icon.svg",
-  "icon_source": "repo",
-  "icon_color": null,
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calendar/main/icon.png",
+  "icon_source": "readme",
+  "icon_color": "#5C6BC0",
   "source": "https://github.com/emkay-voice/ovos-skill-calendar",
   "package_name": "ovos-skill-calendar",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "NOASSERTION",
   "archived": false,
   "author": "emkay-voice",
@@ -48,9 +48,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -141,6 +143,17 @@
         "Annulla il dentista"
       ]
     },
+    "nb-no": {
+      "name": "Kalender",
+      "description": "Kalenderen din og familiens med stemmen: hva skal vi i dag, sett inn en avtale, n\u00e5r er det, avlys det. Ett svar fra alle kalenderne dine.",
+      "examples": [
+        "Hva skal vi i dag?",
+        "Hva skal vi i helgen?",
+        "Sett tannlegen i kalenderen p\u00e5 tirsdag klokka 10",
+        "N\u00e5r er fotball?",
+        "Avlys tannlegen"
+      ]
+    },
     "nl-nl": {
       "name": "Agenda",
       "description": "Jouw agenda en die van het gezin met je stem: wat doen we vandaag, een afspraak inzetten, wanneer is het, afzeggen. E\u00e9n antwoord uit al je agenda's.",
@@ -173,14 +186,25 @@
         "Quando \u00e9 o futebol?",
         "Cancela o dentista"
       ]
+    },
+    "sv-se": {
+      "name": "Kalender",
+      "description": "Din kalender och familjens med r\u00f6sten: vad ska vi g\u00f6ra i dag, s\u00e4tt in en tid, n\u00e4r \u00e4r det, st\u00e4ll in det. Ett svar fr\u00e5n alla dina kalendrar.",
+      "examples": [
+        "Vad ska vi g\u00f6ra i dag?",
+        "Vad ska vi g\u00f6ra i helgen?",
+        "S\u00e4tt tandl\u00e4karen i kalendern p\u00e5 tisdag klockan 10",
+        "N\u00e4r \u00e4r fotbollen?",
+        "St\u00e4ll in tandl\u00e4karen"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-04T18:06:01Z",
-  "last_updated": "2026-12-04T18:17:54.638279Z",
-  "is_new_repo": false,
+  "last_updated": "2026-12-05T23:13:23.825272Z",
+  "is_new_repo": true,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0",
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-calendar.emkay-voice",
     "channels": {

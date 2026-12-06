@@ -2,13 +2,15 @@
   "id": "emkay-voice-ovos-skill-about-emkay",
   "skill_id": "ovos-skill-about-emkay.emkay-voice",
   "name": "About Emkay",
-  "description": "Who Emkay is and where it comes from: Mycroft's Mark 1 and Mark 2, the OpenVoiceOS community, and Emkay itself, with the logos on the screen.",
+  "description": "Emkay tells about himself, calmly, in short scenes with moving pictures: where he comes from (Mycroft's Mark 1 and Mark 2, OpenVoiceOS), how he looks after your privacy, and how a web browser can be an assistant.",
   "examples": [
     "Who are you?",
     "Tell me about yourself",
+    "Tell me your story",
+    "How do you protect my privacy?",
+    "How can you run in a browser?",
     "Why are you called Emkay?",
-    "What is OpenVoiceOS?",
-    "What was Mycroft?"
+    "What's new in Emkay?"
   ],
   "tags": [
     "personality",
@@ -16,12 +18,12 @@
     "emkay"
   ],
   "category": "Other",
-  "icon": null,
-  "icon_source": null,
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-about-emkay/main/icon.png",
+  "icon_source": "skill.json",
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-about-emkay",
   "package_name": "ovos-skill-about-emkay",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -35,7 +37,7 @@
   "has_release": true,
   "in_ovos_store": false,
   "pipeline": null,
-  "connectivity": null,
+  "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [
     {
@@ -52,8 +54,85 @@
       "name": "year_of_birth",
       "type": "number",
       "label": "Year of birth"
+    },
+    {
+      "name": "offer_next",
+      "type": "checkbox",
+      "label": "After a chapter, offer the next one"
+    },
+    {
+      "name": "scene_pause",
+      "type": "number",
+      "label": "Pause between the scenes (seconds)"
+    },
+    {
+      "name": "news_follow_announcements",
+      "type": "checkbox",
+      "label": "Announcements"
+    },
+    {
+      "name": "news_follow_general",
+      "type": "checkbox",
+      "label": "General"
+    },
+    {
+      "name": "news_follow_ideas",
+      "type": "checkbox",
+      "label": "Ideas"
+    },
+    {
+      "name": "news_follow_polls",
+      "type": "checkbox",
+      "label": "Polls"
+    },
+    {
+      "name": "news_follow_emkay-help",
+      "type": "checkbox",
+      "label": "Emkay Help"
+    },
+    {
+      "name": "news_follow_store-skills",
+      "type": "checkbox",
+      "label": "Store and Skills"
+    },
+    {
+      "name": "news_follow_emkay-home-help",
+      "type": "checkbox",
+      "label": "Emkay Home Help"
+    },
+    {
+      "name": "news_follow_home-assistant",
+      "type": "checkbox",
+      "label": "Home Assistant"
+    },
+    {
+      "name": "news_follow_skill-development",
+      "type": "checkbox",
+      "label": "Skill Development"
+    },
+    {
+      "name": "news_follow_plugins-voices",
+      "type": "checkbox",
+      "label": "Plugins and Voices"
+    },
+    {
+      "name": "news_follow_translations",
+      "type": "checkbox",
+      "label": "Translations"
+    },
+    {
+      "name": "news_follow_show-and-tell",
+      "type": "checkbox",
+      "label": "Show and tell"
+    },
+    {
+      "name": "news_at_start",
+      "type": "checkbox",
+      "label": "Say when there is news, when Emkay starts"
     }
   ],
+  "settings": "page",
+  "gui": "basic",
   "setup_notes": [],
   "languages": [
     "ca-es",
@@ -67,6 +146,7 @@
     "hu-hu",
     "it-it",
     "kab",
+    "nb-no",
     "nl-nl",
     "pt-br",
     "pt-pt",
@@ -86,13 +166,15 @@
     },
     "da-dk": {
       "name": "Om Emkay",
-      "description": "Hvem Emkay er, og hvor den kommer fra: Mycrofts Mark 1 og Mark 2, OpenVoiceOS-f\u00e6llesskabet og Emkay selv, med logoerne p\u00e5 sk\u00e6rmen.",
+      "description": "Emkay fort\u00e6ller roligt om sig selv i korte scener med levende billeder: hvor han kommer fra (Mycrofts Mark 1 og Mark 2, OpenVoiceOS), hvordan han passer p\u00e5 dit privatliv, og hvordan en browser kan v\u00e6re en assistent.",
       "examples": [
         "Hvem er du?",
         "Fort\u00e6l mig om dig selv",
+        "Fort\u00e6l mig din historie",
+        "Hvordan passer du p\u00e5 mit privatliv?",
+        "Hvordan kan du k\u00f8re i en browser?",
         "Hvorfor hedder du Emkay?",
-        "Hvad er OpenVoiceOS?",
-        "Hvad var Mycroft?"
+        "Hvad er nyt i Emkay?"
       ]
     },
     "de-de": {
@@ -145,6 +227,19 @@
         "Anwa i k-id-ixedmen?"
       ]
     },
+    "nb-no": {
+      "name": "Om Emkay",
+      "description": "Emkay forteller rolig om seg selv i korte scener med levende bilder: hvor han kommer fra (Mycrofts Mark 1 og Mark 2, OpenVoiceOS), hvordan han passer p\u00e5 personvernet ditt, og hvordan en nettleser kan v\u00e6re en assistent.",
+      "examples": [
+        "Hvem er du?",
+        "Fortell meg om deg selv",
+        "Fortell meg historien din",
+        "Hvordan passer du p\u00e5 personvernet mitt?",
+        "Hvordan kan du kj\u00f8re i en nettleser?",
+        "Hvorfor heter du Emkay?",
+        "Hva er nytt i Emkay?"
+      ]
+    },
     "nl-nl": {
       "name": "Achtergrond van de assistent",
       "description": "Leer meer over de geschiedenis en persoonlijkheid van de assistent. Vraag naar het \u2018ontstaan\u2019 en de afkomst van de spraakassistent en maak kennis met de gemeenschap die deze open source kunstmatige intelligentie ondersteunt.",
@@ -164,13 +259,27 @@
         "Onde voc\u00ea nasceu?",
         "Quem fez voc\u00ea?"
       ]
+    },
+    "sv-se": {
+      "name": "Om Emkay",
+      "description": "Emkay ber\u00e4ttar lugnt om sig sj\u00e4lv i korta scener med r\u00f6rliga bilder: var han kommer ifr\u00e5n (Mycrofts Mark 1 och Mark 2, OpenVoiceOS), hur han tar hand om din integritet, och hur en webbl\u00e4sare kan vara en assistent.",
+      "examples": [
+        "Vem \u00e4r du?",
+        "Ber\u00e4tta om dig sj\u00e4lv",
+        "Ber\u00e4tta din historia",
+        "Hur tar du hand om min integritet?",
+        "Hur kan du k\u00f6ras i en webbl\u00e4sare?",
+        "Varf\u00f6r heter du Emkay?",
+        "Vad \u00e4r nytt i Emkay?"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-16T20:36:50Z",
-  "last_updated": "2026-11-22T13:28:34.845474Z",
+  "last_updated": "2026-12-05T23:12:28.216781Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-about-emkay.emkay-voice",
     "channels": {
@@ -199,6 +308,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

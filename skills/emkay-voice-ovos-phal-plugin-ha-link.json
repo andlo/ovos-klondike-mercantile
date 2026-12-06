@@ -5,6 +5,7 @@
   "description": "Links an OpenVoiceOS device to Home Assistant: the device connects to HA itself and carries its bus (and its control panel) to the OpenVoiceOS integration \u2013 no open ports, works behind NAT",
   "examples": [],
   "tags": [
+    "emkay",
     "home-assistant",
     "openvoiceos",
     "ovos",
@@ -12,12 +13,12 @@
     "phal"
   ],
   "category": "Other",
-  "icon": null,
-  "icon_source": null,
-  "icon_color": null,
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-phal-plugin-ha-link/main/icon.png",
+  "icon_source": "readme",
+  "icon_color": "#18BCF2",
   "source": "https://github.com/emkay-voice/ovos-phal-plugin-ha-link",
   "package_name": "ovos-phal-plugin-ha-link",
-  "pypi_version": "0.1.1",
+  "pypi_version": "0.1.2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -34,10 +35,12 @@
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": "page",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install --pre ovos-phal-plugin-ha-link\n\nIn Home Assistant, install the [OpenVoiceOS integration](https://github.com/andlo/ha-ovos-integration)\n(0.3.0 or newer), add it, and choose **An OpenVoiceOS device**. That lets\ndevices connect. Then make a long-lived access token: your profile \u2192 Security."
+      "content": "pip install --pre ovos-phal-plugin-ha-link\n\nIn Home Assistant, install the [OpenVoiceOS integration](https://github.com/emkay-voice/ha-ovos-integration)\n(0.3.0 or newer), add it, and choose **An OpenVoiceOS device**. That lets\ndevices connect. Then make a long-lived access token: your profile \u2192 Security."
     },
     {
       "heading": "Configure",
@@ -54,14 +57,16 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-17T20:26:08Z",
-  "last_updated": "2026-11-22T11:33:35.032635Z",
+  "last_updated": "2026-12-05T23:11:02.776006Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
-  "pypi_latest": "0.1.1"
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.2"
 }

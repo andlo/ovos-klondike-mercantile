@@ -21,7 +21,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-calculator",
   "package_name": "ovos-skill-calculator",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -38,6 +38,8 @@
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -55,9 +57,11 @@
     "gl-es",
     "it-it",
     "kab",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -131,6 +135,15 @@
         "quanto \u00e8 il 20 per cento di 150"
       ]
     },
+    "nb-no": {
+      "name": "Kalkulator",
+      "description": "En enkel kalkulator \u2013 pluss, minus, ganger, divisjon, prosent, kvadrat, kvadratrot. Helt uten nett.",
+      "examples": [
+        "hva er 15 ganger 23",
+        "hva er kvadratroten av 144",
+        "hva er 20 prosent av 150"
+      ]
+    },
     "nl-nl": {
       "name": "Rekenmachine",
       "description": "Een rekenmachine - rekenen, procenten, kwadraten en wortels met je stem. Volledig offline.",
@@ -157,13 +170,23 @@
         "qual \u00e9 a raiz quadrada de 144",
         "quanto \u00e9 20 por cento de 150"
       ]
+    },
+    "sv-se": {
+      "name": "Minir\u00e4knare",
+      "description": "En enkel minir\u00e4knare \u2013 plus, minus, g\u00e5nger, division, procent, kvadrat, kvadratrot. Helt offline.",
+      "examples": [
+        "vad \u00e4r 15 g\u00e5nger 23",
+        "vad \u00e4r kvadratroten ur 144",
+        "vad \u00e4r 20 procent av 150"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T18:25:07Z",
-  "last_updated": "2026-11-19T22:10:36.148033Z",
+  "last_updated": "2026-12-05T23:13:56.538312Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-calculator.andlo",
     "channels": {
@@ -204,6 +227,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

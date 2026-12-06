@@ -26,7 +26,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
   "package_name": "ovos-skill-geography-practice",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -49,6 +49,8 @@
       "label": "Show pictures on the screen"
     }
   ],
+  "settings": "fields",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -65,9 +67,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -166,6 +170,17 @@
         "insegnami l'Europa"
       ]
     },
+    "nb-no": {
+      "name": "Geografi\u00f8ving",
+      "description": "Geografi\u00f8ving - quizer og undervisning i hovedsteder, kontinenter og landegrenser for FNs 194 medlemsland, med kart og flagg p\u00e5 skjermen. Helt offline.",
+      "examples": [
+        "quiz meg i hovedsteder",
+        "quiz meg i kontinenter",
+        "quiz meg i kartet",
+        "quiz meg i flagg",
+        "l\u00e6r meg om Europa"
+      ]
+    },
     "nl-nl": {
       "name": "Aardrijkskunde oefenen",
       "description": "Aardrijkskunde oefenen - quizzen en lessen over hoofdsteden, werelddelen en grenzen van de 194 lidstaten van de VN, met kaarten en vlaggen op het scherm. Volledig offline.",
@@ -198,13 +213,25 @@
         "faz-me um quiz de bandeiras",
         "ensina-me sobre a Europa"
       ]
+    },
+    "sv-se": {
+      "name": "Geografi\u00f6vning",
+      "description": "Geografi\u00f6vning - fr\u00e5gesporter och lektioner om huvudst\u00e4der, kontinenter och landgr\u00e4nser f\u00f6r FN:s 194 medlemsl\u00e4nder, med kartor och flaggor p\u00e5 sk\u00e4rmen. Helt offline.",
+      "examples": [
+        "f\u00f6rh\u00f6r mig p\u00e5 huvudst\u00e4der",
+        "f\u00f6rh\u00f6r mig p\u00e5 kontinenter",
+        "f\u00f6rh\u00f6r mig p\u00e5 kartan",
+        "f\u00f6rh\u00f6r mig p\u00e5 flaggor",
+        "l\u00e4r mig om Europa"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T19:34:38Z",
-  "last_updated": "2026-10-01T10:10:21.472667Z",
+  "last_updated": "2026-12-05T23:14:18.188727Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-geography-practice.andlo",
     "channels": {
@@ -246,6 +273,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

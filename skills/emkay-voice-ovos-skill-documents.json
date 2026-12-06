@@ -21,7 +21,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-documents",
   "package_name": "ovos-skill-documents",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -30,7 +30,7 @@
   "type_group": "Skill",
   "stars": 0,
   "forks": 0,
-  "open_issues": 0,
+  "open_issues": 1,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -54,6 +54,8 @@
       "label": "Look for new documents every (minutes, 0 = only at start)"
     }
   ],
+  "settings": "page",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -67,8 +69,10 @@
     "es-es",
     "fr-fr",
     "it-it",
+    "nb-no",
     "nl-nl",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "da-dk": {
@@ -112,6 +116,15 @@
         "leggi i miei documenti"
       ]
     },
+    "nb-no": {
+      "name": "Dokumenter",
+      "description": "Leser opp dine egne dokumenter \u2013 tekst, Markdown, PDF, Word, OpenDocument, EPUB og HTML \u2013 fra mapper p\u00e5 enheten eller fra nettadresser.",
+      "examples": [
+        "les dokumentet ferieplaner",
+        "les dokumentene mine",
+        "les et dokument"
+      ]
+    },
     "nl-nl": {
       "name": "Documenten",
       "description": "Leest je eigen documenten voor - tekst, Markdown, PDF, Word, OpenDocument, EPUB en HTML - uit mappen op het apparaat of van URL's.",
@@ -127,13 +140,23 @@
         "l\u00ea-me o documento planos de f\u00e9rias",
         "l\u00ea os meus documentos"
       ]
+    },
+    "sv-se": {
+      "name": "Dokument",
+      "description": "L\u00e4ser upp dina egna dokument \u2013 text, Markdown, PDF, Word, OpenDocument, EPUB och HTML \u2013 fr\u00e5n mappar p\u00e5 enheten eller fr\u00e5n webbadresser.",
+      "examples": [
+        "l\u00e4s dokumentet semesterplaner",
+        "l\u00e4s mina dokument",
+        "l\u00e4s ett dokument"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-21T14:16:22Z",
-  "last_updated": "2026-11-22T11:35:36.364801Z",
+  "last_updated": "2026-12-05T23:12:30.484720Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-documents.emkay-voice",
     "channels": {
@@ -162,6 +185,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

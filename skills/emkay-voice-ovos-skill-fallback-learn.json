@@ -1,0 +1,231 @@
+{
+  "id": "emkay-voice-ovos-skill-fallback-learn",
+  "skill_id": "ovos-skill-fallback-learn.emkay-voice",
+  "name": "Teach me",
+  "description": "Teach the assistant answers: \"the answer to what's the cat called is Whiskers\", \"when I say good night, you say sleep well\". It remembers what nobody could answer and asks you about it later - and what you teach one device, your others know too.",
+  "examples": [
+    "the answer to what's the cat called is Whiskers",
+    "when I say good night you say sleep well",
+    "let's learn",
+    "what have you learned?",
+    "forget the answer to what's the cat called",
+    "always: when I say hello you say hi there"
+  ],
+  "tags": [
+    "emkay",
+    "learning",
+    "answers",
+    "fallback",
+    "family"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-fallback-learn/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-fallback-learn",
+  "package_name": "ovos-skill-fallback-learn",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Ensenya'm",
+      "description": "Ensenya respostes a l'assistent: \u00abla resposta a com es diu el gat \u00e9s Mixa\u00bb, \u00abquan dic bona nit tu dius que descansis\u00bb. Recorda el que ning\u00fa va saber respondre i t'ho pregunta despr\u00e9s, i el que apr\u00e8n un dispositiu ho saben tamb\u00e9 els altres.",
+      "examples": [
+        "la resposta a com es diu el gat \u00e9s Mixa",
+        "quan dic bona nit tu dius que descansis",
+        "aprenem",
+        "qu\u00e8 has apr\u00e8s?",
+        "oblida la resposta a com es diu el gat",
+        "sempre: quan dic hola tu dius holeta"
+      ]
+    },
+    "da-dk": {
+      "name": "L\u00e6r mig",
+      "description": "L\u00e6r assistenten svar: \u00bbsvaret p\u00e5 hvad hedder katten er Mis\u00ab, \u00bbn\u00e5r jeg siger godnat, s\u00e5 siger du sov godt\u00ab. Den husker, hvad ingen kunne svare p\u00e5, og sp\u00f8rger dig senere \u2013 og hvad du l\u00e6rer \u00e9n enhed, ved dine andre ogs\u00e5.",
+      "examples": [
+        "svaret p\u00e5 hvad hedder katten er Mis",
+        "n\u00e5r jeg siger godnat s\u00e5 siger du sov godt",
+        "lad os l\u00e6re",
+        "hvad har du l\u00e6rt?",
+        "glem svaret p\u00e5 hvad hedder katten",
+        "altid: n\u00e5r jeg siger hej s\u00e5 siger du goddag"
+      ]
+    },
+    "de-de": {
+      "name": "Bring es mir bei",
+      "description": "Bring dem Assistenten Antworten bei: \u201edie Antwort auf wie hei\u00dft die Katze ist Mieze\u201c, \u201ewenn ich gute Nacht sage, sagst du schlaf gut\u201c. Er merkt sich, was niemand beantworten konnte, und fragt dich sp\u00e4ter \u2013 und was ein Ger\u00e4t lernt, wissen deine anderen auch.",
+      "examples": [
+        "die Antwort auf wie hei\u00dft die Katze ist Mieze",
+        "wenn ich gute Nacht sage sagst du schlaf gut",
+        "lass uns lernen",
+        "was hast du gelernt?",
+        "vergiss die Antwort auf wie hei\u00dft die Katze",
+        "immer: wenn ich hallo sage sagst du hallo zur\u00fcck"
+      ]
+    },
+    "es-es": {
+      "name": "Ens\u00e9\u00f1ame",
+      "description": "Ense\u00f1a respuestas al asistente: \u00abla respuesta a c\u00f3mo se llama el gato es Misi\u00bb, \u00abcuando digo buenas noches t\u00fa dices que descanses\u00bb. Recuerda lo que nadie supo responder y te lo pregunta despu\u00e9s, y lo que aprende un dispositivo lo saben tambi\u00e9n los dem\u00e1s.",
+      "examples": [
+        "la respuesta a c\u00f3mo se llama el gato es Misi",
+        "cuando digo buenas noches t\u00fa dices que descanses",
+        "vamos a aprender",
+        "\u00bfqu\u00e9 has aprendido?",
+        "olvida la respuesta a c\u00f3mo se llama el gato",
+        "siempre: cuando digo hola t\u00fa dices holita"
+      ]
+    },
+    "eu-es": {
+      "name": "Irakatsi iezadazu",
+      "description": "Irakatsi erantzunak laguntzaileari: \u00abnola du izena katuak galderaren erantzuna Mixi da\u00bb, \u00abgabon esaten dudanean ondo lo egin esaten duzu\u00bb. Inork erantzun ezin izan zuena gogoratzen du eta gero galdetzen dizu; gailu batek ikasten duena besteek ere badakite.",
+      "examples": [
+        "nola du izena katuak galderaren erantzuna Mixi da",
+        "gabon esaten dudanean ondo lo egin esaten duzu",
+        "ikas dezagun",
+        "zer ikasi duzu?",
+        "ahaztu nola du izena katuak galderaren erantzuna",
+        "beti: kaixo esaten dudanean kaixo kaixo esaten duzu"
+      ]
+    },
+    "fr-fr": {
+      "name": "Apprends-moi",
+      "description": "Apprenez des r\u00e9ponses \u00e0 l'assistant : \u00ab la r\u00e9ponse \u00e0 comment s'appelle le chat est Minou \u00bb, \u00ab quand je dis bonne nuit tu dis dors bien \u00bb. Il retient ce que personne n'a su r\u00e9pondre et vous le demande plus tard \u2013 et ce qu'un appareil apprend, vos autres le savent aussi.",
+      "examples": [
+        "la r\u00e9ponse \u00e0 comment s'appelle le chat est Minou",
+        "quand je dis bonne nuit tu dis dors bien",
+        "apprenons",
+        "qu'as-tu appris ?",
+        "oublie la r\u00e9ponse \u00e0 comment s'appelle le chat",
+        "toujours : quand je dis salut tu dis coucou"
+      ]
+    },
+    "gl-es": {
+      "name": "Apr\u00e9ndeme",
+      "description": "Ens\u00ednalle respostas ao asistente: \u00aba resposta a como se chama o gato \u00e9 Misi\u00bb, \u00abcando digo boas noites ti dis que descanses\u00bb. Lembra o que ningu\u00e9n soubo responder e preg\u00fantacho despois, e o que aprende un dispositivo s\u00e1beno tam\u00e9n os demais.",
+      "examples": [
+        "a resposta a como se chama o gato \u00e9 Misi",
+        "cando digo boas noites ti dis que descanses",
+        "imos aprender",
+        "que aprendiches?",
+        "esquece a resposta a como se chama o gato",
+        "sempre: cando digo ola ti dis oli\u00f1a"
+      ]
+    },
+    "it-it": {
+      "name": "Insegnami",
+      "description": "Insegna risposte all'assistente: \u00abla risposta a come si chiama il gatto \u00e8 Micio\u00bb, \u00abquando dico buonanotte tu dici dormi bene\u00bb. Ricorda ci\u00f2 a cui nessuno ha saputo rispondere e te lo chiede dopo, e ci\u00f2 che impara un dispositivo lo sanno anche gli altri.",
+      "examples": [
+        "la risposta a come si chiama il gatto \u00e8 Micio",
+        "quando dico buonanotte tu dici dormi bene",
+        "impariamo",
+        "cosa hai imparato?",
+        "dimentica la risposta a come si chiama il gatto",
+        "sempre: quando dico ciao tu dici ciao ciao"
+      ]
+    },
+    "nb-no": {
+      "name": "L\u00e6r meg",
+      "description": "L\u00e6r assistenten svar: \u00absvaret p\u00e5 hva heter katten er Pus\u00bb, \u00abn\u00e5r jeg sier god natt s\u00e5 sier du sov godt\u00bb. Den husker det ingen kunne svare p\u00e5 og sp\u00f8r deg senere \u2013 og det du l\u00e6rer \u00e9n enhet, vet de andre ogs\u00e5.",
+      "examples": [
+        "svaret p\u00e5 hva heter katten er Pus",
+        "n\u00e5r jeg sier god natt s\u00e5 sier du sov godt",
+        "la oss l\u00e6re",
+        "hva har du l\u00e6rt?",
+        "glem svaret p\u00e5 hva heter katten",
+        "alltid: n\u00e5r jeg sier hei s\u00e5 sier du heisann"
+      ]
+    },
+    "nl-nl": {
+      "name": "Leer het me",
+      "description": "Leer de assistent antwoorden: \u201ehet antwoord op hoe heet de kat is Minoes\u201d, \u201eals ik welterusten zeg, zeg jij slaap lekker\u201d. Hij onthoudt wat niemand kon beantwoorden en vraagt het je later \u2013 en wat je \u00e9\u00e9n apparaat leert, weten je andere ook.",
+      "examples": [
+        "het antwoord op hoe heet de kat is Minoes",
+        "als ik welterusten zeg zeg jij slaap lekker",
+        "laten we leren",
+        "wat heb je geleerd?",
+        "vergeet het antwoord op hoe heet de kat",
+        "altijd: als ik hallo zeg zeg jij hoi"
+      ]
+    },
+    "pt-br": {
+      "name": "Me ensine",
+      "description": "Ensine respostas ao assistente: \u201ca resposta para como se chama o gato \u00e9 Mimi\u201d, \u201cquando eu digo boa noite voc\u00ea diz durma bem\u201d. Ele lembra o que ningu\u00e9m soube responder e pergunta depois \u2013 e o que um dispositivo aprende, os outros tamb\u00e9m sabem.",
+      "examples": [
+        "a resposta para como se chama o gato \u00e9 Mimi",
+        "quando eu digo boa noite voc\u00ea diz durma bem",
+        "vamos aprender",
+        "o que voc\u00ea aprendeu?",
+        "esque\u00e7a a resposta para como se chama o gato",
+        "sempre: quando eu digo ol\u00e1 voc\u00ea diz oi"
+      ]
+    },
+    "pt-pt": {
+      "name": "Ensina-me",
+      "description": "Ensina respostas ao assistente: \u00aba resposta a como se chama o gato \u00e9 Mimi\u00bb, \u00abquando eu digo boa noite tu dizes dorme bem\u00bb. Ele lembra o que ningu\u00e9m soube responder e pergunta-te depois \u2013 e o que um dispositivo aprende, os outros tamb\u00e9m sabem.",
+      "examples": [
+        "a resposta a como se chama o gato \u00e9 Mimi",
+        "quando eu digo boa noite tu dizes dorme bem",
+        "vamos aprender",
+        "o que aprendeste?",
+        "esquece a resposta a como se chama o gato",
+        "sempre: quando eu digo ol\u00e1 tu dizes ol\u00e1 ol\u00e1"
+      ]
+    },
+    "sv-se": {
+      "name": "L\u00e4r mig",
+      "description": "L\u00e4r assistenten svar: \u00bbsvaret p\u00e5 vad heter katten \u00e4r Misse\u00ab, \u00bbn\u00e4r jag s\u00e4ger god natt s\u00e5 s\u00e4ger du sov gott\u00ab. Den minns det ingen kunde svara p\u00e5 och fr\u00e5gar dig senare \u2013 och det du l\u00e4r en enhet vet dina andra ocks\u00e5.",
+      "examples": [
+        "svaret p\u00e5 vad heter katten \u00e4r Misse",
+        "n\u00e4r jag s\u00e4ger god natt s\u00e5 s\u00e4ger du sov gott",
+        "nu l\u00e4r vi oss",
+        "vad har du l\u00e4rt dig?",
+        "gl\u00f6m svaret p\u00e5 vad heter katten",
+        "alltid: n\u00e4r jag s\u00e4ger hej s\u00e5 s\u00e4ger du hejsan"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-05T21:15:00Z",
+  "last_updated": "2026-12-05T22:06:50.855529Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "compat": {
+    "badge_id": "ovos-skill-fallback-learn.emkay-voice",
+    "channels": {}
+  }
+}

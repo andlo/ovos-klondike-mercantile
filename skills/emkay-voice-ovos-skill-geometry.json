@@ -24,7 +24,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-geometry",
   "package_name": "ovos-skill-geometry",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -47,6 +47,8 @@
       "label": "Show pictures on the screen"
     }
   ],
+  "settings": "fields",
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Install",
@@ -63,9 +65,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -151,6 +155,17 @@
         "cos'\u00e8 il teorema di pitagora"
       ]
     },
+    "nb-no": {
+      "name": "Geometri",
+      "description": "Geometrisk kunnskap \u2013 definisjoner av figurer og begreper, formler, og utregninger for rektangler, kvadrater, trekanter, sirkler og pytagoras' setning. Helt uten nett.",
+      "examples": [
+        "hva er en rombe",
+        "hva er formelen for arealet av en sirkel",
+        "hva er arealet av et rektangel med lengden 5 og bredden 3",
+        "hva er hypotenusen i en rettvinklet trekant med katetene 3 og 4",
+        "hva er pytagoras' setning"
+      ]
+    },
     "nl-nl": {
       "name": "Meetkunde",
       "description": "Kennis van meetkunde - definities van figuren en begrippen, formules en berekeningen voor rechthoeken, vierkanten, driehoeken, cirkels en de stelling van Pythagoras. Volledig offline.",
@@ -180,13 +195,25 @@
         "qual \u00e9 a hipotenusa de um tri\u00e2ngulo ret\u00e2ngulo com catetos 3 e 4",
         "o que \u00e9 o teorema de pit\u00e1goras"
       ]
+    },
+    "sv-se": {
+      "name": "Geometri",
+      "description": "Geometrisk kunskap \u2013 definitioner av figurer och begrepp, formler, och utr\u00e4kningar f\u00f6r rektanglar, kvadrater, trianglar, cirklar och pythagoras sats. Helt offline.",
+      "examples": [
+        "vad \u00e4r en romb",
+        "vad \u00e4r formeln f\u00f6r arean av en cirkel",
+        "vad \u00e4r arean av en rektangel med l\u00e4ngden 5 och bredden 3",
+        "vad \u00e4r hypotenusan i en r\u00e4tvinklig triangel med kateterna 3 och 4",
+        "vad \u00e4r pythagoras sats"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-17T16:59:50Z",
-  "last_updated": "2026-11-19T22:10:44.189100Z",
+  "last_updated": "2026-12-05T23:06:58.004727Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-geometry.andlo",
     "channels": {
@@ -227,6 +254,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

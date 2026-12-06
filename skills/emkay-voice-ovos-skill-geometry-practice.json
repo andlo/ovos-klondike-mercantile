@@ -24,7 +24,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-geometry-practice",
   "package_name": "ovos-skill-geometry-practice",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -47,6 +47,8 @@
       "label": "Show pictures on the screen"
     }
   ],
+  "settings": "fields",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -63,9 +65,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -159,6 +163,17 @@
         "insegnami i termini"
       ]
     },
+    "nb-no": {
+      "name": "Geometri\u00f8ving",
+      "description": "Geometri\u00f8ving - quizer og undervisning i begreper, formler og pytagoras' setning, med figurene p\u00e5 skjermen. Helt offline.",
+      "examples": [
+        "quiz meg i geometribegreper",
+        "quiz meg i areal og omkrets",
+        "quiz meg i pytagoras",
+        "quiz meg i figurer",
+        "l\u00e6r meg om begreper"
+      ]
+    },
     "nl-nl": {
       "name": "Meetkunde oefenen",
       "description": "Meetkunde oefenen - quizzen en lessen over begrippen, formules en de stelling van Pythagoras, met de figuren op het scherm. Volledig offline.",
@@ -191,13 +206,25 @@
         "faz-me um quiz de figuras",
         "ensina-me termos"
       ]
+    },
+    "sv-se": {
+      "name": "Geometri\u00f6vning",
+      "description": "Geometri\u00f6vning - fr\u00e5gesporter och lektioner om begrepp, formler och pythagoras sats, med figurerna p\u00e5 sk\u00e4rmen. Helt offline.",
+      "examples": [
+        "f\u00f6rh\u00f6r mig p\u00e5 geometribegrepp",
+        "f\u00f6rh\u00f6r mig p\u00e5 area och omkrets",
+        "f\u00f6rh\u00f6r mig p\u00e5 pythagoras",
+        "f\u00f6rh\u00f6r mig p\u00e5 figurer",
+        "l\u00e4r mig om begrepp"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-17T10:58:37Z",
-  "last_updated": "2026-10-01T10:11:01.214457Z",
+  "last_updated": "2026-12-05T23:13:35.389494Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-geometry-practice.andlo",
     "channels": {
@@ -238,6 +265,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

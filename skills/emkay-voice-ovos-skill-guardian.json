@@ -21,7 +21,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-guardian",
   "package_name": "ovos-skill-guardian",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -49,6 +49,8 @@
       "label": "Offer to go online for one question that needs the internet"
     }
   ],
+  "settings": "page",
+  "gui": "basic",
   "setup_notes": [],
   "languages": [
     "ca-es",
@@ -60,9 +62,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -153,6 +157,17 @@
         "Sei online?"
       ]
     },
+    "nb-no": {
+      "name": "Vokter",
+      "description": "Personvernet ditt med stemmen: hva assistenten har sendt ut i dag, hvem som h\u00f8rer hva du sier, og \u00e5 g\u00e5 av nett s\u00e5 ingenting av det du sier, forlater enheten.",
+      "examples": [
+        "Hva har du sendt ut i dag?",
+        "Hvem h\u00f8rer hva jeg sier?",
+        "Hva skjedde n\u00e5?",
+        "G\u00e5 av nett",
+        "Er du p\u00e5 nett?"
+      ]
+    },
     "nl-nl": {
       "name": "Wachter",
       "description": "Je privacy met je stem: wat de assistent vandaag naar buiten stuurde, wie hoort wat je zegt, en offline gaan zodat niets van wat je zegt het apparaat verlaat.",
@@ -185,13 +200,25 @@
         "Fica offline",
         "Est\u00e1s online?"
       ]
+    },
+    "sv-se": {
+      "name": "V\u00e4ktare",
+      "description": "Din integritet med r\u00f6sten: vad assistenten har skickat ut i dag, vem som h\u00f6r vad du s\u00e4ger, och att g\u00e5 offline s\u00e5 att inget av det du s\u00e4ger l\u00e4mnar enheten.",
+      "examples": [
+        "Vad har du skickat ut i dag?",
+        "Vem h\u00f6r vad jag s\u00e4ger?",
+        "Vad h\u00e4nde nyss?",
+        "G\u00e5 offline",
+        "\u00c4r du online?"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-16T22:12:30Z",
-  "last_updated": "2026-11-22T13:58:37.386860Z",
+  "last_updated": "2026-12-05T23:13:18.561195Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-guardian.emkay-voice",
     "channels": {
@@ -220,6 +247,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

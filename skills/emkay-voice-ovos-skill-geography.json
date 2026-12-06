@@ -26,7 +26,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-geography",
   "package_name": "ovos-skill-geography",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -49,6 +49,8 @@
       "label": "Show pictures on the screen"
     }
   ],
+  "settings": "fields",
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Install",
@@ -66,9 +68,11 @@
     "gl-es",
     "it-it",
     "kab",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -170,6 +174,17 @@
         "parlami dell'Afghanistan"
       ]
     },
+    "nb-no": {
+      "name": "Geografi",
+      "description": "Geografiske fakta \u2013 hovedsteder, kontinenter, grenser, areal, valuta og spr\u00e5k for FNs 194 medlemsland. Helt uten nett.",
+      "examples": [
+        "hva er hovedstaden i Frankrike",
+        "hvilket kontinent ligger Kenya i",
+        "hvilke land grenser til Tyskland",
+        "hvor stort er Brasil",
+        "hvilken valuta bruker Japan"
+      ]
+    },
     "nl-nl": {
       "name": "Aardrijkskunde",
       "description": "Feiten over aardrijkskunde - hoofdsteden, werelddelen, grenzen, oppervlakte, munteenheid en talen van de 194 lidstaten van de VN. Volledig offline.",
@@ -205,13 +220,25 @@
         "que moeda usa o Jap\u00e3o",
         "fala-me do Afeganist\u00e3o"
       ]
+    },
+    "sv-se": {
+      "name": "Geografi",
+      "description": "Geografiska fakta \u2013 huvudst\u00e4der, kontinenter, gr\u00e4nser, yta, valuta och spr\u00e5k f\u00f6r FN:s 194 medlemsl\u00e4nder. Helt offline.",
+      "examples": [
+        "vad \u00e4r huvudstaden i Frankrike",
+        "vilken kontinent ligger Kenya i",
+        "vilka l\u00e4nder gr\u00e4nsar till Tyskland",
+        "hur stort \u00e4r Brasilien",
+        "vilken valuta anv\u00e4nder Japan"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-17T14:27:03Z",
-  "last_updated": "2026-11-17T09:33:19.087244Z",
+  "last_updated": "2026-12-05T23:07:04.998945Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-geography.andlo",
     "channels": {
@@ -252,6 +279,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

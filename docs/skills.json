@@ -39,6 +39,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -73,6 +75,7 @@
     "last_updated": "2026-11-22T11:35:03.985031Z",
     "is_new_repo": true,
     "is_recently_updated": true,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-1001-nights.emkay-voice",
       "channels": {
@@ -109,8 +112,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.1.1"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-365tomorrows-stories",
@@ -150,6 +152,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -225,9 +229,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-21T23:05:13Z",
-    "last_updated": "2026-10-01T10:34:06.433563Z",
+    "last_updated": "2026-12-05T11:14:47.871290Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.2.0",
     "compat": {
       "badge_id": "ovos-skill-365tomorrows-stories.andlo",
       "channels": {
@@ -268,20 +273,21 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.0"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-about-emkay",
     "skill_id": "ovos-skill-about-emkay.emkay-voice",
     "name": "About Emkay",
-    "description": "Who Emkay is and where it comes from: Mycroft's Mark 1 and Mark 2, the OpenVoiceOS community, and Emkay itself, with the logos on the screen.",
+    "description": "Emkay tells about himself, calmly, in short scenes with moving pictures: where he comes from (Mycroft's Mark 1 and Mark 2, OpenVoiceOS), how he looks after your privacy, and how a web browser can be an assistant.",
     "examples": [
       "Who are you?",
       "Tell me about yourself",
+      "Tell me your story",
+      "How do you protect my privacy?",
+      "How can you run in a browser?",
       "Why are you called Emkay?",
-      "What is OpenVoiceOS?",
-      "What was Mycroft?"
+      "What's new in Emkay?"
     ],
     "tags": [
       "personality",
@@ -289,12 +295,12 @@
       "emkay"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-about-emkay/main/icon.png",
+    "icon_source": "skill.json",
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-about-emkay",
     "package_name": "ovos-skill-about-emkay",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -308,7 +314,7 @@
     "has_release": true,
     "in_ovos_store": false,
     "pipeline": null,
-    "connectivity": null,
+    "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [
       {
@@ -325,8 +331,85 @@
         "name": "year_of_birth",
         "type": "number",
         "label": "Year of birth"
+      },
+      {
+        "name": "offer_next",
+        "type": "checkbox",
+        "label": "After a chapter, offer the next one"
+      },
+      {
+        "name": "scene_pause",
+        "type": "number",
+        "label": "Pause between the scenes (seconds)"
+      },
+      {
+        "name": "news_follow_announcements",
+        "type": "checkbox",
+        "label": "Announcements"
+      },
+      {
+        "name": "news_follow_general",
+        "type": "checkbox",
+        "label": "General"
+      },
+      {
+        "name": "news_follow_ideas",
+        "type": "checkbox",
+        "label": "Ideas"
+      },
+      {
+        "name": "news_follow_polls",
+        "type": "checkbox",
+        "label": "Polls"
+      },
+      {
+        "name": "news_follow_emkay-help",
+        "type": "checkbox",
+        "label": "Emkay Help"
+      },
+      {
+        "name": "news_follow_store-skills",
+        "type": "checkbox",
+        "label": "Store and Skills"
+      },
+      {
+        "name": "news_follow_emkay-home-help",
+        "type": "checkbox",
+        "label": "Emkay Home Help"
+      },
+      {
+        "name": "news_follow_home-assistant",
+        "type": "checkbox",
+        "label": "Home Assistant"
+      },
+      {
+        "name": "news_follow_skill-development",
+        "type": "checkbox",
+        "label": "Skill Development"
+      },
+      {
+        "name": "news_follow_plugins-voices",
+        "type": "checkbox",
+        "label": "Plugins and Voices"
+      },
+      {
+        "name": "news_follow_translations",
+        "type": "checkbox",
+        "label": "Translations"
+      },
+      {
+        "name": "news_follow_show-and-tell",
+        "type": "checkbox",
+        "label": "Show and tell"
+      },
+      {
+        "name": "news_at_start",
+        "type": "checkbox",
+        "label": "Say when there is news, when Emkay starts"
       }
     ],
+    "settings": "page",
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -340,6 +423,7 @@
       "hu-hu",
       "it-it",
       "kab",
+      "nb-no",
       "nl-nl",
       "pt-br",
       "pt-pt",
@@ -359,13 +443,15 @@
       },
       "da-dk": {
         "name": "Om Emkay",
-        "description": "Hvem Emkay er, og hvor den kommer fra: Mycrofts Mark 1 og Mark 2, OpenVoiceOS-f\u00e6llesskabet og Emkay selv, med logoerne p\u00e5 sk\u00e6rmen.",
+        "description": "Emkay fort\u00e6ller roligt om sig selv i korte scener med levende billeder: hvor han kommer fra (Mycrofts Mark 1 og Mark 2, OpenVoiceOS), hvordan han passer p\u00e5 dit privatliv, og hvordan en browser kan v\u00e6re en assistent.",
         "examples": [
           "Hvem er du?",
           "Fort\u00e6l mig om dig selv",
+          "Fort\u00e6l mig din historie",
+          "Hvordan passer du p\u00e5 mit privatliv?",
+          "Hvordan kan du k\u00f8re i en browser?",
           "Hvorfor hedder du Emkay?",
-          "Hvad er OpenVoiceOS?",
-          "Hvad var Mycroft?"
+          "Hvad er nyt i Emkay?"
         ]
       },
       "de-de": {
@@ -418,6 +504,19 @@
           "Anwa i k-id-ixedmen?"
         ]
       },
+      "nb-no": {
+        "name": "Om Emkay",
+        "description": "Emkay forteller rolig om seg selv i korte scener med levende bilder: hvor han kommer fra (Mycrofts Mark 1 og Mark 2, OpenVoiceOS), hvordan han passer p\u00e5 personvernet ditt, og hvordan en nettleser kan v\u00e6re en assistent.",
+        "examples": [
+          "Hvem er du?",
+          "Fortell meg om deg selv",
+          "Fortell meg historien din",
+          "Hvordan passer du p\u00e5 personvernet mitt?",
+          "Hvordan kan du kj\u00f8re i en nettleser?",
+          "Hvorfor heter du Emkay?",
+          "Hva er nytt i Emkay?"
+        ]
+      },
       "nl-nl": {
         "name": "Achtergrond van de assistent",
         "description": "Leer meer over de geschiedenis en persoonlijkheid van de assistent. Vraag naar het \u2018ontstaan\u2019 en de afkomst van de spraakassistent en maak kennis met de gemeenschap die deze open source kunstmatige intelligentie ondersteunt.",
@@ -437,13 +536,27 @@
           "Onde voc\u00ea nasceu?",
           "Quem fez voc\u00ea?"
         ]
+      },
+      "sv-se": {
+        "name": "Om Emkay",
+        "description": "Emkay ber\u00e4ttar lugnt om sig sj\u00e4lv i korta scener med r\u00f6rliga bilder: var han kommer ifr\u00e5n (Mycrofts Mark 1 och Mark 2, OpenVoiceOS), hur han tar hand om din integritet, och hur en webbl\u00e4sare kan vara en assistent.",
+        "examples": [
+          "Vem \u00e4r du?",
+          "Ber\u00e4tta om dig sj\u00e4lv",
+          "Ber\u00e4tta din historia",
+          "Hur tar du hand om min integritet?",
+          "Hur kan du k\u00f6ras i en webbl\u00e4sare?",
+          "Varf\u00f6r heter du Emkay?",
+          "Vad \u00e4r nytt i Emkay?"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T20:36:50Z",
-    "last_updated": "2026-11-22T13:28:34.845474Z",
+    "last_updated": "2026-12-05T23:12:28.216781Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-about-emkay.emkay-voice",
       "channels": {
@@ -472,8 +585,266 @@
           "channel_pinned": false
         }
       }
+    }
+  },
+  {
+    "id": "emkay-voice-ovos-skill-adventure",
+    "skill_id": "ovos-skill-adventure.emkay-voice",
+    "name": "Adventures",
+    "description": "Voice adventures: explore, pick things up and solve puzzles by voice, with pictures and music. Say \"let's play an adventure\". Adventures come as plugins, or from skills made in Emkay Blocks.",
+    "examples": [
+      "let's play an adventure",
+      "play the sunken ship",
+      "what adventures do you have?",
+      "look",
+      "take the torch",
+      "use the key on the door",
+      "help",
+      "stop playing"
+    ],
+    "tags": [
+      "emkay",
+      "game",
+      "adventure",
+      "interactive fiction",
+      "kids"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-adventure/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-adventure",
+    "package_name": "ovos-skill-adventure",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": "basic",
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Aventures",
+        "description": "Aventures amb la veu: explora, agafa coses i resol enigmes amb la veu, amb imatges i m\u00fasica. Digues \u00abjuguem a una aventura\u00bb.",
+        "examples": [
+          "juguem a una aventura",
+          "juga al vaixell enfonsat",
+          "quines aventures tens?",
+          "mira",
+          "agafa la llanterna",
+          "fes servir la clau a la porta",
+          "ajuda",
+          "deixa de jugar"
+        ]
+      },
+      "da-dk": {
+        "name": "Eventyr",
+        "description": "Eventyr med stemmen: udforsk, saml ting op og l\u00f8s g\u00e5der med stemmen, med billeder og musik. Sig \u00bblad os spille et eventyr\u00ab. Eventyrene kommer som plugins eller fra skills lavet i Emkay Blocks.",
+        "examples": [
+          "lad os spille et eventyr",
+          "spil det sunkne skib",
+          "hvilke eventyr har du?",
+          "kig",
+          "tag lygten",
+          "brug n\u00f8glen p\u00e5 d\u00f8ren",
+          "hj\u00e6lp",
+          "stop spillet"
+        ]
+      },
+      "de-de": {
+        "name": "Abenteuer",
+        "description": "Sprachabenteuer: erkunde, heb Dinge auf und l\u00f6se R\u00e4tsel mit der Stimme, mit Bildern und Musik. Sag \u201elass uns ein Abenteuer spielen\u201c.",
+        "examples": [
+          "lass uns ein Abenteuer spielen",
+          "spiel das versunkene Schiff",
+          "welche Abenteuer hast du?",
+          "schau",
+          "nimm die Taschenlampe",
+          "benutze den Schl\u00fcssel an der T\u00fcr",
+          "hilfe",
+          "h\u00f6r auf zu spielen"
+        ]
+      },
+      "es-es": {
+        "name": "Aventuras",
+        "description": "Aventuras por voz: explora, recoge cosas y resuelve acertijos con la voz, con im\u00e1genes y m\u00fasica. Di \u00abjuguemos a una aventura\u00bb.",
+        "examples": [
+          "juguemos a una aventura",
+          "juega al barco hundido",
+          "\u00bfqu\u00e9 aventuras tienes?",
+          "mira",
+          "coge la linterna",
+          "usa la llave en la puerta",
+          "ayuda",
+          "deja de jugar"
+        ]
+      },
+      "eu-es": {
+        "name": "Abenturak",
+        "description": "Ahots bidezko abenturak: arakatu, jaso gauzak eta ebatzi igarkizunak ahotsarekin, irudiekin eta musikarekin. Esan \u00abjolas dezagun abentura batean\u00bb.",
+        "examples": [
+          "jolas dezagun abentura batean",
+          "jolastu itsasontzi hondoratuan",
+          "zer abentura dituzu?",
+          "begiratu",
+          "hartu linterna",
+          "erabili giltza atean",
+          "laguntza",
+          "utzi jolasteari"
+        ]
+      },
+      "fr-fr": {
+        "name": "Aventures",
+        "description": "Des aventures \u00e0 la voix : explorez, ramassez des objets et r\u00e9solvez des \u00e9nigmes \u00e0 la voix, avec images et musique. Dites \u00ab jouons \u00e0 une aventure \u00bb.",
+        "examples": [
+          "jouons \u00e0 une aventure",
+          "joue au navire englouti",
+          "quelles aventures as-tu ?",
+          "regarde",
+          "prends la lampe",
+          "utilise la cl\u00e9 sur la porte",
+          "aide",
+          "arr\u00eate de jouer"
+        ]
+      },
+      "gl-es": {
+        "name": "Aventuras",
+        "description": "Aventuras coa voz: explora, colle cousas e resolve enigmas coa voz, con imaxes e m\u00fasica. Di \u00abxoguemos a unha aventura\u00bb.",
+        "examples": [
+          "xoguemos a unha aventura",
+          "xoga ao barco afundido",
+          "que aventuras tes?",
+          "mira",
+          "colle a lanterna",
+          "usa a chave na porta",
+          "axuda",
+          "deixa de xogar"
+        ]
+      },
+      "it-it": {
+        "name": "Avventure",
+        "description": "Avventure a voce: esplora, raccogli oggetti e risolvi enigmi con la voce, con immagini e musica. Di' \u00abgiochiamo a un'avventura\u00bb.",
+        "examples": [
+          "giochiamo a un'avventura",
+          "gioca alla nave affondata",
+          "quali avventure hai?",
+          "guarda",
+          "prendi la torcia",
+          "usa la chiave sulla porta",
+          "aiuto",
+          "smetti di giocare"
+        ]
+      },
+      "nb-no": {
+        "name": "Eventyr",
+        "description": "Stemmeeventyr: utforsk, plukk opp ting og l\u00f8s g\u00e5ter med stemmen, med bilder og musikk. Si \u00abla oss spille et eventyr\u00bb.",
+        "examples": [
+          "la oss spille et eventyr",
+          "spill det sunkne skipet",
+          "hvilke eventyr har du?",
+          "se",
+          "ta lykten",
+          "bruk n\u00f8kkelen p\u00e5 d\u00f8ren",
+          "hjelp",
+          "slutt \u00e5 spille"
+        ]
+      },
+      "nl-nl": {
+        "name": "Avonturen",
+        "description": "Spraakavonturen: verken, raap dingen op en los raadsels op met je stem, met plaatjes en muziek. Zeg \u201elaten we een avontuur spelen\u201d.",
+        "examples": [
+          "laten we een avontuur spelen",
+          "speel het gezonken schip",
+          "welke avonturen heb je?",
+          "kijk",
+          "pak de zaklamp",
+          "gebruik de sleutel op de deur",
+          "help",
+          "stop met spelen"
+        ]
+      },
+      "pt-br": {
+        "name": "Aventuras",
+        "description": "Aventuras por voz: explore, pegue coisas e resolva enigmas com a voz, com imagens e m\u00fasica. Diga \u201cvamos jogar uma aventura\u201d.",
+        "examples": [
+          "vamos jogar uma aventura",
+          "jogar o navio afundado",
+          "quais aventuras voc\u00ea tem?",
+          "olhar",
+          "pegue a lanterna",
+          "use a chave na porta",
+          "ajuda",
+          "parar de jogar"
+        ]
+      },
+      "pt-pt": {
+        "name": "Aventuras",
+        "description": "Aventuras por voz: explora, apanha coisas e resolve enigmas com a voz, com imagens e m\u00fasica. Diz \u00abvamos jogar uma aventura\u00bb.",
+        "examples": [
+          "vamos jogar uma aventura",
+          "jogar o navio afundado",
+          "que aventuras tens?",
+          "olhar",
+          "apanha a lanterna",
+          "usa a chave na porta",
+          "ajuda",
+          "parar de jogar"
+        ]
+      },
+      "sv-se": {
+        "name": "\u00c4ventyr",
+        "description": "R\u00f6st\u00e4ndventyr: utforska, plocka upp saker och l\u00f6s g\u00e5tor med r\u00f6sten, med bilder och musik. S\u00e4g \u00bbnu spelar vi ett \u00e4ventyr\u00ab.",
+        "examples": [
+          "nu spelar vi ett \u00e4ventyr",
+          "spela det sjunkna skeppet",
+          "vilka \u00e4ventyr har du?",
+          "titta",
+          "ta lampan",
+          "anv\u00e4nd nyckeln p\u00e5 d\u00f6rren",
+          "hj\u00e4lp",
+          "sluta spela"
+        ]
+      }
     },
-    "pypi_latest": "0.1.0"
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T21:15:06Z",
+    "last_updated": "2026-12-05T22:42:50.510556Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "compat": {
+      "badge_id": "ovos-skill-adventure.emkay-voice",
+      "channels": {}
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-alerts",
@@ -1017,7 +1388,7 @@
     "type_group": "Skill",
     "stars": 2,
     "forks": 0,
-    "open_issues": 2,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -1025,6 +1396,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -1095,6 +1468,7 @@
     "last_updated": "2026-11-22T11:34:17.319794Z",
     "is_new_repo": false,
     "is_recently_updated": true,
+    "pypi_latest": "0.2.1",
     "compat": {
       "badge_id": "ovos-skill-andersen-tales.emkay-voice",
       "channels": {
@@ -1131,8 +1505,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.1"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-andrew-lang-tales",
@@ -1173,6 +1546,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -1185,9 +1560,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-21T19:20:27Z",
-    "last_updated": "2026-10-01T10:33:35.512810Z",
+    "last_updated": "2026-12-05T11:16:04.456628Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.2.0",
     "compat": {
       "badge_id": "ovos-skill-andrew-lang-tales.andlo",
       "channels": {
@@ -1228,8 +1604,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.0"
+    }
   },
   {
     "id": "smartgic-ansible-playbook-docker-ovos",
@@ -1602,6 +1977,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -1677,9 +2054,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-21T18:24:40Z",
-    "last_updated": "2026-10-01T10:33:50.282322Z",
+    "last_updated": "2026-12-05T11:15:06.954483Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.2.0",
     "compat": {
       "badge_id": "ovos-skill-arxiv-papers.andlo",
       "channels": {
@@ -1720,8 +2098,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.0"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-personal",
@@ -2206,7 +2583,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
     "package_name": "ovos-skill-autovolume",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -2223,6 +2600,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -2239,9 +2618,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -2324,6 +2705,16 @@
           "dimentica quello che hai imparato sul volume"
         ]
       },
+      "nb-no": {
+        "name": "Automatisk volum",
+        "description": "Snakker h\u00f8yere n\u00e5r det er br\u00e5k i rommet og lavere n\u00e5r det er rolig, og l\u00e6rer hvilket volum du liker av de gangene du skrur selv. Sl\u00e5 den p\u00e5 og av, sp\u00f8r hvordan den st\u00e5r, eller f\u00e5 den til \u00e5 glemme hva den har l\u00e6rt. Bare lydniv\u00e5et m\u00e5les, p\u00e5 enheten.",
+        "examples": [
+          "sl\u00e5 p\u00e5 automatisk volum",
+          "sl\u00e5 av automatisk volum",
+          "er automatisk volum p\u00e5",
+          "glem hva du har l\u00e6rt om volumet"
+        ]
+      },
       "nl-nl": {
         "name": "Automatisch volume",
         "description": "Praat harder als het lawaaierig is in de kamer en zachter als het rustig is, en leert het volume dat je fijn vindt van de keren dat je het zelf instelt. Zet het aan of uit, vraag hoe het ervoor staat of laat het vergeten wat het heeft geleerd. Alleen het geluidsniveau wordt gemeten, op het apparaat.",
@@ -2353,13 +2744,24 @@
           "o volume autom\u00e1tico est\u00e1 ligado",
           "esquece o que aprendeste sobre o volume"
         ]
+      },
+      "sv-se": {
+        "name": "Automatisk volym",
+        "description": "Pratar h\u00f6gre n\u00e4r det \u00e4r st\u00f6kigt i rummet och tystare n\u00e4r det \u00e4r lugnt, och l\u00e4r sig vilken volym du gillar fr\u00e5n de g\u00e5nger du st\u00e4ller in den sj\u00e4lv. Sl\u00e5 p\u00e5 eller av, fr\u00e5ga hur den st\u00e5r, eller f\u00e5 den att gl\u00f6mma vad den har l\u00e4rt sig. Bara ljudniv\u00e5n m\u00e4ts, p\u00e5 enheten.",
+        "examples": [
+          "sl\u00e5 p\u00e5 automatisk volym",
+          "st\u00e4ng av automatisk volym",
+          "\u00e4r automatisk volym p\u00e5",
+          "gl\u00f6m vad du har l\u00e4rt dig om volymen"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-22T15:36:23Z",
-    "last_updated": "2026-11-22T15:38:44.617223Z",
+    "last_updated": "2026-12-05T23:14:10.384261Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-autovolume.emkay-voice",
       "channels": {
@@ -2388,8 +2790,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "RaptorBlingx-AVAROS",
@@ -2640,6 +3041,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -2662,9 +3065,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-21T21:45:17Z",
-    "last_updated": "2026-10-01T10:33:41.710158Z",
+    "last_updated": "2026-12-05T11:15:07.358194Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.2.0",
     "compat": {
       "badge_id": "ovos-skill-bechstein-tales.andlo",
       "channels": {
@@ -2693,8 +3097,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.2.0"
+    }
   },
   {
     "id": "emkay-voice-blocks",
@@ -2785,7 +3188,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-calculator",
     "package_name": "ovos-skill-calculator",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -2802,6 +3205,8 @@
     "connectivity": "offline",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -2819,9 +3224,11 @@
       "gl-es",
       "it-it",
       "kab",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -2895,6 +3302,15 @@
           "quanto \u00e8 il 20 per cento di 150"
         ]
       },
+      "nb-no": {
+        "name": "Kalkulator",
+        "description": "En enkel kalkulator \u2013 pluss, minus, ganger, divisjon, prosent, kvadrat, kvadratrot. Helt uten nett.",
+        "examples": [
+          "hva er 15 ganger 23",
+          "hva er kvadratroten av 144",
+          "hva er 20 prosent av 150"
+        ]
+      },
       "nl-nl": {
         "name": "Rekenmachine",
         "description": "Een rekenmachine - rekenen, procenten, kwadraten en wortels met je stem. Volledig offline.",
@@ -2921,13 +3337,23 @@
           "qual \u00e9 a raiz quadrada de 144",
           "quanto \u00e9 20 por cento de 150"
         ]
+      },
+      "sv-se": {
+        "name": "Minir\u00e4knare",
+        "description": "En enkel minir\u00e4knare \u2013 plus, minus, g\u00e5nger, division, procent, kvadrat, kvadratrot. Helt offline.",
+        "examples": [
+          "vad \u00e4r 15 g\u00e5nger 23",
+          "vad \u00e4r kvadratroten ur 144",
+          "vad \u00e4r 20 procent av 150"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T18:25:07Z",
-    "last_updated": "2026-11-19T22:10:36.148033Z",
+    "last_updated": "2026-12-05T23:13:56.538312Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-calculator.andlo",
       "channels": {
@@ -2968,8 +3394,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-camera",
@@ -3578,7 +4003,7 @@
       "orchestrator"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-common-reading-example/main/story-512.png",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-common-reading-example/main/icon.png",
     "icon_source": "skill.json",
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-common-reading-example",
@@ -3600,6 +4025,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "da-dk",
@@ -3614,7 +4041,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-21T14:56:13Z",
-    "last_updated": "2026-11-22T11:20:58Z",
+    "last_updated": "2026-12-04T18:18:59Z",
     "is_new_repo": false,
     "is_recently_updated": true
   },
@@ -4106,6 +4533,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -4128,9 +4557,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-21T22:16:02Z",
-    "last_updated": "2026-10-01T10:34:08.303610Z",
+    "last_updated": "2026-12-05T11:15:54.707444Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.2.0",
     "compat": {
       "badge_id": "ovos-skill-cosquin-tales.andlo",
       "channels": {
@@ -4159,8 +4589,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.2.0"
+    }
   },
   {
     "id": "0xjc65eth-cypher-trading-noncustodial",
@@ -4254,11 +4683,11 @@
     ],
     "category": "Music",
     "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-dance-teacher/main/icon.png",
-    "icon_source": "repo",
+    "icon_source": "skill.json",
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-dance-teacher",
     "package_name": "ovos-skill-dance-teacher",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -4275,6 +4704,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -4286,9 +4717,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -4403,6 +4836,15 @@
           "ancora"
         ]
       },
+      "nb-no": {
+        "name": "Dansetrener",
+        "description": "L\u00e6r \u00e5 danse hjemme, med fotspor som lyser opp i takt, en dansende figur og Emkay som teller \u2013 vals, cha-cha, swing, salsa, linedans, tango og flere, med jambandet som spiller.",
+        "examples": [
+          "L\u00e6r meg vals",
+          "La oss danse cha-cha",
+          "Hvilke danser kan du?"
+        ]
+      },
       "nl-nl": {
         "name": "Dansleraar",
         "description": "Thuis leren dansen, met je stem: voetstappen die oplichten op de tel, een dansend poppetje en Emkay die de tellen van de dans telt, terwijl de jamband de muziek speelt. Om te beginnen wals, cha-cha-cha, swing, salsa en een line dance.",
@@ -4444,13 +4886,23 @@
           "s\u00f3 os p\u00e9s",
           "de novo"
         ]
+      },
+      "sv-se": {
+        "name": "Dansl\u00e4rare",
+        "description": "L\u00e4r dig dansa hemma, med fotsp\u00e5r som lyser upp i takt, en dansande figur och Emkay som r\u00e4knar \u2013 vals, cha-cha, swing, salsa, linedans, tango och fler, med jambandet som spelar.",
+        "examples": [
+          "L\u00e4r mig vals",
+          "Nu dansar vi cha-cha",
+          "Vilka danser kan du?"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-02T15:00:12Z",
-    "last_updated": "2026-12-02T21:55:29.177883Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T23:15:26.610511Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-dance-teacher.emkay-voice",
       "channels": {
@@ -4479,8 +4931,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-date-time",
@@ -5543,7 +5994,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-documents",
     "package_name": "ovos-skill-documents",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -5552,7 +6003,7 @@
     "type_group": "Skill",
     "stars": 0,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -5576,6 +6027,8 @@
         "label": "Look for new documents every (minutes, 0 = only at start)"
       }
     ],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -5589,8 +6042,10 @@
       "es-es",
       "fr-fr",
       "it-it",
+      "nb-no",
       "nl-nl",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "da-dk": {
@@ -5634,6 +6089,15 @@
           "leggi i miei documenti"
         ]
       },
+      "nb-no": {
+        "name": "Dokumenter",
+        "description": "Leser opp dine egne dokumenter \u2013 tekst, Markdown, PDF, Word, OpenDocument, EPUB og HTML \u2013 fra mapper p\u00e5 enheten eller fra nettadresser.",
+        "examples": [
+          "les dokumentet ferieplaner",
+          "les dokumentene mine",
+          "les et dokument"
+        ]
+      },
       "nl-nl": {
         "name": "Documenten",
         "description": "Leest je eigen documenten voor - tekst, Markdown, PDF, Word, OpenDocument, EPUB en HTML - uit mappen op het apparaat of van URL's.",
@@ -5649,13 +6113,23 @@
           "l\u00ea-me o documento planos de f\u00e9rias",
           "l\u00ea os meus documentos"
         ]
+      },
+      "sv-se": {
+        "name": "Dokument",
+        "description": "L\u00e4ser upp dina egna dokument \u2013 text, Markdown, PDF, Word, OpenDocument, EPUB och HTML \u2013 fr\u00e5n mappar p\u00e5 enheten eller fr\u00e5n webbadresser.",
+        "examples": [
+          "l\u00e4s dokumentet semesterplaner",
+          "l\u00e4s mina dokument",
+          "l\u00e4s ett dokument"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-21T14:16:22Z",
-    "last_updated": "2026-11-22T11:35:36.364801Z",
+    "last_updated": "2026-12-05T23:12:30.484720Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-documents.emkay-voice",
       "channels": {
@@ -5684,8 +6158,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "OscillateLabsLLC-doublecheck",
@@ -6228,7 +6701,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-exercise-coach",
     "package_name": "ovos-skill-exercise-coach",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -6237,7 +6710,7 @@
     "type_group": "Skill",
     "stars": 0,
     "forks": 0,
-    "open_issues": 3,
+    "open_issues": 5,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -6245,6 +6718,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -6261,9 +6736,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -6362,6 +6839,18 @@
           "Respirazione quadrata"
         ]
       },
+      "nb-no": {
+        "name": "Treningscoach",
+        "description": "\u00d8velser hjemme, guidet med stemmen og med levende bilder: stolgymnastikk, strikk, manualer, balanse, t\u00f8ying, st\u00e5ende trening, kontorpause, morgengymnastikk og rolig pust - med jambandet som spiller med hvis du vil. Ingen treningssenter n\u00f8dvendig.",
+        "examples": [
+          "La oss ta stolgymnastikk",
+          "Morgengymnastikk med funk",
+          "Kontorpause",
+          "Overrask meg med en trening",
+          "Hvor mye har jeg trent denne uka?",
+          "Firkantpust"
+        ]
+      },
       "nl-nl": {
         "name": "Trainingscoach",
         "description": "Oefeningen thuis, begeleid met je stem en met bewegende plaatjes: stoelgymnastiek, elastiek, gewichten, evenwicht, rekken, staande training, kantoorpauze, ochtendgymnastiek en rustige ademhaling, met de jamband erbij als je wilt. Geen sportschool nodig.",
@@ -6397,13 +6886,26 @@
           "Quanto treinei esta semana?",
           "Respira\u00e7\u00e3o quadrada"
         ]
+      },
+      "sv-se": {
+        "name": "Tr\u00e4ningscoach",
+        "description": "\u00d6vningar hemma, guidade med r\u00f6sten och med r\u00f6rliga bilder: stolgymnastik, gummiband, hantlar, balans, stretching, st\u00e5ende tr\u00e4ning, kontorspaus, morgongymnastik och lugn andning - med jambandet som spelar med om du vill. Inget gym beh\u00f6vs.",
+        "examples": [
+          "Nu k\u00f6r vi stolgymnastik",
+          "Morgongymnastik med funk",
+          "Kontorspaus",
+          "\u00d6verraska mig med en tr\u00e4ning",
+          "Hur mycket har jag tr\u00e4nat den h\u00e4r veckan?",
+          "Fyrkantsandning"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-01T22:01:14Z",
-    "last_updated": "2026-12-01T22:49:57.125518Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T23:13:19.852390Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-exercise-coach.emkay-voice",
       "channels": {
@@ -6432,8 +6934,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "andlo-ZZZ-ovos-skill-fairytales",
@@ -7028,7 +7529,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-geography",
     "package_name": "ovos-skill-geography",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -7051,6 +7552,8 @@
         "label": "Show pictures on the screen"
       }
     ],
+    "settings": "fields",
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -7068,9 +7571,11 @@
       "gl-es",
       "it-it",
       "kab",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -7172,6 +7677,17 @@
           "parlami dell'Afghanistan"
         ]
       },
+      "nb-no": {
+        "name": "Geografi",
+        "description": "Geografiske fakta \u2013 hovedsteder, kontinenter, grenser, areal, valuta og spr\u00e5k for FNs 194 medlemsland. Helt uten nett.",
+        "examples": [
+          "hva er hovedstaden i Frankrike",
+          "hvilket kontinent ligger Kenya i",
+          "hvilke land grenser til Tyskland",
+          "hvor stort er Brasil",
+          "hvilken valuta bruker Japan"
+        ]
+      },
       "nl-nl": {
         "name": "Aardrijkskunde",
         "description": "Feiten over aardrijkskunde - hoofdsteden, werelddelen, grenzen, oppervlakte, munteenheid en talen van de 194 lidstaten van de VN. Volledig offline.",
@@ -7207,13 +7723,25 @@
           "que moeda usa o Jap\u00e3o",
           "fala-me do Afeganist\u00e3o"
         ]
+      },
+      "sv-se": {
+        "name": "Geografi",
+        "description": "Geografiska fakta \u2013 huvudst\u00e4der, kontinenter, gr\u00e4nser, yta, valuta och spr\u00e5k f\u00f6r FN:s 194 medlemsl\u00e4nder. Helt offline.",
+        "examples": [
+          "vad \u00e4r huvudstaden i Frankrike",
+          "vilken kontinent ligger Kenya i",
+          "vilka l\u00e4nder gr\u00e4nsar till Tyskland",
+          "hur stort \u00e4r Brasilien",
+          "vilken valuta anv\u00e4nder Japan"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-17T14:27:03Z",
-    "last_updated": "2026-11-17T09:33:19.087244Z",
+    "last_updated": "2026-12-05T23:07:04.998945Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-geography.andlo",
       "channels": {
@@ -7254,8 +7782,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-geography-practice",
@@ -7285,7 +7812,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
     "package_name": "ovos-skill-geography-practice",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -7308,6 +7835,8 @@
         "label": "Show pictures on the screen"
       }
     ],
+    "settings": "fields",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -7324,9 +7853,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -7425,6 +7956,17 @@
           "insegnami l'Europa"
         ]
       },
+      "nb-no": {
+        "name": "Geografi\u00f8ving",
+        "description": "Geografi\u00f8ving - quizer og undervisning i hovedsteder, kontinenter og landegrenser for FNs 194 medlemsland, med kart og flagg p\u00e5 skjermen. Helt offline.",
+        "examples": [
+          "quiz meg i hovedsteder",
+          "quiz meg i kontinenter",
+          "quiz meg i kartet",
+          "quiz meg i flagg",
+          "l\u00e6r meg om Europa"
+        ]
+      },
       "nl-nl": {
         "name": "Aardrijkskunde oefenen",
         "description": "Aardrijkskunde oefenen - quizzen en lessen over hoofdsteden, werelddelen en grenzen van de 194 lidstaten van de VN, met kaarten en vlaggen op het scherm. Volledig offline.",
@@ -7457,13 +7999,25 @@
           "faz-me um quiz de bandeiras",
           "ensina-me sobre a Europa"
         ]
+      },
+      "sv-se": {
+        "name": "Geografi\u00f6vning",
+        "description": "Geografi\u00f6vning - fr\u00e5gesporter och lektioner om huvudst\u00e4der, kontinenter och landgr\u00e4nser f\u00f6r FN:s 194 medlemsl\u00e4nder, med kartor och flaggor p\u00e5 sk\u00e4rmen. Helt offline.",
+        "examples": [
+          "f\u00f6rh\u00f6r mig p\u00e5 huvudst\u00e4der",
+          "f\u00f6rh\u00f6r mig p\u00e5 kontinenter",
+          "f\u00f6rh\u00f6r mig p\u00e5 kartan",
+          "f\u00f6rh\u00f6r mig p\u00e5 flaggor",
+          "l\u00e4r mig om Europa"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T19:34:38Z",
-    "last_updated": "2026-10-01T10:10:21.472667Z",
+    "last_updated": "2026-12-05T23:14:18.188727Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-geography-practice.andlo",
       "channels": {
@@ -7505,8 +8059,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-geometry",
@@ -7534,7 +8087,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-geometry",
     "package_name": "ovos-skill-geometry",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -7557,6 +8110,8 @@
         "label": "Show pictures on the screen"
       }
     ],
+    "settings": "fields",
+    "gui": "basic",
     "setup_notes": [
       {
         "heading": "Install",
@@ -7573,9 +8128,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -7661,6 +8218,17 @@
           "cos'\u00e8 il teorema di pitagora"
         ]
       },
+      "nb-no": {
+        "name": "Geometri",
+        "description": "Geometrisk kunnskap \u2013 definisjoner av figurer og begreper, formler, og utregninger for rektangler, kvadrater, trekanter, sirkler og pytagoras' setning. Helt uten nett.",
+        "examples": [
+          "hva er en rombe",
+          "hva er formelen for arealet av en sirkel",
+          "hva er arealet av et rektangel med lengden 5 og bredden 3",
+          "hva er hypotenusen i en rettvinklet trekant med katetene 3 og 4",
+          "hva er pytagoras' setning"
+        ]
+      },
       "nl-nl": {
         "name": "Meetkunde",
         "description": "Kennis van meetkunde - definities van figuren en begrippen, formules en berekeningen voor rechthoeken, vierkanten, driehoeken, cirkels en de stelling van Pythagoras. Volledig offline.",
@@ -7690,13 +8258,25 @@
           "qual \u00e9 a hipotenusa de um tri\u00e2ngulo ret\u00e2ngulo com catetos 3 e 4",
           "o que \u00e9 o teorema de pit\u00e1goras"
         ]
+      },
+      "sv-se": {
+        "name": "Geometri",
+        "description": "Geometrisk kunskap \u2013 definitioner av figurer och begrepp, formler, och utr\u00e4kningar f\u00f6r rektanglar, kvadrater, trianglar, cirklar och pythagoras sats. Helt offline.",
+        "examples": [
+          "vad \u00e4r en romb",
+          "vad \u00e4r formeln f\u00f6r arean av en cirkel",
+          "vad \u00e4r arean av en rektangel med l\u00e4ngden 5 och bredden 3",
+          "vad \u00e4r hypotenusan i en r\u00e4tvinklig triangel med kateterna 3 och 4",
+          "vad \u00e4r pythagoras sats"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-17T16:59:50Z",
-    "last_updated": "2026-11-19T22:10:44.189100Z",
+    "last_updated": "2026-12-05T23:06:58.004727Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-geometry.andlo",
       "channels": {
@@ -7737,8 +8317,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-geometry-practice",
@@ -7766,7 +8345,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-geometry-practice",
     "package_name": "ovos-skill-geometry-practice",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -7789,6 +8368,8 @@
         "label": "Show pictures on the screen"
       }
     ],
+    "settings": "fields",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -7805,9 +8386,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -7901,6 +8484,17 @@
           "insegnami i termini"
         ]
       },
+      "nb-no": {
+        "name": "Geometri\u00f8ving",
+        "description": "Geometri\u00f8ving - quizer og undervisning i begreper, formler og pytagoras' setning, med figurene p\u00e5 skjermen. Helt offline.",
+        "examples": [
+          "quiz meg i geometribegreper",
+          "quiz meg i areal og omkrets",
+          "quiz meg i pytagoras",
+          "quiz meg i figurer",
+          "l\u00e6r meg om begreper"
+        ]
+      },
       "nl-nl": {
         "name": "Meetkunde oefenen",
         "description": "Meetkunde oefenen - quizzen en lessen over begrippen, formules en de stelling van Pythagoras, met de figuren op het scherm. Volledig offline.",
@@ -7933,13 +8527,25 @@
           "faz-me um quiz de figuras",
           "ensina-me termos"
         ]
+      },
+      "sv-se": {
+        "name": "Geometri\u00f6vning",
+        "description": "Geometri\u00f6vning - fr\u00e5gesporter och lektioner om begrepp, formler och pythagoras sats, med figurerna p\u00e5 sk\u00e4rmen. Helt offline.",
+        "examples": [
+          "f\u00f6rh\u00f6r mig p\u00e5 geometribegrepp",
+          "f\u00f6rh\u00f6r mig p\u00e5 area och omkrets",
+          "f\u00f6rh\u00f6r mig p\u00e5 pythagoras",
+          "f\u00f6rh\u00f6r mig p\u00e5 figurer",
+          "l\u00e4r mig om begrepp"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-17T10:58:37Z",
-    "last_updated": "2026-10-01T10:11:01.214457Z",
+    "last_updated": "2026-12-05T23:13:35.389494Z",
     "is_new_repo": false,
     "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-geometry-practice.andlo",
       "channels": {
@@ -7980,8 +8586,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-grimm-tales",
@@ -8015,7 +8620,7 @@
     "type_group": "Skill",
     "stars": 2,
     "forks": 0,
-    "open_issues": 2,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -8023,6 +8628,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -8102,6 +8709,7 @@
     "last_updated": "2026-11-22T11:36:37.764717Z",
     "is_new_repo": false,
     "is_recently_updated": true,
+    "pypi_latest": "0.2.1",
     "compat": {
       "badge_id": "ovos-skill-grimm-tales.emkay-voice",
       "channels": {
@@ -8138,8 +8746,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.2.1"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-guardian",
@@ -8164,7 +8771,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-guardian",
     "package_name": "ovos-skill-guardian",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -8192,6 +8799,8 @@
         "label": "Offer to go online for one question that needs the internet"
       }
     ],
+    "settings": "page",
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -8203,9 +8812,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -8296,6 +8907,17 @@
           "Sei online?"
         ]
       },
+      "nb-no": {
+        "name": "Vokter",
+        "description": "Personvernet ditt med stemmen: hva assistenten har sendt ut i dag, hvem som h\u00f8rer hva du sier, og \u00e5 g\u00e5 av nett s\u00e5 ingenting av det du sier, forlater enheten.",
+        "examples": [
+          "Hva har du sendt ut i dag?",
+          "Hvem h\u00f8rer hva jeg sier?",
+          "Hva skjedde n\u00e5?",
+          "G\u00e5 av nett",
+          "Er du p\u00e5 nett?"
+        ]
+      },
       "nl-nl": {
         "name": "Wachter",
         "description": "Je privacy met je stem: wat de assistent vandaag naar buiten stuurde, wie hoort wat je zegt, en offline gaan zodat niets van wat je zegt het apparaat verlaat.",
@@ -8328,13 +8950,25 @@
           "Fica offline",
           "Est\u00e1s online?"
         ]
+      },
+      "sv-se": {
+        "name": "V\u00e4ktare",
+        "description": "Din integritet med r\u00f6sten: vad assistenten har skickat ut i dag, vem som h\u00f6r vad du s\u00e4ger, och att g\u00e5 offline s\u00e5 att inget av det du s\u00e4ger l\u00e4mnar enheten.",
+        "examples": [
+          "Vad har du skickat ut i dag?",
+          "Vem h\u00f6r vad jag s\u00e4ger?",
+          "Vad h\u00e4nde nyss?",
+          "G\u00e5 offline",
+          "\u00c4r du online?"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T22:12:30Z",
-    "last_updated": "2026-11-22T13:58:37.386860Z",
+    "last_updated": "2026-12-05T23:13:18.561195Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-guardian.emkay-voice",
       "channels": {
@@ -8363,8 +8997,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "OscillateLabsLLC-ha-neon-hub",
@@ -10023,7 +10656,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-home",
     "package_name": "ovos-skill-home",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -10239,7 +10872,7 @@
         }
       }
     },
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "emkay-voice-ovos-skill-horoscope-readings",
@@ -10263,7 +10896,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-horoscope-readings",
     "package_name": "ovos-skill-horoscope-readings",
-    "pypi_version": "0.2.0",
+    "pypi_version": "0.2.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -10376,7 +11009,7 @@
         }
       }
     },
-    "pypi_latest": "0.2.0"
+    "pypi_latest": "0.2.1"
   },
   {
     "id": "RaptorBlingx-HumanEnerDIA",
@@ -10443,6 +11076,252 @@
     "last_updated": "2026-06-23T08:37:50Z",
     "is_new_repo": false,
     "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-hygge",
+    "skill_id": "ovos-skill-hygge.emkay-voice",
+    "name": "Hygge",
+    "description": "Something cosy on the screen when nothing else is going on: the fish from xfishtank, a candle, the calendar candle, the advent wreath, snow, rain on the window, the night sky, the northern lights, lava or an old clock face. It steps aside the moment you talk to the assistant.",
+    "examples": [
+      "hygge time",
+      "light a candle",
+      "blow out the candle",
+      "light the advent wreath",
+      "show the aquarium as screensaver",
+      "what screensavers do you have?",
+      "turn off the screensaver"
+    ],
+    "tags": [
+      "emkay",
+      "screensaver",
+      "hygge",
+      "cosy",
+      "christmas",
+      "relax"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-hygge",
+    "package_name": "ovos-skill-hygge",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": "basic",
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Hygge",
+        "description": "Alguna cosa acollidora a la pantalla quan no passa res m\u00e9s: els peixos de xfishtank, una espelma, l'espelma d'advent, la corona d'advent, neu, pluja a la finestra, el cel estrellat, aurores boreals, lava o una esfera de rellotge antiga. S'aparta tan bon punt parles amb l'assistent.",
+        "examples": [
+          "hora de hygge",
+          "enc\u00e9n una espelma",
+          "bufa l'espelma",
+          "enc\u00e9n la corona d'advent",
+          "mostra l'aquari com a estalvi de pantalla",
+          "quins estalvis de pantalla tens?",
+          "desactiva l'estalvi de pantalla"
+        ]
+      },
+      "da-dk": {
+        "name": "Hygge",
+        "description": "Noget hyggeligt p\u00e5 sk\u00e6rmen, n\u00e5r der ikke sker andet: fiskene fra xfishtank, et stearinlys, kalenderlyset, adventskransen, sne, regn p\u00e5 ruden, stjernehimlen, nordlys, lava eller en gammel urskive. Den tr\u00e6der til side, s\u00e5 snart du taler til assistenten.",
+        "examples": [
+          "hyggetid",
+          "t\u00e6nd et lys",
+          "pust lyset ud",
+          "t\u00e6nd adventskransen",
+          "vis akvariet som pausesk\u00e6rm",
+          "hvilke pausesk\u00e6rme har du?",
+          "sl\u00e5 pausesk\u00e6rmen fra"
+        ]
+      },
+      "de-de": {
+        "name": "Hygge",
+        "description": "Etwas Gem\u00fctliches auf dem Bildschirm, wenn sonst nichts passiert: die Fische aus xfishtank, eine Kerze, die Kalenderkerze, der Adventskranz, Schnee, Regen am Fenster, der Sternenhimmel, Polarlicht, Lava oder ein altes Zifferblatt. Es tritt zur Seite, sobald du mit dem Assistenten sprichst.",
+        "examples": [
+          "Zeit f\u00fcr Hygge",
+          "z\u00fcnde eine Kerze an",
+          "blas die Kerze aus",
+          "z\u00fcnde den Adventskranz an",
+          "zeig das Aquarium als Bildschirmschoner",
+          "welche Bildschirmschoner hast du?",
+          "schalte den Bildschirmschoner aus"
+        ]
+      },
+      "es-es": {
+        "name": "Hygge",
+        "description": "Algo acogedor en la pantalla cuando no pasa nada m\u00e1s: los peces de xfishtank, una vela, la vela de adviento, la corona de adviento, nieve, lluvia en la ventana, el cielo estrellado, auroras boreales, lava o una vieja esfera de reloj. Se aparta en cuanto hablas con el asistente.",
+        "examples": [
+          "hora de hygge",
+          "enciende una vela",
+          "apaga la vela soplando",
+          "enciende la corona de adviento",
+          "muestra el acuario como salvapantallas",
+          "\u00bfqu\u00e9 salvapantallas tienes?",
+          "desactiva el salvapantallas"
+        ]
+      },
+      "eu-es": {
+        "name": "Hygge",
+        "description": "Zerbait goxoa pantailan beste ezer gertatzen ez denean: xfishtank-eko arrainak, kandela bat, abenduko kandela, abendualdiko koroa, elurra, euria leihoan, zeru izartsua, iparraldeko argiak, laba edo erloju zahar baten esfera. Alde batera egiten du laguntzaileari hitz egiten diozun bezain laster.",
+        "examples": [
+          "hygge ordua",
+          "piztu kandela bat",
+          "putz egin kandelari",
+          "piztu abendualdiko koroa",
+          "erakutsi akuarioa pantaila-babesle gisa",
+          "zer pantaila-babesle dituzu?",
+          "itzali pantaila-babeslea"
+        ]
+      },
+      "fr-fr": {
+        "name": "Hygge",
+        "description": "Quelque chose de douillet \u00e0 l'\u00e9cran quand il ne se passe rien d'autre : les poissons de xfishtank, une bougie, la bougie calendrier, la couronne de l'Avent, la neige, la pluie sur la vitre, le ciel \u00e9toil\u00e9, les aurores bor\u00e9ales, la lave ou un vieux cadran. Il s'efface d\u00e8s que vous parlez \u00e0 l'assistant.",
+        "examples": [
+          "c'est l'heure du hygge",
+          "allume une bougie",
+          "souffle la bougie",
+          "allume la couronne de l'Avent",
+          "montre l'aquarium comme \u00e9conomiseur d'\u00e9cran",
+          "quels \u00e9conomiseurs d'\u00e9cran as-tu ?",
+          "d\u00e9sactive l'\u00e9conomiseur d'\u00e9cran"
+        ]
+      },
+      "gl-es": {
+        "name": "Hygge",
+        "description": "Algo acolledor na pantalla cando non pasa nada m\u00e1is: os peixes de xfishtank, unha vela, a vela de advento, a coroa de advento, neve, chuvia na xanela, o ceo estrelado, auroras boreais, lava ou unha esfera de reloxo antiga. Ap\u00e1rtase en canto falas co asistente.",
+        "examples": [
+          "hora de hygge",
+          "acende unha vela",
+          "sopra a vela",
+          "acende a coroa de advento",
+          "amosa o acuario como protector de pantalla",
+          "que protectores de pantalla tes?",
+          "desactiva o protector de pantalla"
+        ]
+      },
+      "it-it": {
+        "name": "Hygge",
+        "description": "Qualcosa di accogliente sullo schermo quando non succede nient'altro: i pesci di xfishtank, una candela, la candela dell'Avvento, la corona dell'Avvento, la neve, la pioggia sul vetro, il cielo stellato, l'aurora boreale, la lava o un vecchio quadrante. Si fa da parte appena parli con l'assistente.",
+        "examples": [
+          "\u00e8 l'ora dell'hygge",
+          "accendi una candela",
+          "spegni la candela con un soffio",
+          "accendi la corona dell'avvento",
+          "mostra l'acquario come salvaschermo",
+          "quali salvaschermi hai?",
+          "disattiva il salvaschermo"
+        ]
+      },
+      "nb-no": {
+        "name": "Hygge",
+        "description": "Noe koselig p\u00e5 skjermen n\u00e5r ingenting annet skjer: fiskene fra xfishtank, et stearinlys, kalenderlyset, adventskransen, sn\u00f8, regn p\u00e5 ruten, stjernehimmelen, nordlys, lava eller en gammel urskive. Den trer til side s\u00e5 snart du snakker til assistenten.",
+        "examples": [
+          "kosetid",
+          "tenn et lys",
+          "bl\u00e5s ut lyset",
+          "tenn adventskransen",
+          "vis akvariet som skjermsparer",
+          "hvilke skjermsparere har du?",
+          "sl\u00e5 av skjermspareren"
+        ]
+      },
+      "nl-nl": {
+        "name": "Hygge",
+        "description": "Iets gezelligs op het scherm als er verder niets gebeurt: de vissen uit xfishtank, een kaars, de kalenderkaars, de adventskrans, sneeuw, regen op het raam, de sterrenhemel, noorderlicht, lava of een oude wijzerplaat. Het gaat opzij zodra je tegen de assistent praat.",
+        "examples": [
+          "tijd voor hygge",
+          "steek een kaars aan",
+          "blaas de kaars uit",
+          "steek de adventskrans aan",
+          "toon het aquarium als schermbeveiliging",
+          "welke schermbeveiligingen heb je?",
+          "zet de schermbeveiliging uit"
+        ]
+      },
+      "pt-br": {
+        "name": "Hygge",
+        "description": "Algo aconchegante na tela quando n\u00e3o acontece mais nada: os peixes do xfishtank, uma vela, a vela do Advento, a coroa do Advento, neve, chuva na janela, o c\u00e9u estrelado, auroras boreais, lava ou um mostrador de rel\u00f3gio antigo. Sai da frente assim que voc\u00ea fala com o assistente.",
+        "examples": [
+          "hora do hygge",
+          "acenda uma vela",
+          "assopre a vela",
+          "acenda a coroa do advento",
+          "mostre o aqu\u00e1rio como protetor de tela",
+          "quais protetores de tela voc\u00ea tem?",
+          "desligue o protetor de tela"
+        ]
+      },
+      "pt-pt": {
+        "name": "Hygge",
+        "description": "Algo aconchegante no ecr\u00e3 quando n\u00e3o acontece mais nada: os peixes do xfishtank, uma vela, a vela do Advento, a coroa do Advento, neve, chuva na janela, o c\u00e9u estrelado, auroras boreais, lava ou um mostrador de rel\u00f3gio antigo. Afasta-se assim que falas com o assistente.",
+        "examples": [
+          "hora do hygge",
+          "acende uma vela",
+          "sopra a vela",
+          "acende a coroa do advento",
+          "mostra o aqu\u00e1rio como protetor de ecr\u00e3",
+          "que protetores de ecr\u00e3 tens?",
+          "desliga o protetor de ecr\u00e3"
+        ]
+      },
+      "sv-se": {
+        "name": "Hygge",
+        "description": "N\u00e5got mysigt p\u00e5 sk\u00e4rmen n\u00e4r inget annat h\u00e4nder: fiskarna fr\u00e5n xfishtank, ett stearinljus, kalenderljuset, adventsljusstaken, sn\u00f6, regn p\u00e5 rutan, stj\u00e4rnhimlen, norrsken, lava eller en gammal urtavla. Den kliver \u00e5t sidan s\u00e5 fort du pratar med assistenten.",
+        "examples": [
+          "mysstund",
+          "t\u00e4nd ett ljus",
+          "bl\u00e5s ut ljuset",
+          "t\u00e4nd adventskransen",
+          "visa akvariet som sk\u00e4rmsl\u00e4ckare",
+          "vilka sk\u00e4rmsl\u00e4ckare har du?",
+          "st\u00e4ng av sk\u00e4rmsl\u00e4ckaren"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T18:39:58Z",
+    "last_updated": "2026-12-05T19:00:15.336612Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "compat": {
+      "badge_id": "ovos-skill-hygge.emkay-voice",
+      "channels": {}
+    }
   },
   {
     "id": "thalovant-thalovant-skill-interaction-modes",
@@ -10899,7 +11778,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-intercom",
     "package_name": "ovos-skill-intercom",
-    "pypi_version": "0.2.0",
+    "pypi_version": "0.2.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -11033,7 +11912,7 @@
         }
       }
     },
-    "pypi_latest": "0.2.0"
+    "pypi_latest": "0.2.1"
   },
   {
     "id": "aka0kuro-ovos-skill-invidious",
@@ -11436,7 +12315,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-jamband",
     "package_name": "ovos-skill-jamband",
-    "pypi_version": "0.3.0",
+    "pypi_version": "0.3.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -11693,7 +12572,7 @@
         }
       }
     },
-    "pypi_latest": "0.3.0"
+    "pypi_latest": "0.3.1"
   },
   {
     "id": "OpenVoiceOS-ovos-skill-fuster-quotes",
@@ -12342,7 +13221,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-karaoke",
     "package_name": "ovos-skill-karaoke",
-    "pypi_version": "0.2.1",
+    "pypi_version": "0.2.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -12533,7 +13412,7 @@
         }
       }
     },
-    "pypi_latest": "0.2.1"
+    "pypi_latest": "0.2.2"
   },
   {
     "id": "OpenVoiceOS-ovos-skill-local-media",
@@ -13519,7 +14398,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-math-practice",
     "package_name": "ovos-skill-math-practice",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -13743,7 +14622,7 @@
         }
       }
     },
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "emkay-voice-media",
@@ -13987,7 +14866,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-morse-code",
     "package_name": "ovos-skill-morse-code",
-    "pypi_version": "0.2.1",
+    "pypi_version": "0.2.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -14066,7 +14945,7 @@
         }
       }
     },
-    "pypi_latest": "0.2.1"
+    "pypi_latest": "0.2.2"
   },
   {
     "id": "OpenVoiceOS-ovos-skill-moviemaster",
@@ -14557,7 +15436,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-music-teacher",
     "package_name": "ovos-skill-music-teacher",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -14792,7 +15671,7 @@
         }
       }
     },
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "emkay-voice-my",
@@ -14863,7 +15742,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-my-devices",
     "package_name": "ovos-skill-my-devices",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -15003,7 +15882,7 @@
     "last_updated": "2026-12-03T13:23:51.628038Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0",
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-my-devices.emkay-voice",
       "channels": {
@@ -15475,7 +16354,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-nato-alphabet",
     "package_name": "ovos-skill-nato-alphabet",
-    "pypi_version": "0.2.1",
+    "pypi_version": "0.2.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -15554,7 +16433,7 @@
         }
       }
     },
-    "pypi_latest": "0.2.1"
+    "pypi_latest": "0.2.2"
   },
   {
     "id": "mikejgray-neon-homeassistant-skill",
@@ -17048,7 +17927,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-opds-books",
     "package_name": "ovos-skill-opds-books",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -17178,7 +18057,7 @@
         }
       }
     },
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "putnik-OpenVoiceOS-russian",
@@ -17505,6 +18384,402 @@
     "pypi_latest": "1.6.8a2"
   },
   {
+    "id": "emkay-voice-ovos-adventure-plugin-cloak-of-darkness",
+    "skill_id": null,
+    "name": "ovos-adventure-plugin-cloak-of-darkness",
+    "description": "Cloak of Darkness: the classic little adventure in an opera house, for ovos-skill-adventure \u2013 and the example to make your own from. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "emkay",
+      "example",
+      "game",
+      "interactive-fiction",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#5B1A3A",
+    "source": "https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness",
+    "package_name": "ovos-adventure-plugin-cloak-of-darkness",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T22:26:44Z",
+    "last_updated": "2026-12-05T23:15:24.036856Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
+    "id": "emkay-voice-ovos-adventure-plugin-colossal-cave",
+    "skill_id": null,
+    "name": "ovos-adventure-plugin-colossal-cave",
+    "description": "Colossal Cave: the first text adventure of them all, by Will Crowther and Don Woods, as a voice adventure for ovos-skill-adventure \u2013 with pictures and music. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "colossal-cave",
+      "emkay",
+      "game",
+      "interactive-fiction",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-colossal-cave/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#4E5D3A",
+    "source": "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave",
+    "package_name": "ovos-adventure-plugin-colossal-cave",
+    "pypi_version": "0.1.0a1",
+    "license": "BSD-2-Clause",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T23:08:12Z",
+    "last_updated": "2026-12-05T23:15:10.613603Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
+    "id": "emkay-voice-ovos-adventure-plugin-egg-hunt",
+    "skill_id": null,
+    "name": "ovos-adventure-plugin-egg-hunt",
+    "description": "The Great Egg Hunt: get the golden Voice Egg back from Cloud \u2013 past the plugin market, the translators and the privacy maze. A voice adventure for ovos-skill-adventure. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "emkay",
+      "game",
+      "interactive-fiction",
+      "openvoiceos",
+      "ovos",
+      "ovos-egg",
+      "ovos-plugin",
+      "privacy"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-egg-hunt/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#8E244D",
+    "source": "https://github.com/emkay-voice/ovos-adventure-plugin-egg-hunt",
+    "package_name": "ovos-adventure-plugin-egg-hunt",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T23:55:16Z",
+    "last_updated": "2026-12-05T23:56:15.257553Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
+    "id": "emkay-voice-ovos-adventure-plugin-emkay-in-space",
+    "skill_id": null,
+    "name": "ovos-adventure-plugin-emkay-in-space",
+    "description": "Emkay in space: wake up alone on a spaceship whose computer will not let you leave \u2013 and find Emkay. A voice adventure for ovos-skill-adventure. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "emkay",
+      "game",
+      "interactive-fiction",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "space"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkay-in-space/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#14213D",
+    "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space",
+    "package_name": "ovos-adventure-plugin-emkay-in-space",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T22:53:19Z",
+    "last_updated": "2026-12-05T23:15:21.781709Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
+    "id": "emkay-voice-ovos-adventure-plugin-hatchery",
+    "skill_id": null,
+    "name": "ovos-adventure-plugin-hatchery",
+    "description": "The Hatchery: hatch as a brand new OVOS skill, find your intents and dialogs, ride the Message Bus and get installed \u2013 a voice adventure for ovos-skill-adventure. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "emkay",
+      "game",
+      "interactive-fiction",
+      "openvoiceos",
+      "ovos",
+      "ovos-egg",
+      "ovos-plugin"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-hatchery/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#B9770E",
+    "source": "https://github.com/emkay-voice/ovos-adventure-plugin-hatchery",
+    "package_name": "ovos-adventure-plugin-hatchery",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T23:41:07Z",
+    "last_updated": "2026-12-05T23:42:06.752049Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
+    "id": "emkay-voice-ovos-adventure-plugin-sunken-ship",
+    "skill_id": null,
+    "name": "ovos-adventure-plugin-sunken-ship",
+    "description": "The sunken ship: a voice adventure for ovos-skill-adventure \u2013 trapped in a wreck, find a way out. Based on \u00c5ke Forslund's Underwater Adventure. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "emkay",
+      "game",
+      "interactive-fiction",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-sunken-ship/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#0E4D64",
+    "source": "https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship",
+    "package_name": "ovos-adventure-plugin-sunken-ship",
+    "pypi_version": "0.1.0a2",
+    "license": "GPL-3.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T21:15:12Z",
+    "last_updated": "2026-12-05T23:11:21.464910Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2"
+  },
+  {
     "id": "OpenVoiceOS-ovos-agentic-loop",
     "skill_id": null,
     "name": "ovos-agentic-loop",
@@ -17634,9 +18909,9 @@
       "ovos-plugin"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-assist-pipeline-plugin/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-assist-pipeline-plugin",
     "package_name": "ovos-assist-pipeline-plugin",
     "pypi_version": "0.1.0",
@@ -17656,6 +18931,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -17666,9 +18943,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-17T21:01:03Z",
-    "last_updated": "2026-11-22T11:33:19.476140Z",
+    "last_updated": "2026-12-05T11:11:45.060528Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0",
     "compat": {
       "badge_id": "ovos-assist-pipeline-plugin",
       "channels": {
@@ -17696,8 +18974,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-audio",
@@ -17769,9 +19046,9 @@
       "pyodide"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-audio-plugin-browser/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-audio-plugin-browser",
     "package_name": "ovos-audio-plugin-browser",
     "pypi_version": "0.1.0",
@@ -17791,6 +19068,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install and configure",
@@ -17801,9 +19080,9 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T14:10:08Z",
-    "last_updated": "2026-11-23T10:32:14.568379Z",
+    "last_updated": "2026-12-05T11:12:04.956004Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
   {
@@ -17872,12 +19151,12 @@
       "volume"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-audio-transformer-plugin-autovolume/main/icon.svg",
-    "icon_source": "repo",
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-audio-transformer-plugin-autovolume/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#0097A7",
     "source": "https://github.com/emkay-voice/ovos-audio-transformer-plugin-autovolume",
     "package_name": "ovos-audio-transformer-plugin-autovolume",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -17894,6 +19173,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Setup",
@@ -17910,17 +19191,19 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-22T15:26:48Z",
-    "last_updated": "2026-11-22T23:24:57.538003Z",
+    "last_updated": "2026-12-05T23:11:26.288546Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.0"
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OpenVoiceOS-ovos-audio-transformer-plugin-ggwave",
@@ -18001,9 +19284,9 @@
       "privacy"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-audio-transformer-plugin-overheard-manners/main/overheard.png",
+    "icon_source": "readme",
+    "icon_color": "#E07B39",
     "source": "https://github.com/emkay-voice/ovos-audio-transformer-plugin-overheard-manners",
     "package_name": "ovos-audio-transformer-plugin-overheard-manners",
     "pypi_version": "0.1.0",
@@ -18023,6 +19306,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Setup",
@@ -18045,9 +19330,9 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-22T15:12:15Z",
-    "last_updated": "2026-11-22T23:33:30.243023Z",
+    "last_updated": "2026-12-05T11:13:22.400998Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
   {
@@ -18477,7 +19762,7 @@
     "last_updated": "2026-03-02T20:48:46.413197Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "2.11.30a2"
+    "pypi_latest": "2.11.34a1"
   },
   {
     "id": "OpenVoiceOS-ovos-busmon",
@@ -18545,9 +19830,9 @@
       "webcal"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-calendar-plugin-ics/main/icon.svg",
-    "icon_source": "repo",
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-calendar-plugin-ics/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#5C6BC0",
     "source": "https://github.com/emkay-voice/ovos-calendar-plugin-ics",
     "package_name": "ovos-calendar-plugin-ics",
     "pypi_version": "0.1.0",
@@ -18574,8 +19859,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T17:14:28Z",
-    "last_updated": "2026-12-04T17:38:59.563872Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T11:28:11.477143Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
@@ -18595,9 +19880,9 @@
       "sync"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-calendar-plugin-sync/main/icon.svg",
-    "icon_source": "repo",
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-calendar-plugin-sync/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#5C6BC0",
     "source": "https://github.com/emkay-voice/ovos-calendar-plugin-sync",
     "package_name": "ovos-calendar-plugin-sync",
     "pypi_version": "0.1.0",
@@ -18624,8 +19909,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T17:22:23Z",
-    "last_updated": "2026-12-04T17:39:02.005752Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T11:28:27.331340Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
@@ -21147,15 +22432,16 @@
     "examples": [],
     "tags": [
       "demo",
+      "emkay",
       "openvoiceos",
       "ovos",
       "ovos-plugin",
       "smart-home"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-demo/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-home-plugin-demo",
     "package_name": "ovos-home-plugin-demo",
     "pypi_version": "0.1.0",
@@ -21175,13 +22461,15 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-30T20:43:28Z",
-    "last_updated": "2026-11-30T20:54:33.367327Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T11:18:53.051100Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
@@ -21201,9 +22489,9 @@
       "smart-home"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-dirigera/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#0058A3",
     "source": "https://github.com/emkay-voice/ovos-home-plugin-dirigera",
     "package_name": "ovos-home-plugin-dirigera",
     "pypi_version": "0.1.0",
@@ -21223,13 +22511,15 @@
     "connectivity": "lan",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-30T21:34:09Z",
-    "last_updated": "2026-11-30T21:39:15.175345Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T11:18:38.511376Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
@@ -21248,9 +22538,9 @@
       "smart-home"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-homeassistant/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#18BCF2",
     "source": "https://github.com/emkay-voice/ovos-home-plugin-homeassistant",
     "package_name": "ovos-home-plugin-homeassistant",
     "pypi_version": "0.1.0",
@@ -21270,13 +22560,15 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-30T21:33:37Z",
-    "last_updated": "2026-11-30T21:39:16.324785Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T11:18:55.498041Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
@@ -21295,9 +22587,9 @@
       "smart-home"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-hue/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#0B1F44",
     "source": "https://github.com/emkay-voice/ovos-home-plugin-hue",
     "package_name": "ovos-home-plugin-hue",
     "pypi_version": "0.1.0",
@@ -21317,13 +22609,15 @@
     "connectivity": "lan",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-30T21:40:52Z",
-    "last_updated": "2026-11-30T21:44:15.354514Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T11:18:55.931473Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
@@ -21342,9 +22636,9 @@
       "smart-home"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-shelly/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#4B9FE1",
     "source": "https://github.com/emkay-voice/ovos-home-plugin-shelly",
     "package_name": "ovos-home-plugin-shelly",
     "pypi_version": "0.1.0",
@@ -21364,13 +22658,15 @@
     "connectivity": "lan",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-30T21:41:07Z",
-    "last_updated": "2026-11-30T21:45:26.387628Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T11:19:18.471197Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
@@ -22494,7 +23790,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T11:34:31Z",
-    "last_updated": "2026-12-05T14:27:54.996944Z",
+    "last_updated": "2026-12-05T16:22:06.911167Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
@@ -22548,7 +23844,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T11:39:33Z",
-    "last_updated": "2026-12-05T14:38:39.739855Z",
+    "last_updated": "2026-12-05T16:22:50.342667Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
@@ -22597,7 +23893,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T11:36:24Z",
-    "last_updated": "2026-12-05T14:28:15.718663Z",
+    "last_updated": "2026-12-05T16:22:50.694698Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
@@ -23224,17 +24520,17 @@
       "ovos-plugin"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-media-provider-ha-music/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#18BCF2",
     "source": "https://github.com/emkay-voice/ovos-media-provider-ha-music",
     "package_name": "ovos-media-provider-ha-music",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
     "tier": 1,
-    "component_type": "Provider Plugin",
+    "component_type": "OCP Media Plugin",
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
@@ -23246,6 +24542,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -23262,17 +24560,19 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-02T21:12:27Z",
-    "last_updated": "2026-12-02T21:54:13.178754Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T23:11:28.763686Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OpenVoiceOS-ovos-media-provider-mass",
@@ -23398,7 +24698,7 @@
     "archived": false,
     "author": "emkay-voice",
     "tier": 1,
-    "component_type": "Provider Plugin",
+    "component_type": "OCP Media Plugin",
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
@@ -23417,7 +24717,7 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T10:19:23Z",
-    "last_updated": "2026-12-05T14:35:43.109413Z",
+    "last_updated": "2026-12-05T16:50:28.368487Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
@@ -23810,7 +25110,58 @@
     "last_updated": "2025-03-19T13:41:58.251600Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.2.4a2"
+    "pypi_latest": "0.2.5a1"
+  },
+  {
+    "id": "OpenVoiceOS-ovos-messagebus-chat-plugin",
+    "skill_id": null,
+    "name": "ovos-messagebus-chat-plugin",
+    "description": "OVOS ChatEngine plugin (opm.agents.chat) that proxies turns through the OVOS messagebus",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/OpenVoiceOS/ovos-messagebus-chat-plugin",
+    "package_name": "ovos-messagebus-chat-plugin",
+    "pypi_version": "0.1.3a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "OpenVoiceOS",
+    "tier": 1,
+    "component_type": "Chat Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 2,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Installation",
+        "content": "pip install ovos-messagebus-chat-plugin"
+      },
+      {
+        "heading": "Configuration",
+        "content": "| Key            | Type | Default                     | Notes                                                                    |\n|----------------|------|-----------------------------|--------------------------------------------------------------------------|\n| `autoconnect`  | bool | `False`                     | Open an internal `MessageBusClient` on init.                              |\n| `host`         | str  | `127.0.0.1`                 | OVOS messagebus host (only used with `autoconnect`).                      |\n| `port`         | int  | `8181`                      | OVOS messagebus port (only used with `autoconnect`).                      |\n| `timeout`      | int  | `30`                        | Per-utterance wait, refreshed on every `speak` to allow multi-speak.       |\n| `source\u2026"
+      }
+    ],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-05-18T16:19:42Z",
+    "last_updated": "2026-08-31T12:35:13.223217Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.3a1"
   },
   {
     "id": "OpenVoiceOS-ovos-microphone-plugin-alsa",
@@ -24112,12 +25463,13 @@
       "network",
       "openvoiceos",
       "ovos",
+      "ovos-plugin",
       "privacy"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-network-log/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-network-log",
     "package_name": "ovos-network-log",
     "pypi_version": "0.1.0",
@@ -24131,20 +25483,22 @@
     "forks": 0,
     "open_issues": 0,
     "on_pypi": true,
-    "has_release": false,
+    "has_release": true,
     "in_ovos_store": false,
     "pipeline": null,
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-18T23:56:19Z",
-    "last_updated": "2026-11-22T11:33:40.521925Z",
+    "last_updated": "2026-12-05T11:14:56.421051Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
   {
@@ -24682,9 +26036,9 @@
       "tts"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-ocp-tts-plugin/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#26A69A",
     "source": "https://github.com/emkay-voice/ovos-ocp-tts-plugin",
     "package_name": "ovos-ocp-tts-plugin",
     "pypi_version": "0.1.0",
@@ -24704,6 +26058,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -24718,9 +26074,9 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-21T10:29:50Z",
-    "last_updated": "2026-11-22T11:33:41.087981Z",
+    "last_updated": "2026-12-05T11:14:34.700257Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
   {
@@ -25066,9 +26422,9 @@
       "solver"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-peer-persona-plugin/main/icon.svg",
-    "icon_source": "repo",
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-peer-persona-plugin/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-peer-persona-plugin",
     "package_name": "ovos-peer-persona-plugin",
     "pypi_version": "0.1.0",
@@ -25095,8 +26451,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T15:01:58Z",
-    "last_updated": "2026-12-04T15:07:27.142159Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T11:25:36.821737Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
@@ -25619,12 +26975,12 @@
       "sensors"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-phal-plugin-browser/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-phal-plugin-browser",
     "package_name": "ovos-phal-plugin-browser",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -25633,7 +26989,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -25641,6 +26997,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Config",
@@ -25657,17 +27015,19 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-16T13:28:25Z",
-    "last_updated": "2026-11-23T09:46:13.463899Z",
+    "last_updated": "2026-12-05T23:10:59.633831Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.0"
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "emkay-voice-ovos-PHAL-plugin-calendar",
@@ -25693,7 +27053,7 @@
     "icon_color": "#5C6BC0",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-calendar",
     "package_name": "ovos-PHAL-plugin-calendar",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -25738,7 +27098,7 @@
     "last_updated": "2026-12-05T11:25:28.097361Z",
     "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-camera",
@@ -26304,6 +27664,7 @@
     "description": "Links an OpenVoiceOS device to Home Assistant: the device connects to HA itself and carries its bus (and its control panel) to the OpenVoiceOS integration \u2013 no open ports, works behind NAT",
     "examples": [],
     "tags": [
+      "emkay",
       "home-assistant",
       "openvoiceos",
       "ovos",
@@ -26311,12 +27672,12 @@
       "phal"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-phal-plugin-ha-link/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#18BCF2",
     "source": "https://github.com/emkay-voice/ovos-phal-plugin-ha-link",
     "package_name": "ovos-phal-plugin-ha-link",
-    "pypi_version": "0.1.1",
+    "pypi_version": "0.1.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -26333,10 +27694,12 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install --pre ovos-phal-plugin-ha-link\n\nIn Home Assistant, install the [OpenVoiceOS integration](https://github.com/andlo/ha-ovos-integration)\n(0.3.0 or newer), add it, and choose **An OpenVoiceOS device**. That lets\ndevices connect. Then make a long-lived access token: your profile \u2192 Security."
+        "content": "pip install --pre ovos-phal-plugin-ha-link\n\nIn Home Assistant, install the [OpenVoiceOS integration](https://github.com/emkay-voice/ha-ovos-integration)\n(0.3.0 or newer), add it, and choose **An OpenVoiceOS device**. That lets\ndevices connect. Then make a long-lived access token: your profile \u2192 Security."
       },
       {
         "heading": "Configure",
@@ -26353,16 +27716,18 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-17T20:26:08Z",
-    "last_updated": "2026-11-22T11:33:35.032635Z",
+    "last_updated": "2026-12-05T23:11:02.776006Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.1"
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.2"
   },
   {
     "id": "emkay-voice-ovos-PHAL-plugin-home",
@@ -26384,7 +27749,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-home",
     "package_name": "ovos-PHAL-plugin-home",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -26429,7 +27794,7 @@
     "last_updated": "2026-12-05T11:12:06.709251Z",
     "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-homeassistant",
@@ -26773,7 +28138,7 @@
     "icon_color": "#C2185B",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-media-output",
     "package_name": "ovos-PHAL-plugin-media-output",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -26808,17 +28173,19 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T11:31:31Z",
-    "last_updated": "2026-12-05T16:21:46.619765Z",
+    "last_updated": "2026-12-05T23:11:57.266980Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "emkay-voice-ovos-phal-plugin-midi",
@@ -26831,16 +28198,17 @@
       "midi",
       "openvoiceos",
       "ovos",
+      "ovos-plugin",
       "phal",
       "synthesizer"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-phal-plugin-midi/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#1E2735",
     "source": "https://github.com/emkay-voice/ovos-phal-plugin-midi",
     "package_name": "ovos-phal-plugin-midi",
-    "pypi_version": "0.3.0",
+    "pypi_version": "0.3.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -26854,9 +28222,11 @@
     "has_release": true,
     "in_ovos_store": false,
     "pipeline": null,
-    "connectivity": "online",
+    "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -26877,16 +28247,18 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-20T22:27:01Z",
-    "last_updated": "2026-11-21T19:47:24.835893Z",
+    "last_updated": "2026-12-05T23:11:17.923307Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.3.0"
+    "is_recently_updated": false,
+    "pypi_latest": "0.3.1"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-mk1",
@@ -27125,7 +28497,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-netpolicy",
     "package_name": "ovos-PHAL-plugin-netpolicy",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -27160,17 +28532,19 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-10-30T22:31:53Z",
-    "last_updated": "2026-12-05T11:11:55.851731Z",
+    "last_updated": "2026-12-05T23:11:41.235389Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-network-manager",
@@ -27343,7 +28717,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-peers",
     "package_name": "ovos-PHAL-plugin-peers",
-    "pypi_version": "0.1.1",
+    "pypi_version": "0.1.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -27382,17 +28756,19 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-03T13:37:34Z",
-    "last_updated": "2026-12-05T11:46:12.227527Z",
+    "last_updated": "2026-12-05T23:12:00.640647Z",
     "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.1"
+    "pypi_latest": "0.1.2"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-pulseaudio",
@@ -27461,9 +28837,9 @@
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-phal-plugin-quiet-hours-example/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-phal-plugin-quiet-hours-example",
     "package_name": "ovos-phal-plugin-quiet-hours-example",
     "pypi_version": null,
@@ -27483,12 +28859,14 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T08:40:43Z",
-    "last_updated": "2026-11-22T11:31:51Z",
+    "last_updated": "2026-12-04T18:19:02Z",
     "is_new_repo": true,
     "is_recently_updated": true
   },
@@ -27513,7 +28891,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-sync",
     "package_name": "ovos-PHAL-plugin-sync",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -27548,17 +28926,19 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-03T11:39:34Z",
-    "last_updated": "2026-12-05T11:11:47.133175Z",
+    "last_updated": "2026-12-05T23:11:32.898976Z",
     "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-system",
@@ -28139,7 +29519,7 @@
     "last_updated": "2026-01-28T22:36:22.628403Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "3.1.1a2"
+    "pypi_latest": "3.2.2a1"
   },
   {
     "id": "putnik-ovos-plugin-silero",
@@ -28426,12 +29806,14 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-10-02T10:44:45Z",
-    "last_updated": "2026-11-22T11:33:48.122380Z",
+    "last_updated": "2026-11-28T17:11:42.100297Z",
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.0.7"
@@ -28684,6 +30066,146 @@
     "pypi_latest": "0.3.3a2"
   },
   {
+    "id": "emkay-voice-ovos-skill-adventure-example",
+    "skill_id": null,
+    "name": "ovos-skill-adventure-example",
+    "description": "The elves' workshop \u2013 an Emkay Blocks example: a little voice adventure made of blocks, played by ovos-skill-adventure.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-adventure-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
+    "source": "https://github.com/emkay-voice/ovos-skill-adventure-example",
+    "package_name": "ovos-skill-adventure-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Juguem a El taller dels follets"
+        ]
+      },
+      "da-dk": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Nu spiller vi Nissev\u00e6rkstedet"
+        ]
+      },
+      "de-de": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Lass uns Die Wichtelwerkstatt spielen"
+        ]
+      },
+      "es-es": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Juguemos a El taller de los elfos"
+        ]
+      },
+      "eu-es": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Jolas dezagun Iratxoen tailerra"
+        ]
+      },
+      "fr-fr": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Jouons \u00e0 L'atelier des lutins"
+        ]
+      },
+      "gl-es": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Xoguemos a O obradoiro dos elfos"
+        ]
+      },
+      "it-it": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Giochiamo a Il laboratorio degli elfi"
+        ]
+      },
+      "nl-nl": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Laten we De elfenwerkplaats spelen"
+        ]
+      },
+      "pt-br": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Vamos jogar A oficina dos duendes"
+        ]
+      },
+      "pt-pt": {
+        "name": "The elves' workshop",
+        "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints \u2013 played by the adventure skill.",
+        "examples": [
+          "Vamos jogar A oficina dos duendes"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T22:15:11Z",
+    "last_updated": "2026-12-05T23:03:42Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "emkay-voice-ovos-skill-air-quality-example",
     "skill_id": null,
     "name": "ovos-skill-air-quality-example",
@@ -28698,9 +30220,9 @@
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-air-quality-example/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-air-quality-example",
     "package_name": "ovos-skill-air-quality-example",
     "pypi_version": null,
@@ -28720,6 +30242,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -28827,7 +30351,7 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-18T22:21:27Z",
-    "last_updated": "2026-11-22T11:20:43Z",
+    "last_updated": "2026-12-04T18:18:56Z",
     "is_new_repo": true,
     "is_recently_updated": true
   },
@@ -28846,9 +30370,9 @@
       "voice-assistant"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-answers-example/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-answers-example",
     "package_name": "ovos-skill-answers-example",
     "pypi_version": null,
@@ -28868,6 +30392,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -28975,7 +30501,7 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T00:12:17Z",
-    "last_updated": "2026-11-22T11:20:51Z",
+    "last_updated": "2026-12-04T18:18:39Z",
     "is_new_repo": true,
     "is_recently_updated": true
   },
@@ -28994,9 +30520,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bedtime-stories-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-bedtime-stories-example",
     "package_name": "ovos-skill-bedtime-stories-example",
     "pypi_version": null,
@@ -29016,6 +30542,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -29112,9 +30640,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:57:18Z",
-    "last_updated": "2026-11-28T22:31:50Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:58:41Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "timonvanhasselt-ovos-skill-blackstories",
@@ -29173,12 +30701,12 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calendar/main/icon.svg",
-    "icon_source": "repo",
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calendar/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#5C6BC0",
     "source": "https://github.com/emkay-voice/ovos-skill-calendar",
     "package_name": "ovos-skill-calendar",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "NOASSERTION",
     "archived": false,
     "author": "emkay-voice",
@@ -29208,9 +30736,11 @@
       "fr-fr",
       "gl-es",
       "it-it",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -29301,6 +30831,17 @@
           "Annulla il dentista"
         ]
       },
+      "nb-no": {
+        "name": "Kalender",
+        "description": "Kalenderen din og familiens med stemmen: hva skal vi i dag, sett inn en avtale, n\u00e5r er det, avlys det. Ett svar fra alle kalenderne dine.",
+        "examples": [
+          "Hva skal vi i dag?",
+          "Hva skal vi i helgen?",
+          "Sett tannlegen i kalenderen p\u00e5 tirsdag klokka 10",
+          "N\u00e5r er fotball?",
+          "Avlys tannlegen"
+        ]
+      },
       "nl-nl": {
         "name": "Agenda",
         "description": "Jouw agenda en die van het gezin met je stem: wat doen we vandaag, een afspraak inzetten, wanneer is het, afzeggen. E\u00e9n antwoord uit al je agenda's.",
@@ -29333,14 +30874,25 @@
           "Quando \u00e9 o futebol?",
           "Cancela o dentista"
         ]
+      },
+      "sv-se": {
+        "name": "Kalender",
+        "description": "Din kalender och familjens med r\u00f6sten: vad ska vi g\u00f6ra i dag, s\u00e4tt in en tid, n\u00e4r \u00e4r det, st\u00e4ll in det. Ett svar fr\u00e5n alla dina kalendrar.",
+        "examples": [
+          "Vad ska vi g\u00f6ra i dag?",
+          "Vad ska vi g\u00f6ra i helgen?",
+          "S\u00e4tt tandl\u00e4karen i kalendern p\u00e5 tisdag klockan 10",
+          "N\u00e4r \u00e4r fotbollen?",
+          "St\u00e4ll in tandl\u00e4karen"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T18:06:01Z",
-    "last_updated": "2026-12-04T18:17:54.638279Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-05T23:13:23.825272Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0",
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-calendar.emkay-voice",
       "channels": {
@@ -29394,9 +30946,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-christmas-countdown-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-christmas-countdown-example",
     "package_name": "ovos-skill-christmas-countdown-example",
     "pypi_version": null,
@@ -29416,6 +30968,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -29512,9 +31066,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:23Z",
-    "last_updated": "2026-11-28T22:31:51Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:58:43Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "strugee-ovos-skill-ci-test",
@@ -29560,6 +31114,146 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-08-06T21:33:14Z",
     "last_updated": "2023-08-06T21:49:26Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-cloak-of-darkness-example",
+    "skill_id": null,
+    "name": "ovos-skill-cloak-of-darkness-example",
+    "description": "Cloak of Darkness \u2013 an Emkay Blocks example: the classic little adventure in an opera house, made of blocks and played by ovos-skill-adventure.",
+    "examples": [],
+    "tags": [
+      "adventure",
+      "emkay",
+      "emkay-blocks",
+      "example",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cloak-of-darkness-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
+    "source": "https://github.com/emkay-voice/ovos-skill-cloak-of-darkness-example",
+    "package_name": "ovos-skill-cloak-of-darkness-example",
+    "pypi_version": null,
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nl-nl",
+      "pt-br",
+      "pt-pt"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Juguem a La capa de foscor"
+        ]
+      },
+      "da-dk": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Nu spiller vi M\u00f8rkets kappe"
+        ]
+      },
+      "de-de": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Lass uns Der Mantel der Dunkelheit spielen"
+        ]
+      },
+      "es-es": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Juguemos a La capa de oscuridad"
+        ]
+      },
+      "eu-es": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Jolas dezagun Iluntasunaren kapa"
+        ]
+      },
+      "fr-fr": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Jouons \u00e0 La cape des t\u00e9n\u00e8bres"
+        ]
+      },
+      "gl-es": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Xoguemos a A capa da escuridade"
+        ]
+      },
+      "it-it": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Giochiamo a Il mantello dell'oscurit\u00e0"
+        ]
+      },
+      "nl-nl": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Laten we De mantel van duisternis spelen"
+        ]
+      },
+      "pt-br": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Vamos jogar A capa da escurid\u00e3o"
+        ]
+      },
+      "pt-pt": {
+        "name": "Cloak of Darkness",
+        "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+        "examples": [
+          "Vamos jogar A capa da escurid\u00e3o"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T22:28:31Z",
+    "last_updated": "2026-12-05T23:03:44Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -29965,9 +31659,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-counter-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-counter-example",
     "package_name": "ovos-skill-counter-example",
     "pypi_version": null,
@@ -29987,6 +31681,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -30094,9 +31790,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:40Z",
-    "last_updated": "2026-11-28T22:31:53Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:58:45Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-skill-ddg",
@@ -30236,9 +31932,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-dice-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-dice-example",
     "package_name": "ovos-skill-dice-example",
     "pypi_version": null,
@@ -30258,6 +31954,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -30354,9 +32052,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:50Z",
-    "last_updated": "2026-11-28T22:31:55Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:58:47Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "emkay-voice-ovos-skill-did-you-mean-example",
@@ -30373,9 +32071,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-did-you-mean-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-did-you-mean-example",
     "package_name": "ovos-skill-did-you-mean-example",
     "pypi_version": null,
@@ -30395,6 +32093,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -30458,9 +32158,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:43Z",
-    "last_updated": "2026-11-28T22:31:56Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:58:49Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "trueflint-ovos-skill-display-control",
@@ -30518,9 +32218,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-egg-timer-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-egg-timer-example",
     "package_name": "ovos-skill-egg-timer-example",
     "pypi_version": null,
@@ -30540,6 +32240,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -30636,9 +32338,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:59Z",
-    "last_updated": "2026-11-28T22:31:58Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:58:51Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "emkay-voice-ovos-skill-faces-example",
@@ -30655,9 +32357,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-faces-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-faces-example",
     "package_name": "ovos-skill-faces-example",
     "pypi_version": null,
@@ -30677,6 +32379,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -30695,109 +32399,120 @@
     "locale_content": {
       "ca-es": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "sigues un robot",
           "mostra'm una estrella",
-          "sigues tu mateix"
+          "sigues tu mateix",
+          "fes-me una foto"
         ]
       },
       "da-dk": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "v\u00e6r en robot",
           "vis mig en stjerne",
-          "v\u00e6r dig selv"
+          "v\u00e6r dig selv",
+          "tag et billede af mig"
         ]
       },
       "de-de": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "sei ein roboter",
           "zeig mir einen stern",
-          "sei du selbst"
+          "sei du selbst",
+          "mach ein foto von mir"
         ]
       },
       "es-es": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "s\u00e9 un robot",
           "ens\u00e9\u00f1ame una estrella",
-          "s\u00e9 t\u00fa mismo"
+          "s\u00e9 t\u00fa mismo",
+          "hazme una foto"
         ]
       },
       "eu-es": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "izan robot bat",
           "erakutsi izar bat",
-          "izan zu zeu"
+          "izan zu zeu",
+          "atera iezadazu argazki bat"
         ]
       },
       "fr-fr": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "sois un robot",
           "montre-moi une \u00e9toile",
-          "sois toi-m\u00eame"
+          "sois toi-m\u00eame",
+          "prends une photo de moi"
         ]
       },
       "gl-es": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "s\u00e9 un robot",
           "am\u00f3same unha estrela",
-          "s\u00e9 ti mesmo"
+          "s\u00e9 ti mesmo",
+          "s\u00e1came unha foto"
         ]
       },
       "it-it": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "sii un robot",
           "mostrami una stella",
-          "sii te stesso"
+          "sii te stesso",
+          "fammi una foto"
         ]
       },
       "nl-nl": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "wees een robot",
           "laat een ster zien",
-          "wees jezelf"
+          "wees jezelf",
+          "maak een foto van mij"
         ]
       },
       "pt-br": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "seja um rob\u00f4",
           "me mostre uma estrela",
-          "seja voc\u00ea mesmo"
+          "seja voc\u00ea mesmo",
+          "tire uma foto minha"
         ]
       },
       "pt-pt": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
         "examples": [
           "s\u00ea um rob\u00f4",
           "mostra-me uma estrela",
-          "s\u00ea tu pr\u00f3prio"
+          "s\u00ea tu pr\u00f3prio",
+          "tira-me uma fotografia"
         ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:57:00Z",
-    "last_updated": "2026-11-28T22:32:00Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:58:53Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "JarbasHiveMind-ovos-skill-fallback-hivemind",
@@ -31266,9 +32981,9 @@
       "ovos-skill"
     ],
     "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-good-morning-example/main/icon.svg",
+    "icon_source": "readme",
+    "icon_color": "#22a7f0",
     "source": "https://github.com/emkay-voice/ovos-skill-good-morning-example",
     "package_name": "ovos-skill-good-morning-example",
     "pypi_version": null,
@@ -31294,6 +33009,8 @@
         "label": "Say today's date too"
       }
     ],
+    "settings": "page",
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -31401,9 +33118,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:09Z",
-    "last_updated": "2026-11-28T22:32:01Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
+    "last_updated": "2026-12-04T21:58:55Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "trueflint-ovos-skill-goodnight",
@@ -32441,48 +34158,6 @@
     "is_recently_updated": true
   },
   {
-    "id": "MenneBos-ovos-skill-HomeyWebhook",
-    "skill_id": null,
-    "name": "ovos-skill-HomeyWebhook",
-    "description": "This skill is used to trigger flows on the homey using Webhooks.",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/MenneBos/ovos-skill-HomeyWebhook",
-    "package_name": "ovos-skill-HomeyWebhook",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "MenneBos",
-    "tier": 2,
-    "component_type": "Skill",
-    "type_group": "Skill",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "setup_notes": [],
-    "languages": [
-      "en-us",
-      "nl-nl"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2025-03-22T23:22:04Z",
-    "last_updated": "2025-05-30T14:21:28Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "emkay-voice-ovos-skill-house-example",
     "skill_id": null,
     "name": "ovos-skill-house-example",
@@ -32712,7 +34387,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-kiosk",
     "package_name": "ovos-skill-kiosk",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -32879,7 +34554,7 @@
         }
       }
     },
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "andlo-ovos-skill-language-practice",
@@ -33117,7 +34792,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-lists",
     "package_name": "ovos-skill-lists",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "NOASSERTION",
     "archived": false,
     "author": "emkay-voice",
@@ -33268,7 +34943,7 @@
     "last_updated": "2026-12-04T17:48:01.800630Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0",
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-lists.emkay-voice",
       "channels": {
@@ -34520,82 +36195,6 @@
     "is_recently_updated": false
   },
   {
-    "id": "Dante1975X-ovos-skill-openhab1",
-    "skill_id": "ovos-skill-openhab.mikejgray=ovos_skill_openhab:openHABSkill",
-    "name": "ovos-skill-openhab",
-    "description": "This skill adds [openHAB](http://www.openhab.org/) support to [OVOS](https://openvoiceos.org). The skill takes advantage of the openHAB REST API, so it works both with the v1.x and v2.x of openHAB. In order to make openHAB Items accessible to OVOS/Neon, they need to be [tagged](https://www.openhab.org/addons/integrations/homekit/). Device names recognized by OVOS/Neon are matched against openHAB Item Labels. The above examples would all work with the following set of openHAB Item definitons: ```java Color DiningroomLight \"Diningroom Light\" <light> (gKitchen) [ \"Lighting\" ] {channel=\"hue:0200:1:bloom1:color\"} Color KitchenLight \"Kitchen Light\" <light> (gKitchen) [ \"Lighting\" ] {channel=\"hue:0200:1:bloom1:color\"} Switch GoodNight \"Good Night\"\t[ \"Switchable\" ] Number MqttID1Temperature \"Bedroom Temperature\" <temperature> [ \"CurrentTemperature\" ] {mqtt=\"<[mosquitto:mysensors/SI/1/1/1/0/0:state:default]\"} Number MqttID1Humidity \"Bedroom Humidity\" [ \"CurrentHumidity\" ] {mqtt=\"<[mosquitto:mysensors/SI/1/0/1/0/1:state:default]\"} Group gThermostat \"Main Thermostat\" [ \"gMainThermostat\" ] Number MainThermostatCurrentTemp \"Main Thermostat Current Temperature\" (gMainThermostat) [ \"CurrentTemperature\" ] Number MainThermostatTargetTemperature \"Main Thermostat Target Temperature\" (gMainThermostat) [ \"TargetTemperature\" ] String MainThermostatHeatingCoolingMode \"Main Thermostat Heating/Cooling Mode\" (gMainThermostat) [ \"homekit:HeatingCoolingMode\" ] ``` If items are modified in openHAB, a refresh in OVOS/Neon is needed by the command: - *\"Hey Mycroft/Neon, refresh openhab items\"* If you've forgotten what items have been identified, you can ask OVOS/Neon: - *\"Hey Mycroft/Neon, list openhab items\"*",
-    "examples": [
-      "Hey Mycroft/Neon, turn on Diningroom Light",
-      "Hey Mycroft/Neon, switch off Kitchen Light",
-      "Hey Mycroft/Neon, put on Good Night",
-      "Hey Mycroft/Neon, what is Good Night status?",
-      "Hey Mycroft/Neon, what is the status of Good Night?",
-      "Hey Mycroft/Neon, set Diningroom to 50 percent",
-      "Hey Mycroft/Neon, dim Kitchen",
-      "Hey Mycroft/Neon, bright Kitchen",
-      "Hey Mycroft/Neon, dim Kitchen by 20 percent",
-      "Hey Mycroft/Neon, what's Bedroom temperature?",
-      "Hey Mycroft/Neon, tell me the temperature of Bedroom",
-      "Hey Mycroft/Neon, what's the Bedroom humidity?",
-      "Hey Mycroft/Neon, I'd like to know the humidity of Bedroom",
-      "Hey Mycroft/Neon, adjust Main Thermostat to 21 degrees",
-      "Hey Mycroft/Neon, regulate Main Thermostat to 20 degrees",
-      "Hey Mycroft/Neon, decrease Main Thermostat by 2 degrees",
-      "Hey Mycroft/Neon, increase Main Thermostat by 1 degrees",
-      "Hey Mycroft/Neon, what is Main Thermostat is regulated to?",
-      "Hey Mycroft/Neon, how the Main Thermostat tuned to?"
-    ],
-    "tags": [
-      "ovos",
-      "skill",
-      "voice",
-      "assistant"
-    ],
-    "category": "Other",
-    "icon": "https://www.openhab.org/openhab-logo-square.png",
-    "icon_source": "skill.json",
-    "icon_color": null,
-    "source": "https://github.com/Dante1975X/ovos-skill-openhab1",
-    "package_name": "ovos-skill-openhab",
-    "pypi_version": null,
-    "license": "EPL-2.0",
-    "archived": false,
-    "author": "Dante1975X",
-    "tier": 2,
-    "component_type": "Skill",
-    "type_group": "Skill",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": "fields",
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Installation",
-        "content": "In OVOS and Neon, skill installation occurs via pip. To install the openHAB skill, run the following command:\n\npip install git+https://github.com/mikejgray/ovos-skill-openhab\n\nIn Neon, skill installation must happen in `~/.config/neon/neon.yaml` to persist:\n\nskills:\n  default_skills:\n    - git+https://github.com/mikejgray/ovos-skill-openhab\n\nIf `skills.default_skills` doesn't exist, add it. If it does, you only need to add the last line.\n\nIf you're running Neon, please note you will also need to blacklist the Home Assistant skill as it shares some intents with this skill: \n \nskills: \n  blacklisted_skills: \n    - neon_homeassistant_skill.mikejgray \n\nAfter installation, the skill needs to be configured. In Neon, the path is `~/.config/neon/skills/ovos-skill-openhab.mikejgray/settings.json`.\u2026"
-      }
-    ],
-    "languages": [
-      "de-de",
-      "en-us",
-      "es-es",
-      "it-it"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2025-06-14T11:07:50Z",
-    "last_updated": "2025-12-21T12:57:45Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "andlo-ovos-skill-openvscode",
     "skill_id": null,
     "name": "ovos-skill-openvscode",
@@ -35780,7 +37379,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-schedule",
     "package_name": "ovos-skill-schedule",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "NOASSERTION",
     "archived": false,
     "author": "emkay-voice",
@@ -35920,7 +37519,7 @@
     "last_updated": "2026-12-04T18:17:46.419266Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0",
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-schedule.emkay-voice",
       "channels": {
@@ -36314,7 +37913,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-store",
     "package_name": "ovos-skill-store",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -36487,7 +38086,7 @@
         }
       }
     },
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "emkay-voice-ovos-skill-trivia-quiz",
@@ -38522,7 +40121,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-spec-tools",
     "package_name": "ovos-spec-tools",
-    "pypi_version": "1.18.0a1",
+    "pypi_version": "1.18.1a1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -38557,7 +40156,7 @@
     "last_updated": "2026-12-03T13:54:30.921705Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.18.0a1"
+    "pypi_latest": "1.18.1a1"
   },
   {
     "id": "OscillateLabsLLC-ovos-speech-servers",
@@ -39351,56 +40950,6 @@
     "pypi_latest": "0.1.1a2"
   },
   {
-    "id": "timonvanhasselt-ovos-stt-plugin-needle",
-    "skill_id": null,
-    "name": "ovos-stt-plugin-needle",
-    "description": "An offline, privacy-respecting Speech-to-Text plugin for Open Voice OS (OVOS) powered by Needle and the **Whistle** model.",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/timonvanhasselt/ovos-stt-plugin-needle",
-    "package_name": "ovos-stt-plugin-needle",
-    "pypi_version": null,
-    "license": null,
-    "archived": false,
-    "author": "timonvanhasselt",
-    "tier": 2,
-    "component_type": "STT Plugin",
-    "type_group": "Plugin",
-    "stars": 1,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "offline",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Installation",
-        "content": "pip install ovos-stt-plugin-needle"
-      },
-      {
-        "heading": "Configuration",
-        "content": "Add the following configuration to your OVOS STT settings:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-needle\"\n    }\n}"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-10-06T13:45:36Z",
-    "last_updated": "2026-10-06T15:33:46Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "OpenVoiceOS-ovos-stt-plugin-nemo",
     "skill_id": null,
     "name": "ovos-stt-plugin-nemo",
@@ -39992,7 +41541,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-stt-plugin-whisper-browser",
     "package_name": "ovos-stt-plugin-whisper-browser",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -40035,7 +41584,7 @@
     "last_updated": "2026-11-23T18:18:38.872371Z",
     "is_new_repo": true,
     "is_recently_updated": true,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OpenVoiceOS-ovos-stt-plugin-whisper-lm",
@@ -42336,7 +43885,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-tts-plugin-piper-browser",
     "package_name": "ovos-tts-plugin-piper-browser",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -42379,7 +43928,7 @@
     "last_updated": "2026-11-22T20:29:22.404581Z",
     "is_new_repo": true,
     "is_recently_updated": true,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OscillateLabsLLC-ovos-tts-plugin-pocket-tts",
@@ -42952,7 +44501,7 @@
     "last_updated": "2026-03-11T04:28:57.691708Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.15.10a2"
+    "pypi_latest": "0.15.13a2"
   },
   {
     "id": "OpenVoiceOS-ovos-utterance-corrections-plugin",
@@ -43917,7 +45466,7 @@
     "last_updated": "2025-11-09T17:11:25.044222Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "9.10.4a3"
+    "pypi_latest": "9.10.8a1"
   },
   {
     "id": "OpenVoiceOS-ovos-ww-auto-synth-dataset",
@@ -49910,6 +51459,237 @@
     }
   },
   {
+    "id": "emkay-voice-ovos-skill-fallback-learn",
+    "skill_id": "ovos-skill-fallback-learn.emkay-voice",
+    "name": "Teach me",
+    "description": "Teach the assistant answers: \"the answer to what's the cat called is Whiskers\", \"when I say good night, you say sleep well\". It remembers what nobody could answer and asks you about it later - and what you teach one device, your others know too.",
+    "examples": [
+      "the answer to what's the cat called is Whiskers",
+      "when I say good night you say sleep well",
+      "let's learn",
+      "what have you learned?",
+      "forget the answer to what's the cat called",
+      "always: when I say hello you say hi there"
+    ],
+    "tags": [
+      "emkay",
+      "learning",
+      "answers",
+      "fallback",
+      "family"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-fallback-learn/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-fallback-learn",
+    "package_name": "ovos-skill-fallback-learn",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Ensenya'm",
+        "description": "Ensenya respostes a l'assistent: \u00abla resposta a com es diu el gat \u00e9s Mixa\u00bb, \u00abquan dic bona nit tu dius que descansis\u00bb. Recorda el que ning\u00fa va saber respondre i t'ho pregunta despr\u00e9s, i el que apr\u00e8n un dispositiu ho saben tamb\u00e9 els altres.",
+        "examples": [
+          "la resposta a com es diu el gat \u00e9s Mixa",
+          "quan dic bona nit tu dius que descansis",
+          "aprenem",
+          "qu\u00e8 has apr\u00e8s?",
+          "oblida la resposta a com es diu el gat",
+          "sempre: quan dic hola tu dius holeta"
+        ]
+      },
+      "da-dk": {
+        "name": "L\u00e6r mig",
+        "description": "L\u00e6r assistenten svar: \u00bbsvaret p\u00e5 hvad hedder katten er Mis\u00ab, \u00bbn\u00e5r jeg siger godnat, s\u00e5 siger du sov godt\u00ab. Den husker, hvad ingen kunne svare p\u00e5, og sp\u00f8rger dig senere \u2013 og hvad du l\u00e6rer \u00e9n enhed, ved dine andre ogs\u00e5.",
+        "examples": [
+          "svaret p\u00e5 hvad hedder katten er Mis",
+          "n\u00e5r jeg siger godnat s\u00e5 siger du sov godt",
+          "lad os l\u00e6re",
+          "hvad har du l\u00e6rt?",
+          "glem svaret p\u00e5 hvad hedder katten",
+          "altid: n\u00e5r jeg siger hej s\u00e5 siger du goddag"
+        ]
+      },
+      "de-de": {
+        "name": "Bring es mir bei",
+        "description": "Bring dem Assistenten Antworten bei: \u201edie Antwort auf wie hei\u00dft die Katze ist Mieze\u201c, \u201ewenn ich gute Nacht sage, sagst du schlaf gut\u201c. Er merkt sich, was niemand beantworten konnte, und fragt dich sp\u00e4ter \u2013 und was ein Ger\u00e4t lernt, wissen deine anderen auch.",
+        "examples": [
+          "die Antwort auf wie hei\u00dft die Katze ist Mieze",
+          "wenn ich gute Nacht sage sagst du schlaf gut",
+          "lass uns lernen",
+          "was hast du gelernt?",
+          "vergiss die Antwort auf wie hei\u00dft die Katze",
+          "immer: wenn ich hallo sage sagst du hallo zur\u00fcck"
+        ]
+      },
+      "es-es": {
+        "name": "Ens\u00e9\u00f1ame",
+        "description": "Ense\u00f1a respuestas al asistente: \u00abla respuesta a c\u00f3mo se llama el gato es Misi\u00bb, \u00abcuando digo buenas noches t\u00fa dices que descanses\u00bb. Recuerda lo que nadie supo responder y te lo pregunta despu\u00e9s, y lo que aprende un dispositivo lo saben tambi\u00e9n los dem\u00e1s.",
+        "examples": [
+          "la respuesta a c\u00f3mo se llama el gato es Misi",
+          "cuando digo buenas noches t\u00fa dices que descanses",
+          "vamos a aprender",
+          "\u00bfqu\u00e9 has aprendido?",
+          "olvida la respuesta a c\u00f3mo se llama el gato",
+          "siempre: cuando digo hola t\u00fa dices holita"
+        ]
+      },
+      "eu-es": {
+        "name": "Irakatsi iezadazu",
+        "description": "Irakatsi erantzunak laguntzaileari: \u00abnola du izena katuak galderaren erantzuna Mixi da\u00bb, \u00abgabon esaten dudanean ondo lo egin esaten duzu\u00bb. Inork erantzun ezin izan zuena gogoratzen du eta gero galdetzen dizu; gailu batek ikasten duena besteek ere badakite.",
+        "examples": [
+          "nola du izena katuak galderaren erantzuna Mixi da",
+          "gabon esaten dudanean ondo lo egin esaten duzu",
+          "ikas dezagun",
+          "zer ikasi duzu?",
+          "ahaztu nola du izena katuak galderaren erantzuna",
+          "beti: kaixo esaten dudanean kaixo kaixo esaten duzu"
+        ]
+      },
+      "fr-fr": {
+        "name": "Apprends-moi",
+        "description": "Apprenez des r\u00e9ponses \u00e0 l'assistant : \u00ab la r\u00e9ponse \u00e0 comment s'appelle le chat est Minou \u00bb, \u00ab quand je dis bonne nuit tu dis dors bien \u00bb. Il retient ce que personne n'a su r\u00e9pondre et vous le demande plus tard \u2013 et ce qu'un appareil apprend, vos autres le savent aussi.",
+        "examples": [
+          "la r\u00e9ponse \u00e0 comment s'appelle le chat est Minou",
+          "quand je dis bonne nuit tu dis dors bien",
+          "apprenons",
+          "qu'as-tu appris ?",
+          "oublie la r\u00e9ponse \u00e0 comment s'appelle le chat",
+          "toujours : quand je dis salut tu dis coucou"
+        ]
+      },
+      "gl-es": {
+        "name": "Apr\u00e9ndeme",
+        "description": "Ens\u00ednalle respostas ao asistente: \u00aba resposta a como se chama o gato \u00e9 Misi\u00bb, \u00abcando digo boas noites ti dis que descanses\u00bb. Lembra o que ningu\u00e9n soubo responder e preg\u00fantacho despois, e o que aprende un dispositivo s\u00e1beno tam\u00e9n os demais.",
+        "examples": [
+          "a resposta a como se chama o gato \u00e9 Misi",
+          "cando digo boas noites ti dis que descanses",
+          "imos aprender",
+          "que aprendiches?",
+          "esquece a resposta a como se chama o gato",
+          "sempre: cando digo ola ti dis oli\u00f1a"
+        ]
+      },
+      "it-it": {
+        "name": "Insegnami",
+        "description": "Insegna risposte all'assistente: \u00abla risposta a come si chiama il gatto \u00e8 Micio\u00bb, \u00abquando dico buonanotte tu dici dormi bene\u00bb. Ricorda ci\u00f2 a cui nessuno ha saputo rispondere e te lo chiede dopo, e ci\u00f2 che impara un dispositivo lo sanno anche gli altri.",
+        "examples": [
+          "la risposta a come si chiama il gatto \u00e8 Micio",
+          "quando dico buonanotte tu dici dormi bene",
+          "impariamo",
+          "cosa hai imparato?",
+          "dimentica la risposta a come si chiama il gatto",
+          "sempre: quando dico ciao tu dici ciao ciao"
+        ]
+      },
+      "nb-no": {
+        "name": "L\u00e6r meg",
+        "description": "L\u00e6r assistenten svar: \u00absvaret p\u00e5 hva heter katten er Pus\u00bb, \u00abn\u00e5r jeg sier god natt s\u00e5 sier du sov godt\u00bb. Den husker det ingen kunne svare p\u00e5 og sp\u00f8r deg senere \u2013 og det du l\u00e6rer \u00e9n enhet, vet de andre ogs\u00e5.",
+        "examples": [
+          "svaret p\u00e5 hva heter katten er Pus",
+          "n\u00e5r jeg sier god natt s\u00e5 sier du sov godt",
+          "la oss l\u00e6re",
+          "hva har du l\u00e6rt?",
+          "glem svaret p\u00e5 hva heter katten",
+          "alltid: n\u00e5r jeg sier hei s\u00e5 sier du heisann"
+        ]
+      },
+      "nl-nl": {
+        "name": "Leer het me",
+        "description": "Leer de assistent antwoorden: \u201ehet antwoord op hoe heet de kat is Minoes\u201d, \u201eals ik welterusten zeg, zeg jij slaap lekker\u201d. Hij onthoudt wat niemand kon beantwoorden en vraagt het je later \u2013 en wat je \u00e9\u00e9n apparaat leert, weten je andere ook.",
+        "examples": [
+          "het antwoord op hoe heet de kat is Minoes",
+          "als ik welterusten zeg zeg jij slaap lekker",
+          "laten we leren",
+          "wat heb je geleerd?",
+          "vergeet het antwoord op hoe heet de kat",
+          "altijd: als ik hallo zeg zeg jij hoi"
+        ]
+      },
+      "pt-br": {
+        "name": "Me ensine",
+        "description": "Ensine respostas ao assistente: \u201ca resposta para como se chama o gato \u00e9 Mimi\u201d, \u201cquando eu digo boa noite voc\u00ea diz durma bem\u201d. Ele lembra o que ningu\u00e9m soube responder e pergunta depois \u2013 e o que um dispositivo aprende, os outros tamb\u00e9m sabem.",
+        "examples": [
+          "a resposta para como se chama o gato \u00e9 Mimi",
+          "quando eu digo boa noite voc\u00ea diz durma bem",
+          "vamos aprender",
+          "o que voc\u00ea aprendeu?",
+          "esque\u00e7a a resposta para como se chama o gato",
+          "sempre: quando eu digo ol\u00e1 voc\u00ea diz oi"
+        ]
+      },
+      "pt-pt": {
+        "name": "Ensina-me",
+        "description": "Ensina respostas ao assistente: \u00aba resposta a como se chama o gato \u00e9 Mimi\u00bb, \u00abquando eu digo boa noite tu dizes dorme bem\u00bb. Ele lembra o que ningu\u00e9m soube responder e pergunta-te depois \u2013 e o que um dispositivo aprende, os outros tamb\u00e9m sabem.",
+        "examples": [
+          "a resposta a como se chama o gato \u00e9 Mimi",
+          "quando eu digo boa noite tu dizes dorme bem",
+          "vamos aprender",
+          "o que aprendeste?",
+          "esquece a resposta a como se chama o gato",
+          "sempre: quando eu digo ol\u00e1 tu dizes ol\u00e1 ol\u00e1"
+        ]
+      },
+      "sv-se": {
+        "name": "L\u00e4r mig",
+        "description": "L\u00e4r assistenten svar: \u00bbsvaret p\u00e5 vad heter katten \u00e4r Misse\u00ab, \u00bbn\u00e4r jag s\u00e4ger god natt s\u00e5 s\u00e4ger du sov gott\u00ab. Den minns det ingen kunde svara p\u00e5 och fr\u00e5gar dig senare \u2013 och det du l\u00e4r en enhet vet dina andra ocks\u00e5.",
+        "examples": [
+          "svaret p\u00e5 vad heter katten \u00e4r Misse",
+          "n\u00e4r jag s\u00e4ger god natt s\u00e5 s\u00e4ger du sov gott",
+          "nu l\u00e4r vi oss",
+          "vad har du l\u00e4rt dig?",
+          "gl\u00f6m svaret p\u00e5 vad heter katten",
+          "alltid: n\u00e4r jag s\u00e4ger hej s\u00e5 s\u00e4ger du hejsan"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-05T21:15:00Z",
+    "last_updated": "2026-12-05T22:06:50.855529Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1",
+    "compat": {
+      "badge_id": "ovos-skill-fallback-learn.emkay-voice",
+      "channels": {}
+    }
+  },
+  {
     "id": "thalovant-thalovant-skill-custos-fallback",
     "skill_id": null,
     "name": "thalovant-skill-custos-fallback",
@@ -50702,7 +52482,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-convert",
     "package_name": "ovos-skill-convert",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -50719,6 +52499,8 @@
     "connectivity": "offline",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -50736,9 +52518,11 @@
       "gl-es",
       "it-it",
       "kab",
+      "nb-no",
       "nl-nl",
       "pt-br",
-      "pt-pt"
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
       "ca-es": {
@@ -50809,6 +52593,15 @@
           "quanti piedi sono 2 metri"
         ]
       },
+      "nb-no": {
+        "name": "Enhetsomregner",
+        "description": "En enhetsomregner \u2013 lengde, vekt, volum, temperatur, fart og mer, med stemmen. Helt uten nett.",
+        "examples": [
+          "konverter 5 kilometer til meter",
+          "hvor mange gram er 2 kilo",
+          "hva er 30 grader celsius i fahrenheit"
+        ]
+      },
       "nl-nl": {
         "name": "Eenhedenomrekenaar",
         "description": "Lokale, offline eenhedenomrekening - geen cloud-afhankelijkheid, geen API-sleutel. Eerste machinaal vertaalde versie, nog niet geverifieerd door een moedertaalspreker.",
@@ -50833,13 +52626,23 @@
           "converte 10 cent\u00edmetros para polegadas",
           "quantos p\u00e9s s\u00e3o 2 metros"
         ]
+      },
+      "sv-se": {
+        "name": "Enhetsomvandlare",
+        "description": "En enhetsomvandlare \u2013 l\u00e4ngd, vikt, volym, temperatur, hastighet och mer, med r\u00f6sten. Helt offline.",
+        "examples": [
+          "konvertera 5 kilometer till meter",
+          "hur m\u00e5nga gram \u00e4r 2 kilo",
+          "vad \u00e4r 30 grader celsius i fahrenheit"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T14:09:15Z",
-    "last_updated": "2026-11-19T22:15:48.532238Z",
+    "last_updated": "2026-12-05T23:12:24.594045Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.1",
     "compat": {
       "badge_id": "ovos-skill-convert.andlo",
       "channels": {
@@ -50880,8 +52683,7 @@
           }
         }
       }
-    },
-    "pypi_latest": "0.1.0"
+    }
   },
   {
     "id": "TigreGotico-vad2mqtt",
@@ -53711,7 +55513,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-wiki-offline",
     "package_name": "ovos-skill-wiki-offline",
-    "pypi_version": "0.2.1",
+    "pypi_version": "0.2.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -53813,7 +55615,7 @@
         }
       }
     },
-    "pypi_latest": "0.2.1"
+    "pypi_latest": "0.2.2"
   },
   {
     "id": "emkay-voice-ovos-skill-wikidata",
@@ -53837,7 +55639,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-wikidata",
     "package_name": "ovos-skill-wikidata",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -53919,7 +55721,7 @@
         }
       }
     },
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OpenVoiceOS-ovos-skill-wikihow",
@@ -54680,7 +56482,7 @@
     "last_updated": "2026-03-11T04:28:57.691708Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.15.10a2"
+    "pypi_latest": "0.15.13a2"
   },
   {
     "id": "andlo-ZZZ-ovos-skill-browser",

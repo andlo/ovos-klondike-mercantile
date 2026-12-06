@@ -21,7 +21,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-autovolume",
   "package_name": "ovos-skill-autovolume",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -38,6 +38,8 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -54,9 +56,11 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -139,6 +143,16 @@
         "dimentica quello che hai imparato sul volume"
       ]
     },
+    "nb-no": {
+      "name": "Automatisk volum",
+      "description": "Snakker h\u00f8yere n\u00e5r det er br\u00e5k i rommet og lavere n\u00e5r det er rolig, og l\u00e6rer hvilket volum du liker av de gangene du skrur selv. Sl\u00e5 den p\u00e5 og av, sp\u00f8r hvordan den st\u00e5r, eller f\u00e5 den til \u00e5 glemme hva den har l\u00e6rt. Bare lydniv\u00e5et m\u00e5les, p\u00e5 enheten.",
+      "examples": [
+        "sl\u00e5 p\u00e5 automatisk volum",
+        "sl\u00e5 av automatisk volum",
+        "er automatisk volum p\u00e5",
+        "glem hva du har l\u00e6rt om volumet"
+      ]
+    },
     "nl-nl": {
       "name": "Automatisch volume",
       "description": "Praat harder als het lawaaierig is in de kamer en zachter als het rustig is, en leert het volume dat je fijn vindt van de keren dat je het zelf instelt. Zet het aan of uit, vraag hoe het ervoor staat of laat het vergeten wat het heeft geleerd. Alleen het geluidsniveau wordt gemeten, op het apparaat.",
@@ -168,13 +182,24 @@
         "o volume autom\u00e1tico est\u00e1 ligado",
         "esquece o que aprendeste sobre o volume"
       ]
+    },
+    "sv-se": {
+      "name": "Automatisk volym",
+      "description": "Pratar h\u00f6gre n\u00e4r det \u00e4r st\u00f6kigt i rummet och tystare n\u00e4r det \u00e4r lugnt, och l\u00e4r sig vilken volym du gillar fr\u00e5n de g\u00e5nger du st\u00e4ller in den sj\u00e4lv. Sl\u00e5 p\u00e5 eller av, fr\u00e5ga hur den st\u00e5r, eller f\u00e5 den att gl\u00f6mma vad den har l\u00e4rt sig. Bara ljudniv\u00e5n m\u00e4ts, p\u00e5 enheten.",
+      "examples": [
+        "sl\u00e5 p\u00e5 automatisk volym",
+        "st\u00e4ng av automatisk volym",
+        "\u00e4r automatisk volym p\u00e5",
+        "gl\u00f6m vad du har l\u00e4rt dig om volymen"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-22T15:36:23Z",
-  "last_updated": "2026-11-22T15:38:44.617223Z",
+  "last_updated": "2026-12-05T23:14:10.384261Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-autovolume.emkay-voice",
     "channels": {
@@ -203,6 +228,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }

@@ -22,7 +22,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-convert",
   "package_name": "ovos-skill-convert",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -39,6 +39,8 @@
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -56,9 +58,11 @@
     "gl-es",
     "it-it",
     "kab",
+    "nb-no",
     "nl-nl",
     "pt-br",
-    "pt-pt"
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
     "ca-es": {
@@ -129,6 +133,15 @@
         "quanti piedi sono 2 metri"
       ]
     },
+    "nb-no": {
+      "name": "Enhetsomregner",
+      "description": "En enhetsomregner \u2013 lengde, vekt, volum, temperatur, fart og mer, med stemmen. Helt uten nett.",
+      "examples": [
+        "konverter 5 kilometer til meter",
+        "hvor mange gram er 2 kilo",
+        "hva er 30 grader celsius i fahrenheit"
+      ]
+    },
     "nl-nl": {
       "name": "Eenhedenomrekenaar",
       "description": "Lokale, offline eenhedenomrekening - geen cloud-afhankelijkheid, geen API-sleutel. Eerste machinaal vertaalde versie, nog niet geverifieerd door een moedertaalspreker.",
@@ -153,13 +166,23 @@
         "converte 10 cent\u00edmetros para polegadas",
         "quantos p\u00e9s s\u00e3o 2 metros"
       ]
+    },
+    "sv-se": {
+      "name": "Enhetsomvandlare",
+      "description": "En enhetsomvandlare \u2013 l\u00e4ngd, vikt, volym, temperatur, hastighet och mer, med r\u00f6sten. Helt offline.",
+      "examples": [
+        "konvertera 5 kilometer till meter",
+        "hur m\u00e5nga gram \u00e4r 2 kilo",
+        "vad \u00e4r 30 grader celsius i fahrenheit"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T14:09:15Z",
-  "last_updated": "2026-11-19T22:15:48.532238Z",
+  "last_updated": "2026-12-05T23:12:24.594045Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-convert.andlo",
     "channels": {
@@ -200,6 +223,5 @@
         }
       }
     }
-  },
-  "pypi_latest": "0.1.0"
+  }
 }
