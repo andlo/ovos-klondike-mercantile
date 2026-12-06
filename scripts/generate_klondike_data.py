@@ -99,7 +99,7 @@ LAN_LIBS = {"zeroconf"}
 # Either quote: OVOS's own skill template writes
 # entry_points={'opm.skill': ...} (#54: ovos-skill-hello-world and
 # ovos-skill-fallback-unknown were filed as Infrastructure for it).
-ENTRY_POINT_GROUP_PATTERN = re.compile(r"""["'](ovos\.plugin\.[\w.]+|opm\.[\w.]+)["']""")
+ENTRY_POINT_GROUP_PATTERN = re.compile(r"""["'](ovos\.plugin\.[\w.]+|opm\.[\w.]+|ovos\.adventure)["']""")
 
 # Readable labels for known entry-point group suffixes (prefix
 # "ovos.plugin."/"opm." stripped before matching). Checked as
@@ -124,6 +124,10 @@ KNOWN_COMPONENT_TYPES = {
     "audio": "Audio Plugin",
     "transformer": "Transformer Plugin",
     "microphone": "Microphone Plugin",
+    # ovos-skill-adventure's adventures (entry point group "ovos.adventure"):
+    # data for that skill, with a skill.json per language for the stores -
+    # which must not make them count as skills
+    "adventure": "Adventure Plugin",
 }
 
 # Signs of a real OVOS skill in __init__.py - used as a fallback only
