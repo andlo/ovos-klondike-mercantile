@@ -215,38 +215,34 @@
   "is_recently_updated": false,
   "pypi_latest": "0.1.1",
   "compat": {
-    "badge_id": "ovos-skill-geometry.andlo",
+    "badge_id": "ovos-skill-geometry.emkay-voice",
     "channels": {
       "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-06T11:51:23+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
         "label": "\u2713 loads \u00b7 4/13 golden",
         "state": "warn",
         "level": 2,
-        "version_tested": "0.0.6",
-        "tested_at": "2026-12-04T04:19:13+00:00",
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-06T11:28:44+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 4,
           "counted": 13
         }
       },
-      "testing": {
-        "label": "\u2713 loads \u00b7 4/12 golden",
-        "state": "warn",
-        "level": 2,
-        "version_tested": "0.0.6",
-        "tested_at": "2026-12-04T04:12:40+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 4,
-          "counted": 12
-        }
-      },
       "alpha": {
         "label": "\u2713 11/13 golden",
         "state": "warn",
         "level": 3,
-        "version_tested": "0.0.6",
-        "tested_at": "2026-12-05T11:25:11+00:00",
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-06T11:06:57+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 11,

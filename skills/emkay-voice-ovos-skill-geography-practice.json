@@ -26,7 +26,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-geography-practice",
   "package_name": "ovos-skill-geography-practice",
-  "pypi_version": "0.1.1",
+  "pypi_version": "0.1.2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -231,45 +231,40 @@
   "last_updated": "2026-12-05T23:14:18.188727Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.1",
+  "pypi_latest": "0.1.2",
   "compat": {
-    "badge_id": "ovos-skill-geography-practice.andlo",
+    "badge_id": "ovos-skill-geography-practice.emkay-voice",
     "channels": {
       "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-06T11:51:08+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
         "label": "\u2713 10/12 golden",
         "state": "warn",
         "level": 3,
-        "version_tested": "0.0.6",
-        "tested_at": "2026-12-04T04:19:00+00:00",
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-06T11:28:26+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 10,
           "counted": 12
-        }
-      },
-      "testing": {
-        "label": "\u2713 10/10 golden",
-        "state": "pass",
-        "level": 3,
-        "version_tested": "0.0.6",
-        "tested_at": "2026-12-04T04:12:32+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 10,
-          "counted": 10
         }
       },
       "alpha": {
-        "label": "\u2713 12/12 golden \u00b7 stops",
+        "label": "\u2713 11/11 golden",
         "state": "pass",
         "level": 3,
-        "stop": "stops",
-        "version_tested": "0.0.6",
-        "tested_at": "2026-12-05T11:24:59+00:00",
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-06T11:06:46+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 12,
-          "counted": 12
+          "hit": 11,
+          "counted": 11
         }
       }
     }

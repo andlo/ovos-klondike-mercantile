@@ -21,7 +21,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-karaoke",
   "package_name": "ovos-skill-karaoke",
-  "pypi_version": "0.2.2",
+  "pypi_version": "0.2.4",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -199,7 +199,7 @@
   "last_updated": "2026-12-05T23:12:45.674149Z",
   "is_new_repo": true,
   "is_recently_updated": false,
-  "pypi_latest": "0.2.2",
+  "pypi_latest": "0.2.4",
   "compat": {
     "badge_id": "ovos-skill-karaoke.emkay-voice",
     "channels": {
@@ -207,31 +207,31 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.2.1",
-        "tested_at": "2026-12-05T11:53:09+00:00",
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-06T11:55:13+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads \u00b7 3/6 golden",
+        "label": "\u2713 loads \u00b7 0/6 golden",
         "state": "warn",
         "level": 2,
-        "version_tested": "0.2.1",
-        "tested_at": "2026-12-05T11:43:14+00:00",
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-06T11:30:14+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 3,
+          "hit": 0,
           "counted": 6
         }
       },
       "alpha": {
-        "label": "\u2713 5/6 golden",
-        "state": "warn",
+        "label": "\u2713 6/6 golden",
+        "state": "pass",
         "level": 3,
-        "version_tested": "0.2.1",
-        "tested_at": "2026-12-05T11:09:35+00:00",
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-06T10:51:57+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 5,
+          "hit": 6,
           "counted": 6
         }
       }

@@ -1,0 +1,259 @@
+{
+  "id": "emkay-voice-ovos-skill-code-breaker",
+  "skill_id": "ovos-skill-code-breaker.emkay-voice",
+  "name": "Code Breaker",
+  "description": "Crack a secret colour code by voice: say four colours, and Emkay tells how many are in the right place and how many are a right colour in the wrong place. Or let Emkay crack your code. Easy and hard games, with the board on the screen. Say \"play Code Breaker\".",
+  "examples": [
+    "play Code Breaker",
+    "red, blue, green, yellow",
+    "play Code Breaker, you guess",
+    "two and one",
+    "play an easy Code Breaker",
+    "what have I guessed",
+    "I give up",
+    "stop playing"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "logic",
+    "kids"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
+  "package_name": "ovos-skill-code-breaker",
+  "pypi_version": "0.1.0a2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Trencacodis",
+      "description": "Trenca un codi secret de colors amb la veu: digues quatre colors, i l'Emkay diu quants s\u00f3n al seu lloc i quants s\u00f3n un color correcte al lloc equivocat. O deixa que l'Emkay trenqui el teu codi. Partides f\u00e0cils i dif\u00edcils, amb el tauler a la pantalla. Digues \"juga a Trencacodis\".",
+      "examples": [
+        "juga a Trencacodis",
+        "vermell, blau, verd, groc",
+        "juga a Trencacodis, tu endevines",
+        "dos i un",
+        "juga a un Trencacodis f\u00e0cil",
+        "qu\u00e8 he provat",
+        "em rendeixo",
+        "deixa de jugar"
+      ]
+    },
+    "da-dk": {
+      "name": "Kodekn\u00e6kker",
+      "description": "Kn\u00e6k en hemmelig farvekode med stemmen: sig fire farver, og Emkay fort\u00e6ller, hvor mange der er p\u00e5 rigtig plads, og hvor mange der er en rigtig farve p\u00e5 forkert plads. Eller lad Emkay kn\u00e6kke din kode. Lette og sv\u00e6re spil, med br\u00e6ttet p\u00e5 sk\u00e6rmen. Sig \"spil Kodekn\u00e6kker\".",
+      "examples": [
+        "spil Kodekn\u00e6kker",
+        "r\u00f8d, bl\u00e5, gr\u00f8n, gul",
+        "spil Kodekn\u00e6kker, du g\u00e6tter",
+        "to og en",
+        "spil en let Kodekn\u00e6kker",
+        "hvad har jeg g\u00e6ttet",
+        "jeg giver op",
+        "stop spillet"
+      ]
+    },
+    "de-de": {
+      "name": "Codeknacker",
+      "description": "Knacke einen geheimen Farbcode per Stimme: Sag vier Farben, und Emkay sagt, wie viele am richtigen Platz sind und wie viele eine richtige Farbe am falschen Platz. Oder lass Emkay deinen Code knacken. Leichte und schwere Spiele, mit dem Brett auf dem Bildschirm. Sag \"spiele Codeknacker\".",
+      "examples": [
+        "spiele Codeknacker",
+        "rot, blau, gr\u00fcn, gelb",
+        "spiele Codeknacker, du r\u00e4tst",
+        "zwei und eins",
+        "spiele einen leichten Codeknacker",
+        "was habe ich geraten",
+        "ich gebe auf",
+        "h\u00f6r auf zu spielen"
+      ]
+    },
+    "es-es": {
+      "name": "Rompec\u00f3digos",
+      "description": "Descifra un c\u00f3digo de colores secreto con la voz: di cuatro colores, y Emkay dice cu\u00e1ntos est\u00e1n en su sitio y cu\u00e1ntos son un color correcto en el sitio equivocado. O deja que Emkay descifre tu c\u00f3digo. Partidas f\u00e1ciles y dif\u00edciles, con el tablero en la pantalla. Di \"juega a Rompec\u00f3digos\".",
+      "examples": [
+        "juega a Rompec\u00f3digos",
+        "rojo, azul, verde, amarillo",
+        "juega a Rompec\u00f3digos, t\u00fa adivinas",
+        "dos y uno",
+        "juega a un Rompec\u00f3digos f\u00e1cil",
+        "qu\u00e9 he probado",
+        "me rindo",
+        "deja de jugar"
+      ]
+    },
+    "eu-es": {
+      "name": "Kode-hauslea",
+      "description": "Hautsi kolore-kode sekretu bat ahotsez: esan lau kolore, eta Emkayk esango dizu zenbat dauden toki egokian eta zenbat diren kolore zuzena toki okerrean. Edo utzi Emkayri zure kodea hausten. Joko errazak eta zailak, taula pantailan. Esan \"jokatu Kode-hauslea\".",
+      "examples": [
+        "jokatu Kode-hauslea",
+        "gorria, urdina, berdea, horia",
+        "jokatu Kode-hauslea, zuk asmatu",
+        "bi eta bat",
+        "jokatu Kode-hauslea erraza",
+        "zer saiatu dut",
+        "amore ematen dut",
+        "utzi jokatzeari"
+      ]
+    },
+    "fr-fr": {
+      "name": "Casse-code",
+      "description": "Casse un code de couleurs secret \u00e0 la voix : dis quatre couleurs, et Emkay dit combien sont \u00e0 la bonne place et combien sont une bonne couleur \u00e0 la mauvaise place. Ou laisse Emkay casser ton code. Parties faciles et difficiles, avec le plateau \u00e0 l'\u00e9cran. Dis \"joue \u00e0 Casse-code\".",
+      "examples": [
+        "joue \u00e0 Casse-code",
+        "rouge, bleu, vert, jaune",
+        "joue \u00e0 Casse-code, tu devines",
+        "deux et un",
+        "joue \u00e0 un Casse-code facile",
+        "qu'est-ce que j'ai propos\u00e9",
+        "j'abandonne",
+        "arr\u00eate de jouer"
+      ]
+    },
+    "gl-es": {
+      "name": "Rompec\u00f3digos",
+      "description": "Rompe un c\u00f3digo secreto de cores coa voz: di catro cores, e Emkay di cantas est\u00e1n no seu sitio e cantas son unha cor correcta no sitio equivocado. Ou deixa que Emkay rompa o teu c\u00f3digo. Partidas f\u00e1ciles e dif\u00edciles, co taboleiro na pantalla. Di \"xoga a Rompec\u00f3digos\".",
+      "examples": [
+        "xoga a Rompec\u00f3digos",
+        "vermello, azul, verde, amarelo",
+        "xoga a Rompec\u00f3digos, ti adivi\u00f1as",
+        "dous e un",
+        "xoga a un Rompec\u00f3digos f\u00e1cil",
+        "que probei",
+        "rendome",
+        "deixa de xogar"
+      ]
+    },
+    "it-it": {
+      "name": "Scassacodici",
+      "description": "Scassa un codice segreto di colori con la voce: di' quattro colori, ed Emkay dice quanti sono al posto giusto e quanti sono un colore giusto al posto sbagliato. Oppure lascia che Emkay scassi il tuo codice. Partite facili e difficili, con il tabellone sullo schermo. Di' \"gioca a Scassacodici\".",
+      "examples": [
+        "gioca a Scassacodici",
+        "rosso, blu, verde, giallo",
+        "gioca a Scassacodici, indovini tu",
+        "due e uno",
+        "gioca a uno Scassacodici facile",
+        "cosa ho provato",
+        "mi arrendo",
+        "smetti di giocare"
+      ]
+    },
+    "nb-no": {
+      "name": "Kodeknekker",
+      "description": "Knekk en hemmelig fargekode med stemmen: si fire farger, s\u00e5 forteller Emkay hvor mange som er p\u00e5 riktig plass og hvor mange som er en riktig farge p\u00e5 feil plass. Eller la Emkay knekke koden din. Lette og vanskelige spill, med brettet p\u00e5 skjermen. Si \"spill Kodeknekker\".",
+      "examples": [
+        "spill Kodeknekker",
+        "r\u00f8d, bl\u00e5, gr\u00f8nn, gul",
+        "spill Kodeknekker, du gjetter",
+        "to og en",
+        "spill en lett Kodeknekker",
+        "hva har jeg gjettet",
+        "jeg gir opp",
+        "slutt \u00e5 spille"
+      ]
+    },
+    "nl-nl": {
+      "name": "Codekraker",
+      "description": "Kraak een geheime kleurcode met je stem: zeg vier kleuren, en Emkay vertelt hoeveel er op de goede plek staan en hoeveel er een goede kleur op de verkeerde plek zijn. Of laat Emkay jouw code kraken. Makkelijke en moeilijke spellen, met het bord op het scherm. Zeg \"speel Codekraker\".",
+      "examples": [
+        "speel Codekraker",
+        "rood, blauw, groen, geel",
+        "speel Codekraker, jij raadt",
+        "twee en een",
+        "speel een makkelijke Codekraker",
+        "wat heb ik geraden",
+        "ik geef op",
+        "stop met spelen"
+      ]
+    },
+    "pt-br": {
+      "name": "Quebra-c\u00f3digo",
+      "description": "Quebre um c\u00f3digo secreto de cores com a voz: diga quatro cores, e a Emkay diz quantas est\u00e3o no lugar certo e quantas s\u00e3o uma cor certa no lugar errado. Ou deixe a Emkay quebrar o seu c\u00f3digo. Jogos f\u00e1ceis e dif\u00edceis, com o tabuleiro na tela. Diga \"jogar Quebra-c\u00f3digo\".",
+      "examples": [
+        "jogar Quebra-c\u00f3digo",
+        "vermelho, azul, verde, amarelo",
+        "jogar Quebra-c\u00f3digo, voc\u00ea adivinha",
+        "dois e um",
+        "jogar um Quebra-c\u00f3digo f\u00e1cil",
+        "o que eu tentei",
+        "eu desisto",
+        "parar de jogar"
+      ]
+    },
+    "pt-pt": {
+      "name": "Quebra-c\u00f3digo",
+      "description": "Quebra um c\u00f3digo secreto de cores com a voz: diz quatro cores, e a Emkay diz quantas est\u00e3o no s\u00edtio certo e quantas s\u00e3o uma cor certa no s\u00edtio errado. Ou deixa a Emkay quebrar o teu c\u00f3digo. Jogos f\u00e1ceis e dif\u00edceis, com o tabuleiro no ecr\u00e3. Diz \"jogar Quebra-c\u00f3digo\".",
+      "examples": [
+        "jogar Quebra-c\u00f3digo",
+        "vermelho, azul, verde, amarelo",
+        "jogar Quebra-c\u00f3digo, tu adivinhas",
+        "dois e um",
+        "jogar um Quebra-c\u00f3digo f\u00e1cil",
+        "o que \u00e9 que eu tentei",
+        "desisto",
+        "parar de jogar"
+      ]
+    },
+    "sv-se": {
+      "name": "Kodkn\u00e4ckare",
+      "description": "Kn\u00e4ck en hemlig f\u00e4rgkod med r\u00f6sten: s\u00e4g fyra f\u00e4rger, s\u00e5 ber\u00e4ttar Emkay hur m\u00e5nga som \u00e4r p\u00e5 r\u00e4tt plats och hur m\u00e5nga som \u00e4r en r\u00e4tt f\u00e4rg p\u00e5 fel plats. Eller l\u00e5t Emkay kn\u00e4cka din kod. L\u00e4tta och sv\u00e5ra spel, med br\u00e4det p\u00e5 sk\u00e4rmen. S\u00e4g \"spela Kodkn\u00e4ckare\".",
+      "examples": [
+        "spela Kodkn\u00e4ckare",
+        "r\u00f6d, bl\u00e5, gr\u00f6n, gul",
+        "spela Kodkn\u00e4ckare, du gissar",
+        "tv\u00e5 och en",
+        "spela en l\u00e4tt Kodkn\u00e4ckare",
+        "vad har jag gissat",
+        "jag ger upp",
+        "sluta spela"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-06T14:13:19Z",
+  "last_updated": "2026-12-06T14:42:14.110676Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a2",
+  "compat": {
+    "badge_id": "ovos-skill-code-breaker.emkay-voice",
+    "channels": {}
+  }
+}

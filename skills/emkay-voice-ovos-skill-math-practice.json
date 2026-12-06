@@ -28,7 +28,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-math-practice",
   "package_name": "ovos-skill-math-practice",
-  "pypi_version": "0.1.1",
+  "pypi_version": "0.1.2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -237,33 +237,27 @@
   "last_updated": "2026-12-05T23:14:34.441630Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.1",
+  "pypi_latest": "0.1.2",
   "compat": {
-    "badge_id": "ovos-skill-math-practice.andlo",
+    "badge_id": "ovos-skill-math-practice.emkay-voice",
     "channels": {
       "stable": {
-        "label": "\u2713 loads \u00b7 24/33 golden",
-        "state": "warn",
-        "level": 2,
-        "stop": "stops",
-        "version_tested": "0.0.9",
-        "tested_at": "2026-12-04T04:20:19+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 24,
-          "counted": 33
-        }
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-06T11:55:34+00:00",
+        "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads \u00b7 24/33 golden",
+        "label": "\u2713 loads \u00b7 0/33 golden",
         "state": "warn",
         "level": 2,
-        "stop": "stops",
-        "version_tested": "0.0.9",
-        "tested_at": "2026-12-04T04:12:02+00:00",
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-06T11:30:29+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 24,
+          "hit": 0,
           "counted": 33
         }
       },
@@ -271,8 +265,8 @@
         "label": "\u2713 32/33 golden",
         "state": "warn",
         "level": 3,
-        "version_tested": "0.0.9",
-        "tested_at": "2026-12-05T11:09:50+00:00",
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-06T10:52:13+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 32,

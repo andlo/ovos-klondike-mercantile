@@ -1,0 +1,272 @@
+{
+  "id": "emkay-voice-ovos-skill-chess",
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "name": "Chess",
+  "description": "Chess against Emkay, by voice. Say a move as from and to - \"e2 to e4\" - or the piece and the square: \"knight to f3\", \"castle short\". Easy, normal or hard, white or black. Play on the screen or on your own board - move Emkay's pieces as it says. Say \"play chess\".",
+  "examples": [
+    "play chess",
+    "e2 to e4",
+    "knight to f3",
+    "castle short",
+    "what was your move",
+    "give me a hint",
+    "undo",
+    "play chess as black",
+    "show the rules"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pypi_version": "0.1.0a2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Escacs",
+      "description": "Escacs contra l'Emkay amb la veu. Digues una jugada com de i a - \"e2 a e4\" - o la pe\u00e7a i la casella: \"cavall a f3\", \"enroc curt\". F\u00e0cil, normal o dif\u00edcil, blanques o negres. Juga a la pantalla o al teu tauler - mou les peces de l'Emkay com digui. Digues \"juga a escacs\".",
+      "examples": [
+        "juga a escacs",
+        "e2 a e4",
+        "cavall a f3",
+        "enroc curt",
+        "quina ha estat la teva jugada",
+        "dona'm una pista",
+        "desf\u00e9s",
+        "juga a escacs amb negres",
+        "mostra les regles"
+      ]
+    },
+    "da-dk": {
+      "name": "Skak",
+      "description": "Skak mod Emkay med stemmen. Sig et tr\u00e6k som fra og til - \"e2 til e4\" - eller brikken og feltet: \"springer til f3\", \"rokade kort\". Let, normal eller sv\u00e6r, hvid eller sort. Spil p\u00e5 sk\u00e6rmen eller p\u00e5 dit eget br\u00e6t - flyt Emkays brikker, som den siger. Sig \"spil skak\".",
+      "examples": [
+        "spil skak",
+        "e2 til e4",
+        "springer til f3",
+        "rokade kort",
+        "hvad var dit tr\u00e6k",
+        "giv mig et tip",
+        "fortryd",
+        "spil skak som sort",
+        "vis reglerne"
+      ]
+    },
+    "de-de": {
+      "name": "Schach",
+      "description": "Schach gegen Emkay per Stimme. Sag einen Zug als von und nach - \"e2 nach e4\" - oder die Figur und das Feld: \"Springer nach f3\", \"kurze Rochade\". Leicht, normal oder schwer, Wei\u00df oder Schwarz. Spiel auf dem Bildschirm oder auf deinem eigenen Brett - zieh Emkays Figuren, wie es sagt. Sag \"spiele Schach\".",
+      "examples": [
+        "spiele Schach",
+        "e2 nach e4",
+        "Springer nach f3",
+        "kurze Rochade",
+        "was war dein Zug",
+        "gib mir einen Tipp",
+        "zur\u00fcck",
+        "spiele Schach als Schwarz",
+        "zeig die Regeln"
+      ]
+    },
+    "es-es": {
+      "name": "Ajedrez",
+      "description": "Ajedrez contra Emkay con la voz. Di una jugada como de y a - \"e2 a e4\" - o la pieza y la casilla: \"caballo a f3\", \"enroque corto\". F\u00e1cil, normal o dif\u00edcil, blancas o negras. Juega en la pantalla o en tu propio tablero - mueve las piezas de Emkay como diga. Di \"juega al ajedrez\".",
+      "examples": [
+        "juega al ajedrez",
+        "e2 a e4",
+        "caballo a f3",
+        "enroque corto",
+        "cu\u00e1l fue tu jugada",
+        "dame una pista",
+        "deshacer",
+        "juega al ajedrez con negras",
+        "ense\u00f1a las reglas"
+      ]
+    },
+    "eu-es": {
+      "name": "Xakea",
+      "description": "Xakea Emkayren aurka ahotsez. Esan mugimendu bat nondik eta nora - \"e2tik e4ra\" - edo pieza eta laukia: \"zalduna f3ra\", \"enroke laburra\". Erraza, normala edo zaila, zuriak edo beltzak. Jokatu pantailan edo zure taulan - mugitu Emkayren piezak berak esan bezala. Esan \"jokatu xakea\".",
+      "examples": [
+        "jokatu xakea",
+        "e2tik e4ra",
+        "zalduna f3ra",
+        "enroke laburra",
+        "zein izan da zure mugimendua",
+        "eman aholku bat",
+        "desegin",
+        "jokatu xakea beltzekin",
+        "erakutsi arauak"
+      ]
+    },
+    "fr-fr": {
+      "name": "\u00c9checs",
+      "description": "Les \u00e9checs contre Emkay, \u00e0 la voix. Dis un coup comme de et \u00e0 - \"e2 en e4\" - ou la pi\u00e8ce et la case : \"cavalier en f3\", \"petit roque\". Facile, normal ou difficile, blancs ou noirs. Joue \u00e0 l'\u00e9cran ou sur ton propre \u00e9chiquier - d\u00e9place les pi\u00e8ces d'Emkay comme il le dit. Dis \"joue aux \u00e9checs\".",
+      "examples": [
+        "joue aux \u00e9checs",
+        "e2 en e4",
+        "cavalier en f3",
+        "petit roque",
+        "quel \u00e9tait ton coup",
+        "donne-moi un indice",
+        "annule",
+        "joue aux \u00e9checs avec les noirs",
+        "montre les r\u00e8gles"
+      ]
+    },
+    "gl-es": {
+      "name": "Xadrez",
+      "description": "Xadrez contra Emkay coa voz. Di unha xogada como de e a - \"e2 a e4\" - ou a peza e a casa: \"cabalo a f3\", \"enroque curto\". F\u00e1cil, normal ou dif\u00edcil, brancas ou negras. Xoga na pantalla ou no teu taboleiro - move as pezas de Emkay como diga. Di \"xoga ao xadrez\".",
+      "examples": [
+        "xoga ao xadrez",
+        "e2 a e4",
+        "cabalo a f3",
+        "enroque curto",
+        "cal foi a t\u00faa xogada",
+        "d\u00e1me unha pista",
+        "desfacer",
+        "xoga ao xadrez coas negras",
+        "amosa as regras"
+      ]
+    },
+    "it-it": {
+      "name": "Scacchi",
+      "description": "Scacchi contro Emkay con la voce. Di' una mossa come da e a - \"e2 a e4\" - o il pezzo e la casa: \"cavallo in f3\", \"arrocco corto\". Facile, normale o difficile, bianco o nero. Gioca sullo schermo o sulla tua scacchiera - muovi i pezzi di Emkay come dice. Di' \"gioca a scacchi\".",
+      "examples": [
+        "gioca a scacchi",
+        "e2 a e4",
+        "cavallo in f3",
+        "arrocco corto",
+        "qual era la tua mossa",
+        "dammi un suggerimento",
+        "annulla",
+        "gioca a scacchi con il nero",
+        "mostra le regole"
+      ]
+    },
+    "nb-no": {
+      "name": "Sjakk",
+      "description": "Sjakk mot Emkay med stemmen. Si et trekk som fra og til - \"e2 til e4\" - eller brikken og feltet: \"springer til f3\", \"kort rokade\". Lett, normal eller vanskelig, hvit eller svart. Spill p\u00e5 skjermen eller p\u00e5 ditt eget brett - flytt Emkays brikker slik den sier. Si \"spill sjakk\".",
+      "examples": [
+        "spill sjakk",
+        "e2 til e4",
+        "springer til f3",
+        "kort rokade",
+        "hva var trekket ditt",
+        "gi meg et tips",
+        "angre",
+        "spill sjakk som svart",
+        "vis reglene"
+      ]
+    },
+    "nl-nl": {
+      "name": "Schaken",
+      "description": "Schaken tegen Emkay met je stem. Zeg een zet als van en naar - \"e2 naar e4\" - of het stuk en het veld: \"paard naar f3\", \"korte rokade\". Makkelijk, normaal of moeilijk, wit of zwart. Speel op het scherm of op je eigen bord - zet de stukken van Emkay zoals hij zegt. Zeg \"speel schaak\".",
+      "examples": [
+        "speel schaak",
+        "e2 naar e4",
+        "paard naar f3",
+        "korte rokade",
+        "wat was je zet",
+        "geef me een tip",
+        "terug",
+        "speel schaak als zwart",
+        "laat de regels zien"
+      ]
+    },
+    "pt-br": {
+      "name": "Xadrez",
+      "description": "Xadrez contra a Emkay com a voz. Diga uma jogada como de e para - \"e2 para e4\" - ou a pe\u00e7a e a casa: \"cavalo para f3\", \"roque pequeno\". F\u00e1cil, normal ou dif\u00edcil, brancas ou pretas. Jogue na tela ou no seu pr\u00f3prio tabuleiro - mova as pe\u00e7as da Emkay como ela disser. Diga \"jogar xadrez\".",
+      "examples": [
+        "jogar xadrez",
+        "e2 para e4",
+        "cavalo para f3",
+        "roque pequeno",
+        "qual foi sua jogada",
+        "me d\u00e1 uma dica",
+        "desfazer",
+        "jogar xadrez com as pretas",
+        "mostre as regras"
+      ]
+    },
+    "pt-pt": {
+      "name": "Xadrez",
+      "description": "Xadrez contra a Emkay com a voz. Diz uma jogada como de e para - \"e2 para e4\" - ou a pe\u00e7a e a casa: \"cavalo para f3\", \"roque pequeno\". F\u00e1cil, normal ou dif\u00edcil, brancas ou pretas. Joga no ecr\u00e3 ou no teu pr\u00f3prio tabuleiro - mexe as pe\u00e7as da Emkay como ela disser. Diz \"jogar xadrez\".",
+      "examples": [
+        "jogar xadrez",
+        "e2 para e4",
+        "cavalo para f3",
+        "roque pequeno",
+        "qual foi a tua jogada",
+        "d\u00e1-me uma dica",
+        "desfazer",
+        "jogar xadrez com as pretas",
+        "mostra as regras"
+      ]
+    },
+    "sv-se": {
+      "name": "Schack",
+      "description": "Schack mot Emkay med r\u00f6sten. S\u00e4g ett drag som fr\u00e5n och till - \"e2 till e4\" - eller pj\u00e4sen och rutan: \"springare till f3\", \"kort rockad\". L\u00e4tt, normal eller sv\u00e5r, vit eller svart. Spela p\u00e5 sk\u00e4rmen eller p\u00e5 ditt eget br\u00e4de - flytta Emkays pj\u00e4ser som den s\u00e4ger. S\u00e4g \"spela schack\".",
+      "examples": [
+        "spela schack",
+        "e2 till e4",
+        "springare till f3",
+        "kort rockad",
+        "vad var ditt drag",
+        "ge mig ett tips",
+        "\u00e5ngra",
+        "spela schack som svart",
+        "visa reglerna"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-06T14:13:42Z",
+  "last_updated": "2026-12-06T16:01:12.075274Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a2",
+  "compat": {
+    "badge_id": "ovos-skill-chess.emkay-voice",
+    "channels": {}
+  }
+}
