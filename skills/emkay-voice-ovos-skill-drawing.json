@@ -216,6 +216,35 @@
   "pypi_latest": "0.1.0a3",
   "compat": {
     "badge_id": "ovos-skill-drawing.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a3",
+        "tested_at": "2026-12-07T12:14:59+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads \u00b7 24/39 golden",
+        "state": "warn",
+        "level": 2,
+        "version_tested": "0.1.0a3",
+        "tested_at": "2026-12-07T12:11:19+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 24,
+          "counted": 39
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a3",
+        "tested_at": "2026-12-07T12:06:31+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

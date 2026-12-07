@@ -267,6 +267,32 @@
   "pypi_latest": "0.1.0a2",
   "compat": {
     "badge_id": "ovos-skill-yatzy.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-07T12:18:04+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "stop": "stops",
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-07T12:11:10+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-07T12:09:43+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }
