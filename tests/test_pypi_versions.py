@@ -48,3 +48,30 @@ def test_every_entry_is_refreshed(monkeypatch):
     assert entries[1]["pypi_latest"] == "0.3.0a10" and entries[1]["pypi_version"] == "0.2.0"
     assert entries[2] == {"package_name": "not-there", "on_pypi": True, "pypi_version": "1.0"}   # kept
 
+
+
+def test_newly_published_is_found_the_same_night(monkeypatch):
+    """An entry crawled before it was on PyPI is marked on PyPI as soon as it
+    is, and leaves tier 2 when its GitHub release is there too."""
+    monkeypatch.setattr(g.urllib.request, "urlopen", fake_urlopen)
+    asked = []
+
+    def release_of(repo):
+        asked.append(repo)
+        return "v0.1.0a17" if repo == "emkay-voice/ovos-skill-coach" else None
+
+    coach = {"package_name": "ovos-skill-coach", "on_pypi": False, "has_release": False, "tier": 2,
+             "pypi_version": None, "source": "https://github.com/emkay-voice/ovos-skill-coach"}
+    band = {"package_name": "ovos-skill-band", "on_pypi": False, "has_release": False, "tier": 2,
+            "pypi_version": None, "source": "https://github.com/someone/ovos-skill-band"}
+    gone = {"package_name": "not-there", "on_pypi": False, "has_release": False, "tier": 2,
+            "source": "https://github.com/someone/not-there"}
+    infra = {"package_name": "ovos-skill-coach", "on_pypi": False, "tier": None,
+             "source": "https://github.com/someone/infra"}
+    assert g.refresh_pypi_versions([coach, band, gone, infra], release_of=release_of) == 2
+    assert coach["on_pypi"] and coach["has_release"] and coach["tier"] == 1
+    assert coach["pypi_version"] == "0.1.0a17"
+    assert band["on_pypi"] and not band["has_release"] and band["tier"] == 2   # no release yet
+    assert not gone["on_pypi"] and gone["tier"] == 2
+    assert not infra["on_pypi"] and infra["tier"] is None                      # never touched
+    assert asked == ["emkay-voice/ovos-skill-coach", "someone/ovos-skill-band"]

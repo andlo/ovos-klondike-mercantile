@@ -749,16 +749,31 @@ def pypi_versions(package_name):
     return data["info"]["version"], newest[1] if newest else None
 
 
-def refresh_pypi_versions(entries, workers=16):
+def refresh_pypi_versions(entries, workers=16, release_of=None):
     """Every entry's PyPI versions, every run: one cheap request each (no
     GitHub API), so a new release shows the same night instead of when the
-    entry's rotation slot comes up again (could be several runs away)."""
+    entry's rotation slot comes up again (could be several runs away).
+
+    Entries not on PyPI when they were last crawled are asked too: a package
+    published since then is marked on PyPI the same night. If it was tier 2
+    only for that, it becomes tier 1 - its GitHub release is looked up then
+    (one API call, only for these few), as the publish workflow usually makes
+    one together with the upload."""
     from concurrent.futures import ThreadPoolExecutor
-    todo = [e for e in entries if e.get("package_name") and e.get("on_pypi")]
+    release_of = release_of or latest_github_release
+    todo = [e for e in entries if e.get("package_name") and e.get("tier", 0) is not None]
     with ThreadPoolExecutor(workers) as pool:
         found = list(pool.map(lambda e: pypi_versions(e["package_name"]), todo))
     changed = 0
     for entry, (version, latest) in zip(todo, found):
+        if version and not entry.get("on_pypi"):
+            entry["on_pypi"] = True
+            if not entry.get("has_release"):
+                repo = (entry.get("source") or "").removeprefix("https://github.com/")
+                entry["has_release"] = bool(repo and release_of(repo))
+            if entry.get("tier") == 2 and entry["has_release"]:
+                entry["tier"] = 1
+            print(f"  NOW ON PYPI {entry['package_name']} {version} [tier {entry.get('tier')}]")
         if version and entry.get("pypi_version") != version:
             entry["pypi_version"] = version
             changed += 1
