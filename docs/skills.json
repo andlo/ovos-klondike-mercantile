@@ -7327,6 +7327,227 @@
     }
   },
   {
+    "id": "emkay-voice-ovos-skill-drawing",
+    "skill_id": "ovos-skill-drawing.emkay-voice",
+    "name": "Draw and Guess",
+    "description": "Draw and guess - Emkay draws a line at a time and you guess what it is - and a drawing teacher that draws one part at a time while you draw along. Over 200 drawings: animals, food, things at home, vehicles, nature, buildings, famous places, things you do, people and holidays. Works without a screen too.",
+    "examples": [
+      "let's play draw and guess",
+      "guess the drawing",
+      "draw and guess with animals",
+      "teach me to draw a cat",
+      "how do I draw the Eiffel tower",
+      "what can you draw"
+    ],
+    "tags": [
+      "drawing",
+      "draw and guess",
+      "game",
+      "teacher",
+      "kids",
+      "family",
+      "emkay"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-drawing/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-drawing",
+    "package_name": "ovos-skill-drawing",
+    "pypi_version": "0.1.0a3",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Dibuixa i endevina",
+        "description": "Dibuixa i endevina \u2013 l'Emkay dibuixa l\u00ednia a l\u00ednia i tu endevines qu\u00e8 \u00e9s \u2013 i un professor de dibuix que dibuixa part per part mentre tu dibuixes amb ell. M\u00e9s de 200 dibuixos. Funciona tamb\u00e9 sense pantalla.",
+        "examples": [
+          "juguem a dibuixa i endevina",
+          "endevina el dibuix",
+          "dibuixa i endevina amb animals",
+          "ensenya'm a dibuixar un gat",
+          "qu\u00e8 saps dibuixar"
+        ]
+      },
+      "da-dk": {
+        "name": "Tegn og g\u00e6t",
+        "description": "Tegn og g\u00e6t - Emkay tegner en streg ad gangen, og du g\u00e6tter, hvad det er - og en tegnel\u00e6rer, der tegner en del ad gangen, mens du tegner med. Over 200 tegninger: dyr, mad, ting i hjemmet, k\u00f8ret\u00f8jer, natur, bygninger, kendte steder, ting man g\u00f8r, personer og h\u00f8jtider. Virker ogs\u00e5 uden sk\u00e6rm.",
+        "examples": [
+          "lad os spille tegn og g\u00e6t",
+          "g\u00e6t tegningen",
+          "tegn og g\u00e6t med dyr",
+          "l\u00e6r mig at tegne en kat",
+          "hvordan tegner man eiffelt\u00e5rnet",
+          "hvad kan du tegne"
+        ]
+      },
+      "de-de": {
+        "name": "Zeichnen und Raten",
+        "description": "Zeichnen und Raten \u2013 Emkay zeichnet Strich f\u00fcr Strich, und du r\u00e4tst, was es ist \u2013 und ein Zeichenlehrer, der Teil f\u00fcr Teil zeichnet, w\u00e4hrend du mitzeichnest. \u00dcber 200 Zeichnungen. Funktioniert auch ohne Bildschirm.",
+        "examples": [
+          "lass uns zeichnen und raten spielen",
+          "errate die zeichnung",
+          "zeichnen und raten mit tiere",
+          "bring mir bei einen katze zu zeichnen",
+          "was kannst du zeichnen"
+        ]
+      },
+      "es-es": {
+        "name": "Dibuja y adivina",
+        "description": "Dibuja y adivina \u2013 Emkay dibuja l\u00ednea a l\u00ednea y t\u00fa adivinas qu\u00e9 es \u2013 y un profesor de dibujo que dibuja parte por parte mientras t\u00fa dibujas con \u00e9l. M\u00e1s de 200 dibujos. Funciona tambi\u00e9n sin pantalla.",
+        "examples": [
+          "juguemos a dibuja y adivina",
+          "adivina el dibujo",
+          "dibuja y adivina con animales",
+          "ens\u00e9\u00f1ame a dibujar un gato",
+          "qu\u00e9 sabes dibujar"
+        ]
+      },
+      "eu-es": {
+        "name": "Marraztu eta asmatu",
+        "description": "Marraztu eta asmatu \u2013 Emkayk marraz marra marrazten du eta zuk asmatzen duzu zer den \u2013 eta marrazketa irakasle bat, zatiz zati marrazten duena zuk berarekin marrazten duzun bitartean. 200 marrazki baino gehiago. Pantailarik gabe ere badabil.",
+        "examples": [
+          "jolas dezagun marraztu eta asmatu",
+          "asmatu marrazkia",
+          "marraztu eta asmatu animaliak",
+          "irakatsi katu marrazten",
+          "zer marraztu dezakezu"
+        ]
+      },
+      "fr-fr": {
+        "name": "Dessine et devine",
+        "description": "Dessine et devine \u2013 Emkay dessine trait par trait et tu devines ce que c'est \u2013 et un professeur de dessin qui dessine une partie \u00e0 la fois pendant que tu dessines avec lui. Plus de 200 dessins. Fonctionne aussi sans \u00e9cran.",
+        "examples": [
+          "jouons \u00e0 dessine et devine",
+          "devine le dessin",
+          "dessine et devine avec animaux",
+          "apprends moi \u00e0 dessiner un chat",
+          "qu'est ce que tu sais dessiner"
+        ]
+      },
+      "gl-es": {
+        "name": "Debuxa e adivi\u00f1a",
+        "description": "Debuxa e adivi\u00f1a \u2013 Emkay debuxa li\u00f1a a li\u00f1a e ti adivi\u00f1as que \u00e9 \u2013 e un profesor de debuxo que debuxa parte por parte mentres ti debuxas con el. M\u00e1is de 200 debuxos. Funciona tam\u00e9n sen pantalla.",
+        "examples": [
+          "xoguemos a debuxa e adivi\u00f1a",
+          "adivi\u00f1a o debuxo",
+          "debuxa e adivi\u00f1a con animais",
+          "ens\u00edname a debuxar un gato",
+          "que sabes debuxar"
+        ]
+      },
+      "it-it": {
+        "name": "Disegna e indovina",
+        "description": "Disegna e indovina \u2013 Emkay disegna una linea alla volta e tu indovini cos'\u00e8 \u2013 e un insegnante di disegno che disegna una parte alla volta mentre tu disegni con lui. Oltre 200 disegni. Funziona anche senza schermo.",
+        "examples": [
+          "giochiamo a disegna e indovina",
+          "indovina il disegno",
+          "disegna e indovina con animali",
+          "insegnami a disegnare un gatto",
+          "cosa sai disegnare"
+        ]
+      },
+      "nb-no": {
+        "name": "Tegn og gjett",
+        "description": "Tegn og gjett \u2013 Emkay tegner \u00e9n strek om gangen, og du gjetter hva det er \u2013 og en tegnel\u00e6rer som tegner \u00e9n del om gangen mens du tegner med. Over 200 tegninger. Virker ogs\u00e5 uten skjerm.",
+        "examples": [
+          "la oss spille tegn og gjett",
+          "gjett tegningen",
+          "tegn og gjett med dyr",
+          "l\u00e6r meg \u00e5 tegne en katt",
+          "hva kan du tegne"
+        ]
+      },
+      "nl-nl": {
+        "name": "Tekenen en raden",
+        "description": "Tekenen en raden \u2013 Emkay tekent lijn voor lijn en jij raadt wat het is \u2013 en een tekenleraar die deel voor deel tekent terwijl jij meetekent. Meer dan 200 tekeningen. Werkt ook zonder scherm.",
+        "examples": [
+          "laten we tekenen en raden spelen",
+          "raad de tekening",
+          "tekenen en raden met dieren",
+          "leer me een kat tekenen",
+          "wat kun je tekenen"
+        ]
+      },
+      "pt-br": {
+        "name": "Desenha e adivinha",
+        "description": "Desenha e adivinha \u2013 o Emkay desenha uma linha de cada vez e voc\u00ea adivinha o que \u00e9 \u2013 e um professor de desenho que desenha uma parte de cada vez enquanto voc\u00ea desenha junto. Mais de 200 desenhos. Funciona tamb\u00e9m sem tela.",
+        "examples": [
+          "vamos jogar desenha e adivinha",
+          "adivinha o desenho",
+          "desenha e adivinha com animais",
+          "me ensina a desenhar um gato",
+          "o que voc\u00ea sabe desenhar"
+        ]
+      },
+      "pt-pt": {
+        "name": "Desenha e adivinha",
+        "description": "Desenha e adivinha \u2013 o Emkay desenha uma linha de cada vez e tu adivinhas o que \u00e9 \u2013 e um professor de desenho que desenha uma parte de cada vez enquanto desenhas com ele. Mais de 200 desenhos. Funciona tamb\u00e9m sem ecr\u00e3.",
+        "examples": [
+          "vamos jogar desenha e adivinha",
+          "adivinha o desenho",
+          "desenha e adivinha com animais",
+          "me ensina a desenhar um gato",
+          "o que voc\u00ea sabe desenhar"
+        ]
+      },
+      "sv-se": {
+        "name": "Rita och gissa",
+        "description": "Rita och gissa \u2013 Emkay ritar ett streck i taget och du gissar vad det \u00e4r \u2013 och en ritl\u00e4rare som ritar en del i taget medan du ritar med. \u00d6ver 200 teckningar. Fungerar \u00e4ven utan sk\u00e4rm.",
+        "examples": [
+          "l\u00e5t oss spela rita och gissa",
+          "gissa teckningen",
+          "rita och gissa med djur",
+          "l\u00e4r mig att rita en katt",
+          "vad kan du rita"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T18:18:57Z",
+    "last_updated": "2026-12-06T19:48:22.121864Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a3",
+    "compat": {
+      "badge_id": "ovos-skill-drawing.emkay-voice",
+      "channels": {}
+    }
+  },
+  {
     "id": "emkay-voice-emkay",
     "skill_id": null,
     "name": "emkay",
@@ -19782,118 +20003,6 @@
     "pypi_latest": "3.1.3a2"
   },
   {
-    "id": "andlo-ovos-skill-network-scanner",
-    "skill_id": "ovos-skill-network-scanner.andlo",
-    "name": "Network Scanner",
-    "description": "Discovers devices on your own local network via mDNS/Bonjour plus a ping+ARP+MAC-vendor sweep. Fully offline, no root required.",
-    "examples": [
-      "scan the network",
-      "can you see my Sony TV",
-      "is my printer on the network"
-    ],
-    "tags": [
-      "network",
-      "scanner",
-      "mdns",
-      "discovery",
-      "lan",
-      "utility"
-    ],
-    "category": "Utility",
-    "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-network-scanner/main/icon.png",
-    "icon_source": "skill.json",
-    "icon_color": null,
-    "source": "https://github.com/andlo/ovos-skill-network-scanner",
-    "package_name": "ovos-skill-network-scanner",
-    "pypi_version": "0.0.2",
-    "license": "GPL-3.0",
-    "archived": false,
-    "author": "andlo",
-    "tier": 1,
-    "component_type": "Skill",
-    "type_group": "Skill",
-    "stars": 1,
-    "forks": 0,
-    "open_issues": 2,
-    "on_pypi": true,
-    "has_release": true,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "lan",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install ovos-skill-network-scanner"
-      }
-    ],
-    "languages": [
-      "da-dk",
-      "en-us"
-    ],
-    "locale_content": {
-      "da-dk": {
-        "name": "Netv\u00e6rksscanner",
-        "description": "Finder enheder p\u00e5 dit eget lokale netv\u00e6rk via mDNS/Bonjour samt et ping+ARP+MAC-vendor-sweep. Fuldst\u00e6ndig offline, ingen root n\u00f8dvendig.",
-        "examples": [
-          "scan netv\u00e6rket",
-          "kan du se min Sony TV",
-          "er min printer p\u00e5 netv\u00e6rket"
-        ]
-      }
-    },
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-08-16T18:56:47Z",
-    "last_updated": "2026-10-01T10:10:48.508492Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.0.2",
-    "compat": {
-      "badge_id": "ovos-skill-network-scanner.andlo",
-      "channels": {
-        "stable": {
-          "label": "\u2713 loads \u00b7 4/6 golden",
-          "state": "warn",
-          "level": 2,
-          "version_tested": "0.0.2",
-          "tested_at": "2026-10-04T11:06:03+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 4,
-            "counted": 6
-          }
-        },
-        "testing": {
-          "label": "\u2713 loads \u00b7 4/6 golden",
-          "state": "warn",
-          "level": 2,
-          "version_tested": "0.0.2",
-          "tested_at": "2026-10-04T10:44:20+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 4,
-            "counted": 6
-          }
-        },
-        "alpha": {
-          "label": "\u2713 6/6 golden",
-          "state": "pass",
-          "level": 3,
-          "version_tested": "0.0.2",
-          "tested_at": "2026-12-06T10:50:51+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 6,
-            "counted": 6
-          }
-        }
-      }
-    }
-  },
-  {
     "id": "OpenVoiceOS-ovos-skill-news",
     "skill_id": "ovos-skill-news.openvoiceos",
     "name": "News Streams",
@@ -20571,6 +20680,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -21709,7 +21820,7 @@
     "last_updated": "2026-03-11T17:10:05.188945Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "2.3.1a3"
+    "pypi_latest": "2.3.2a2"
   },
   {
     "id": "emkay-voice-ovos-audio-plugin-browser",
@@ -22445,7 +22556,7 @@
     "last_updated": "2026-03-02T20:48:46.413197Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "2.11.34a1"
+    "pypi_latest": "2.11.39a1"
   },
   {
     "id": "OpenVoiceOS-ovos-busmon",
@@ -23343,7 +23454,7 @@
         }
       }
     },
-    "pypi_latest": "3.7.16a1"
+    "pypi_latest": "3.7.18a1"
   },
   {
     "id": "OpenVoiceOS-ovos-coreferee-plugin",
@@ -23448,7 +23559,7 @@
     "last_updated": "2026-07-21T12:30:09.910817Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "4.0.0a1"
+    "pypi_latest": "5.0.0a1"
   },
   {
     "id": "OpenVoiceOS-ovos-ddg-plugin",
@@ -23773,7 +23884,7 @@
     "last_updated": "2025-11-05T00:57:01.408074Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "3.7.16a1"
+    "pypi_latest": "3.7.18a1"
   },
   {
     "id": "BurakTaskk-ovos-docker-3",
@@ -23829,7 +23940,7 @@
     "last_updated": "2025-11-05T00:57:01.408074Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "3.7.16a1"
+    "pypi_latest": "3.7.18a1"
   },
   {
     "id": "OpenVoiceOS-ovos-docker-stt",
@@ -25260,6 +25371,106 @@
     "pypi_latest": "0.1.0"
   },
   {
+    "id": "emkay-voice-ovos-home-plugin-homey",
+    "skill_id": null,
+    "name": "ovos-home-plugin-homey",
+    "description": "Homey Pro as a brand of the one home for OpenVoiceOS (ovos-PHAL-plugin-home) \u2013 its devices and zones over the local Web API, all in the house. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "homey",
+      "homey-pro",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "smart-home"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-homey/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#00B8E0",
+    "source": "https://github.com/emkay-voice/ovos-home-plugin-homey",
+    "package_name": "ovos-home-plugin-homey",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Home Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T19:16:51Z",
+    "last_updated": "2026-12-06T19:31:34.537741Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
+    "id": "emkay-voice-ovos-home-plugin-hubitat",
+    "skill_id": null,
+    "name": "ovos-home-plugin-hubitat",
+    "description": "Hubitat Elevation as a brand of the one home for OpenVoiceOS (ovos-PHAL-plugin-home) \u2013 what you give Maker API, with its rooms, all in the house. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "hubitat",
+      "hubitat-elevation",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "smart-home"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-hubitat/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#80B830",
+    "source": "https://github.com/emkay-voice/ovos-home-plugin-hubitat",
+    "package_name": "ovos-home-plugin-hubitat",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Home Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T19:14:12Z",
+    "last_updated": "2026-12-06T19:31:34.437281Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
     "id": "emkay-voice-ovos-home-plugin-hue",
     "skill_id": null,
     "name": "ovos-home-plugin-hue",
@@ -25309,6 +25520,106 @@
     "pypi_latest": "0.1.0"
   },
   {
+    "id": "emkay-voice-ovos-home-plugin-ihc",
+    "skill_id": null,
+    "name": "ovos-home-plugin-ihc",
+    "description": "LK IHC as a brand of the one home for OpenVoiceOS (ovos-PHAL-plugin-home) \u2013 the project's lights, outlets, sensors and rooms, all in the house. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "danish",
+      "emkay",
+      "ihc",
+      "lk-ihc",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "smart-home"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-ihc/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#003070",
+    "source": "https://github.com/emkay-voice/ovos-home-plugin-ihc",
+    "package_name": "ovos-home-plugin-ihc",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Home Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T19:18:43Z",
+    "last_updated": "2026-12-06T19:42:12.152579Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
+    "id": "emkay-voice-ovos-home-plugin-openhab",
+    "skill_id": null,
+    "name": "ovos-home-plugin-openhab",
+    "description": "openHAB as a brand of the one home for OpenVoiceOS (ovos-PHAL-plugin-home) \u2013 its semantic model, all in the house. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "openhab",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "smart-home"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-openhab/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#E64A19",
+    "source": "https://github.com/emkay-voice/ovos-home-plugin-openhab",
+    "package_name": "ovos-home-plugin-openhab",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Home Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": "lan",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T18:58:57Z",
+    "last_updated": "2026-12-06T19:31:32.595511Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
+  },
+  {
     "id": "emkay-voice-ovos-home-plugin-shelly",
     "skill_id": null,
     "name": "ovos-home-plugin-shelly",
@@ -25356,6 +25667,57 @@
     "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0"
+  },
+  {
+    "id": "emkay-voice-ovos-home-plugin-zigbee2mqtt",
+    "skill_id": null,
+    "name": "ovos-home-plugin-zigbee2mqtt",
+    "description": "Zigbee2MQTT as a brand of the one home for OpenVoiceOS (ovos-PHAL-plugin-home) \u2013 Zigbee without the vendors' bridges, all in the house. Made for Emkay.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "mqtt",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "smart-home",
+      "zigbee",
+      "zigbee2mqtt"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-zigbee2mqtt/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#FFC135",
+    "source": "https://github.com/emkay-voice/ovos-home-plugin-zigbee2mqtt",
+    "package_name": "ovos-home-plugin-zigbee2mqtt",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Home Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T19:11:25Z",
+    "last_updated": "2026-12-06T19:35:01.614268Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1"
   },
   {
     "id": "OpenVoiceOS-ovos-i2c-detection",
@@ -26635,7 +26997,7 @@
     "last_updated": "2025-11-05T01:07:37.933719Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.0.0a3"
+    "pypi_latest": "1.0.1a1"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-cli",
@@ -26650,7 +27012,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-cli",
     "package_name": "ovos-media-plugin-cli",
-    "pypi_version": "1.0.1a2",
+    "pypi_version": "1.0.2a1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -26684,7 +27046,7 @@
     "last_updated": "2026-11-27T03:29:21.764094Z",
     "is_new_repo": false,
     "is_recently_updated": true,
-    "pypi_latest": "1.0.1a2"
+    "pypi_latest": "1.0.2a1"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-ffplay",
@@ -27703,6 +28065,57 @@
     "pypi_latest": "0.2.5a1"
   },
   {
+    "id": "OpenVoiceOS-ovos-messagebus-chat-plugin",
+    "skill_id": null,
+    "name": "ovos-messagebus-chat-plugin",
+    "description": "OVOS ChatEngine plugin (opm.agents.chat) that proxies turns through the OVOS messagebus",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/OpenVoiceOS/ovos-messagebus-chat-plugin",
+    "package_name": "ovos-messagebus-chat-plugin",
+    "pypi_version": "0.1.3a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "OpenVoiceOS",
+    "tier": 1,
+    "component_type": "Chat Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 2,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Installation",
+        "content": "pip install ovos-messagebus-chat-plugin"
+      },
+      {
+        "heading": "Configuration",
+        "content": "| Key            | Type | Default                     | Notes                                                                    |\n|----------------|------|-----------------------------|--------------------------------------------------------------------------|\n| `autoconnect`  | bool | `False`                     | Open an internal `MessageBusClient` on init.                              |\n| `host`         | str  | `127.0.0.1`                 | OVOS messagebus host (only used with `autoconnect`).                      |\n| `port`         | int  | `8181`                      | OVOS messagebus port (only used with `autoconnect`).                      |\n| `timeout`      | int  | `30`                        | Per-utterance wait, refreshed on every `speak` to allow multi-speak.       |\n| `source\u2026"
+      }
+    ],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-05-18T16:19:42Z",
+    "last_updated": "2026-08-31T12:35:13.223217Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.3a1"
+  },
+  {
     "id": "OpenVoiceOS-ovos-microphone-plugin-alsa",
     "skill_id": null,
     "name": "ovos-microphone-plugin-alsa",
@@ -27936,6 +28349,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -28085,7 +28500,7 @@
     "last_updated": "2026-08-13T16:19:32.364255Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "7.0.0a1"
+    "pypi_latest": "11.0.0a1"
   },
   {
     "id": "OpenVoiceOS-ovos-ocp-audio-plugin",
@@ -30288,7 +30703,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-home",
     "package_name": "ovos-PHAL-plugin-home",
-    "pypi_version": "0.1.1",
+    "pypi_version": "0.2.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -30333,7 +30748,7 @@
     "last_updated": "2026-12-05T11:12:06.709251Z",
     "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.1"
+    "pypi_latest": "0.2.2"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-homeassistant",
@@ -31140,6 +31555,74 @@
     "pypi_latest": "1.3.7a2"
   },
   {
+    "id": "emkay-voice-ovos-PHAL-plugin-network-scanner",
+    "skill_id": null,
+    "name": "ovos-PHAL-plugin-network-scanner",
+    "description": "OpenVoiceOS PHAL plugin: what is on the local network, who is home and whether the internet works \u2013 no setup, nothing sent out. Made for Emkay, works on any OpenVoiceOS",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "internet",
+      "mdns",
+      "network",
+      "openvoiceos",
+      "ovos",
+      "ovos-phal-plugin",
+      "ovos-plugin",
+      "presence",
+      "who-is-home"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-PHAL-plugin-network-scanner/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#2F6F4F",
+    "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-network-scanner",
+    "package_name": "ovos-PHAL-plugin-network-scanner",
+    "pypi_version": "0.1.0",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "PHAL Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": "lan",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-06T20:05:13Z",
+    "last_updated": "2026-12-06T20:08:10.906459Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0"
+  },
+  {
     "id": "LibreVoiceAssistant-ovos-PHAL-plugin-notification-widgets",
     "skill_id": null,
     "name": "ovos-PHAL-plugin-notification-widgets",
@@ -31256,7 +31739,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-peers",
     "package_name": "ovos-PHAL-plugin-peers",
-    "pypi_version": "0.1.2",
+    "pypi_version": "0.1.3",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -31307,7 +31790,7 @@
     "last_updated": "2026-12-05T23:12:00.640647Z",
     "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.2"
+    "pypi_latest": "0.1.3"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-pulseaudio",
@@ -32058,7 +32541,7 @@
     "last_updated": "2026-01-28T22:36:22.628403Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "3.2.2a1"
+    "pypi_latest": "3.2.2a2"
   },
   {
     "id": "putnik-ovos-plugin-silero",
@@ -32090,6 +32573,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -32291,6 +32776,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Installation",
@@ -36283,7 +36770,7 @@
     "last_updated": "2025-05-15T17:00:06.872548Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.6.0a2",
+    "pypi_latest": "0.6.1a1",
     "compat": {
       "badge_id": "ovos-skill-hello-world.openvoiceos",
       "channels": {
@@ -37606,6 +38093,8 @@
     "connectivity": null,
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Installation",
@@ -38297,6 +38786,231 @@
     "is_recently_updated": false
   },
   {
+    "id": "emkay-voice-ovos-skill-network-scanner",
+    "skill_id": null,
+    "name": "ovos-skill-network-scanner",
+    "description": "What is on your network, who is home and whether the internet works \u2013 by voice. Made for Emkay, works on any OpenVoiceOS",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "internet",
+      "network",
+      "openvoiceos",
+      "ovos",
+      "ovos-skill",
+      "presence",
+      "who-is-home"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-network-scanner/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#2F6F4F",
+    "source": "https://github.com/emkay-voice/ovos-skill-network-scanner",
+    "package_name": "ovos-skill-network-scanner",
+    "pypi_version": "0.1.0",
+    "license": "NOASSERTION",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [
+      {
+        "name": "say_arrivals",
+        "type": "checkbox",
+        "label": "Say when someone comes home or leaves"
+      },
+      {
+        "name": "say_internet",
+        "type": "checkbox",
+        "label": "Say when the internet goes and comes back"
+      }
+    ],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Esc\u00e0ner de xarxa",
+        "description": "Qu\u00e8 hi ha a la teva xarxa, qui \u00e9s a casa i si funciona internet. Tot es queda a la teva pr\u00f2pia xarxa.",
+        "examples": [
+          "Escaneja la xarxa",
+          "La impressora \u00e9s a la xarxa?",
+          "Qui hi ha a casa?",
+          "\u00c9s la mare a casa?",
+          "Ha caigut internet?"
+        ]
+      },
+      "da-dk": {
+        "name": "Netv\u00e6rksscanner",
+        "description": "Hvad der er p\u00e5 dit netv\u00e6rk, hvem der er hjemme, og om internettet virker. Alt bliver p\u00e5 dit eget netv\u00e6rk.",
+        "examples": [
+          "Scan netv\u00e6rket",
+          "Er printeren p\u00e5 netv\u00e6rket?",
+          "Hvem er hjemme?",
+          "Er mor hjemme?",
+          "Er internettet nede?"
+        ]
+      },
+      "de-de": {
+        "name": "Netzwerkscanner",
+        "description": "Was in deinem Netzwerk ist, wer zu Hause ist und ob das Internet funktioniert. Alles bleibt in deinem eigenen Netzwerk.",
+        "examples": [
+          "Scanne das Netzwerk",
+          "Ist der Drucker im Netzwerk?",
+          "Wer ist zu Hause?",
+          "Ist Mama zu Hause?",
+          "Ist das Internet weg?"
+        ]
+      },
+      "es-es": {
+        "name": "Esc\u00e1ner de red",
+        "description": "Qu\u00e9 hay en tu red, qui\u00e9n est\u00e1 en casa y si funciona internet. Todo se queda en tu propia red.",
+        "examples": [
+          "Escanea la red",
+          "\u00bfEst\u00e1 la impresora en la red?",
+          "\u00bfQui\u00e9n est\u00e1 en casa?",
+          "\u00bfEst\u00e1 mam\u00e1 en casa?",
+          "\u00bfSe ha ca\u00eddo internet?"
+        ]
+      },
+      "eu-es": {
+        "name": "Sare-eskanerra",
+        "description": "Zer dagoen zure sarean, nor dagoen etxean eta internetek funtzionatzen duen. Dena zure sarean geratzen da.",
+        "examples": [
+          "Eskaneatu sarea",
+          "Inprimagailua sarean dago?",
+          "Nor dago etxean?",
+          "Ama etxean dago?",
+          "Internet erori da?"
+        ]
+      },
+      "fr-fr": {
+        "name": "Scanner r\u00e9seau",
+        "description": "Ce qu'il y a sur ton r\u00e9seau, qui est \u00e0 la maison et si internet fonctionne. Tout reste sur ton propre r\u00e9seau.",
+        "examples": [
+          "Scanne le r\u00e9seau",
+          "Est-ce que mon imprimante est sur le r\u00e9seau ?",
+          "Qui est \u00e0 la maison ?",
+          "Est-ce que maman est \u00e0 la maison ?",
+          "Est-ce qu'internet est coup\u00e9 ?"
+        ]
+      },
+      "gl-es": {
+        "name": "Esc\u00e1ner de rede",
+        "description": "Que hai na t\u00faa rede, quen est\u00e1 na casa e se funciona internet. Todo queda na t\u00faa propia rede.",
+        "examples": [
+          "Escanea a rede",
+          "Est\u00e1 a impresora na rede?",
+          "Quen est\u00e1 na casa?",
+          "Est\u00e1 mam\u00e1 na casa?",
+          "Caeu internet?"
+        ]
+      },
+      "it-it": {
+        "name": "Scanner di rete",
+        "description": "Cosa c'\u00e8 sulla tua rete, chi \u00e8 a casa e se internet funziona. Tutto resta sulla tua rete.",
+        "examples": [
+          "Scansiona la rete",
+          "La stampante \u00e8 sulla rete?",
+          "Chi \u00e8 a casa?",
+          "Mamma \u00e8 a casa?",
+          "Internet \u00e8 gi\u00f9?"
+        ]
+      },
+      "nb-no": {
+        "name": "Nettverksskanner",
+        "description": "Hva som er p\u00e5 nettverket ditt, hvem som er hjemme, og om internett virker. Alt blir p\u00e5 ditt eget nettverk.",
+        "examples": [
+          "Skann nettverket",
+          "Er skriveren p\u00e5 nettverket?",
+          "Hvem er hjemme?",
+          "Er mamma hjemme?",
+          "Er internett nede?"
+        ]
+      },
+      "nl-nl": {
+        "name": "Netwerkscanner",
+        "description": "Wat er op je netwerk staat, wie er thuis is en of het internet werkt. Alles blijft op je eigen netwerk.",
+        "examples": [
+          "Scan het netwerk",
+          "Is de printer op het netwerk?",
+          "Wie is er thuis?",
+          "Is mama thuis?",
+          "Ligt het internet eruit?"
+        ]
+      },
+      "pt-br": {
+        "name": "Scanner de rede",
+        "description": "O que tem na sua rede, quem est\u00e1 em casa e se a internet funciona. Tudo fica na sua pr\u00f3pria rede.",
+        "examples": [
+          "Escaneie a rede",
+          "A impressora est\u00e1 na rede?",
+          "Quem est\u00e1 em casa?",
+          "A m\u00e3e est\u00e1 em casa?",
+          "A internet caiu?"
+        ]
+      },
+      "pt-pt": {
+        "name": "Analisador de rede",
+        "description": "O que est\u00e1 na tua rede, quem est\u00e1 em casa e se a internet funciona. Tudo fica na tua pr\u00f3pria rede.",
+        "examples": [
+          "Analisa a rede",
+          "A impressora est\u00e1 na rede?",
+          "Quem est\u00e1 em casa?",
+          "A m\u00e3e est\u00e1 em casa?",
+          "A internet foi abaixo?"
+        ]
+      },
+      "sv-se": {
+        "name": "N\u00e4tverksskanner",
+        "description": "Vad som finns p\u00e5 ditt n\u00e4tverk, vem som \u00e4r hemma och om internet fungerar. Allt stannar p\u00e5 ditt eget n\u00e4tverk.",
+        "examples": [
+          "Skanna n\u00e4tverket",
+          "\u00c4r skrivaren p\u00e5 n\u00e4tverket?",
+          "Vem \u00e4r hemma?",
+          "\u00c4r mamma hemma?",
+          "\u00c4r internet nere?"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-08-16T18:56:47Z",
+    "last_updated": "2026-12-06T20:08:30.379172Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0",
+    "compat": {
+      "badge_id": "emkay-voice-ovos-skill-network-scanner",
+      "channels": {}
+    }
+  },
+  {
     "id": "emkay-voice-ovos-skill-nice-to-meet-you-example",
     "skill_id": null,
     "name": "ovos-skill-nice-to-meet-you-example",
@@ -38659,6 +39373,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [
       "en-us"
@@ -38795,82 +39511,6 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-02-03T02:21:32Z",
     "last_updated": "2026-03-17T04:01:27Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
-    "id": "Dante1975X-ovos-skill-openhab1",
-    "skill_id": "ovos-skill-openhab.mikejgray=ovos_skill_openhab:openHABSkill",
-    "name": "ovos-skill-openhab",
-    "description": "This skill adds [openHAB](http://www.openhab.org/) support to [OVOS](https://openvoiceos.org). The skill takes advantage of the openHAB REST API, so it works both with the v1.x and v2.x of openHAB. In order to make openHAB Items accessible to OVOS/Neon, they need to be [tagged](https://www.openhab.org/addons/integrations/homekit/). Device names recognized by OVOS/Neon are matched against openHAB Item Labels. The above examples would all work with the following set of openHAB Item definitons: ```java Color DiningroomLight \"Diningroom Light\" <light> (gKitchen) [ \"Lighting\" ] {channel=\"hue:0200:1:bloom1:color\"} Color KitchenLight \"Kitchen Light\" <light> (gKitchen) [ \"Lighting\" ] {channel=\"hue:0200:1:bloom1:color\"} Switch GoodNight \"Good Night\"\t[ \"Switchable\" ] Number MqttID1Temperature \"Bedroom Temperature\" <temperature> [ \"CurrentTemperature\" ] {mqtt=\"<[mosquitto:mysensors/SI/1/1/1/0/0:state:default]\"} Number MqttID1Humidity \"Bedroom Humidity\" [ \"CurrentHumidity\" ] {mqtt=\"<[mosquitto:mysensors/SI/1/0/1/0/1:state:default]\"} Group gThermostat \"Main Thermostat\" [ \"gMainThermostat\" ] Number MainThermostatCurrentTemp \"Main Thermostat Current Temperature\" (gMainThermostat) [ \"CurrentTemperature\" ] Number MainThermostatTargetTemperature \"Main Thermostat Target Temperature\" (gMainThermostat) [ \"TargetTemperature\" ] String MainThermostatHeatingCoolingMode \"Main Thermostat Heating/Cooling Mode\" (gMainThermostat) [ \"homekit:HeatingCoolingMode\" ] ``` If items are modified in openHAB, a refresh in OVOS/Neon is needed by the command: - *\"Hey Mycroft/Neon, refresh openhab items\"* If you've forgotten what items have been identified, you can ask OVOS/Neon: - *\"Hey Mycroft/Neon, list openhab items\"*",
-    "examples": [
-      "Hey Mycroft/Neon, turn on Diningroom Light",
-      "Hey Mycroft/Neon, switch off Kitchen Light",
-      "Hey Mycroft/Neon, put on Good Night",
-      "Hey Mycroft/Neon, what is Good Night status?",
-      "Hey Mycroft/Neon, what is the status of Good Night?",
-      "Hey Mycroft/Neon, set Diningroom to 50 percent",
-      "Hey Mycroft/Neon, dim Kitchen",
-      "Hey Mycroft/Neon, bright Kitchen",
-      "Hey Mycroft/Neon, dim Kitchen by 20 percent",
-      "Hey Mycroft/Neon, what's Bedroom temperature?",
-      "Hey Mycroft/Neon, tell me the temperature of Bedroom",
-      "Hey Mycroft/Neon, what's the Bedroom humidity?",
-      "Hey Mycroft/Neon, I'd like to know the humidity of Bedroom",
-      "Hey Mycroft/Neon, adjust Main Thermostat to 21 degrees",
-      "Hey Mycroft/Neon, regulate Main Thermostat to 20 degrees",
-      "Hey Mycroft/Neon, decrease Main Thermostat by 2 degrees",
-      "Hey Mycroft/Neon, increase Main Thermostat by 1 degrees",
-      "Hey Mycroft/Neon, what is Main Thermostat is regulated to?",
-      "Hey Mycroft/Neon, how the Main Thermostat tuned to?"
-    ],
-    "tags": [
-      "ovos",
-      "skill",
-      "voice",
-      "assistant"
-    ],
-    "category": "Other",
-    "icon": "https://www.openhab.org/openhab-logo-square.png",
-    "icon_source": "skill.json",
-    "icon_color": null,
-    "source": "https://github.com/Dante1975X/ovos-skill-openhab1",
-    "package_name": "ovos-skill-openhab",
-    "pypi_version": null,
-    "license": "EPL-2.0",
-    "archived": false,
-    "author": "Dante1975X",
-    "tier": 2,
-    "component_type": "Skill",
-    "type_group": "Skill",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": "fields",
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Installation",
-        "content": "In OVOS and Neon, skill installation occurs via pip. To install the openHAB skill, run the following command:\n\npip install git+https://github.com/mikejgray/ovos-skill-openhab\n\nIn Neon, skill installation must happen in `~/.config/neon/neon.yaml` to persist:\n\nskills:\n  default_skills:\n    - git+https://github.com/mikejgray/ovos-skill-openhab\n\nIf `skills.default_skills` doesn't exist, add it. If it does, you only need to add the last line.\n\nIf you're running Neon, please note you will also need to blacklist the Home Assistant skill as it shares some intents with this skill: \n \nskills: \n  blacklisted_skills: \n    - neon_homeassistant_skill.mikejgray \n\nAfter installation, the skill needs to be configured. In Neon, the path is `~/.config/neon/skills/ovos-skill-openhab.mikejgray/settings.json`.\u2026"
-      }
-    ],
-    "languages": [
-      "de-de",
-      "en-us",
-      "es-es",
-      "it-it"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2025-06-14T11:07:50Z",
-    "last_updated": "2025-12-21T12:57:45Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -43601,56 +44241,6 @@
     "pypi_latest": "0.1.1a2"
   },
   {
-    "id": "timonvanhasselt-ovos-stt-plugin-needle",
-    "skill_id": null,
-    "name": "ovos-stt-plugin-needle",
-    "description": "An offline, privacy-respecting Speech-to-Text plugin for Open Voice OS (OVOS) powered by Needle and the **Whistle** model.",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/timonvanhasselt/ovos-stt-plugin-needle",
-    "package_name": "ovos-stt-plugin-needle",
-    "pypi_version": null,
-    "license": null,
-    "archived": false,
-    "author": "timonvanhasselt",
-    "tier": 2,
-    "component_type": "STT Plugin",
-    "type_group": "Plugin",
-    "stars": 1,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "offline",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Installation",
-        "content": "pip install ovos-stt-plugin-needle"
-      },
-      {
-        "heading": "Configuration",
-        "content": "Add the following configuration to your OVOS STT settings:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-needle\"\n    }\n}"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-10-06T13:45:36Z",
-    "last_updated": "2026-10-06T15:33:46Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "OpenVoiceOS-ovos-stt-plugin-nemo",
     "skill_id": null,
     "name": "ovos-stt-plugin-nemo",
@@ -44408,56 +44998,6 @@
     "pypi_latest": "0.0.2a3"
   },
   {
-    "id": "FormigTeen-ovos-stt-plugin-wit",
-    "skill_id": null,
-    "name": "ovos-stt-plugin-wit",
-    "description": "OpenVoiceOS companion plugin for OpenVoiceOS STT Server",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/FormigTeen/ovos-stt-plugin-wit",
-    "package_name": "ovos-stt-plugin-wit",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "FormigTeen",
-    "tier": 2,
-    "component_type": "Tool",
-    "type_group": "Tool",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install git+https://github.com/FormigTeen/ovos-stt-plugin-wit"
-      },
-      {
-        "heading": "Configuration",
-        "content": "\"stt\": {\n    \"module\": \"ovos-stt-plugin-wit\",\n    \"ovos-stt-plugin-wit\": {\n        \"key\": \"YOUR-KEY-HERE\"\n    }\n }"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2023-08-04T22:02:36Z",
-    "last_updated": "2024-06-07T00:45:28Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "OpenVoiceOS-ovos-stt-server",
     "skill_id": null,
     "name": "ovos-stt-server",
@@ -44598,6 +45138,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Install",
@@ -45661,6 +46203,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [
       {
         "heading": "Installation",
@@ -45679,57 +46223,6 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2025-12-16T21:43:36Z",
-    "last_updated": "2025-12-16T22:26:55.858505Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
-  },
-  {
-    "id": "FormigTeen-ovos-tts-plugin-elevenlabs",
-    "skill_id": null,
-    "name": "ovos-tts-plugin-elevenlabs",
-    "description": "OpenVoiceOS companion plugin for OpenVoiceOS TTS Server",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/FormigTeen/ovos-tts-plugin-elevenlabs",
-    "package_name": "ovos-tts-plugin-elevenlabs",
-    "pypi_version": "0.1.0",
-    "license": null,
-    "archived": false,
-    "author": "FormigTeen",
-    "tier": 2,
-    "component_type": "Tool",
-    "type_group": "Tool",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": true,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "online",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install git+https://github.com/FormigTeen/ovos-tts-plugin-elevenlabs.git"
-      },
-      {
-        "heading": "Configuration",
-        "content": "\"tts\": {\n    \"module\": \"ovos-tts-plugin-elevenlabs\",\n    \"ovos-tts-plugin-elevenlabs\": {\n        \"token\": \"YOUR-TOKEN-HERE\",\n        \"model\": \"eleven_multilingual_v1\",\n        \"id\": \"your-voice-id\",\n        \"stability\": 0.5,\n        \"similarity_boost\": 0,\n        \"style\": 0.2\n    }\n }"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2023-07-31T19:52:52Z",
     "last_updated": "2025-12-16T22:26:55.858505Z",
     "is_new_repo": false,
     "is_recently_updated": false,
@@ -47166,7 +47659,7 @@
     "last_updated": "2026-03-11T04:28:57.691708Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.15.16a1"
+    "pypi_latest": "0.15.16a2"
   },
   {
     "id": "OpenVoiceOS-ovos-utterance-corrections-plugin",
@@ -48133,7 +48626,7 @@
     "last_updated": "2025-11-09T17:11:25.044222Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "9.10.13a1"
+    "pypi_latest": "9.10.15a1"
   },
   {
     "id": "OpenVoiceOS-ovos-ww-auto-synth-dataset",
@@ -49116,7 +49609,7 @@
     "last_updated": "2026-07-02T19:04:40.495071Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "1.13.1a1"
+    "pypi_latest": "1.13.2a1"
   },
   {
     "id": "suzhiba-ovostock",
@@ -49570,6 +50063,8 @@
     "connectivity": "online",
     "requires_api_key": false,
     "settings_fields": [],
+    "settings": null,
+    "gui": null,
     "setup_notes": [],
     "languages": [],
     "locale_content": {},
@@ -61108,7 +61603,7 @@
     "last_updated": "2026-03-11T04:28:57.691708Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.15.16a1"
+    "pypi_latest": "0.15.16a2"
   },
   {
     "id": "andlo-ZZZ-ovos-skill-browser",

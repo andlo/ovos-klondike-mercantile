@@ -1,0 +1,225 @@
+{
+  "id": "emkay-voice-ovos-skill-network-scanner",
+  "skill_id": null,
+  "name": "ovos-skill-network-scanner",
+  "description": "What is on your network, who is home and whether the internet works \u2013 by voice. Made for Emkay, works on any OpenVoiceOS",
+  "examples": [],
+  "tags": [
+    "emkay",
+    "internet",
+    "network",
+    "openvoiceos",
+    "ovos",
+    "ovos-skill",
+    "presence",
+    "who-is-home"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-network-scanner/main/icon.png",
+  "icon_source": "readme",
+  "icon_color": "#2F6F4F",
+  "source": "https://github.com/emkay-voice/ovos-skill-network-scanner",
+  "package_name": "ovos-skill-network-scanner",
+  "pypi_version": "0.1.0",
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 0,
+  "open_issues": 1,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "say_arrivals",
+      "type": "checkbox",
+      "label": "Say when someone comes home or leaves"
+    },
+    {
+      "name": "say_internet",
+      "type": "checkbox",
+      "label": "Say when the internet goes and comes back"
+    }
+  ],
+  "settings": "page",
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Esc\u00e0ner de xarxa",
+      "description": "Qu\u00e8 hi ha a la teva xarxa, qui \u00e9s a casa i si funciona internet. Tot es queda a la teva pr\u00f2pia xarxa.",
+      "examples": [
+        "Escaneja la xarxa",
+        "La impressora \u00e9s a la xarxa?",
+        "Qui hi ha a casa?",
+        "\u00c9s la mare a casa?",
+        "Ha caigut internet?"
+      ]
+    },
+    "da-dk": {
+      "name": "Netv\u00e6rksscanner",
+      "description": "Hvad der er p\u00e5 dit netv\u00e6rk, hvem der er hjemme, og om internettet virker. Alt bliver p\u00e5 dit eget netv\u00e6rk.",
+      "examples": [
+        "Scan netv\u00e6rket",
+        "Er printeren p\u00e5 netv\u00e6rket?",
+        "Hvem er hjemme?",
+        "Er mor hjemme?",
+        "Er internettet nede?"
+      ]
+    },
+    "de-de": {
+      "name": "Netzwerkscanner",
+      "description": "Was in deinem Netzwerk ist, wer zu Hause ist und ob das Internet funktioniert. Alles bleibt in deinem eigenen Netzwerk.",
+      "examples": [
+        "Scanne das Netzwerk",
+        "Ist der Drucker im Netzwerk?",
+        "Wer ist zu Hause?",
+        "Ist Mama zu Hause?",
+        "Ist das Internet weg?"
+      ]
+    },
+    "es-es": {
+      "name": "Esc\u00e1ner de red",
+      "description": "Qu\u00e9 hay en tu red, qui\u00e9n est\u00e1 en casa y si funciona internet. Todo se queda en tu propia red.",
+      "examples": [
+        "Escanea la red",
+        "\u00bfEst\u00e1 la impresora en la red?",
+        "\u00bfQui\u00e9n est\u00e1 en casa?",
+        "\u00bfEst\u00e1 mam\u00e1 en casa?",
+        "\u00bfSe ha ca\u00eddo internet?"
+      ]
+    },
+    "eu-es": {
+      "name": "Sare-eskanerra",
+      "description": "Zer dagoen zure sarean, nor dagoen etxean eta internetek funtzionatzen duen. Dena zure sarean geratzen da.",
+      "examples": [
+        "Eskaneatu sarea",
+        "Inprimagailua sarean dago?",
+        "Nor dago etxean?",
+        "Ama etxean dago?",
+        "Internet erori da?"
+      ]
+    },
+    "fr-fr": {
+      "name": "Scanner r\u00e9seau",
+      "description": "Ce qu'il y a sur ton r\u00e9seau, qui est \u00e0 la maison et si internet fonctionne. Tout reste sur ton propre r\u00e9seau.",
+      "examples": [
+        "Scanne le r\u00e9seau",
+        "Est-ce que mon imprimante est sur le r\u00e9seau ?",
+        "Qui est \u00e0 la maison ?",
+        "Est-ce que maman est \u00e0 la maison ?",
+        "Est-ce qu'internet est coup\u00e9 ?"
+      ]
+    },
+    "gl-es": {
+      "name": "Esc\u00e1ner de rede",
+      "description": "Que hai na t\u00faa rede, quen est\u00e1 na casa e se funciona internet. Todo queda na t\u00faa propia rede.",
+      "examples": [
+        "Escanea a rede",
+        "Est\u00e1 a impresora na rede?",
+        "Quen est\u00e1 na casa?",
+        "Est\u00e1 mam\u00e1 na casa?",
+        "Caeu internet?"
+      ]
+    },
+    "it-it": {
+      "name": "Scanner di rete",
+      "description": "Cosa c'\u00e8 sulla tua rete, chi \u00e8 a casa e se internet funziona. Tutto resta sulla tua rete.",
+      "examples": [
+        "Scansiona la rete",
+        "La stampante \u00e8 sulla rete?",
+        "Chi \u00e8 a casa?",
+        "Mamma \u00e8 a casa?",
+        "Internet \u00e8 gi\u00f9?"
+      ]
+    },
+    "nb-no": {
+      "name": "Nettverksskanner",
+      "description": "Hva som er p\u00e5 nettverket ditt, hvem som er hjemme, og om internett virker. Alt blir p\u00e5 ditt eget nettverk.",
+      "examples": [
+        "Skann nettverket",
+        "Er skriveren p\u00e5 nettverket?",
+        "Hvem er hjemme?",
+        "Er mamma hjemme?",
+        "Er internett nede?"
+      ]
+    },
+    "nl-nl": {
+      "name": "Netwerkscanner",
+      "description": "Wat er op je netwerk staat, wie er thuis is en of het internet werkt. Alles blijft op je eigen netwerk.",
+      "examples": [
+        "Scan het netwerk",
+        "Is de printer op het netwerk?",
+        "Wie is er thuis?",
+        "Is mama thuis?",
+        "Ligt het internet eruit?"
+      ]
+    },
+    "pt-br": {
+      "name": "Scanner de rede",
+      "description": "O que tem na sua rede, quem est\u00e1 em casa e se a internet funciona. Tudo fica na sua pr\u00f3pria rede.",
+      "examples": [
+        "Escaneie a rede",
+        "A impressora est\u00e1 na rede?",
+        "Quem est\u00e1 em casa?",
+        "A m\u00e3e est\u00e1 em casa?",
+        "A internet caiu?"
+      ]
+    },
+    "pt-pt": {
+      "name": "Analisador de rede",
+      "description": "O que est\u00e1 na tua rede, quem est\u00e1 em casa e se a internet funciona. Tudo fica na tua pr\u00f3pria rede.",
+      "examples": [
+        "Analisa a rede",
+        "A impressora est\u00e1 na rede?",
+        "Quem est\u00e1 em casa?",
+        "A m\u00e3e est\u00e1 em casa?",
+        "A internet foi abaixo?"
+      ]
+    },
+    "sv-se": {
+      "name": "N\u00e4tverksskanner",
+      "description": "Vad som finns p\u00e5 ditt n\u00e4tverk, vem som \u00e4r hemma och om internet fungerar. Allt stannar p\u00e5 ditt eget n\u00e4tverk.",
+      "examples": [
+        "Skanna n\u00e4tverket",
+        "\u00c4r skrivaren p\u00e5 n\u00e4tverket?",
+        "Vem \u00e4r hemma?",
+        "\u00c4r mamma hemma?",
+        "\u00c4r internet nere?"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-08-16T18:56:47Z",
+  "last_updated": "2026-12-06T20:08:30.379172Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0",
+  "compat": {
+    "badge_id": "emkay-voice-ovos-skill-network-scanner",
+    "channels": {}
+  }
+}
