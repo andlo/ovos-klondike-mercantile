@@ -255,6 +255,32 @@
   "pypi_latest": "0.1.0a3",
   "compat": {
     "badge_id": "ovos-skill-kalaha.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a3",
+        "tested_at": "2026-12-08T13:51:07+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "stop": "stops",
+        "version_tested": "0.1.0a3",
+        "tested_at": "2026-12-08T13:48:44+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a3",
+        "tested_at": "2026-12-08T13:41:45+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

@@ -1,0 +1,242 @@
+{
+  "id": "emkay-voice-ovos-skill-body-teacher",
+  "skill_id": "ovos-skill-body-teacher.emkay-voice",
+  "name": "Body Teacher (working name)",
+  "description": "The body, families and \u2013 later \u2013 puberty, relationships and sexuality, taught factually and right for the child's age, as at school. Off until a parent turns it on in the control panel. Draft: the texts are not reviewed by professionals yet.",
+  "examples": [
+    "Teach me about the body.",
+    "Can you teach me boundaries and consent?",
+    "Explain body parts to me.",
+    "School time!",
+    "What shall we learn today?",
+    "Where do babies come from?"
+  ],
+  "tags": [
+    "emkay",
+    "education",
+    "body",
+    "families",
+    "teacher",
+    "kids",
+    "concept"
+  ],
+  "category": "Education",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-body-teacher/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-body-teacher",
+  "package_name": "ovos-skill-body-teacher",
+  "pypi_version": "0.1.0a2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 6,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install --pre ovos-skill-body-teacher\n\nor a fixed version: `pip install ovos-skill-body-teacher==0.1.0a1`. Restart\nOVOS, then turn it on in the control panel (below) \u2013 it does nothing until you do."
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Professor del cos (nom provisional)",
+      "description": "El cos, les fam\u00edlies i \u2013 m\u00e9s endavant \u2013 la pubertat, les relacions i la sexualitat, explicats de manera objectiva i adaptada a l'edat, com a l'escola. Desactivat fins que un pare o una mare l'activa al tauler de control. Esborrany: els textos encara no els han revisat professionals.",
+      "examples": [
+        "Ensenya'm sobre el cos.",
+        "Em pots ensenyar l\u00edmits i consentiment?",
+        "Explica'm les parts del cos una altra vegada.",
+        "\u00c9s hora d'anar a l'escola!",
+        "Qu\u00e8 aprendrem avui?",
+        "D'on venen els nadons?"
+      ]
+    },
+    "da-dk": {
+      "name": "Kropsl\u00e6rer (arbejdsnavn)",
+      "description": "Kroppen, familier og \u2013 senere \u2013 pubertet, relationer og seksualitet, fortalt sagligt og alderssvarende som i skolen. Sl\u00e5et fra, til en for\u00e6lder sl\u00e5r den til i kontrolpanelet. Kladde: teksterne er ikke gennemset af fagfolk endnu.",
+      "examples": [
+        "L\u00e6r mig om kroppen.",
+        "Kan du l\u00e6re mig gr\u00e6nser og samtykke?",
+        "Forklar mig kroppens dele.",
+        "Skoletid!",
+        "Hvad skal vi l\u00e6re i dag?",
+        "Hvor kommer babyer fra?"
+      ]
+    },
+    "de-de": {
+      "name": "K\u00f6rper-Lehrer (Arbeitsname)",
+      "description": "Der K\u00f6rper, Familien und \u2013 sp\u00e4ter \u2013 Pubert\u00e4t, Beziehungen und Sexualit\u00e4t, sachlich und altersgerecht erkl\u00e4rt, wie in der Schule. Aus, bis ein Elternteil ihn im Kontrollzentrum einschaltet. Entwurf: Die Texte sind noch nicht von Fachleuten gepr\u00fcft.",
+      "examples": [
+        "Bring mir den K\u00f6rper bei.",
+        "Kannst du mir Grenzen und Einvernehmen beibringen?",
+        "Erkl\u00e4r mir K\u00f6rperteile noch mal.",
+        "Es ist Schulzeit!",
+        "Was lernen wir heute?",
+        "Woher kommen Babys?"
+      ]
+    },
+    "es-es": {
+      "name": "Profesor del cuerpo (nombre provisional)",
+      "description": "El cuerpo, las familias y \u2013 m\u00e1s adelante \u2013 la pubertad, las relaciones y la sexualidad, explicados de forma objetiva y adaptada a la edad, como en el colegio. Desactivado hasta que un padre o una madre lo active en el panel de control. Borrador: los textos a\u00fan no han sido revisados por profesionales.",
+      "examples": [
+        "Ens\u00e9\u00f1ame sobre el cuerpo.",
+        "\u00bfMe ense\u00f1as l\u00edmites y consentimiento?",
+        "Expl\u00edcame las partes del cuerpo otra vez.",
+        "\u00a1Es hora de clase!",
+        "\u00bfQu\u00e9 aprendemos hoy?",
+        "\u00bfDe d\u00f3nde vienen los beb\u00e9s?"
+      ]
+    },
+    "eu-es": {
+      "name": "Gorputz-irakaslea (behin-behineko izena)",
+      "description": "Gorputza, familiak eta \u2013 geroago \u2013 nerabezaroa, harremanak eta sexualitatea, modu objektiboan eta adinari egokituta azalduta, eskolan bezala. Desaktibatuta dago guraso batek kontrol-panelean aktibatu arte. Zirriborroa: profesionalek oraindik ez dituzte testuak berrikusi.",
+      "examples": [
+        "Irakatsi iezadazu gorputza.",
+        "Mugak eta adostasuna irakatsiko al didazu?",
+        "Azaldu iezadazu Gorputz-atalak berriro.",
+        "Eskola ordua da!",
+        "Zer ikasiko dugu gaur?",
+        "Irakatsi gorputzari buruz",
+        "Nondik datoz haurtxoak?",
+        "Irakatsi familiak"
+      ]
+    },
+    "fr-fr": {
+      "name": "Professeur du corps (nom provisoire)",
+      "description": "Le corps, les familles et \u2013 plus tard \u2013 la pubert\u00e9, les relations et la sexualit\u00e9, expliqu\u00e9s de fa\u00e7on factuelle et adapt\u00e9e \u00e0 l'\u00e2ge, comme \u00e0 l'\u00e9cole. D\u00e9sactiv\u00e9 jusqu'\u00e0 ce qu'un parent l'active dans le panneau de contr\u00f4le. Brouillon : les textes n'ont pas encore \u00e9t\u00e9 relus par des professionnels.",
+      "examples": [
+        "Apprends-moi le corps.",
+        "Tu peux m'apprendre limites et consentement ?",
+        "Explique-moi encore les parties du corps.",
+        "C'est l'heure de l'\u00e9cole !",
+        "Qu'est-ce qu'on apprend aujourd'hui ?",
+        "D'o\u00f9 viennent les b\u00e9b\u00e9s ?"
+      ]
+    },
+    "gl-es": {
+      "name": "Mestre do corpo (nome provisional)",
+      "description": "O corpo, as familias e \u2013 m\u00e1is adiante \u2013 a puberdade, as relaci\u00f3ns e a sexualidade, explicados de forma obxectiva e axeitada \u00e1 idade, como na escola. Desactivado ata que un pai ou unha nai o active no panel de control. Borrador: os textos a\u00ednda non foron revisados por profesionais.",
+      "examples": [
+        "Ens\u00edname sobre o corpo.",
+        "Podes ensinarme l\u00edmites e consentimento?",
+        "Expl\u00edcame as partes do corpo outra vez.",
+        "\u00c9 hora da escola!",
+        "Que imos aprender hoxe?",
+        "De onde ve\u00f1en os beb\u00e9s?"
+      ]
+    },
+    "it-it": {
+      "name": "Insegnante del corpo (nome provvisorio)",
+      "description": "Il corpo, le famiglie e \u2013 pi\u00f9 avanti \u2013 la pubert\u00e0, le relazioni e la sessualit\u00e0, spiegati in modo oggettivo e adatto all'et\u00e0, come a scuola. Disattivato finch\u00e9 un genitore non lo attiva nel pannello di controllo. Bozza: i testi non sono ancora stati revisionati da professionisti.",
+      "examples": [
+        "Insegnami il corpo.",
+        "Mi insegni limiti e consenso?",
+        "Facciamo qualche esercizio delle parti del corpo?",
+        "Spiegami limiti e consenso un'altra volta.",
+        "\u00c8 ora di scuola!",
+        "Cosa impariamo oggi?",
+        "Da dove vengono i bambini?"
+      ]
+    },
+    "nb-no": {
+      "name": "Kroppsl\u00e6rer (arbeidsnavn)",
+      "description": "Kroppen, familier og \u2013 senere \u2013 pubertet, forhold og seksualitet, forklart saklig og alderstilpasset som p\u00e5 skolen. Sl\u00e5tt av til en forelder sl\u00e5r den p\u00e5 i kontrollpanelet. Utkast: tekstene er ikke gjennomg\u00e5tt av fagfolk enn\u00e5.",
+      "examples": [
+        "L\u00e6r meg om kroppen.",
+        "Kan du l\u00e6re meg grenser og samtykke?",
+        "Forklar kroppens deler en gang til.",
+        "Det er skoletid!",
+        "Hva skal vi l\u00e6re i dag?",
+        "Hvor kommer babyer fra?"
+      ]
+    },
+    "nl-nl": {
+      "name": "Lichaamsleraar (werknaam)",
+      "description": "Het lichaam, gezinnen en \u2013 later \u2013 puberteit, relaties en seksualiteit, feitelijk en passend bij de leeftijd uitgelegd zoals op school. Uitgeschakeld tot een ouder hem aanzet in het configuratiescherm. Concept: de teksten zijn nog niet nagekeken door deskundigen.",
+      "examples": [
+        "Leer me over het lichaam.",
+        "Kun je me grenzen en toestemming leren?",
+        "Leg de delen van het lichaam nog een keer uit.",
+        "Het is schooltijd!",
+        "Wat gaan we vandaag leren?",
+        "Laten we oefenen met mijn lichaam is van mij",
+        "Waar komen baby's vandaan?"
+      ]
+    },
+    "pt-br": {
+      "name": "Professor do corpo (nome provis\u00f3rio)",
+      "description": "O corpo, as fam\u00edlias e \u2013 mais tarde \u2013 a puberdade, os relacionamentos e a sexualidade, explicados de forma objetiva e adequada \u00e0 idade, como na escola. Desligado at\u00e9 um respons\u00e1vel lig\u00e1-lo no painel de controle. Rascunho: os textos ainda n\u00e3o foram revisados por profissionais.",
+      "examples": [
+        "Me ensina sobre o corpo.",
+        "Voc\u00ea pode me ensinar limites e consentimento?",
+        "Me explica as partes do corpo de novo.",
+        "Hora da escola!",
+        "O que a gente vai aprender hoje?",
+        "De onde v\u00eam os beb\u00eas?"
+      ]
+    },
+    "pt-pt": {
+      "name": "Professor do corpo (nome provis\u00f3rio)",
+      "description": "O corpo, as fam\u00edlias e \u2013 mais tarde \u2013 a puberdade, as rela\u00e7\u00f5es e a sexualidade, explicados de forma factual e adequada \u00e0 idade, como na escola. Desligado at\u00e9 um pai ou uma m\u00e3e o ligar no painel de controlo. Rascunho: os textos ainda n\u00e3o foram revistos por profissionais.",
+      "examples": [
+        "Ensina-me sobre o corpo.",
+        "Podes ensinar-me limites e consentimento?",
+        "Explica-me as partes do corpo outra vez.",
+        "\u00c9 hora da escola!",
+        "O que vamos aprender hoje?",
+        "De onde v\u00eam os beb\u00e9s?"
+      ]
+    },
+    "sv-se": {
+      "name": "Kroppsl\u00e4rare (arbetsnamn)",
+      "description": "Kroppen, familjer och \u2013 senare \u2013 pubertet, relationer och sexualitet, f\u00f6rklarat sakligt och \u00e5ldersanpassat som i skolan. Avst\u00e4ngd tills en f\u00f6r\u00e4lder sl\u00e5r p\u00e5 den i kontrollpanelen. Utkast: texterna \u00e4r inte granskade av experter \u00e4nnu.",
+      "examples": [
+        "L\u00e4r mig om kroppen.",
+        "Kan du l\u00e4ra mig gr\u00e4nser och samtycke?",
+        "F\u00f6rklara kroppens delar en g\u00e5ng till.",
+        "Skoldags!",
+        "Vad ska vi l\u00e4ra oss idag?",
+        "Var kommer bebisar ifr\u00e5n?"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-08T15:07:54Z",
+  "last_updated": "2026-12-08T23:10:16.180031Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a2",
+  "compat": {
+    "badge_id": "ovos-skill-body-teacher.emkay-voice",
+    "channels": {}
+  }
+}

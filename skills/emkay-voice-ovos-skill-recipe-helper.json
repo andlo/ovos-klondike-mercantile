@@ -1,0 +1,222 @@
+{
+  "id": "emkay-voice-ovos-skill-recipe-helper",
+  "skill_id": "ovos-skill-recipe-helper.emkay-voice",
+  "name": "Recipe Helper",
+  "description": "Recipes from the Wikibooks cookbooks, read aloud a step at a time and shown on the screen. Works offline.",
+  "examples": [
+    "give me a recipe for pancakes",
+    "how do I make carbonara",
+    "what can i make with chicken and peas",
+    "next step",
+    "where was I"
+  ],
+  "tags": [
+    "emkay",
+    "recipes",
+    "cooking",
+    "food",
+    "offline"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-recipe-helper/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-recipe-helper",
+  "package_name": "ovos-skill-recipe-helper",
+  "pypi_version": "0.1.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 2,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": "offline",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": "basic",
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-recipe-helper"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Ajudant de receptes",
+      "description": "Receptes dels llibres de cuina de Wikibooks, llegides pas a pas i mostrades a la pantalla. Funciona sense connexi\u00f3.",
+      "examples": [
+        "dona'm una recepta de creps",
+        "com es fa la carbonara",
+        "qu\u00e8 puc fer amb pollastre i p\u00e8sols",
+        "seg\u00fcent pas",
+        "on m'havia quedat"
+      ]
+    },
+    "da-dk": {
+      "name": "Opskriftshj\u00e6lper",
+      "description": "Opskrifter fra Wikibooks' kogeb\u00f8ger, l\u00e6st h\u00f8jt et trin ad gangen og vist p\u00e5 sk\u00e6rmen. Virker uden internet.",
+      "examples": [
+        "giv mig en opskrift p\u00e5 pandekager",
+        "hvordan laver jeg carbonara",
+        "hvad kan jeg lave med kylling og \u00e6rter",
+        "n\u00e6ste trin",
+        "hvor var jeg"
+      ]
+    },
+    "de-de": {
+      "name": "Rezepthelfer",
+      "description": "Rezepte aus den Wikibooks-Kochb\u00fcchern, Schritt f\u00fcr Schritt vorgelesen und auf dem Bildschirm gezeigt. Funktioniert offline.",
+      "examples": [
+        "gib mir ein Rezept f\u00fcr Pfannkuchen",
+        "wie mache ich Carbonara",
+        "was kann ich mit h\u00e4hnchen und erbsen machen",
+        "n\u00e4chster Schritt",
+        "wo war ich"
+      ]
+    },
+    "es-es": {
+      "name": "Ayudante de recetas",
+      "description": "Recetas de los libros de cocina de Wikibooks, le\u00eddas paso a paso y mostradas en la pantalla. Funciona sin conexi\u00f3n.",
+      "examples": [
+        "dame una receta de tortitas",
+        "c\u00f3mo se hace la carbonara",
+        "qu\u00e9 puedo hacer con pollo y guisantes",
+        "siguiente paso",
+        "d\u00f3nde me qued\u00e9"
+      ]
+    },
+    "eu-es": {
+      "name": "Errezeta laguntzailea",
+      "description": "Wikibooks-eko sukaldaritza liburuetako errezetak, urratsez urrats irakurriak eta pantailan erakutsiak. Konexiorik gabe dabil.",
+      "examples": [
+        "eman krepe errezeta bat",
+        "nola egiten da carbonara",
+        "zer egin dezaket oilaskoa eta ilarrak erabiliz",
+        "hurrengo urratsa",
+        "non nengoen"
+      ]
+    },
+    "fr-fr": {
+      "name": "Aide-recettes",
+      "description": "Des recettes des livres de cuisine de Wikibooks, lues \u00e9tape par \u00e9tape et affich\u00e9es \u00e0 l'\u00e9cran. Fonctionne hors ligne.",
+      "examples": [
+        "donne-moi une recette de cr\u00eapes",
+        "comment faire une carbonara",
+        "que puis-je faire avec poulet et petits pois",
+        "\u00e9tape suivante",
+        "o\u00f9 en \u00e9tais-je"
+      ]
+    },
+    "gl-es": {
+      "name": "Axudante de receitas",
+      "description": "Receitas dos libros de coci\u00f1a de Wikibooks, lidas paso a paso e amosadas na pantalla. Funciona sen conexi\u00f3n.",
+      "examples": [
+        "d\u00e1me unha receita de crepes",
+        "como se fai a carbonara",
+        "que podo facer con polo e ch\u00edcharos",
+        "seguinte paso",
+        "onde me quedara"
+      ]
+    },
+    "it-it": {
+      "name": "Aiuto ricette",
+      "description": "Ricette dai ricettari di Wikibooks, lette passo dopo passo e mostrate sullo schermo. Funziona offline.",
+      "examples": [
+        "dammi una ricetta per le cr\u00eape",
+        "come si fa la carbonara",
+        "cosa posso fare con pollo e piselli",
+        "passo successivo",
+        "dove ero rimasto"
+      ]
+    },
+    "nb-no": {
+      "name": "Oppskriftshjelperen",
+      "description": "Oppskrifter fra Wikibooks' kokeb\u00f8ker, lest h\u00f8yt ett trinn om gangen og vist p\u00e5 skjermen. Virker uten internett.",
+      "examples": [
+        "gi meg en oppskrift p\u00e5 pannekaker",
+        "hvordan lager jeg carbonara",
+        "hva kan jeg lage med kylling og erter",
+        "neste trinn",
+        "hvor var jeg"
+      ]
+    },
+    "nl-nl": {
+      "name": "Receptenhulp",
+      "description": "Recepten uit de kookboeken van Wikibooks, stap voor stap voorgelezen en op het scherm getoond. Werkt offline.",
+      "examples": [
+        "geef me een recept voor pannenkoeken",
+        "hoe maak ik carbonara",
+        "wat kan ik maken met kip en erwten",
+        "volgende stap",
+        "waar was ik"
+      ]
+    },
+    "pt-br": {
+      "name": "Ajudante de receitas",
+      "description": "Receitas dos livros de culin\u00e1ria do Wikibooks, lidas passo a passo e mostradas na tela. Funciona sem internet.",
+      "examples": [
+        "me d\u00e1 uma receita de panqueca",
+        "como se faz carbonara",
+        "o que eu posso fazer com frango e ervilhas",
+        "pr\u00f3ximo passo",
+        "onde eu estava"
+      ]
+    },
+    "pt-pt": {
+      "name": "Ajudante de receitas",
+      "description": "Receitas dos livros de culin\u00e1ria do Wikibooks, lidas passo a passo e mostradas no ecr\u00e3. Funciona sem internet.",
+      "examples": [
+        "d\u00e1-me uma receita de panquecas",
+        "como se faz carbonara",
+        "o que posso fazer com frango e ervilhas",
+        "pr\u00f3ximo passo",
+        "onde \u00e9 que eu estava"
+      ]
+    },
+    "sv-se": {
+      "name": "Recepthj\u00e4lpen",
+      "description": "Recept fr\u00e5n Wikibooks kokb\u00f6cker, uppl\u00e4sta ett steg i taget och visade p\u00e5 sk\u00e4rmen. Fungerar utan internet.",
+      "examples": [
+        "ge mig ett recept p\u00e5 pannkakor",
+        "hur g\u00f6r jag carbonara",
+        "vad kan jag laga med kyckling och \u00e4rtor",
+        "n\u00e4sta steg",
+        "var var jag"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-08-18T14:53:06Z",
+  "last_updated": "2026-10-01T10:11:23.200389Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.2.0a1",
+  "compat": {
+    "badge_id": "ovos-skill-recipe-helper.emkay-voice",
+    "channels": {}
+  }
+}
