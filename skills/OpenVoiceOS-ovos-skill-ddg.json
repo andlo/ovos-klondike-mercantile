@@ -9,9 +9,9 @@
     "skill"
   ],
   "category": "Other",
-  "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-skill-ddg/dev/ovos_skill_ddg/gui/all/logo.png",
-  "icon_source": "repo",
-  "icon_color": null,
+  "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-skill-ddg/dev/gui/all/ddg.png",
+  "icon_source": "readme",
+  "icon_color": "#de5833",
   "source": "https://github.com/OpenVoiceOS/ovos-skill-ddg",
   "package_name": "ovos-skill-ddg",
   "pypi_version": "0.3.7",
@@ -22,8 +22,8 @@
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 3,
-  "forks": 5,
-  "open_issues": 4,
+  "forks": 6,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -84,7 +84,17 @@
     "vi-vn",
     "zh-cn"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "da-dk": {
+      "name": "DuckDuckGo",
+      "description": "Besvarer faktuelle sp\u00f8rgsm\u00e5l med DuckDuckGo Instant Answers.",
+      "examples": [
+        "s\u00f8g p\u00e5 duck duck go efter Marie Curie",
+        "sp\u00f8rg duck duck go hvorn\u00e5r Albert Einstein blev f\u00f8dt",
+        "sl\u00e5 Eiffelt\u00e5rnet op p\u00e5 duck duck go"
+      ]
+    }
+  },
   "in_ovos_localize": true,
   "repo_created_at": "2020-12-09T06:10:40Z",
   "last_updated": "2026-04-21T22:51:13.132567Z",
