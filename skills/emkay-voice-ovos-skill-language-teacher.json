@@ -1,52 +1,218 @@
 {
   "id": "emkay-voice-ovos-skill-language-teacher",
-  "skill_id": null,
-  "name": "ovos-skill-language-teacher",
-  "description": "A language teacher by voice for OpenVoiceOS: this week's words heard both ways \u2013 the word said with the right voice, the answer said or typed \u2013 plus how a word is pronounced or spelt. Made for Emkay.",
-  "examples": [],
+  "skill_id": "ovos-skill-language-teacher.emkay-voice",
+  "name": "Language Teacher",
+  "description": "Tests you on this week's words both ways \u2013 the word said with the right voice, the answer said or typed \u2013 and tells you how a word is pronounced or spelt.",
+  "examples": [
+    "New word list in German",
+    "New word der Hund means dog",
+    "Test me on my words",
+    "How do you pronounce Eichh\u00f6rnchen in German?",
+    "How do you spell rhythm?"
+  ],
   "tags": [
-    "education",
     "emkay",
-    "kids",
-    "language-learning",
-    "openvoiceos",
-    "ovos",
-    "ovos-skill",
-    "teacher",
+    "education",
+    "language",
     "vocabulary",
-    "voice-assistant"
+    "teacher",
+    "kids"
   ],
   "category": "Education",
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-language-teacher/main/icon.svg",
-  "icon_source": "repo",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-language-teacher/main/icon.png",
+  "icon_source": "skill.json",
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-language-teacher",
-  "package_name": null,
-  "pypi_version": null,
+  "package_name": "ovos-skill-language-teacher",
+  "pypi_version": "0.1.0a6",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
-  "tier": null,
-  "component_type": "Infrastructure",
-  "type_group": "Infrastructure",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
   "stars": 0,
   "forks": 0,
-  "open_issues": 8,
-  "on_pypi": false,
-  "has_release": false,
+  "open_issues": 2,
+  "on_pypi": true,
+  "has_release": true,
   "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
-  "settings": null,
+  "settings": "page",
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Professor de lleng\u00fces",
+      "description": "Pregunta el vocabulari de la setmana en els dos sentits \u2013 la paraula dita amb la veu correcta, la resposta dita o escrita \u2013 i diu com es pronuncia o s'escriu una paraula.",
+      "examples": [
+        "Nova llista de vocabulari en angl\u00e8s",
+        "Paraula nova dog vol dir gos",
+        "Pregunta'm el vocabulari",
+        "Com es pronuncia squirrel?",
+        "Com s'escriu ritme?"
+      ]
+    },
+    "da-dk": {
+      "name": "Sprogl\u00e6rer",
+      "description": "H\u00f8rer dig i ugens gloser begge veje \u2013 ordet sagt med den rigtige stemme, svaret sagt eller skrevet \u2013 og fort\u00e6ller, hvordan et ord udtales eller staves.",
+      "examples": [
+        "Ny gloseliste p\u00e5 engelsk",
+        "Ny glose dog betyder hund",
+        "H\u00f8r mig i mine gloser",
+        "Hvordan udtales squirrel?",
+        "Hvordan staves rytme?"
+      ]
+    },
+    "de-de": {
+      "name": "Sprachlehrer",
+      "description": "Fragt die Vokabeln der Woche in beide Richtungen ab \u2013 das Wort mit der richtigen Stimme gesagt, die Antwort gesagt oder geschrieben \u2013 und sagt, wie man ein Wort ausspricht oder schreibt.",
+      "examples": [
+        "Neue Vokabelliste auf Englisch",
+        "Neue Vokabel dog hei\u00dft Hund",
+        "Frag mich meine Vokabeln ab",
+        "Wie spricht man squirrel aus?",
+        "Wie schreibt man Rhythmus?"
+      ]
+    },
+    "es-es": {
+      "name": "Profesor de idiomas",
+      "description": "Pregunta el vocabulario de la semana en los dos sentidos \u2013 la palabra dicha con la voz correcta, la respuesta dicha o escrita \u2013 y dice c\u00f3mo se pronuncia o se escribe una palabra.",
+      "examples": [
+        "Nueva lista de vocabulario en ingl\u00e9s",
+        "Palabra nueva dog significa perro",
+        "Preg\u00fantame mi vocabulario",
+        "\u00bfC\u00f3mo se pronuncia squirrel?",
+        "\u00bfC\u00f3mo se escribe ritmo?"
+      ]
+    },
+    "eu-es": {
+      "name": "Hizkuntza irakaslea",
+      "description": "Asteko hiztegia bi norabideetan galdetzen du \u2013 hitza ahots egokiarekin esanda, erantzuna esanda edo idatzita \u2013 eta hitz bat nola ahoskatzen edo idazten den esaten du.",
+      "examples": [
+        "Hiztegi zerrenda berria ingelesez",
+        "Hitz berria dog txakur da",
+        "Galdetu nire hiztegia",
+        "Nola ahoskatzen da squirrel?",
+        "Nola idazten da erritmoa?"
+      ]
+    },
+    "fr-fr": {
+      "name": "Professeur de langues",
+      "description": "Interroge le vocabulaire de la semaine dans les deux sens \u2013 le mot dit avec la bonne voix, la r\u00e9ponse dite ou \u00e9crite \u2013 et dit comment un mot se prononce ou s'\u00e9crit.",
+      "examples": [
+        "Nouvelle liste de vocabulaire en anglais",
+        "Nouveau mot dog veut dire chien",
+        "Interroge-moi sur mon vocabulaire",
+        "Comment se prononce squirrel ?",
+        "Comment s'\u00e9crit rythme ?"
+      ]
+    },
+    "gl-es": {
+      "name": "Profesor de linguas",
+      "description": "Pregunta o vocabulario da semana nos dous sentidos \u2013 a palabra dita coa voz correcta, a resposta dita ou escrita \u2013 e di como se pronuncia ou se escribe unha palabra.",
+      "examples": [
+        "Nova lista de vocabulario en ingl\u00e9s",
+        "Palabra nova dog significa can",
+        "Preg\u00fantame o vocabulario",
+        "Como se pronuncia squirrel?",
+        "Como se escribe ritmo?"
+      ]
+    },
+    "it-it": {
+      "name": "Insegnante di lingue",
+      "description": "Interroga i vocaboli della settimana nei due sensi \u2013 la parola detta con la voce giusta, la risposta detta o scritta \u2013 e dice come si pronuncia o si scrive una parola.",
+      "examples": [
+        "Nuova lista di vocaboli in inglese",
+        "Nuovo vocabolo dog significa cane",
+        "Interrogami sui vocaboli",
+        "Come si pronuncia squirrel?",
+        "Come si scrive ritmo?"
+      ]
+    },
+    "nb-no": {
+      "name": "Spr\u00e5kl\u00e6rer",
+      "description": "H\u00f8rer deg i ukas gloser begge veier \u2013 ordet sagt med riktig stemme, svaret sagt eller skrevet \u2013 og forteller hvordan et ord uttales eller staves.",
+      "examples": [
+        "Ny gloseliste p\u00e5 engelsk",
+        "Ny glose dog betyr hund",
+        "H\u00f8r meg i glosene",
+        "Hvordan uttales squirrel?",
+        "Hvordan staves rytme?"
+      ]
+    },
+    "nl-nl": {
+      "name": "Taalleraar",
+      "description": "Overhoort de woordjes van de week in beide richtingen \u2013 het woord gezegd met de juiste stem, het antwoord gezegd of getypt \u2013 en vertelt hoe je een woord uitspreekt of schrijft.",
+      "examples": [
+        "Nieuwe woordenlijst in het Engels",
+        "Nieuw woord dog betekent hond",
+        "Overhoor mijn woordjes",
+        "Hoe spreek je squirrel uit?",
+        "Hoe schrijf je ritme?"
+      ]
+    },
+    "pt-br": {
+      "name": "Professor de idiomas",
+      "description": "Pergunta o vocabul\u00e1rio da semana nos dois sentidos \u2013 a palavra dita com a voz certa, a resposta dita ou escrita \u2013 e diz como se pronuncia ou escreve uma palavra.",
+      "examples": [
+        "Nova lista de vocabul\u00e1rio em ingl\u00eas",
+        "Palavra nova dog significa cachorro",
+        "Me pergunta o vocabul\u00e1rio",
+        "Como se pronuncia squirrel?",
+        "Como se escreve ritmo?"
+      ]
+    },
+    "pt-pt": {
+      "name": "Professor de l\u00ednguas",
+      "description": "Pergunta o vocabul\u00e1rio da semana nos dois sentidos \u2013 a palavra dita com a voz certa, a resposta dita ou escrita \u2013 e diz como se pronuncia ou escreve uma palavra.",
+      "examples": [
+        "Nova lista de vocabul\u00e1rio em ingl\u00eas",
+        "Palavra nova dog significa c\u00e3o",
+        "Pergunta-me o vocabul\u00e1rio",
+        "Como se pronuncia squirrel?",
+        "Como se escreve ritmo?"
+      ]
+    },
+    "sv-se": {
+      "name": "Spr\u00e5kl\u00e4rare",
+      "description": "F\u00f6rh\u00f6r veckans glosor \u00e5t b\u00e5da h\u00e5llen \u2013 ordet sagt med r\u00e4tt r\u00f6st, svaret sagt eller skrivet \u2013 och ber\u00e4ttar hur ett ord uttalas eller stavas.",
+      "examples": [
+        "Ny gloslista p\u00e5 engelska",
+        "Ny glosa dog betyder hund",
+        "F\u00f6rh\u00f6r mig p\u00e5 mina glosor",
+        "Hur uttalas squirrel?",
+        "Hur stavas rytm?"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T10:28:02Z",
-  "last_updated": "2026-12-08T10:47:34Z",
-  "is_new_repo": false,
-  "is_recently_updated": false
+  "last_updated": "2026-12-08T18:58:55.498500Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.0a6",
+  "compat": {
+    "badge_id": "ovos-skill-language-teacher.emkay-voice",
+    "channels": {}
+  }
 }

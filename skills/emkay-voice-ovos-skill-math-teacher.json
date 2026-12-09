@@ -1,52 +1,279 @@
 {
   "id": "emkay-voice-ovos-skill-math-teacher",
-  "skill_id": null,
-  "name": "ovos-skill-math-teacher",
-  "description": "A patient maths teacher by voice, from counting to equations: it shows you, works one through with you, then lets you practise, moving up and down the levels as you learn. Made for Emkay, works on any OpenVoiceOS.",
-  "examples": [],
+  "skill_id": "ovos-skill-math-teacher.emkay-voice",
+  "name": "Maths teacher",
+  "description": "A patient maths teacher by voice, from counting to equations: it shows you, works one through with you, then lets you practise.",
+  "examples": [
+    "Teach me maths.",
+    "Can you teach me percentages?",
+    "Shall we do some times tables exercises?",
+    "Explain working with fractions to me.",
+    "Let's revise telling the time.",
+    "School time!",
+    "What shall we learn today?",
+    "It's Sofie's turn",
+    "How am I doing in maths?"
+  ],
   "tags": [
-    "concept",
-    "education",
     "emkay",
-    "kids",
+    "education",
     "math",
-    "maths",
-    "openvoiceos",
-    "ovos",
-    "ovos-skill",
-    "teacher"
+    "teacher",
+    "kids"
   ],
   "category": "Education",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#1E2735",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-math-teacher",
-  "package_name": null,
-  "pypi_version": null,
+  "package_name": "ovos-skill-math-teacher",
+  "pypi_version": "0.1.0a53",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
-  "tier": null,
-  "component_type": "Infrastructure",
-  "type_group": "Infrastructure",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
   "stars": 0,
   "forks": 0,
-  "open_issues": 0,
-  "on_pypi": false,
-  "has_release": false,
+  "open_issues": 4,
+  "on_pypi": true,
+  "has_release": true,
   "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
-  "settings": null,
+  "settings": "page",
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Professor de matem\u00e0tiques",
+      "description": "Un professor de matem\u00e0tiques pacient, per veu, des de comptar fins a les equacions: t'ho ensenya, en fa un amb tu i despr\u00e9s et deixa practicar.",
+      "examples": [
+        "Ensenya'm matem\u00e0tiques.",
+        "Em pots ensenyar els percentatges?",
+        "Fem uns exercicis de les taules de multiplicar?",
+        "Explica'm operacions amb fraccions una altra vegada.",
+        "Repassem llegir el rellotge.",
+        "\u00c9s hora d'anar a l'escola!",
+        "Qu\u00e8 aprendrem avui?",
+        "Dona'm 10 sumes",
+        "Ara li toca a la Sofie",
+        "Com vaig de matem\u00e0tiques?"
+      ]
+    },
+    "da-dk": {
+      "name": "Matematikl\u00e6rer",
+      "description": "En t\u00e5lmodig matematikl\u00e6rer med stemmen, fra at t\u00e6lle til ligninger: den viser dig, regner \u00e9n med dig og lader dig s\u00e5 \u00f8ve selv.",
+      "examples": [
+        "L\u00e6r mig matematik.",
+        "Kan du l\u00e6re mig procent?",
+        "Skal vi lave nogle opgaver i tabeller?",
+        "Forklar mig br\u00f8kregning.",
+        "Lad os repetere at afl\u00e6se uret.",
+        "Skoletid!",
+        "Hvad skal vi l\u00e6re i dag?",
+        "Det er Sofies tur",
+        "Hvordan g\u00e5r det med min matematik?"
+      ]
+    },
+    "de-de": {
+      "name": "Mathelehrer",
+      "description": "Ein geduldiger Mathelehrer per Sprache, vom Z\u00e4hlen bis zu Gleichungen: Er zeigt es dir, rechnet eine Aufgabe mit dir zusammen und l\u00e4sst dich dann selbst \u00fcben.",
+      "examples": [
+        "Bring mir Mathe bei.",
+        "Kannst du mir Prozentrechnung beibringen?",
+        "Wollen wir ein paar Aufgaben zu das Einmaleins machen?",
+        "Erkl\u00e4r mir Rechnen mit Br\u00fcchen noch mal.",
+        "Lass uns die Uhr lesen wiederholen.",
+        "Es ist Schulzeit!",
+        "Was lernen wir heute?",
+        "Sofie ist dran",
+        "Wie l\u00e4uft es bei mir in Mathe?"
+      ]
+    },
+    "es-es": {
+      "name": "Profesor de matem\u00e1ticas",
+      "description": "Un profesor de matem\u00e1ticas paciente que habla contigo, desde contar hasta las ecuaciones: te lo ense\u00f1a, lo resuelve contigo paso a paso y luego te deja practicar.",
+      "examples": [
+        "Ens\u00e9\u00f1ame matem\u00e1ticas.",
+        "\u00bfMe ense\u00f1as los porcentajes?",
+        "\u00bfHacemos unos ejercicios de las tablas de multiplicar?",
+        "Expl\u00edcame operar con fracciones otra vez.",
+        "Vamos a repasar leer la hora.",
+        "\u00a1Es hora de clase!",
+        "\u00bfQu\u00e9 aprendemos hoy?",
+        "Le toca a Sof\u00eda",
+        "\u00bfQu\u00e9 tal voy en matem\u00e1ticas?"
+      ]
+    },
+    "eu-es": {
+      "name": "Matematika irakaslea",
+      "description": "Ahotsez lan egiten duen matematika irakasle pazientea, zenbatzetik ekuazioetara: erakutsi egiten dizu, adibide bat zurekin batera egiten du, eta gero praktikatzen uzten dizu.",
+      "examples": [
+        "Irakatsi iezadazu matematika.",
+        "Ehunekoak irakatsiko al didazu?",
+        "Biderketa-taulak ariketa batzuk egingo ditugu?",
+        "Azaldu iezadazu zatikiekin lan egitea berriro.",
+        "Ordua irakurtzea errepasatu dezagun.",
+        "Eskola ordua da!",
+        "Zer ikasiko dugu gaur?",
+        "Irakatsi matematika",
+        "Irakatsi biderketa-taulak",
+        "Aneren txanda da",
+        "Nola noa matematikan?"
+      ]
+    },
+    "fr-fr": {
+      "name": "Professeur de maths",
+      "description": "Un professeur de maths patient, \u00e0 la voix, du comptage aux \u00e9quations : il te montre comment faire, en fait un avec toi, puis te laisse t'entra\u00eener.",
+      "examples": [
+        "Apprends-moi les maths.",
+        "Tu peux m'apprendre les pourcentages ?",
+        "On fait quelques exercices des tables de multiplication ?",
+        "Explique-moi encore le calcul avec les fractions.",
+        "On r\u00e9vise lire l'heure ?",
+        "C'est l'heure de l'\u00e9cole !",
+        "Qu'est-ce qu'on apprend aujourd'hui ?",
+        "Donne-moi 10 calculs avec plus",
+        "C'est au tour de Sofie",
+        "O\u00f9 j'en suis en maths ?"
+      ]
+    },
+    "gl-es": {
+      "name": "Profesor de matem\u00e1ticas",
+      "description": "Un profesor de matem\u00e1ticas paciente que fala contigo, dende contar ata as ecuaci\u00f3ns: am\u00f3sache como se fai, resolve un exemplo contigo e despois d\u00e9ixate practicar.",
+      "examples": [
+        "Ens\u00edname matem\u00e1ticas.",
+        "Podes ensinarme as porcentaxes?",
+        "Facemos uns exercicios das t\u00e1boas de multiplicar?",
+        "Expl\u00edcame as operaci\u00f3ns con fracci\u00f3ns outra vez.",
+        "Imos repasar ler o reloxo.",
+        "\u00c9 hora da escola!",
+        "Que imos aprender hoxe?",
+        "Agora t\u00f3calle a Sof\u00eda",
+        "Como vou en matem\u00e1ticas?"
+      ]
+    },
+    "it-it": {
+      "name": "Insegnante di matematica",
+      "description": "Un'insegnante di matematica paziente, a voce, dal contare alle equazioni: ti mostra come si fa, fa un esercizio insieme a te, e poi ti lascia esercitare.",
+      "examples": [
+        "Insegnami matematica.",
+        "Mi insegni le percentuali?",
+        "Facciamo qualche esercizio delle tabelline?",
+        "Spiegami le operazioni con le frazioni un'altra volta.",
+        "Ripassiamo leggere l'orologio.",
+        "\u00c8 ora di scuola!",
+        "Cosa impariamo oggi?",
+        "Dammi 10 esercizi con il pi\u00f9",
+        "Tocca a Sofia",
+        "Come sto andando in matematica?"
+      ]
+    },
+    "nb-no": {
+      "name": "Mattel\u00e6rer",
+      "description": "En t\u00e5lmodig mattel\u00e6rer med stemme, fra telling til likninger: Den viser deg, regner ett eksempel sammen med deg og lar deg s\u00e5 \u00f8ve selv.",
+      "examples": [
+        "L\u00e6r meg matte.",
+        "Kan du l\u00e6re meg prosent?",
+        "Skal vi gj\u00f8re noen oppgaver i gangetabellen?",
+        "Forklar br\u00f8kregning en gang til.",
+        "La oss repetere \u00e5 lese av klokka.",
+        "Det er skoletid!",
+        "Hva skal vi l\u00e6re i dag?",
+        "N\u00e5 er det Sofies tur",
+        "Hvordan g\u00e5r det med matten min?"
+      ]
+    },
+    "nl-nl": {
+      "name": "Rekenleraar",
+      "description": "Een geduldige rekenleraar met een stem, van tellen tot vergelijkingen: hij laat het je zien, rekent er samen met jou \u00e9\u00e9n uit en laat je daarna zelf oefenen.",
+      "examples": [
+        "Leer me rekenen.",
+        "Kun je me procenten leren?",
+        "Zullen we wat sommen met de tafels maken?",
+        "Leg rekenen met breuken nog een keer uit.",
+        "Laten we klokkijken herhalen.",
+        "Het is schooltijd!",
+        "Wat gaan we vandaag leren?",
+        "Geef me 10 plussommen",
+        "Nu is Sofie aan de beurt",
+        "Hoe gaat het met mijn rekenen?"
+      ]
+    },
+    "pt-br": {
+      "name": "Professor de matem\u00e1tica",
+      "description": "Um professor de matem\u00e1tica paciente, por voz, de contar at\u00e9 equa\u00e7\u00f5es: ele mostra como se faz, resolve uma junto com voc\u00ea e depois deixa voc\u00ea praticar.",
+      "examples": [
+        "Me ensina matem\u00e1tica.",
+        "Voc\u00ea pode me ensinar porcentagem?",
+        "Bora fazer uns exerc\u00edcios de tabuada?",
+        "Me explica contas com fra\u00e7\u00f5es de novo.",
+        "Vamos revisar ver as horas.",
+        "Hora da escola!",
+        "O que a gente vai aprender hoje?",
+        "Agora \u00e9 a vez da Sofia",
+        "Como eu estou indo em matem\u00e1tica?"
+      ]
+    },
+    "pt-pt": {
+      "name": "Professor de matem\u00e1tica",
+      "description": "Um professor de matem\u00e1tica paciente, por voz, desde contar at\u00e9 \u00e0s equa\u00e7\u00f5es: mostra-te como se faz, resolve um exerc\u00edcio contigo e depois deixa-te praticar.",
+      "examples": [
+        "Ensina-me matem\u00e1tica.",
+        "Podes ensinar-me percentagens?",
+        "Vamos fazer uns exerc\u00edcios da tabuada?",
+        "Explica-me contas com fra\u00e7\u00f5es outra vez.",
+        "Vamos rever ver as horas.",
+        "\u00c9 hora da escola!",
+        "O que vamos aprender hoje?",
+        "Agora \u00e9 a vez da Sofia",
+        "Como \u00e9 que estou a ir em matem\u00e1tica?"
+      ]
+    },
+    "sv-se": {
+      "name": "Mattel\u00e4rare",
+      "description": "En t\u00e5lmodig mattel\u00e4rare som du pratar med, fr\u00e5n att r\u00e4kna till ekvationer: den visar hur man g\u00f6r, r\u00e4knar ett tal tillsammans med dig och l\u00e5ter dig sedan \u00f6va sj\u00e4lv.",
+      "examples": [
+        "L\u00e4r mig matte.",
+        "Kan du l\u00e4ra mig procent?",
+        "Ska vi r\u00e4kna n\u00e5gra tal i multiplikationstabellen?",
+        "F\u00f6rklara att r\u00e4kna med br\u00e5k en g\u00e5ng till.",
+        "Vi repeterar klockan!",
+        "Skoldags!",
+        "Vad ska vi l\u00e4ra oss idag?",
+        "Nu \u00e4r det Sofies tur",
+        "Hur g\u00e5r det f\u00f6r mig i matte?"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-07T07:58:00Z",
-  "last_updated": "2026-12-07T08:00:28Z",
-  "is_new_repo": false,
-  "is_recently_updated": false
+  "last_updated": "2026-12-08T22:44:10.657110Z",
+  "is_new_repo": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a53",
+  "compat": {
+    "badge_id": "ovos-skill-math-teacher.emkay-voice",
+    "channels": {}
+  }
 }

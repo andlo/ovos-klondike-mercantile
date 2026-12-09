@@ -28,22 +28,24 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-media-plugin-mass"
+      "content": "uv pip install ovos-media-plugin-mass"
     },
     {
       "heading": "Configuration",
-      "content": "The easiest way is the bundled `ovos-mass-autoconfigure` command, which scans your\nserver and writes both the legacy and `ovos-media` player entries into\n`mycroft.conf`:\n\n$ ovos-mass-autoconfigure\nThis script will auto configure Music Assistant devices under your mycroft.conf\nMake sure your Music Assistant server is accessible from this device\nPlease enter your Music Assistant server url: http://192.168.1.100:8095\n\nScanning...\n    - Found player: HomeLabRenderer - dlna:uuid:4b778a71-0499-485a-a5a4-88140603fba9\n\nmycroft.conf updated!\n\nWhen more than one player is found, it lists them and prompts for the\ndefault (the only player written to the legacy `Audio` backends and marked\n`active: true` on the `ovos-media` side \u2014 every other discovered player is\nwritten with `active: false`):\n\n$ ovos-m\u2026"
+      "content": "ovos-mass-autoconfigure        # scans the server and writes mycroft.conf\n\nSee [docs/configuration.md](docs/configuration.md) for the keys."
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2025-09-07T16:44:17Z",
-  "last_updated": "2026-09-26T14:23:34.133972Z",
+  "last_updated": "2026-12-07T20:55:08.045653Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "1.0.0a1"
 }

@@ -2,14 +2,21 @@
   "id": "emkay-voice-ovos-skill-reading-teacher",
   "skill_id": "ovos-skill-reading-teacher.emkay-voice",
   "name": "Reading Teacher",
-  "description": "A patient reading teacher by voice: rhymes, syllables, first and last sounds and blending \u2013 the sound games before reading, no screen needed.",
+  "description": "A patient reading teacher by voice: sound games with no screen \u2013 rhymes, syllables, sounds, blending, stories \u2013 and with a screen letters, reading words and sentences aloud, dictation and spelling rules.",
   "examples": [
+    "Teach me to read.",
+    "Can you teach me letters?",
+    "Shall we do some rhymes exercises?",
+    "Explain spelling rules to me.",
+    "Let's revise reading words.",
+    "School time!",
+    "What shall we learn today?",
     "Let's play sound games",
     "Let's rhyme",
-    "Let's clap syllables",
+    "Let's read words",
+    "Read me a story and ask me",
     "What rhymes with cat?",
-    "How many syllables are in elephant?",
-    "It's Sofie's turn"
+    "How do you spell duck?"
   ],
   "tags": [
     "emkay",
@@ -34,7 +41,7 @@
   "type_group": "Skill",
   "stars": 0,
   "forks": 0,
-  "open_issues": 7,
+  "open_issues": 13,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -46,31 +53,300 @@
   "gui": null,
   "setup_notes": [],
   "languages": [
+    "ca-es",
     "da-dk",
-    "en-us"
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
+    "ca-es": {
+      "name": "Mestre de lectura",
+      "description": "Un mestre de lectura pacient, amb la veu: jocs de sons sense pantalla \u2013 rimes, s\u00edl\u00b7labes, sons, ajuntar sons, contes \u2013 i amb pantalla les lletres, llegir paraules i frases en veu alta, dictat i regles d'ortografia. Beta: les llistes de paraules estan pendents de revisi\u00f3.",
+      "examples": [
+        "Ensenya'm a llegir.",
+        "Em pots ensenyar lletres?",
+        "Fem uns exercicis de rimes?",
+        "Explica'm regles d'ortografia una altra vegada.",
+        "Repassem llegir paraules.",
+        "\u00c9s hora d'anar a l'escola!",
+        "Qu\u00e8 aprendrem avui?",
+        "Juguem als jocs de sons",
+        "Llegim paraules",
+        "Llegeix-me un conte i fes-me preguntes",
+        "Qu\u00e8 rima amb gat?",
+        "Com s'escriu casa?"
+      ]
+    },
     "da-dk": {
       "name": "L\u00e6sel\u00e6rer",
-      "description": "En t\u00e5lmodig l\u00e6sel\u00e6rer med stemmen: rim, stavelser, f\u00f8rste og sidste lyd og lydering \u2013 lydlegene f\u00f8r l\u00e6sningen, uden sk\u00e6rm.",
+      "description": "En t\u00e5lmodig l\u00e6sel\u00e6rer med stemmen: lydlege uden sk\u00e6rm \u2013 rim, stavelser, lyde, lydering, historier \u2013 og med sk\u00e6rm bogstaver, at l\u00e6se ord og s\u00e6tninger h\u00f8jt, diktat og staveregler.",
       "examples": [
+        "L\u00e6r mig at l\u00e6se.",
+        "Kan du l\u00e6re mig bogstaver?",
+        "Skal vi lave nogle opgaver i rim?",
+        "Forklar mig staveregler.",
+        "Lad os repetere at l\u00e6se ord.",
+        "Skoletid!",
+        "Hvad skal vi l\u00e6re i dag?",
         "Lad os lege lydlege",
         "Lad os rime",
-        "Lad os klappe stavelser",
+        "Lad os l\u00e6se ord",
+        "L\u00e6s en historie og sp\u00f8rg mig",
         "Hvad rimer p\u00e5 kat?",
-        "Hvor mange stavelser er der i elefant?",
-        "Det er Sofies tur"
+        "Hvordan staves hoppe?"
+      ]
+    },
+    "de-de": {
+      "name": "Leselehrer",
+      "description": "Ein geduldiger Leselehrer mit der Stimme: Lautspiele ohne Bildschirm \u2013 Reime, Silben, Laute, Lautieren, Geschichten \u2013 und mit Bildschirm Buchstaben, W\u00f6rter und S\u00e4tze vorlesen, Diktat und Rechtschreibregeln. Beta: die Wortlisten warten auf eine Durchsicht.",
+      "examples": [
+        "Bring mir Lesen bei.",
+        "Kannst du mir Buchstaben beibringen?",
+        "Wollen wir ein paar Aufgaben zu Reime machen?",
+        "Erkl\u00e4r mir Rechtschreibregeln noch mal.",
+        "Lass uns W\u00f6rter lesen wiederholen.",
+        "Es ist Schulzeit!",
+        "Was lernen wir heute?",
+        "Lass uns Lautspiele spielen",
+        "Lass uns reimen",
+        "Lass uns W\u00f6rter lesen",
+        "Lies mir eine Geschichte vor und frag mich",
+        "Was reimt sich auf Haus?",
+        "Wie schreibt man Maus?"
+      ]
+    },
+    "es-es": {
+      "name": "Profesor de lectura",
+      "description": "Un profesor de lectura paciente, por voz: juegos de sonidos sin pantalla \u2013 rimas, s\u00edlabas, sonidos, unir sonidos, cuentos \u2013 y con pantalla las letras, leer palabras y frases en voz alta, dictado y reglas de ortograf\u00eda. Beta: las listas de palabras est\u00e1n pendientes de revisi\u00f3n.",
+      "examples": [
+        "Ens\u00e9\u00f1ame a leer.",
+        "\u00bfMe ense\u00f1as letras?",
+        "\u00bfHacemos unos ejercicios de rimas?",
+        "Expl\u00edcame reglas de ortograf\u00eda otra vez.",
+        "Vamos a repasar leer palabras.",
+        "\u00a1Es hora de clase!",
+        "\u00bfQu\u00e9 aprendemos hoy?",
+        "Juguemos a los juegos de sonidos",
+        "Hagamos rimas",
+        "Leamos palabras",
+        "L\u00e9eme un cuento y hazme preguntas",
+        "\u00bfQu\u00e9 rima con gato?",
+        "\u00bfC\u00f3mo se escribe casa?"
+      ]
+    },
+    "eu-es": {
+      "name": "Irakurketa irakaslea",
+      "description": "Irakurketa irakasle pazientzia handikoa, ahotsez: hots-jokoak pantailarik gabe \u2013 errimak, silabak, hotsak, hotsak batzea, ipuinak \u2013 eta pantailarekin letrak, hitzak eta esaldiak ozen irakurtzea, diktaketa eta ortografia arauak. Beta: hitz-zerrendak berrikusteko daude.",
+      "examples": [
+        "Irakatsi iezadazu irakurtzen.",
+        "Letrak irakatsiko al didazu?",
+        "Errimak ariketa batzuk egingo ditugu?",
+        "Azaldu iezadazu ortografia arauak berriro.",
+        "Hitzak irakurtzea errepasatu dezagun.",
+        "Eskola ordua da!",
+        "Zer ikasiko dugu gaur?",
+        "Jolas gaitezen hots-jokoetara",
+        "Egin ditzagun errimak",
+        "Irakatsi letrak",
+        "Irakur ditzagun hitzak",
+        "Irakurri ipuin bat eta egin galderak",
+        "Zerk errimatzen du ogi hitzarekin?",
+        "Nola idazten da etxe hitza?"
+      ]
+    },
+    "fr-fr": {
+      "name": "Ma\u00eetre de lecture",
+      "description": "Un ma\u00eetre de lecture patient, \u00e0 la voix : des jeux de sons sans \u00e9cran \u2013 rimes, syllabes, sons, fusion, histoires \u2013 et avec un \u00e9cran les lettres, lire des mots et des phrases \u00e0 voix haute, la dict\u00e9e et les r\u00e8gles d'orthographe. B\u00eata : les listes de mots attendent une relecture.",
+      "examples": [
+        "Apprends-moi \u00e0 lire.",
+        "Tu peux m'apprendre les lettres ?",
+        "On fait quelques exercices des rimes ?",
+        "Explique-moi encore les r\u00e8gles d'orthographe.",
+        "On r\u00e9vise lire des mots ?",
+        "C'est l'heure de l'\u00e9cole !",
+        "Qu'est-ce qu'on apprend aujourd'hui ?",
+        "On joue aux jeux de sons",
+        "On lit des mots",
+        "Lis-moi une histoire et pose-moi une question",
+        "Qu'est-ce qui rime avec chat ?",
+        "Comment on \u00e9crit mouton ?"
+      ]
+    },
+    "gl-es": {
+      "name": "Mestre de lectura",
+      "description": "Un mestre de lectura paciente, coa voz: xogos de sons sen pantalla \u2013 rimas, s\u00edlabas, sons, xuntar sons, contos \u2013 e con pantalla as letras, ler palabras e frases en voz alta, ditado e regras de ortograf\u00eda. Beta: as listas de palabras est\u00e1n pendentes de revisi\u00f3n.",
+      "examples": [
+        "Ens\u00edname a ler.",
+        "Podes ensinarme letras?",
+        "Facemos uns exercicios de rimas?",
+        "Expl\u00edcame regras de ortograf\u00eda outra vez.",
+        "Imos repasar ler palabras.",
+        "\u00c9 hora da escola!",
+        "Que imos aprender hoxe?",
+        "Xoguemos aos xogos de sons",
+        "Fagamos rimas",
+        "Apr\u00e9ndeme as letras",
+        "Lemos palabras",
+        "Leme un conto e faime preguntas",
+        "Que rima con gato?",
+        "Como se escribe casa?"
+      ]
+    },
+    "it-it": {
+      "name": "Maestro di lettura",
+      "description": "Un maestro di lettura paziente, a voce: giochi dei suoni senza schermo \u2013 rime, sillabe, suoni, unire i suoni, storie \u2013 e con lo schermo le lettere, leggere parole e frasi ad alta voce, dettato e regole di ortografia. Beta: le liste di parole sono da rivedere.",
+      "examples": [
+        "Insegnami a leggere.",
+        "Mi insegni lettere?",
+        "Facciamo qualche esercizio di rime?",
+        "Spiegami regole di ortografia un'altra volta.",
+        "Ripassiamo leggere parole.",
+        "\u00c8 ora di scuola!",
+        "Cosa impariamo oggi?",
+        "Giochiamo ai giochi dei suoni",
+        "Leggiamo delle parole",
+        "Leggimi una storia e fammi delle domande",
+        "Cosa fa rima con pane?",
+        "Come si scrive casa?"
+      ]
+    },
+    "nb-no": {
+      "name": "Lesel\u00e6rer",
+      "description": "En t\u00e5lmodig lesel\u00e6rer med stemmen: lydleker uten skjerm \u2013 rim, stavelser, lyder, lydering, fortellinger \u2013 og med skjerm bokstaver, lese ord og setninger h\u00f8yt, diktat og rettskrivingsregler. Beta: ordlistene venter p\u00e5 gjennomgang.",
+      "examples": [
+        "L\u00e6r meg \u00e5 lese.",
+        "Kan du l\u00e6re meg bokstaver?",
+        "Skal vi gj\u00f8re noen oppgaver i rim?",
+        "Forklar rettskrivingsregler en gang til.",
+        "La oss repetere \u00e5 lese ord.",
+        "Det er skoletid!",
+        "Hva skal vi l\u00e6re i dag?",
+        "Skal vi leke lydleker",
+        "Skal vi rime",
+        "Vi leser ord",
+        "Les en fortelling og sp\u00f8r meg",
+        "Hva rimer p\u00e5 katt?",
+        "Hvordan staver man hus?"
+      ]
+    },
+    "nl-nl": {
+      "name": "Leesleraar",
+      "description": "Een geduldige leesleraar met je stem: klankspelletjes zonder scherm \u2013 rijmen, lettergrepen, klanken, samenvoegen, verhalen \u2013 en met een scherm letters, woorden en zinnen hardop lezen, dictee en spellingregels. B\u00e8ta: de woordenlijsten moeten nog nagekeken worden.",
+      "examples": [
+        "Leer me lezen.",
+        "Kun je me letters leren?",
+        "Zullen we wat sommen met rijmen maken?",
+        "Leg spellingregels nog een keer uit.",
+        "Laten we woorden lezen herhalen.",
+        "Het is schooltijd!",
+        "Wat gaan we vandaag leren?",
+        "Zullen we rijmen",
+        "Laten we woorden lezen",
+        "Lees me een verhaal en vraag me iets",
+        "Wat rijmt op huis?",
+        "Hoe schrijf je maan?"
+      ]
+    },
+    "pt-br": {
+      "name": "Professor de leitura",
+      "description": "Um professor de leitura paciente, por voz: jogos de sons sem tela \u2013 rimas, s\u00edlabas, sons, juntar sons, hist\u00f3rias \u2013 e com tela as letras, ler palavras e frases em voz alta, ditado e regras de ortografia. Beta: as listas de palavras ainda v\u00e3o ser revisadas.",
+      "examples": [
+        "Me ensina a ler.",
+        "Voc\u00ea pode me ensinar letras?",
+        "Bora fazer uns exerc\u00edcios de rimas?",
+        "Me explica regras de ortografia de novo.",
+        "Vamos revisar ler palavras.",
+        "Hora da escola!",
+        "O que a gente vai aprender hoje?",
+        "Vamos brincar com os jogos de sons",
+        "Vamos ler palavras",
+        "Leia para mim uma hist\u00f3ria e me faz perguntas",
+        "O que rima com gato?",
+        "Como se escreve casa?"
+      ]
+    },
+    "pt-pt": {
+      "name": "Professor de leitura",
+      "description": "Um professor de leitura paciente, por voz: jogos de sons sem ecr\u00e3 \u2013 rimas, s\u00edlabas, sons, juntar sons, hist\u00f3rias \u2013 e com ecr\u00e3 as letras, ler palavras e frases em voz alta, ditado e regras de ortografia. Beta: as listas de palavras est\u00e3o por rever.",
+      "examples": [
+        "Ensina-me a ler.",
+        "Podes ensinar-me letras?",
+        "Vamos fazer uns exerc\u00edcios de rimas?",
+        "Explica-me regras de ortografia outra vez.",
+        "Vamos rever ler palavras.",
+        "\u00c9 hora da escola!",
+        "O que vamos aprender hoje?",
+        "Vamos jogar aos jogos de sons",
+        "Vamos ler palavras",
+        "L\u00ea-me uma hist\u00f3ria e faz-me perguntas",
+        "O que rima com gato?",
+        "Como se escreve casa?"
+      ]
+    },
+    "sv-se": {
+      "name": "L\u00e4sl\u00e4rare",
+      "description": "En t\u00e5lmodig l\u00e4sl\u00e4rare med r\u00f6sten: ljudlekar utan sk\u00e4rm \u2013 rim, stavelser, ljud, ljudning, ber\u00e4ttelser \u2013 och med sk\u00e4rm bokst\u00e4ver, l\u00e4sa ord och meningar h\u00f6gt, diktamen och stavningsregler. Beta: ordlistorna v\u00e4ntar p\u00e5 granskning.",
+      "examples": [
+        "L\u00e4r mig att l\u00e4sa.",
+        "Kan du l\u00e4ra mig bokst\u00e4ver?",
+        "Ska vi r\u00e4kna n\u00e5gra tal i rim?",
+        "F\u00f6rklara stavningsregler en g\u00e5ng till.",
+        "Vi repeterar att l\u00e4sa ord!",
+        "Skoldags!",
+        "Vad ska vi l\u00e4ra oss idag?",
+        "Ska vi leka ljudlekar",
+        "Ska vi rimma",
+        "Vi l\u00e4ser ord",
+        "L\u00e4s en ber\u00e4ttelse och fr\u00e5ga mig",
+        "Vad rimmar p\u00e5 katt?",
+        "Hur stavar man hus?"
       ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T10:47:08Z",
-  "last_updated": "2026-12-08T10:47:56Z",
-  "is_new_repo": false,
+  "last_updated": "2026-12-08T23:11:52.942108Z",
+  "is_new_repo": true,
   "is_recently_updated": false,
   "pypi_latest": "0.1.0a6",
   "compat": {
     "badge_id": "ovos-skill-reading-teacher.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a6",
+        "tested_at": "2026-12-09T15:33:26+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "stop": "stops",
+        "version_tested": "0.1.0a6",
+        "tested_at": "2026-12-09T15:32:48+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a6",
+        "tested_at": "2026-12-09T15:30:01+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

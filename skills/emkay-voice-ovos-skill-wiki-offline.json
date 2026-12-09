@@ -21,7 +21,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-wiki-offline",
   "package_name": "ovos-skill-wiki-offline",
-  "pypi_version": "0.2.2",
+  "pypi_version": "0.2.3",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -96,7 +96,7 @@
   "last_updated": "2026-12-05T20:04:18.947923Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.2.2",
+  "pypi_latest": "0.2.3",
   "compat": {
     "badge_id": "ovos-skill-wiki-offline.emkay-voice",
     "channels": {
@@ -104,24 +104,28 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.2.2",
-        "tested_at": "2026-12-06T11:55:43+00:00",
+        "version_tested": "0.2.3",
+        "tested_at": "2026-12-09T15:34:23+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads",
-        "state": "pass",
+        "label": "\u2713 loads \u00b7 0/2 golden",
+        "state": "warn",
         "level": 2,
-        "version_tested": "0.2.2",
-        "tested_at": "2026-12-06T11:48:46+00:00",
-        "channel_pinned": false
+        "version_tested": "0.2.3",
+        "tested_at": "2026-12-09T15:34:01+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 0,
+          "counted": 2
+        }
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.2.2",
-        "tested_at": "2026-12-08T13:52:36+00:00",
+        "version_tested": "0.2.3",
+        "tested_at": "2026-12-09T15:40:51+00:00",
         "channel_pinned": false
       }
     }

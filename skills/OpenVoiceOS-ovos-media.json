@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-media",
   "skill_id": null,
   "name": "ovos-media",
-  "description": "> **Warning:** this is pre-release software. It is under active development, is",
+  "description": "covers: what ovos-media is, how to install and enable it, and where the documentation lives",
   "examples": [],
   "tags": [
     "openvoiceos"
@@ -22,7 +22,7 @@
   "type_group": "Tool",
   "stars": 3,
   "forks": 4,
-  "open_issues": 16,
+  "open_issues": 29,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -30,14 +30,16 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-media\n\nInstall at least one playback backend (audio is the minimum to hear anything):\n\npip install ovos-media-plugin-vlc        # or -mplayer / -simple / -spotify / -chromecast\n\n### Enable it\n\n`ovos-media` runs alongside `ovos-audio` (which keeps handling TTS). Turn off the\nlegacy audio service and run the daemon:\n\n// mycroft.conf\n{\n  \"enable_old_audioservice\": false\n}\n\novos-media          # start the daemon\n\nAsk OVOS to play something and the OCP pipeline routes the request here.\n\n---"
+      "content": "Install with `--prerelease=allow`:\n\nuv pip install --prerelease=allow ovos-media ovos-media-plugin-vlc"
     },
     {
-      "heading": "Configuration",
-      "content": "All configuration lives under the `\"media\"` key in `mycroft.conf`. The essentials:\n\n{\n  \"media\": {\n    // MPRIS / D-Bus integration; OCP is a desktop MPRIS player by default,\n    // a machine with no session bus logs one warning and keeps running\n    \"enable_mpris\": true,\n    // let MPRIS pause/stop other media players on the system\n    \"manage_external_players\": false,\n\n    // order of preference per playback type; the first backend that can\n    // handle the URI wins. Users may also name a backend in the utterance.\n    \"preferred_audio_services\": [\"vlc\", \"mplayer\", \"cli\"],\n    \"preferred_video_services\": [\"vlc\"],\n\n    // every installed backend plugin loads automatically; declare an entry\n    // here to customise its name/aliases/config, control its load order, or\n    // disable it with\u2026"
+      "heading": "Configure",
+      "content": "The settings live under the `\"media\"` key. The common ones:\n\n{\n  \"media\": {\n    \"preferred_audio_services\": [\"ovos-media-audio-plugin-vlc\"],\n    \"enable_mpris\": true\n  }\n}\n\n[Configuration](docs/configuration.md) lists every key and default."
     }
   ],
   "languages": [
@@ -47,8 +49,8 @@
   "locale_content": {},
   "in_ovos_localize": true,
   "repo_created_at": "2024-01-09T00:18:26Z",
-  "last_updated": "2026-12-02T19:21:37.609865Z",
+  "last_updated": "2026-12-08T00:09:21.620613Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "4.2.9a1"
 }

@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-media-plugin-vlc",
   "skill_id": null,
   "name": "ovos-media-plugin-vlc",
-  "description": "vlc plugin for ovos-media",
+  "description": "covers: what the plugin does, install, the smallest working config, links into docs/",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -19,11 +19,11 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Video Plugin",
+  "component_type": "Audio Plugin",
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 1,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -31,21 +31,23 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-media-plugin-vlc`"
+      "content": "uv pip install --prerelease=allow ovos-media-plugin-vlc\n\nReal playback needs libVLC on the system. See [System requirements](docs/requirements.md)."
     },
     {
-      "heading": "Configuration",
-      "content": "{\n \"media\": {\n\n    // keys are the strings defined in \"audio_players\"\n    \"preferred_audio_services\": [\"qt5\", \"mplayer\", \"vlc\", \"cli\"],\n\n    // keys are the strings defined in \"video_players\"\n    \"preferred_video_services\": [\"qt5\", \"mplayer\", \"vlc\", \"cli\"],\n\n    // PlaybackType.AUDIO handlers\n    \"audio_players\": {\n        // vlc player uses a headless vlc instance to handle uris\n        \"vlc\": {\n            // the plugin name\n            \"module\": \"ovos-media-audio-plugin-vlc\",\n\n            // users may request specific handlers in the utterance\n            // using these aliases\n             \"aliases\": [\"VLC\"],\n\n            // deactivate a plugin by setting to false\n            \"active\": true\n        }\n    },\n\n    // PlaybackType.VIDEO handlers\n    \"video_players\": {\n        // vlc playe\u2026"
+      "heading": "Smallest config",
+      "content": "Put this block in `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"media\": {\n    \"preferred_audio_services\": [\"vlc\"],\n    \"audio_players\": {\n      \"vlc\": {\"module\": \"ovos-media-audio-plugin-vlc\"}\n    }\n  }\n}\n\nThe name `vlc` in `preferred_audio_services` works because the `audio_players` entry has the key `vlc`. Without that entry, use the entry-point name `ovos-media-audio-plugin-vlc`."
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2024-04-10T02:13:20Z",
-  "last_updated": "2026-11-27T04:00:56.952035Z",
+  "last_updated": "2026-12-07T12:09:19.079816Z",
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "1.0.1a2"

@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-media-plugin-spotify",
   "skill_id": null,
   "name": "ovos-media-plugin-spotify",
-  "description": "This is a Spotify plugin for ovos-audio and ovos-media. It lets OVOS start playback on Spotify.",
+  "description": "covers: what the plugin does, install, the smallest working config, links into docs/",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -24,7 +24,7 @@
   "type_group": "Plugin",
   "stars": 5,
   "forks": 6,
-  "open_issues": 2,
+  "open_issues": 10,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -32,14 +32,16 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-media-plugin-spotify`"
+      "content": "uv pip install --prerelease=allow ovos-media-plugin-spotify\novos-spotify-oauth\novos-spotify-autoconfigure\n\nReal playback needs a Spotify Premium account, a Spotify developer application and a Spotify Connect device that is online. See [System requirements](docs/requirements.md)."
     },
     {
-      "heading": "Configuration",
-      "content": "Edit your `mycroft.conf` and add the Spotify players you want to expose.\n\n> NOTE: If you want to make the OVOS device itself a Spotify player, use [spotifyd](https://github.com/Spotifyd/spotifyd).\n\nThe easiest way to configure this is the `ovos-spotify-autoconfigure` command.\n\n$ ovos-spotify-autoconfigure\nThis script will auto configure ALL spotify devices under your mycroft.conf\n        \n        SPOTIFY PREMIUM is required!\n        \n        If you have not yet authenticated your spotify account, run 'ovos-spotify-oauth' first!\n        \nFound device: OpenVoiceOS-TV\n\nmycroft.conf updated!"
+      "heading": "Smallest config",
+      "content": "`ovos-spotify-autoconfigure` writes an entry like this one to `~/.config/mycroft/mycroft.conf`. `MyDevice` is the device name that Spotify shows.\n\n{\n  \"media\": {\n    \"preferred_audio_services\": [\"spotify-MyDevice\"],\n    \"audio_players\": {\n      \"spotify-MyDevice\": {\n        \"module\": \"ovos-media-audio-plugin-spotify\",\n        \"identifier\": \"MyDevice\"\n      }\n    }\n  }\n}\n\nThe backend is remote, so ovos-media loads it only from an `audio_players` entry. The name in `preferred_audio_services` is the key of that entry."
     }
   ],
   "languages": [],

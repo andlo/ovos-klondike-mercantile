@@ -19,11 +19,11 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Video Plugin",
+  "component_type": "Audio Plugin",
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 6,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -31,22 +31,24 @@
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "Run this command to install the plugin.\n\npip install ovos-media-plugin-mplayer"
+      "content": "uv pip install --prerelease=allow ovos-media-plugin-mplayer\n\nThe `mplayer` program must be on the machine. See [System requirements](docs/requirements.md)."
     },
     {
       "heading": "Configuration",
-      "content": "This plugin supports either audio or video playback, not both at the same time. If you enable both, the plugin loads but plays each stream twice.\n\nAdd the plugin to the `media` section of your OVOS configuration. Set `mplayer` in `preferred_audio_services` or `preferred_video_services` to select it.\n\n{\n \"media\": {\n\n    // keys are the strings defined in \"audio_players\"\n    \"preferred_audio_services\": [\"qt5\", \"mplayer\", \"vlc\", \"cli\"],\n\n    // keys are the strings defined in \"video_players\"\n    \"preferred_video_services\": [\"qt5\", \"mplayer\", \"vlc\", \"cli\"],\n\n    // PlaybackType.AUDIO handlers\n    \"audio_players\": {\n        // mplayer player uses a slave mplayer instance to handle uris\n        \"mplayer\": {\n            // the plugin name\n            \"module\": \"ovos-media-audio-plugin-mplayer\",\u2026"
+      "content": "{\n  \"media\": {\n    \"preferred_audio_services\": [\"ovos-media-audio-plugin-mplayer\"],\n    \"preferred_video_services\": [\"ovos-media-video-plugin-mplayer\"]\n  }\n}"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2022-08-06T13:37:47Z",
-  "last_updated": "2026-09-28T17:09:10.402880Z",
+  "last_updated": "2026-12-07T20:35:11.285394Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.2.5a2"
 }
