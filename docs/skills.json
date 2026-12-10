@@ -13220,18 +13220,18 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
     "package_name": "ovos-skill-health-teacher",
-    "pypi_version": null,
+    "pypi_version": "0.1.0",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
-    "tier": 2,
+    "tier": 1,
     "component_type": "Skill",
     "type_group": "Skill",
     "stars": 0,
     "forks": 0,
     "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
+    "on_pypi": true,
+    "has_release": true,
     "in_ovos_store": false,
     "pipeline": null,
     "connectivity": null,
@@ -13422,7 +13422,12 @@
     "repo_created_at": "2026-12-10T15:52:22Z",
     "last_updated": "2026-12-10T17:43:15Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0",
+    "compat": {
+      "badge_id": "ovos-skill-health-teacher.emkay-voice",
+      "channels": {}
+    }
   },
   {
     "id": "emkay-voice-hey-emkay-wakeword",
@@ -30634,56 +30639,6 @@
     "pypi_latest": "1.0.1a2"
   },
   {
-    "id": "NeonGeckoCom-ovos-media-plugin-webbrowser",
-    "skill_id": null,
-    "name": "ovos-media-plugin-webbrowser",
-    "description": "webbrowser plugin for ovos-media",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/NeonGeckoCom/ovos-media-plugin-webbrowser",
-    "package_name": "ovos-media-plugin-webbrowser",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "NeonGeckoCom",
-    "tier": 2,
-    "component_type": "Web Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 1,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "`pip install ovos-media-plugin-webbrowser`"
-      },
-      {
-        "heading": "Configuration",
-        "content": "{\n \"media\": {\n\n    \"preferred_web_services\": [\"webbrowser\"],\n\n    // PlaybackType.WEBVIEW handlers\n    \"web_players\": {\n        // webbrowser-open to handle uris\n        \"webbrowser\": {\n            // the plugin name\n            \"module\": \"ovos-media-web-plugin-webbrowser\",\n\n            // users may request specific handlers in the utterance\n            // using these aliases\n            \"aliases\": [\"Browser\"],\n\n            // deactivate a plugin by setting to false\n            \"active\": true\n        }\n    }\n}"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2024-02-08T19:18:52Z",
-    "last_updated": "2024-02-08T19:19:34Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "NeonGeckoCom-ovos-media-plugin-xdg",
     "skill_id": null,
     "name": "ovos-media-plugin-xdg",
@@ -31159,53 +31114,6 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.0.1a8"
-  },
-  {
-    "id": "OpenVoiceOS-ovos-media-provider-tunein",
-    "skill_id": null,
-    "name": "ovos-media-provider-tunein",
-    "description": "OVOS MediaProvider plugin for TuneIn (replaces ovos-skill-tunein)",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-media-provider-tunein",
-    "package_name": "ovos-media-provider-tunein",
-    "pypi_version": "0.0.1a6",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 1,
-    "component_type": "Provider Plugin",
-    "type_group": "Plugin",
-    "stars": 1,
-    "forks": 0,
-    "open_issues": 2,
-    "on_pypi": true,
-    "has_release": true,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install ovos-media-provider-tunein\n\nThe plugin is registered under the `opm.media.provider` entry-point group as\n`tunein`. The OCP pipeline loads it in-process. There is nothing to configure.\n\n### Configuration\n\n| Key | Default | Description |\n| --- | --- | --- |\n| `enrich` | `false` | Issue a per-station `Describe.ashx` call to populate genre, language, country, call-sign and slogan. Off by default to keep search cheap. |"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-06-22T23:10:00Z",
-    "last_updated": "2026-12-07T12:16:11.994051Z",
-    "is_new_repo": false,
-    "is_recently_updated": true,
-    "pypi_latest": "0.0.1a6"
   },
   {
     "id": "OpenVoiceOS-ovos-media-provider-youtube",
@@ -35508,7 +35416,8 @@
     "repo_created_at": "2026-06-10T04:39:33Z",
     "last_updated": "2026-10-20T19:42:48.107046Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": false,
+    "pypi_latest": "0.0.4a1"
   },
   {
     "id": "OpenVoiceOS-ovos-PHAL-plugin-wallpaper-manager",
@@ -45092,6 +45001,49 @@
     "is_recently_updated": true
   },
   {
+    "id": "andlo-ovos-skill-web-terminal",
+    "skill_id": null,
+    "name": "ovos-skill-web-terminal",
+    "description": "Start a web terminal and/or a web CLI client on a OVOS device",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/terminal.svg",
+    "icon_source": "readme",
+    "icon_color": "#2C3E50",
+    "source": "https://github.com/andlo/ovos-skill-web-terminal",
+    "package_name": null,
+    "pypi_version": null,
+    "license": "GPL-3.0",
+    "archived": false,
+    "author": "andlo",
+    "tier": 3,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 1,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "fields",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "en-us"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2020-01-02T12:42:23Z",
+    "last_updated": "2024-04-05T18:30:33Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "OpenVoiceOS-ovos-skill-wikipedia",
     "skill_id": null,
     "name": "ovos-skill-wikipedia",
@@ -47840,6 +47792,62 @@
     "pypi_latest": "0.0.2"
   },
   {
+    "id": "OpenVoiceOS-ovos-stt-plugin-rover",
+    "skill_id": null,
+    "name": "ovos-stt-plugin-rover",
+    "description": "This plugin is a meta-STT engine for OVOS. It runs several STT backends in parallel and combines their output with the ROVER (Recognizer Output Voting Error Reduction) algorithm. The result is a single, more accurate transcript, at the cost of running more than one STT engine per utterance.",
+    "examples": [],
+    "tags": [
+      "plugin",
+      "speech-to-text",
+      "stt",
+      "tigregotico"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/OpenVoiceOS/ovos-stt-plugin-rover",
+    "package_name": "ovos-stt-plugin-rover",
+    "pypi_version": "0.0.1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "OpenVoiceOS",
+    "tier": 1,
+    "component_type": "STT Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 8,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Installation",
+        "content": "pip install ovos-stt-plugin-rover\n\nInstall the backend STT plugins you want to aggregate as well."
+      },
+      {
+        "heading": "Configuration example",
+        "content": "Add this to your `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-rover\",\n    \"ovos-stt-plugin-rover\": {\n        \"timeout\": 12,\n        \"workers\": 4,\n        \"backends\": [\n          {\n            \"module\": \"ovos-stt-plugin-whisper\",\n            \"config\": {\n              \"model\": \"small.en\"\n            }\n          },\n          {\n            \"module\": \"ovos-stt-plugin-vosk\",\n            \"config\": {\n              \"model\": \"vosk-model-en-us\"\n            }\n          },\n          {\n            \"module\": \"ovos-stt-plugin-xxx\",\n            \"config\": {\n              \"model\": \"...\"\n            }\n          }\n        ]\n    }\n  }\n}\n\n### Fields\n\n| Key        | Meaning                                        |\n| ---------- | ----------------------------------------------- |\n| `timeout`  | Tota\u2026"
+      }
+    ],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-02-03T12:53:09Z",
+    "last_updated": "2026-02-03T17:07:03.434630Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a3"
+  },
+  {
     "id": "OpenVoiceOS-ovos-stt-plugin-selene",
     "skill_id": null,
     "name": "ovos-stt-plugin-selene",
@@ -48542,7 +48550,7 @@
     "icon_color": "#1E2735",
     "source": "https://github.com/emkay-voice/ovos-teacher-core",
     "package_name": "ovos-teacher-core",
-    "pypi_version": "0.1.0a43",
+    "pypi_version": "0.1.0a45",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -48569,7 +48577,7 @@
     "last_updated": "2026-12-07T08:00:24Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0a43"
+    "pypi_latest": "0.1.0a45"
   },
   {
     "id": "emkay-voice-ovos-teacher-data-food-dk",
@@ -48593,7 +48601,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-teacher-data-food-dk",
     "package_name": "ovos-teacher-data-food-dk",
-    "pypi_version": "0.1.0a1",
+    "pypi_version": "0.1.0a2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -48620,7 +48628,7 @@
     "last_updated": "2026-12-09T17:13:07Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0a1"
+    "pypi_latest": "0.1.0a2"
   },
   {
     "id": "emkay-voice-ovos-teacher-data-food-fr",
@@ -49571,7 +49579,8 @@
     "repo_created_at": "2026-10-29T16:34:30Z",
     "last_updated": "2026-10-29T20:30:14.453128Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": false,
+    "pypi_latest": "0.2.0"
   },
   {
     "id": "OpenVoiceOS-ovos-tts-plugin-azure",
@@ -50023,6 +50032,48 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2025-12-16T21:43:36Z",
+    "last_updated": "2025-12-16T22:26:55.858505Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0"
+  },
+  {
+    "id": "jaredcobb-ovos-tts-plugin-elevenlabs",
+    "skill_id": null,
+    "name": "ovos-tts-plugin-elevenlabs",
+    "description": "ElevenLabs TTS plugin for OVOS",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/jaredcobb/ovos-tts-plugin-elevenlabs",
+    "package_name": "ovos-tts-plugin-elevenlabs",
+    "pypi_version": "0.1.0",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "jaredcobb",
+    "tier": 2,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2025-01-04T20:17:19Z",
     "last_updated": "2025-12-16T22:26:55.858505Z",
     "is_new_repo": false,
     "is_recently_updated": false,
@@ -51264,56 +51315,6 @@
     "pypi_latest": "0.0.7a1"
   },
   {
-    "id": "OpenVoiceOS-ovos-tts-transformer-audiosr",
-    "skill_id": null,
-    "name": "ovos-tts-transformer-audiosr",
-    "description": "Engine-agnostic audio super-resolution for OpenVoiceOS speech synthesis. It",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-tts-transformer-audiosr",
-    "package_name": "ovos-tts-transformer-audiosr",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 2,
-    "component_type": "TTS Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 1,
-    "on_pypi": false,
-    "has_release": true,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Installation",
-        "content": "pip install ovos-tts-transformer-audiosr"
-      },
-      {
-        "heading": "Configuration",
-        "content": "Enable the transformer in `mycroft.conf` under the `tts_transformers` section,\nkeyed by the plugin name:\n\n\"tts_transformers\": {\n  \"ovos-tts-transformer-audiosr\": {\"engine\": \"novasr\"}\n}\n\nMultiple TTS transformers can be chained. Execution order follows each plugin's\n`priority` (this plugin defaults to `50`).\n\n### Engines\n\nSelect the super-resolution engine with the `engine` config key:\n\n| engine        | notes                                                                 |\n|---------------|-----------------------------------------------------------------------|\n| `novasr`      | **Default.** Natural on TTS output and lightweight.                    |\n| `lavasr`      | Higher-detail bandwidth extension. Can add audible high-frequency noise on already-wideband voices. |\n| `hifiganbwe`  | Hi\u2026"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-07-15T03:07:12Z",
-    "last_updated": "2026-10-10T22:01:53Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "OpenVoiceOS-ovos-tts-transformer-sox-plugin",
     "skill_id": null,
     "name": "ovos-tts-transformer-sox-plugin",
@@ -51977,7 +51978,7 @@
     "repo_created_at": "2026-10-09T14:09:55Z",
     "last_updated": "2026-11-04T03:05:41.615033Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.1.0"
   },
   {
@@ -53933,7 +53934,7 @@
     "repo_created_at": "2025-02-01T04:45:06Z",
     "last_updated": "2026-11-04T03:25:52.985833Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.2.5"
   },
   {
@@ -55458,7 +55459,7 @@
     "id": "emkay-voice-ovos-skill-religion-teacher",
     "skill_id": "ovos-skill-religion-teacher.emkay-voice",
     "name": "Religion Teacher",
-    "description": "Religions and worldviews side by side, for children \u2013 festivals, stories, symbols and buildings, what people believe, holy scriptures, fasting and the calendar. Describing, never preaching. The texts are not yet reviewed by scholars of religion and representatives.",
+    "description": "Religions and worldviews side by side, for everyone \u2013 festivals, stories, symbols and buildings, what people believe, holy scriptures, fasting and the calendar. Describing, never preaching. The texts are not yet reviewed by scholars of religion and representatives.",
     "examples": [
       "Teach me religion.",
       "Can you teach me festivals?",
@@ -55475,8 +55476,8 @@
       "emkay",
       "education",
       "teacher",
-      "kids",
-      "religion"
+      "religion",
+      "family"
     ],
     "category": "Education",
     "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png",
@@ -55505,13 +55506,41 @@
     "gui": null,
     "setup_notes": [],
     "languages": [
+      "ca-es",
       "da-dk",
-      "en-us"
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
     ],
     "locale_content": {
+      "ca-es": {
+        "name": "Professor de religi\u00f3",
+        "description": "Les religions i les visions del m\u00f3n una al costat de l'altra, per a tothom: festes, relats, s\u00edmbols i edificis, el que creu la gent, textos sagrats, dejuni i el calendari. Descriu, mai no predica. Els textos estan tradu\u00efts autom\u00e0ticament i encara no els han revisat estudiosos de les religions ni representants.",
+        "examples": [
+          "Ensenya'm religi\u00f3.",
+          "Em pots ensenyar les festes?",
+          "Explica'm els s\u00edmbols una altra vegada.",
+          "\u00c9s hora d'anar a l'escola!",
+          "Qu\u00e8 aprendrem avui?",
+          "Quan \u00e9s P\u00e9sah aquest any?",
+          "Qu\u00e8 \u00e9s Diwali?",
+          "Qui era No\u00e8?",
+          "En qu\u00e8 creuen els budistes?",
+          "Quina difer\u00e8ncia hi ha entre sunnites i xi\u00eftes?"
+        ]
+      },
       "da-dk": {
         "name": "Religionsl\u00e6rer",
-        "description": "Religioner og livssyn side om side for b\u00f8rn \u2013 fester, fort\u00e6llinger, symboler og bygninger, hvad man tror, hellige skrifter, faste og kalenderen. Beskrivende, aldrig forkyndende. Teksterne er ikke gennemset af religionsforskere og repr\u00e6sentanter endnu.",
+        "description": "Religioner og livssyn side om side for alle \u2013 fester, fort\u00e6llinger, symboler og bygninger, hvad man tror, hellige skrifter, faste og kalenderen. Beskrivende, aldrig forkyndende. Teksterne er ikke gennemset af religionsforskere og repr\u00e6sentanter endnu.",
         "examples": [
           "L\u00e6r mig religion.",
           "Kan du l\u00e6re mig fester?",
@@ -55524,11 +55553,187 @@
           "Hvad tror buddhister p\u00e5?",
           "Hvad er forskellen p\u00e5 sunni og shia?"
         ]
+      },
+      "de-de": {
+        "name": "Religionslehrer",
+        "description": "Religionen und Weltanschauungen Seite an Seite, f\u00fcr alle \u2013 Feste, Geschichten, Symbole und Geb\u00e4ude, was Menschen glauben, heilige Schriften, Fasten und der Kalender. Beschreibt, predigt nie. Die Texte sind maschinell \u00fcbersetzt und noch nicht von Religionswissenschaftlern und Vertretern gepr\u00fcft.",
+        "examples": [
+          "Bring mir Religion bei.",
+          "Kannst du mir Feste beibringen?",
+          "Erkl\u00e4r mir Symbole noch mal.",
+          "Es ist Schulzeit!",
+          "Was lernen wir heute?",
+          "Wann ist Pessach dieses Jahr?",
+          "Was ist Diwali?",
+          "Wer war Noah?",
+          "Was glauben Buddhisten?",
+          "Was ist der Unterschied zwischen Sunniten und Schiiten?"
+        ]
+      },
+      "es-es": {
+        "name": "Profesor de religi\u00f3n",
+        "description": "Las religiones y las visiones del mundo lado a lado, para todos: fiestas, relatos, s\u00edmbolos y edificios, lo que cree la gente, textos sagrados, ayuno y el calendario. Describe, nunca predica. Los textos est\u00e1n traducidos autom\u00e1ticamente y a\u00fan no los han revisado estudiosos de las religiones ni representantes.",
+        "examples": [
+          "Ens\u00e9\u00f1ame religi\u00f3n.",
+          "\u00bfMe ense\u00f1as fiestas?",
+          "Expl\u00edcame s\u00edmbolos otra vez.",
+          "\u00a1Es hora de clase!",
+          "\u00bfQu\u00e9 aprendemos hoy?",
+          "\u00bfCu\u00e1ndo es P\u00e9saj este a\u00f1o?",
+          "\u00bfQu\u00e9 es Diwali?",
+          "\u00bfQui\u00e9n fue No\u00e9?",
+          "\u00bfEn qu\u00e9 creen los budistas?",
+          "\u00bfCu\u00e1l es la diferencia entre sun\u00edes y chi\u00edes?"
+        ]
+      },
+      "eu-es": {
+        "name": "Erlijio irakaslea",
+        "description": "Erlijioak eta mundu-ikuskerak elkarren ondoan, guztiontzat: jaiak, kontakizunak, ikurrak eta eraikinak, jendeak zer sinesten duen, testu sakratuak, baraua eta egutegia. Deskribatu egiten du, inoiz ez du predikatzen. Testuak automatikoki itzuli dira, eta erlijioen ikertzaileek eta ordezkariek ez dituzte oraindik berrikusi.",
+        "examples": [
+          "Irakatsi iezadazu erlijioa.",
+          "Jaiak irakatsiko al didazu?",
+          "Azaldu iezadazu ikurrak berriro.",
+          "Eskola ordua da!",
+          "Zer ikasiko dugu gaur?",
+          "Noiz da Pesah aurten?",
+          "Zer da Diwali?",
+          "Nor zen Noe?",
+          "Zertan sinesten dute budistek?",
+          "Zer alde dago sunita eta xiiten artean?"
+        ]
+      },
+      "fr-fr": {
+        "name": "Professeur de religion",
+        "description": "Les religions et les visions du monde c\u00f4te \u00e0 c\u00f4te, pour tous \u2013 f\u00eates, r\u00e9cits, symboles et b\u00e2timents, ce que les gens croient, textes sacr\u00e9s, je\u00fbne et calendrier. D\u00e9crit, ne pr\u00eache jamais. Les textes sont traduits automatiquement et pas encore relus par des sp\u00e9cialistes des religions et des repr\u00e9sentants.",
+        "examples": [
+          "Apprends-moi la religion.",
+          "Tu peux m'apprendre les f\u00eates ?",
+          "Explique-moi encore les symboles.",
+          "C'est l'heure de l'\u00e9cole !",
+          "Qu'est-ce qu'on apprend aujourd'hui ?",
+          "Quand est Pessah cette ann\u00e9e ?",
+          "Qu'est-ce que Diwali ?",
+          "Qui \u00e9tait No\u00e9 ?",
+          "En quoi croient les bouddhistes ?",
+          "Quelle est la diff\u00e9rence entre sunnites et chiites ?"
+        ]
+      },
+      "gl-es": {
+        "name": "Mestre de relixi\u00f3n",
+        "description": "As relixi\u00f3ns e as visi\u00f3ns do mundo lado a lado, para todos: festas, relatos, s\u00edmbolos e edificios, o que cre a xente, textos sagrados, xax\u00fan e o calendario. Describe, nunca predica. Os textos est\u00e1n traducidos automaticamente e a\u00ednda non os revisaron estudosos das relixi\u00f3ns nin representantes.",
+        "examples": [
+          "Ens\u00edname relixi\u00f3n.",
+          "Podes ensinarme as festas?",
+          "Expl\u00edcame os s\u00edmbolos outra vez.",
+          "\u00c9 hora da escola!",
+          "Que imos aprender hoxe?",
+          "Cando \u00e9 o P\u00e9saj este ano?",
+          "Que \u00e9 o Diwali?",
+          "Quen foi No\u00e9?",
+          "En que cren os budistas?",
+          "Cal \u00e9 a diferenza entre sunitas e xi\u00edtas?"
+        ]
+      },
+      "it-it": {
+        "name": "Maestro di religione",
+        "description": "Le religioni e le visioni del mondo fianco a fianco, per tutti \u2013 feste, racconti, simboli ed edifici, ci\u00f2 in cui credono le persone, testi sacri, digiuno e calendario. Descrive, non predica mai. I testi sono tradotti automaticamente e non ancora rivisti da studiosi delle religioni e da rappresentanti.",
+        "examples": [
+          "Insegnami religione.",
+          "Mi insegni le feste?",
+          "Facciamo qualche esercizio dei simboli?",
+          "Spiegami le feste un'altra volta.",
+          "\u00c8 ora di scuola!",
+          "Quando \u00e8 Pesach quest'anno?",
+          "Che cos'\u00e8 Diwali?",
+          "Chi era No\u00e8?",
+          "In cosa credono i buddhisti?",
+          "Qual \u00e8 la differenza tra sunniti e sciiti?"
+        ]
+      },
+      "nb-no": {
+        "name": "Religionsl\u00e6reren",
+        "description": "Religioner og livssyn side om side, for alle \u2013 h\u00f8ytider, fortellinger, symboler og bygninger, hva mennesker tror, hellige skrifter, faste og kalenderen. Beskriver, forkynner aldri. Tekstene er maskinoversatt og enn\u00e5 ikke gjennomg\u00e5tt av religionsforskere og representanter.",
+        "examples": [
+          "L\u00e6r meg religion.",
+          "Kan du l\u00e6re meg h\u00f8ytider?",
+          "Forklar symboler en gang til.",
+          "Det er skoletid!",
+          "Hva skal vi l\u00e6re i dag?",
+          "N\u00e5r er pesach i \u00e5r?",
+          "Hva er diwali?",
+          "Hvem var Noah?",
+          "Hva tror buddhister p\u00e5?",
+          "Hva er forskjellen p\u00e5 sunni og sjia?"
+        ]
+      },
+      "nl-nl": {
+        "name": "Godsdienstleraar",
+        "description": "Religies en levensbeschouwingen naast elkaar, voor iedereen \u2013 feesten, verhalen, symbolen en gebouwen, wat mensen geloven, heilige teksten, vasten en de kalender. Beschrijft, preekt nooit. De teksten zijn machinaal vertaald en nog niet nagekeken door godsdienstwetenschappers en vertegenwoordigers.",
+        "examples": [
+          "Leer me godsdienst.",
+          "Kun je me feesten leren?",
+          "Leg symbolen nog een keer uit.",
+          "Het is schooltijd!",
+          "Wat gaan we vandaag leren?",
+          "Wanneer is Pesach dit jaar?",
+          "Wat is Divali?",
+          "Wie was Noach?",
+          "Wat geloven boeddhisten?",
+          "Wat is het verschil tussen soennieten en sjiieten?"
+        ]
+      },
+      "pt-br": {
+        "name": "Professor de religi\u00e3o",
+        "description": "As religi\u00f5es e as vis\u00f5es de mundo lado a lado, para todos \u2013 festas, hist\u00f3rias, s\u00edmbolos e pr\u00e9dios, no que as pessoas acreditam, textos sagrados, jejum e o calend\u00e1rio. Descreve, nunca prega. Os textos foram traduzidos automaticamente e ainda n\u00e3o foram revisados por estudiosos das religi\u00f5es e representantes.",
+        "examples": [
+          "Me ensina religi\u00e3o.",
+          "Voc\u00ea pode me ensinar as festas?",
+          "Me explica os s\u00edmbolos de novo.",
+          "Hora da escola!",
+          "O que a gente vai aprender hoje?",
+          "Quando \u00e9 o Pessach este ano?",
+          "O que \u00e9 o Diwali?",
+          "Quem foi No\u00e9?",
+          "Em que os budistas acreditam?",
+          "Qual \u00e9 a diferen\u00e7a entre sunitas e xiitas?"
+        ]
+      },
+      "pt-pt": {
+        "name": "Professor de religi\u00e3o",
+        "description": "As religi\u00f5es e as vis\u00f5es do mundo lado a lado, para todos \u2013 festas, hist\u00f3rias, s\u00edmbolos e edif\u00edcios, aquilo em que as pessoas acreditam, textos sagrados, jejum e o calend\u00e1rio. Descreve, nunca prega. Os textos foram traduzidos automaticamente e ainda n\u00e3o foram revistos por estudiosos das religi\u00f5es e representantes.",
+        "examples": [
+          "Ensina-me religi\u00e3o.",
+          "Podes ensinar-me as festas?",
+          "Explica-me os s\u00edmbolos outra vez.",
+          "\u00c9 hora da escola!",
+          "O que vamos aprender hoje?",
+          "Quando \u00e9 o Pessach este ano?",
+          "O que \u00e9 o Diwali?",
+          "Quem foi No\u00e9?",
+          "Em que acreditam os budistas?",
+          "Qual \u00e9 a diferen\u00e7a entre sunitas e xiitas?"
+        ]
+      },
+      "sv-se": {
+        "name": "Religionsl\u00e4raren",
+        "description": "Religioner och livs\u00e5sk\u00e5dningar sida vid sida, f\u00f6r alla \u2013 h\u00f6gtider, ber\u00e4ttelser, symboler och byggnader, vad m\u00e4nniskor tror, heliga skrifter, fasta och kalendern. Beskriver, predikar aldrig. Texterna \u00e4r maskin\u00f6versatta och \u00e4nnu inte granskade av religionsforskare och f\u00f6retr\u00e4dare.",
+        "examples": [
+          "L\u00e4r mig religion.",
+          "Kan du l\u00e4ra mig h\u00f6gtider?",
+          "F\u00f6rklara symboler en g\u00e5ng till.",
+          "Skoldags!",
+          "Vad ska vi l\u00e4ra oss idag?",
+          "N\u00e4r \u00e4r pesach i \u00e5r?",
+          "Vad \u00e4r diwali?",
+          "Vem var Noa?",
+          "Vad tror buddhister p\u00e5?",
+          "Vad \u00e4r skillnaden mellan sunni och shia?"
+        ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-08T17:09:27Z",
-    "last_updated": "2026-12-09T21:05:51.186013Z",
+    "last_updated": "2026-12-09T21:51:20.256753Z",
     "is_new_repo": true,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0a4",
@@ -56277,6 +56482,8 @@
         "label": "Port"
       }
     ],
+    "settings": "fields",
+    "gui": "own",
     "setup_notes": [
       {
         "heading": "Installation",
@@ -56653,18 +56860,18 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-science-teacher",
     "package_name": "ovos-skill-science-teacher",
-    "pypi_version": null,
+    "pypi_version": "0.1.0a2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
-    "tier": 2,
+    "tier": 1,
     "component_type": "Skill",
     "type_group": "Skill",
     "stars": 0,
     "forks": 0,
     "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
+    "on_pypi": true,
+    "has_release": true,
     "in_ovos_store": false,
     "pipeline": null,
     "connectivity": null,
@@ -56939,7 +57146,12 @@
     "repo_created_at": "2026-12-10T16:47:52Z",
     "last_updated": "2026-12-10T18:02:18Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "compat": {
+      "badge_id": "ovos-skill-science-teacher.emkay-voice",
+      "channels": {}
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-screenshot",
@@ -57622,7 +57834,7 @@
     "repo_created_at": "2025-06-08T21:50:46Z",
     "last_updated": "2026-11-04T03:27:32.803742Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "1.0.6",
     "compat": {
       "badge_id": "skill-mac-application-launcher.oscillatelabsllc",
@@ -57743,7 +57955,7 @@
     "repo_created_at": "2022-05-22T02:33:47Z",
     "last_updated": "2026-11-04T03:27:21.291511Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "2.2.4",
     "compat": {
       "badge_id": "skill_meal_plan.oscillatelabsllc",
@@ -57856,7 +58068,7 @@
     "repo_created_at": "2024-07-05T21:08:54Z",
     "last_updated": "2026-11-04T03:25:26.682433Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "2.2.4",
     "compat": {
       "badge_id": "skill-monster-scanner.oscillatelabsllc",
@@ -57959,7 +58171,7 @@
     "repo_created_at": "2025-08-28T01:28:15Z",
     "last_updated": "2026-11-06T04:14:44.304742Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "1.0.3",
     "compat": {
       "badge_id": "skill-musicassistant.oscillatelabsllc",
@@ -58572,6 +58784,51 @@
     "in_ovos_localize": false,
     "repo_created_at": "2022-01-26T10:01:44Z",
     "last_updated": "2023-05-16T17:16:33Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "branep-skill-ovos-ollama-chat",
+    "skill_id": null,
+    "name": "skill-ovos-ollama-chat",
+    "description": "OVOS ollama skill",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/branep/skill-ovos-ollama-chat",
+    "package_name": "skill-ovos-ollama-chat",
+    "pypi_version": null,
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "branep",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "fields",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "en-us",
+      "es-es",
+      "fr-fr"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2024-09-19T19:11:59Z",
+    "last_updated": "2024-12-19T17:12:31Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -60687,7 +60944,7 @@
     "tier": 1,
     "component_type": "Pipeline Plugin",
     "type_group": "Plugin",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "open_issues": 1,
     "on_pypi": true,
@@ -60705,13 +60962,15 @@
         "content": "pip install ovos-switchboard-pipeline-plugin ovos-skill-hangup\n\nThen put the steps in `mycroft.conf`. Switchboard starts in **shadow mode**: it logs what it would do and changes\nnothing, so you can compare it with your current setup first. Set `\"mode\": \"active\"` when you're ready.\n\n\"intents\": {\n  \"switchboard\": {\"mode\": \"shadow\"},\n  \"pipeline\": [\n    \"ovos-switchboard-echo-pipeline-plugin\",\n    \"ovos-stop-pipeline-plugin-high\",\n    \"ovos-converse-pipeline-plugin\",\n    \"ovos-switchboard-exact-pipeline-plugin\",\n    \"ovos-switchboard-classifier-pipeline-plugin\",\n    \"ovos-ocp-pipeline-plugin-high\",\n    \"ovos-switchboard-llm-pipeline-plugin\",\n    \"ovos-common-query-pipeline-plugin\",\n    \"ovos-fallback-pipeline-plugin-low\"\n  ],\n  \"ovos-switchboard-llm-pipeline-plugin\": {\n    \"url\": \"https://you\u2026"
       }
     ],
-    "languages": [],
+    "languages": [
+      "en-us"
+    ],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-10-13T00:32:10Z",
-    "last_updated": "2026-11-26T20:20:03.694638Z",
+    "last_updated": "2026-12-10T02:10:31.338927Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "1.2.0",
     "compat": {
       "badge_id": "ovos-switchboard-classifier-pipeline-plugin",
@@ -62036,7 +62295,7 @@
     "icon_color": null,
     "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
     "package_name": "ovos-skill-tooth-teacher",
-    "pypi_version": "0.1.0a1",
+    "pypi_version": "0.1.0",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -62237,7 +62496,7 @@
     "last_updated": "2026-12-10T17:40:30Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0a1",
+    "pypi_latest": "0.1.0",
     "compat": {
       "badge_id": "ovos-skill-tooth-teacher.emkay-voice",
       "channels": {}
@@ -62568,7 +62827,7 @@
     "repo_created_at": "2024-12-13T04:58:29Z",
     "last_updated": "2026-11-04T03:25:01.869147Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "3.1.2"
   },
   {

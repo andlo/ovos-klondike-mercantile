@@ -21,7 +21,7 @@
   "tier": 1,
   "component_type": "Pipeline Plugin",
   "type_group": "Plugin",
-  "stars": 4,
+  "stars": 5,
   "forks": 0,
   "open_issues": 1,
   "on_pypi": true,
@@ -39,13 +39,15 @@
       "content": "pip install ovos-switchboard-pipeline-plugin ovos-skill-hangup\n\nThen put the steps in `mycroft.conf`. Switchboard starts in **shadow mode**: it logs what it would do and changes\nnothing, so you can compare it with your current setup first. Set `\"mode\": \"active\"` when you're ready.\n\n\"intents\": {\n  \"switchboard\": {\"mode\": \"shadow\"},\n  \"pipeline\": [\n    \"ovos-switchboard-echo-pipeline-plugin\",\n    \"ovos-stop-pipeline-plugin-high\",\n    \"ovos-converse-pipeline-plugin\",\n    \"ovos-switchboard-exact-pipeline-plugin\",\n    \"ovos-switchboard-classifier-pipeline-plugin\",\n    \"ovos-ocp-pipeline-plugin-high\",\n    \"ovos-switchboard-llm-pipeline-plugin\",\n    \"ovos-common-query-pipeline-plugin\",\n    \"ovos-fallback-pipeline-plugin-low\"\n  ],\n  \"ovos-switchboard-llm-pipeline-plugin\": {\n    \"url\": \"https://you\u2026"
     }
   ],
-  "languages": [],
+  "languages": [
+    "en-us"
+  ],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-10-13T00:32:10Z",
-  "last_updated": "2026-11-26T20:20:03.694638Z",
+  "last_updated": "2026-12-10T02:10:31.338927Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
   "pypi_latest": "1.2.0",
   "compat": {
     "badge_id": "ovos-switchboard-classifier-pipeline-plugin",

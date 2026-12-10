@@ -2,7 +2,7 @@
   "id": "emkay-voice-ovos-skill-religion-teacher",
   "skill_id": "ovos-skill-religion-teacher.emkay-voice",
   "name": "Religion Teacher",
-  "description": "Religions and worldviews side by side, for children \u2013 festivals, stories, symbols and buildings, what people believe, holy scriptures, fasting and the calendar. Describing, never preaching. The texts are not yet reviewed by scholars of religion and representatives.",
+  "description": "Religions and worldviews side by side, for everyone \u2013 festivals, stories, symbols and buildings, what people believe, holy scriptures, fasting and the calendar. Describing, never preaching. The texts are not yet reviewed by scholars of religion and representatives.",
   "examples": [
     "Teach me religion.",
     "Can you teach me festivals?",
@@ -19,8 +19,8 @@
     "emkay",
     "education",
     "teacher",
-    "kids",
-    "religion"
+    "religion",
+    "family"
   ],
   "category": "Education",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-religion-teacher/main/icon.png",
@@ -49,13 +49,41 @@
   "gui": null,
   "setup_notes": [],
   "languages": [
+    "ca-es",
     "da-dk",
-    "en-us"
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
+    "ca-es": {
+      "name": "Professor de religi\u00f3",
+      "description": "Les religions i les visions del m\u00f3n una al costat de l'altra, per a tothom: festes, relats, s\u00edmbols i edificis, el que creu la gent, textos sagrats, dejuni i el calendari. Descriu, mai no predica. Els textos estan tradu\u00efts autom\u00e0ticament i encara no els han revisat estudiosos de les religions ni representants.",
+      "examples": [
+        "Ensenya'm religi\u00f3.",
+        "Em pots ensenyar les festes?",
+        "Explica'm els s\u00edmbols una altra vegada.",
+        "\u00c9s hora d'anar a l'escola!",
+        "Qu\u00e8 aprendrem avui?",
+        "Quan \u00e9s P\u00e9sah aquest any?",
+        "Qu\u00e8 \u00e9s Diwali?",
+        "Qui era No\u00e8?",
+        "En qu\u00e8 creuen els budistes?",
+        "Quina difer\u00e8ncia hi ha entre sunnites i xi\u00eftes?"
+      ]
+    },
     "da-dk": {
       "name": "Religionsl\u00e6rer",
-      "description": "Religioner og livssyn side om side for b\u00f8rn \u2013 fester, fort\u00e6llinger, symboler og bygninger, hvad man tror, hellige skrifter, faste og kalenderen. Beskrivende, aldrig forkyndende. Teksterne er ikke gennemset af religionsforskere og repr\u00e6sentanter endnu.",
+      "description": "Religioner og livssyn side om side for alle \u2013 fester, fort\u00e6llinger, symboler og bygninger, hvad man tror, hellige skrifter, faste og kalenderen. Beskrivende, aldrig forkyndende. Teksterne er ikke gennemset af religionsforskere og repr\u00e6sentanter endnu.",
       "examples": [
         "L\u00e6r mig religion.",
         "Kan du l\u00e6re mig fester?",
@@ -68,11 +96,187 @@
         "Hvad tror buddhister p\u00e5?",
         "Hvad er forskellen p\u00e5 sunni og shia?"
       ]
+    },
+    "de-de": {
+      "name": "Religionslehrer",
+      "description": "Religionen und Weltanschauungen Seite an Seite, f\u00fcr alle \u2013 Feste, Geschichten, Symbole und Geb\u00e4ude, was Menschen glauben, heilige Schriften, Fasten und der Kalender. Beschreibt, predigt nie. Die Texte sind maschinell \u00fcbersetzt und noch nicht von Religionswissenschaftlern und Vertretern gepr\u00fcft.",
+      "examples": [
+        "Bring mir Religion bei.",
+        "Kannst du mir Feste beibringen?",
+        "Erkl\u00e4r mir Symbole noch mal.",
+        "Es ist Schulzeit!",
+        "Was lernen wir heute?",
+        "Wann ist Pessach dieses Jahr?",
+        "Was ist Diwali?",
+        "Wer war Noah?",
+        "Was glauben Buddhisten?",
+        "Was ist der Unterschied zwischen Sunniten und Schiiten?"
+      ]
+    },
+    "es-es": {
+      "name": "Profesor de religi\u00f3n",
+      "description": "Las religiones y las visiones del mundo lado a lado, para todos: fiestas, relatos, s\u00edmbolos y edificios, lo que cree la gente, textos sagrados, ayuno y el calendario. Describe, nunca predica. Los textos est\u00e1n traducidos autom\u00e1ticamente y a\u00fan no los han revisado estudiosos de las religiones ni representantes.",
+      "examples": [
+        "Ens\u00e9\u00f1ame religi\u00f3n.",
+        "\u00bfMe ense\u00f1as fiestas?",
+        "Expl\u00edcame s\u00edmbolos otra vez.",
+        "\u00a1Es hora de clase!",
+        "\u00bfQu\u00e9 aprendemos hoy?",
+        "\u00bfCu\u00e1ndo es P\u00e9saj este a\u00f1o?",
+        "\u00bfQu\u00e9 es Diwali?",
+        "\u00bfQui\u00e9n fue No\u00e9?",
+        "\u00bfEn qu\u00e9 creen los budistas?",
+        "\u00bfCu\u00e1l es la diferencia entre sun\u00edes y chi\u00edes?"
+      ]
+    },
+    "eu-es": {
+      "name": "Erlijio irakaslea",
+      "description": "Erlijioak eta mundu-ikuskerak elkarren ondoan, guztiontzat: jaiak, kontakizunak, ikurrak eta eraikinak, jendeak zer sinesten duen, testu sakratuak, baraua eta egutegia. Deskribatu egiten du, inoiz ez du predikatzen. Testuak automatikoki itzuli dira, eta erlijioen ikertzaileek eta ordezkariek ez dituzte oraindik berrikusi.",
+      "examples": [
+        "Irakatsi iezadazu erlijioa.",
+        "Jaiak irakatsiko al didazu?",
+        "Azaldu iezadazu ikurrak berriro.",
+        "Eskola ordua da!",
+        "Zer ikasiko dugu gaur?",
+        "Noiz da Pesah aurten?",
+        "Zer da Diwali?",
+        "Nor zen Noe?",
+        "Zertan sinesten dute budistek?",
+        "Zer alde dago sunita eta xiiten artean?"
+      ]
+    },
+    "fr-fr": {
+      "name": "Professeur de religion",
+      "description": "Les religions et les visions du monde c\u00f4te \u00e0 c\u00f4te, pour tous \u2013 f\u00eates, r\u00e9cits, symboles et b\u00e2timents, ce que les gens croient, textes sacr\u00e9s, je\u00fbne et calendrier. D\u00e9crit, ne pr\u00eache jamais. Les textes sont traduits automatiquement et pas encore relus par des sp\u00e9cialistes des religions et des repr\u00e9sentants.",
+      "examples": [
+        "Apprends-moi la religion.",
+        "Tu peux m'apprendre les f\u00eates ?",
+        "Explique-moi encore les symboles.",
+        "C'est l'heure de l'\u00e9cole !",
+        "Qu'est-ce qu'on apprend aujourd'hui ?",
+        "Quand est Pessah cette ann\u00e9e ?",
+        "Qu'est-ce que Diwali ?",
+        "Qui \u00e9tait No\u00e9 ?",
+        "En quoi croient les bouddhistes ?",
+        "Quelle est la diff\u00e9rence entre sunnites et chiites ?"
+      ]
+    },
+    "gl-es": {
+      "name": "Mestre de relixi\u00f3n",
+      "description": "As relixi\u00f3ns e as visi\u00f3ns do mundo lado a lado, para todos: festas, relatos, s\u00edmbolos e edificios, o que cre a xente, textos sagrados, xax\u00fan e o calendario. Describe, nunca predica. Os textos est\u00e1n traducidos automaticamente e a\u00ednda non os revisaron estudosos das relixi\u00f3ns nin representantes.",
+      "examples": [
+        "Ens\u00edname relixi\u00f3n.",
+        "Podes ensinarme as festas?",
+        "Expl\u00edcame os s\u00edmbolos outra vez.",
+        "\u00c9 hora da escola!",
+        "Que imos aprender hoxe?",
+        "Cando \u00e9 o P\u00e9saj este ano?",
+        "Que \u00e9 o Diwali?",
+        "Quen foi No\u00e9?",
+        "En que cren os budistas?",
+        "Cal \u00e9 a diferenza entre sunitas e xi\u00edtas?"
+      ]
+    },
+    "it-it": {
+      "name": "Maestro di religione",
+      "description": "Le religioni e le visioni del mondo fianco a fianco, per tutti \u2013 feste, racconti, simboli ed edifici, ci\u00f2 in cui credono le persone, testi sacri, digiuno e calendario. Descrive, non predica mai. I testi sono tradotti automaticamente e non ancora rivisti da studiosi delle religioni e da rappresentanti.",
+      "examples": [
+        "Insegnami religione.",
+        "Mi insegni le feste?",
+        "Facciamo qualche esercizio dei simboli?",
+        "Spiegami le feste un'altra volta.",
+        "\u00c8 ora di scuola!",
+        "Quando \u00e8 Pesach quest'anno?",
+        "Che cos'\u00e8 Diwali?",
+        "Chi era No\u00e8?",
+        "In cosa credono i buddhisti?",
+        "Qual \u00e8 la differenza tra sunniti e sciiti?"
+      ]
+    },
+    "nb-no": {
+      "name": "Religionsl\u00e6reren",
+      "description": "Religioner og livssyn side om side, for alle \u2013 h\u00f8ytider, fortellinger, symboler og bygninger, hva mennesker tror, hellige skrifter, faste og kalenderen. Beskriver, forkynner aldri. Tekstene er maskinoversatt og enn\u00e5 ikke gjennomg\u00e5tt av religionsforskere og representanter.",
+      "examples": [
+        "L\u00e6r meg religion.",
+        "Kan du l\u00e6re meg h\u00f8ytider?",
+        "Forklar symboler en gang til.",
+        "Det er skoletid!",
+        "Hva skal vi l\u00e6re i dag?",
+        "N\u00e5r er pesach i \u00e5r?",
+        "Hva er diwali?",
+        "Hvem var Noah?",
+        "Hva tror buddhister p\u00e5?",
+        "Hva er forskjellen p\u00e5 sunni og sjia?"
+      ]
+    },
+    "nl-nl": {
+      "name": "Godsdienstleraar",
+      "description": "Religies en levensbeschouwingen naast elkaar, voor iedereen \u2013 feesten, verhalen, symbolen en gebouwen, wat mensen geloven, heilige teksten, vasten en de kalender. Beschrijft, preekt nooit. De teksten zijn machinaal vertaald en nog niet nagekeken door godsdienstwetenschappers en vertegenwoordigers.",
+      "examples": [
+        "Leer me godsdienst.",
+        "Kun je me feesten leren?",
+        "Leg symbolen nog een keer uit.",
+        "Het is schooltijd!",
+        "Wat gaan we vandaag leren?",
+        "Wanneer is Pesach dit jaar?",
+        "Wat is Divali?",
+        "Wie was Noach?",
+        "Wat geloven boeddhisten?",
+        "Wat is het verschil tussen soennieten en sjiieten?"
+      ]
+    },
+    "pt-br": {
+      "name": "Professor de religi\u00e3o",
+      "description": "As religi\u00f5es e as vis\u00f5es de mundo lado a lado, para todos \u2013 festas, hist\u00f3rias, s\u00edmbolos e pr\u00e9dios, no que as pessoas acreditam, textos sagrados, jejum e o calend\u00e1rio. Descreve, nunca prega. Os textos foram traduzidos automaticamente e ainda n\u00e3o foram revisados por estudiosos das religi\u00f5es e representantes.",
+      "examples": [
+        "Me ensina religi\u00e3o.",
+        "Voc\u00ea pode me ensinar as festas?",
+        "Me explica os s\u00edmbolos de novo.",
+        "Hora da escola!",
+        "O que a gente vai aprender hoje?",
+        "Quando \u00e9 o Pessach este ano?",
+        "O que \u00e9 o Diwali?",
+        "Quem foi No\u00e9?",
+        "Em que os budistas acreditam?",
+        "Qual \u00e9 a diferen\u00e7a entre sunitas e xiitas?"
+      ]
+    },
+    "pt-pt": {
+      "name": "Professor de religi\u00e3o",
+      "description": "As religi\u00f5es e as vis\u00f5es do mundo lado a lado, para todos \u2013 festas, hist\u00f3rias, s\u00edmbolos e edif\u00edcios, aquilo em que as pessoas acreditam, textos sagrados, jejum e o calend\u00e1rio. Descreve, nunca prega. Os textos foram traduzidos automaticamente e ainda n\u00e3o foram revistos por estudiosos das religi\u00f5es e representantes.",
+      "examples": [
+        "Ensina-me religi\u00e3o.",
+        "Podes ensinar-me as festas?",
+        "Explica-me os s\u00edmbolos outra vez.",
+        "\u00c9 hora da escola!",
+        "O que vamos aprender hoje?",
+        "Quando \u00e9 o Pessach este ano?",
+        "O que \u00e9 o Diwali?",
+        "Quem foi No\u00e9?",
+        "Em que acreditam os budistas?",
+        "Qual \u00e9 a diferen\u00e7a entre sunitas e xiitas?"
+      ]
+    },
+    "sv-se": {
+      "name": "Religionsl\u00e4raren",
+      "description": "Religioner och livs\u00e5sk\u00e5dningar sida vid sida, f\u00f6r alla \u2013 h\u00f6gtider, ber\u00e4ttelser, symboler och byggnader, vad m\u00e4nniskor tror, heliga skrifter, fasta och kalendern. Beskriver, predikar aldrig. Texterna \u00e4r maskin\u00f6versatta och \u00e4nnu inte granskade av religionsforskare och f\u00f6retr\u00e4dare.",
+      "examples": [
+        "L\u00e4r mig religion.",
+        "Kan du l\u00e4ra mig h\u00f6gtider?",
+        "F\u00f6rklara symboler en g\u00e5ng till.",
+        "Skoldags!",
+        "Vad ska vi l\u00e4ra oss idag?",
+        "N\u00e4r \u00e4r pesach i \u00e5r?",
+        "Vad \u00e4r diwali?",
+        "Vem var Noa?",
+        "Vad tror buddhister p\u00e5?",
+        "Vad \u00e4r skillnaden mellan sunni och shia?"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T17:09:27Z",
-  "last_updated": "2026-12-09T21:05:51.186013Z",
+  "last_updated": "2026-12-09T21:51:20.256753Z",
   "is_new_repo": true,
   "is_recently_updated": false,
   "pypi_latest": "0.1.0a4",
