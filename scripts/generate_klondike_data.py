@@ -78,6 +78,21 @@ BATCH_SIZE = 60
 # lost, just spread out.
 NEW_BATCH_SIZE = 60
 
+# How many KNOWN candidates that changed since Klondike last read them are
+# refreshed first, every run, before the rotation - so a repo that got new
+# languages, a new description or a release shows it within a run or two
+# rather than when the rotation comes round (found the hard way: the
+# Religion Teacher got twelve more languages hours after it was first
+# read, and would have kept showing two for days). Whether a repo changed
+# comes from pushed_at in the repository searches discovery already does,
+# so it costs no extra API calls. Most recently pushed first.
+CHANGED_BATCH_SIZE = 60
+
+# full_name -> pushed_at, from the repository searches (search/code
+# results have no pushed_at; a repo found only that way is refreshed by
+# the rotation as before).
+PUSHED_AT = {}
+
 PROVIDER_PATTERN = re.compile(r"provider for ([\w.-]+)", re.IGNORECASE)
 ONLINE_LIBS = {"requests", "bs4", "beautifulsoup4", "feedparser", "aiohttp", "httpx"}
 # zeroconf is the standard mDNS/LAN-discovery library used across the
@@ -247,6 +262,25 @@ def save_state(state):
     STATE_PATH.write_text(json.dumps(state, indent=2) + "\n")
 
 
+def pick_changed(known_candidates, pushed_at, previous_entries, cap):
+    """The known candidates pushed to since their entry was built, most
+    recently pushed first, at most cap. An entry from before the entry
+    kept pushed_at is compared with its last_updated instead (the PyPI
+    release or the push it was built from), so it is caught once and
+    then has pushed_at like the rest."""
+    changed = []
+    for full_name in known_candidates:
+        pushed = (pushed_at.get(full_name) or "")[:19]
+        entry = previous_entries.get(full_name.replace("/", "-"))
+        if not pushed or entry is None:
+            continue
+        seen = (entry.get("pushed_at") or entry.get("last_updated") or "")[:19]
+        if pushed > seen:
+            changed.append((pushed, full_name))
+    changed.sort(reverse=True)
+    return [full_name for _, full_name in changed[:cap]]
+
+
 def load_previous_entries():
     """Previous run's output, keyed by id - the merge base for this
     run: candidates NOT selected for reprocessing keep this data
@@ -300,6 +334,8 @@ def search_topic_repos(topic):
             break
         for item in items:
             names.add(item["full_name"])
+            if item.get("pushed_at"):
+                PUSHED_AT[item["full_name"]] = item["pushed_at"]
         if len(items) < 100:
             break
         page += 1
@@ -327,6 +363,8 @@ def search_name_repos(keyword):
             break
         for item in items:
             names.add(item["full_name"])
+            if item.get("pushed_at"):
+                PUSHED_AT[item["full_name"]] = item["pushed_at"]
         if len(items) < 100:
             break
         page += 1
@@ -1341,6 +1379,9 @@ def build_entry(full_name, repo, skill_json, tier, component_type, package_name_
         "in_ovos_localize": full_name in localize_tracked_repos,
         "repo_created_at": repo_created_at,
         "last_updated": last_updated,
+        # The repo's last push when this entry was built - so the next
+        # runs can tell it changed since (pick_changed()).
+        "pushed_at": pushed_at,
         # Two DIFFERENT kinds of "new", deliberately not collapsed
         # into one flag (an earlier version conflated these, which
         # was ambiguous about what "new" even meant): a genuinely new
@@ -1419,6 +1460,8 @@ def main():
     new_candidates = all_new_candidates[:NEW_BATCH_SIZE]
     remaining_new = len(all_new_candidates) - len(new_candidates)
 
+    changed = pick_changed(known_candidates, PUSHED_AT, previous_entries, CHANGED_BATCH_SIZE)
+
     cursor = state.get("cursor", 0)
     if known_candidates:
         cursor = cursor % len(known_candidates)
@@ -1427,13 +1470,17 @@ def main():
             batch += known_candidates[:BATCH_SIZE - len(batch)]
     else:
         batch = []
+    # the rotation still moves as before; a changed repo it would reach
+    # anyway is just not read twice
+    rotation = [c for c in batch if c not in set(changed)]
 
-    to_process = new_candidates + batch
+    to_process = new_candidates + changed + rotation
     print(
         f"Processing {len(to_process)} this run "
         f"({len(new_candidates)} new"
         + (f", {remaining_new} more new waiting for later runs" if remaining_new else "")
-        + f", {len(batch)} refreshed from rotation "
+        + f", {len(changed)} changed since last read"
+        + f", {len(rotation)} refreshed from rotation "
         f"of {len(known_candidates)} known)"
     )
 
@@ -1696,6 +1743,7 @@ def main():
         "processed_this_run": len(to_process),
         "new_candidates_processed_this_run": len(new_candidates),
         "new_candidates_remaining": remaining_new,
+        "changed_candidates_processed_this_run": len(changed),
         "known_candidates_count": len(known_candidates),
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
