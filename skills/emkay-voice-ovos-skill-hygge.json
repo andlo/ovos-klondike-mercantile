@@ -26,7 +26,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-hygge",
   "package_name": "ovos-skill-hygge",
-  "pypi_version": "0.1.2",
+  "pypi_version": "0.2.0",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -233,12 +233,13 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-05T18:39:58Z",
-  "last_updated": "2026-12-05T19:00:15.336612Z",
-  "is_new_repo": false,
-  "is_recently_updated": false,
-  "pypi_latest": "0.1.2",
+  "last_updated": "2026-12-15T20:18:40.737124Z",
+  "pushed_at": "2026-12-19T11:08:16Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.2.0",
   "compat": {
     "badge_id": "ovos-skill-hygge.emkay-voice",
     "channels": {
@@ -246,24 +247,28 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.0",
-        "tested_at": "2026-12-09T15:32:05+00:00",
+        "version_tested": "0.2.0",
+        "tested_at": "2026-12-15T22:10:56+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads",
+        "label": "\u2713 18/18 golden",
         "state": "pass",
-        "level": 2,
-        "version_tested": "0.1.0",
-        "tested_at": "2026-12-09T15:30:46+00:00",
-        "channel_pinned": false
+        "level": 3,
+        "version_tested": "0.2.0",
+        "tested_at": "2026-12-15T22:11:04+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 18,
+          "counted": 18
+        }
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.0",
-        "tested_at": "2026-12-09T15:27:42+00:00",
+        "version_tested": "0.2.0",
+        "tested_at": "2026-12-19T08:32:36+00:00",
         "channel_pinned": false
       }
     }

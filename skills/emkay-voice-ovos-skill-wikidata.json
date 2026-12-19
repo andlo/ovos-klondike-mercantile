@@ -103,24 +103,28 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-06T11:55:56+00:00",
+        "version_tested": "0.1.2",
+        "tested_at": "2026-12-10T17:56:27+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads \u00b7 13/14 langs",
+        "label": "\u2713 loads \u00b7 1/3 golden",
         "state": "warn",
         "level": 2,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-06T11:48:56+00:00",
-        "channel_pinned": false
+        "version_tested": "0.1.2",
+        "tested_at": "2026-12-10T17:30:28+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 1,
+          "counted": 3
+        }
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-08T13:52:42+00:00",
+        "version_tested": "0.1.2",
+        "tested_at": "2026-12-19T08:45:53+00:00",
         "channel_pinned": false
       }
     }

@@ -26,7 +26,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
   "package_name": "ovos-skill-code-breaker",
-  "pypi_version": "0.1.0a5",
+  "pypi_version": "0.1.0",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -251,7 +251,7 @@
   "last_updated": "2026-12-06T14:42:14.110676Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a5",
+  "pypi_latest": "0.1.0",
   "compat": {
     "badge_id": "ovos-skill-code-breaker.emkay-voice",
     "channels": {
@@ -259,25 +259,29 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.0a3",
-        "tested_at": "2026-12-08T13:51:02+00:00",
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-13T16:49:20+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads",
+        "label": "\u2713 3/3 golden \u00b7 stops",
         "state": "pass",
-        "level": 2,
+        "level": 3,
         "stop": "stops",
-        "version_tested": "0.1.0a3",
-        "tested_at": "2026-12-08T13:49:22+00:00",
-        "channel_pinned": false
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-13T16:45:24+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 3,
+          "counted": 3
+        }
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.0a3",
-        "tested_at": "2026-12-09T15:27:20+00:00",
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-19T08:32:02+00:00",
         "channel_pinned": false
       }
     }

@@ -29,7 +29,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-jamband",
   "package_name": "ovos-skill-jamband",
-  "pypi_version": "0.3.5",
+  "pypi_version": "0.3.6",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -291,12 +291,13 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-11-21T00:19:16Z",
-  "last_updated": "2026-12-05T23:07:37.796862Z",
+  "last_updated": "2026-12-15T22:38:10.959358Z",
+  "pushed_at": "2026-12-19T11:22:03Z",
   "is_new_repo": true,
-  "is_recently_updated": false,
-  "pypi_latest": "0.3.5",
+  "is_recently_updated": true,
+  "pypi_latest": "0.3.6",
   "compat": {
     "badge_id": "ovos-skill-jamband.emkay-voice",
     "channels": {
@@ -304,19 +305,19 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.3.4",
-        "tested_at": "2026-12-08T13:50:52+00:00",
+        "version_tested": "0.3.6",
+        "tested_at": "2026-12-16T13:48:58+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads \u00b7 2/3 golden",
-        "state": "warn",
-        "level": 2,
-        "version_tested": "0.3.4",
-        "tested_at": "2026-12-08T13:48:29+00:00",
+        "label": "\u2713 3/3 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.3.6",
+        "tested_at": "2026-12-16T13:48:46+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 2,
+          "hit": 3,
           "counted": 3
         }
       },
@@ -324,8 +325,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.3.4",
-        "tested_at": "2026-12-09T15:26:46+00:00",
+        "version_tested": "0.3.6",
+        "tested_at": "2026-12-19T08:32:22+00:00",
         "channel_pinned": false
       }
     }

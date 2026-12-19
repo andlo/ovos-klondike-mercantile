@@ -23,7 +23,7 @@
     "privacy",
     "online-safety",
     "teacher",
-    "kids"
+    "family"
   ],
   "category": "Education",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-ai-teacher/main/icon.png",
@@ -293,9 +293,10 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T12:18:31Z",
-  "last_updated": "2026-12-08T23:07:41.383136Z",
+  "last_updated": "2026-12-09T21:51:11.831373Z",
+  "pushed_at": "2026-12-19T11:02:36Z",
   "is_new_repo": true,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.0a10",
   "compat": {
     "badge_id": "ovos-skill-ai-teacher.emkay-voice",
@@ -304,25 +305,29 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.0a7",
-        "tested_at": "2026-12-09T15:33:29+00:00",
+        "version_tested": "0.1.0a10",
+        "tested_at": "2026-12-10T17:49:04+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads",
+        "label": "\u2713 21/21 golden \u00b7 stops",
         "state": "pass",
-        "level": 2,
-        "stop": "stuck",
-        "version_tested": "0.1.0a7",
-        "tested_at": "2026-12-09T15:32:19+00:00",
-        "channel_pinned": false
+        "level": 3,
+        "stop": "stops",
+        "version_tested": "0.1.0a10",
+        "tested_at": "2026-12-10T17:20:34+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 21,
+          "counted": 21
+        }
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.0a7",
-        "tested_at": "2026-12-09T15:27:41+00:00",
+        "version_tested": "0.1.0a10",
+        "tested_at": "2026-12-19T08:32:03+00:00",
         "channel_pinned": false
       }
     }

@@ -27,7 +27,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
   "package_name": "ovos-skill-tooth-teacher",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -36,7 +36,7 @@
   "type_group": "Skill",
   "stars": 0,
   "forks": 0,
-  "open_issues": 1,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -225,12 +225,42 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-10T15:41:31Z",
-  "last_updated": "2026-12-10T17:40:30Z",
-  "is_new_repo": false,
-  "is_recently_updated": false,
-  "pypi_latest": "0.1.0",
+  "last_updated": "2026-12-10T23:11:29.650173Z",
+  "pushed_at": "2026-12-19T11:21:28Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-tooth-teacher.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-11T18:46:10+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 26/27 golden",
+        "state": "warn",
+        "level": 3,
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-11T18:44:28+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 26,
+          "counted": 27
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.1",
+        "tested_at": "2026-12-19T08:36:48+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

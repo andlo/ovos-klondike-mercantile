@@ -26,7 +26,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
   "package_name": "ovos-skill-yatzy",
-  "pypi_version": "0.1.2",
+  "pypi_version": "0.1.3",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -264,7 +264,7 @@
   "last_updated": "2026-12-06T17:35:44.157783Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.2",
+  "pypi_latest": "0.1.3",
   "compat": {
     "badge_id": "ovos-skill-yatzy.emkay-voice",
     "channels": {
@@ -272,25 +272,29 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.0",
-        "tested_at": "2026-12-09T15:33:11+00:00",
+        "version_tested": "0.1.3",
+        "tested_at": "2026-12-12T17:30:05+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads",
+        "label": "\u2713 3/3 golden \u00b7 stops",
         "state": "pass",
-        "level": 2,
+        "level": 3,
         "stop": "stops",
-        "version_tested": "0.1.0",
-        "tested_at": "2026-12-09T15:31:43+00:00",
-        "channel_pinned": false
+        "version_tested": "0.1.3",
+        "tested_at": "2026-12-12T17:26:19+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 3,
+          "counted": 3
+        }
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.0",
-        "tested_at": "2026-12-09T15:41:10+00:00",
+        "version_tested": "0.1.3",
+        "tested_at": "2026-12-19T08:35:06+00:00",
         "channel_pinned": false
       }
     }

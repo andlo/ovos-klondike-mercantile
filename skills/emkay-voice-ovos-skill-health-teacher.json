@@ -29,7 +29,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-health-teacher",
   "package_name": "ovos-skill-health-teacher",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -232,9 +232,38 @@
   "last_updated": "2026-12-10T17:43:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0",
+  "pypi_latest": "0.1.2",
   "compat": {
     "badge_id": "ovos-skill-health-teacher.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.2",
+        "tested_at": "2026-12-11T18:46:08+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 18/18 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.2",
+        "tested_at": "2026-12-11T18:45:19+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 18,
+          "counted": 18
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.2",
+        "tested_at": "2026-12-19T08:31:54+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

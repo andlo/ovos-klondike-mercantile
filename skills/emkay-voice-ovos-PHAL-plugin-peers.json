@@ -15,12 +15,12 @@
     "webrtc"
   ],
   "category": "Other",
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-PHAL-plugin-peers/dev/icon.png",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-PHAL-plugin-peers/main/icon.png",
   "icon_source": "readme",
   "icon_color": "#000000",
   "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-peers",
   "package_name": "ovos-PHAL-plugin-peers",
-  "pypi_version": "0.1.5",
+  "pypi_version": "0.3.0",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -29,7 +29,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 0,
+  "open_issues": 1,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -42,7 +42,7 @@
   "setup_notes": [
     {
       "heading": "Configuration",
-      "content": "In mycroft.conf under `PHAL.ovos-PHAL-plugin-peers`:\n\n| key | default | |\n|---|---|---|\n| `offer` | `[]` | what this device lends: presets (`\"ovos.home\"`) or the `ns` of a custom offer |\n| `offer_groups` | preset's | `{\"ovos.home\": [\"read\", \"control\"]}`: what the others may do with it |\n| `custom_offers` | `[]` | `{\"ns\", \"title\", \"requests\": {\"read\": [...], \"control\": [...]}, \"events\": [...]}` |\n| `borrow` | all | `{\"ovos.home\": {\"enabled\": true, \"from\": null}}` |\n| `interval` | `30` | seconds between looks at the groups' storage (2 while connecting) |\n| `timeout` | `5` | seconds a request may take on the lending device |\n\nEmkay Home with the home lends it with `\"offer\": [\"ovos.home\"]`. A device\nwith `ovos-PHAL-plugin-home` installed has its own home and borrows none.\n\nThe house's secret i\u2026"
+      "content": "In mycroft.conf under `PHAL.ovos-PHAL-plugin-peers`:\n\n| key | default | |\n|---|---|---|\n| `offer` | `[]` | what this device lends: presets (`\"ovos.home\"`) or the `ns` of a custom offer |\n| `offer_groups` | preset's | `{\"ovos.home\": [\"read\", \"control\"]}`: what the others may do with it |\n| `custom_offers` | `[]` | `{\"ns\", \"title\", \"requests\": {\"read\": [...], \"control\": [...]}, \"events\": [...]}` |\n| `borrow` | all | `{\"ovos.home\": {\"enabled\": true, \"from\": null}}` |\n| `interval` | `30` | seconds between looks at the groups' storage (2 while connecting) |\n| `timeout` | `5` | seconds a request may take on the lending device |\n| `room` | `\"\"` | the room this device stands in (`\"kitchen\"`), so a message can be sent to the room |\n\nEmkay Home with the home lends it with `\"offer\": [\"ovos.home\"]`. A\u2026"
     },
     {
       "heading": "Install",
@@ -66,10 +66,11 @@
     "sv-se"
   ],
   "locale_content": {},
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-03T13:37:34Z",
-  "last_updated": "2026-12-05T23:12:00.640647Z",
+  "last_updated": "2026-12-12T00:44:35.263313Z",
+  "pushed_at": "2026-12-19T11:02:11Z",
   "is_new_repo": true,
-  "is_recently_updated": false,
-  "pypi_latest": "0.1.5"
+  "is_recently_updated": true,
+  "pypi_latest": "0.3.0"
 }

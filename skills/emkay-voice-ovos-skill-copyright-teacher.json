@@ -31,7 +31,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-copyright-teacher",
   "package_name": "ovos-skill-copyright-teacher",
-  "pypi_version": "0.1.0a5",
+  "pypi_version": "0.1.0a7",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -271,7 +271,7 @@
   "last_updated": "2026-12-08T23:07:39.628165Z",
   "is_new_repo": true,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a5",
+  "pypi_latest": "0.1.0a7",
   "compat": {
     "badge_id": "ovos-skill-copyright-teacher.emkay-voice",
     "channels": {
@@ -279,25 +279,29 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.0a2",
-        "tested_at": "2026-12-09T15:34:34+00:00",
+        "version_tested": "0.1.0a7",
+        "tested_at": "2026-12-11T18:45:38+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads",
+        "label": "\u2713 18/18 golden \u00b7 stops",
         "state": "pass",
-        "level": 2,
-        "stop": "stuck",
-        "version_tested": "0.1.0a2",
-        "tested_at": "2026-12-09T15:34:02+00:00",
-        "channel_pinned": false
+        "level": 3,
+        "stop": "stops",
+        "version_tested": "0.1.0a7",
+        "tested_at": "2026-12-11T18:44:44+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 18,
+          "counted": 18
+        }
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.0a2",
-        "tested_at": "2026-12-09T15:26:32+00:00",
+        "version_tested": "0.1.0a7",
+        "tested_at": "2026-12-19T08:32:05+00:00",
         "channel_pinned": false
       }
     }

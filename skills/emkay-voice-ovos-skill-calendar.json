@@ -18,7 +18,7 @@
   "icon_color": "#5C6BC0",
   "source": "https://github.com/emkay-voice/ovos-skill-calendar",
   "package_name": "ovos-skill-calendar",
-  "pypi_version": "0.1.2",
+  "pypi_version": "0.1.4",
   "license": "NOASSERTION",
   "archived": false,
   "author": "emkay-voice",
@@ -199,12 +199,13 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-04T18:06:01Z",
-  "last_updated": "2026-12-05T23:13:23.825272Z",
+  "last_updated": "2026-12-14T21:50:40.878809Z",
+  "pushed_at": "2026-12-19T11:29:31Z",
   "is_new_repo": true,
-  "is_recently_updated": false,
-  "pypi_latest": "0.1.2",
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.4",
   "compat": {
     "badge_id": "ovos-skill-calendar.emkay-voice",
     "channels": {
@@ -212,19 +213,19 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-06T11:53:58+00:00",
+        "version_tested": "0.1.4",
+        "tested_at": "2026-12-15T22:11:11+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads \u00b7 2/5 golden",
+        "label": "\u2713 loads \u00b7 1/5 golden",
         "state": "warn",
         "level": 2,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-06T11:41:48+00:00",
+        "version_tested": "0.1.4",
+        "tested_at": "2026-12-15T22:11:18+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 2,
+          "hit": 1,
           "counted": 5
         }
       },
@@ -232,8 +233,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-09T15:26:47+00:00",
+        "version_tested": "0.1.4",
+        "tested_at": "2026-12-19T08:32:28+00:00",
         "channel_pinned": false
       }
     }

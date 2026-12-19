@@ -47,11 +47,16 @@
     }
   ],
   "languages": [
+    "da-dk",
     "en-us",
     "fr-fr",
     "it-it"
   ],
   "locale_content": {
+    "da-dk": {
+      "name": "Tusind og \u00e9n nat (udbyder)",
+      "description": "Eventyr fra Tusind og \u00e9n nat, l\u00e6st fra Wikisource. Udbyder til ovos-common-reading-pipeline-plugin. Ingen selvst\u00e6ndig stemmegr\u00e6nseflade. Findes p\u00e5 engelsk, fransk og italiensk \u2013 Wikisource har ingen dansk udgave."
+    },
     "fr-fr": {
       "name": "Les Mille et Une Nuits (fournisseur)",
       "description": "Contes des Mille et Une Nuits, lus depuis Wikisource. Fournisseur pour ovos-common-reading-pipeline-plugin. Sans interface vocale autonome.",
@@ -69,9 +74,10 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-11-21T17:20:29Z",
-  "last_updated": "2026-11-22T11:35:03.985031Z",
+  "last_updated": "2026-12-10T09:17:07.403656Z",
+  "pushed_at": "2026-12-19T10:56:29Z",
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.3",
@@ -82,16 +88,16 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-11-23T11:14:05+00:00",
+        "version_tested": "0.1.3",
+        "tested_at": "2026-12-10T17:47:27+00:00",
         "channel_pinned": false
       },
       "testing": {
         "label": "\u2713 2/2 golden",
         "state": "pass",
         "level": 3,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-11-23T11:14:02+00:00",
+        "version_tested": "0.1.3",
+        "tested_at": "2026-12-10T17:19:13+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 2,
@@ -102,8 +108,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-09T15:26:57+00:00",
+        "version_tested": "0.1.3",
+        "tested_at": "2026-12-19T08:31:34+00:00",
         "channel_pinned": false
       }
     }

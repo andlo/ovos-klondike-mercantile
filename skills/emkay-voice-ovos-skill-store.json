@@ -26,7 +26,7 @@
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 0,
-  "forks": 0,
+  "forks": 1,
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
@@ -125,8 +125,8 @@
       ]
     },
     "it-it": {
-      "name": "Negozio di skill",
-      "description": "Trova e installa skill con la voce, da uno o pi\u00f9 negozi; lo schermo mostra ognuna con la sua icona e cosa le puoi dire.",
+      "name": "Store delle skill",
+      "description": "Trova e installa skill con la voce, da uno o pi\u00f9 store; lo schermo mostra ognuna con la sua icona e cosa puoi dirle.",
       "examples": [
         "Trova una skill per il meteo",
         "Installa la skill delle barzellette",
@@ -179,11 +179,12 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-11-16T22:28:39Z",
-  "last_updated": "2026-12-05T23:13:34.308848Z",
-  "is_new_repo": true,
-  "is_recently_updated": false,
+  "last_updated": "2026-12-09T21:16:01.703615Z",
+  "pushed_at": "2026-12-19T11:00:17Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.2",
   "compat": {
     "badge_id": "ovos-skill-store.emkay-voice",
@@ -192,24 +193,28 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-06T11:55:32+00:00",
+        "version_tested": "0.1.2",
+        "tested_at": "2026-12-10T17:56:40+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads",
+        "label": "\u2713 5/5 golden",
         "state": "pass",
-        "level": 2,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-06T11:49:09+00:00",
-        "channel_pinned": false
+        "level": 3,
+        "version_tested": "0.1.2",
+        "tested_at": "2026-12-10T17:24:45+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 5,
+          "counted": 5
+        }
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.1",
-        "tested_at": "2026-12-09T15:29:24+00:00",
+        "version_tested": "0.1.2",
+        "tested_at": "2026-12-19T08:33:15+00:00",
         "channel_pinned": false
       }
     }

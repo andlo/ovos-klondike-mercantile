@@ -30,7 +30,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-brain-teacher",
   "package_name": "ovos-skill-brain-teacher",
-  "pypi_version": "0.1.0a5",
+  "pypi_version": "0.1.0a7",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -291,7 +291,7 @@
   "last_updated": "2026-12-08T23:10:26.100169Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a5",
+  "pypi_latest": "0.1.0a7",
   "compat": {
     "badge_id": "ovos-skill-brain-teacher.emkay-voice",
     "channels": {
@@ -299,24 +299,28 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.0a2",
-        "tested_at": "2026-12-09T15:34:03+00:00",
+        "version_tested": "0.1.0a7",
+        "tested_at": "2026-12-11T18:44:16+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.1.0a2",
-        "tested_at": "2026-12-09T15:33:12+00:00",
-        "channel_pinned": false
+        "label": "\u2713 10/12 golden",
+        "state": "warn",
+        "level": 3,
+        "version_tested": "0.1.0a7",
+        "tested_at": "2026-12-11T18:43:30+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 10,
+          "counted": 12
+        }
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.0a2",
-        "tested_at": "2026-12-09T15:26:36+00:00",
+        "version_tested": "0.1.0a7",
+        "tested_at": "2026-12-19T08:31:18+00:00",
         "channel_pinned": false
       }
     }

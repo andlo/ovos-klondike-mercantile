@@ -1,0 +1,259 @@
+{
+  "id": "emkay-voice-ovos-skill-light-trails",
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "name": "Light Trails",
+  "description": "A light-bike game by voice: ride a light bike that leaves a wall of light behind it, against one to three bots, and turn in time - left and right, by voice. It keeps on going. Three rounds win the game. Say \"play Light Trails\".",
+  "examples": [
+    "play Light Trails",
+    "left",
+    "right",
+    "left left",
+    "faster",
+    "what's the score",
+    "pause",
+    "stop playing"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "arcade",
+    "kids"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pypi_version": "0.1.0",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "in_ovos_store": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Rastres de llum",
+      "description": "Un joc de motos de llum amb la veu: condueix una moto que deixa un mur de llum al darrere, contra un a tres robots, i gira a temps: esquerra i dreta, amb la veu. No s'atura mai. Tres rondes guanyen la partida. Digues \u00abjuga a Rastres de llum\u00bb.",
+      "examples": [
+        "juga a Rastres de llum",
+        "esquerra",
+        "dreta",
+        "esquerra esquerra",
+        "m\u00e9s r\u00e0pid",
+        "com va el marcador",
+        "pausa",
+        "deixa de jugar"
+      ]
+    },
+    "da-dk": {
+      "name": "Lysspor",
+      "description": "Et lyscykelspil med stemmen: k\u00f8r p\u00e5 en lyscykel, der tr\u00e6kker en mur af lys efter sig, mod en til tre robotter, og drej i tide \u2013 venstre og h\u00f8jre, med stemmen. Det k\u00f8rer hele tiden. Tre runder vinder spillet. Sig \u00bbspil Lysspor\u00ab.",
+      "examples": [
+        "spil Lysspor",
+        "venstre",
+        "h\u00f8jre",
+        "venstre venstre",
+        "hurtigere",
+        "hvad st\u00e5r det",
+        "pause",
+        "stop spillet"
+      ]
+    },
+    "de-de": {
+      "name": "Lichtspuren",
+      "description": "Ein Lichtrad-Spiel mit der Stimme: fahr ein Lichtrad, das eine Wand aus Licht hinter sich herzieht, gegen einen bis drei Roboter, und bieg rechtzeitig ab \u2013 links und rechts, mit der Stimme. Es l\u00e4uft die ganze Zeit. Drei Runden gewinnen das Spiel. Sag \u201espiel Lichtspuren\u201c.",
+      "examples": [
+        "spiel Lichtspuren",
+        "links",
+        "rechts",
+        "links links",
+        "schneller",
+        "wie steht es",
+        "Pause",
+        "h\u00f6r auf zu spielen"
+      ]
+    },
+    "es-es": {
+      "name": "Estelas de luz",
+      "description": "Un juego de motos de luz con la voz: conduce una moto que deja un muro de luz detr\u00e1s, contra uno a tres robots, y gira a tiempo: izquierda y derecha, con la voz. No para nunca. Tres rondas ganan la partida. Di \u00abjuega a Estelas de luz\u00bb.",
+      "examples": [
+        "juega a Estelas de luz",
+        "izquierda",
+        "derecha",
+        "izquierda izquierda",
+        "m\u00e1s r\u00e1pido",
+        "c\u00f3mo va el marcador",
+        "pausa",
+        "deja de jugar"
+      ]
+    },
+    "eu-es": {
+      "name": "Argi arrastoak",
+      "description": "Argi motoen jokoa ahotsarekin: gidatu atzean argizko horma uzten duen moto bat, robot bat edo hiruren aurka, eta biratu garaiz: ezkerrera eta eskuinera, ahotsarekin. Ez da inoiz gelditzen. Hiru txandak irabazten dute jokoa. Esan \u00abjokatu Argi arrastoak\u00bb.",
+      "examples": [
+        "jokatu Argi arrastoak",
+        "ezkerrera",
+        "eskuinera",
+        "ezkerrera ezkerrera",
+        "azkarrago",
+        "nola doa",
+        "pausa",
+        "utzi jokatzeari"
+      ]
+    },
+    "fr-fr": {
+      "name": "Tra\u00een\u00e9es de lumi\u00e8re",
+      "description": "Un jeu de motos de lumi\u00e8re \u00e0 la voix : conduis une moto qui laisse un mur de lumi\u00e8re derri\u00e8re elle, contre un \u00e0 trois robots, et tourne \u00e0 temps \u2013 gauche et droite, \u00e0 la voix. \u00c7a roule tout le temps. Trois manches gagnent la partie. Dis \u00ab joue \u00e0 Tra\u00een\u00e9es de lumi\u00e8re \u00bb.",
+      "examples": [
+        "joue \u00e0 Tra\u00een\u00e9es de lumi\u00e8re",
+        "gauche",
+        "droite",
+        "gauche gauche",
+        "plus vite",
+        "o\u00f9 en est le score",
+        "pause",
+        "arr\u00eate de jouer"
+      ]
+    },
+    "gl-es": {
+      "name": "Rastros de luz",
+      "description": "Un xogo de motos de luz coa voz: conduce unha moto que deixa un muro de luz detr\u00e1s, contra un a tres robots, e xira a tempo: esquerda e dereita, coa voz. Non para nunca. Tres roldas ga\u00f1an a partida. Di \u00abxoga a Rastros de luz\u00bb.",
+      "examples": [
+        "xoga a Rastros de luz",
+        "esquerda",
+        "dereita",
+        "esquerda esquerda",
+        "m\u00e1is r\u00e1pido",
+        "como vai o marcador",
+        "pausa",
+        "deixa de xogar"
+      ]
+    },
+    "it-it": {
+      "name": "Scie di luce",
+      "description": "Un gioco di moto di luce con la voce: guida una moto che si lascia dietro un muro di luce, contro da uno a tre robot, e gira in tempo: sinistra e destra, con la voce. Non si ferma mai. Tre round vincono la partita. Di' \u00abgioca a Scie di luce\u00bb.",
+      "examples": [
+        "gioca a Scie di luce",
+        "sinistra",
+        "destra",
+        "sinistra sinistra",
+        "pi\u00f9 veloce",
+        "come siamo messi",
+        "pausa",
+        "smetti di giocare"
+      ]
+    },
+    "nb-no": {
+      "name": "Lysspor",
+      "description": "Et lyssykkelspill med stemmen: kj\u00f8r en lyssykkel som trekker en vegg av lys etter seg, mot \u00e9n til tre roboter, og sving i tide \u2013 venstre og h\u00f8yre, med stemmen. Det g\u00e5r hele tiden. Tre runder vinner spillet. Si \u00abspill Lysspor\u00bb.",
+      "examples": [
+        "spill Lysspor",
+        "venstre",
+        "h\u00f8yre",
+        "venstre venstre",
+        "fortere",
+        "hvordan st\u00e5r det",
+        "pause",
+        "stopp spillet"
+      ]
+    },
+    "nl-nl": {
+      "name": "Lichtsporen",
+      "description": "Een lichtfietsspel met je stem: rij op een lichtfiets die een muur van licht achter zich laat, tegen een tot drie robots, en sla op tijd af \u2013 links en rechts, met je stem. Het gaat steeds door. Drie rondes winnen het spel. Zeg \"speel Lichtsporen\".",
+      "examples": [
+        "speel Lichtsporen",
+        "links",
+        "rechts",
+        "links links",
+        "sneller",
+        "hoe staat het",
+        "pauze",
+        "stop met spelen"
+      ]
+    },
+    "pt-br": {
+      "name": "Rastros de luz",
+      "description": "Um jogo de motos de luz com a voz: pilote uma moto que deixa um muro de luz para tr\u00e1s, contra um a tr\u00eas rob\u00f4s, e vire a tempo: esquerda e direita, com a voz. N\u00e3o para nunca. Tr\u00eas rodadas ganham o jogo. Diga \u201cjogar Rastros de luz\u201d.",
+      "examples": [
+        "jogar Rastros de luz",
+        "esquerda",
+        "direita",
+        "esquerda esquerda",
+        "mais r\u00e1pido",
+        "como est\u00e1 o placar",
+        "pausa",
+        "parar de jogar"
+      ]
+    },
+    "pt-pt": {
+      "name": "Rastros de luz",
+      "description": "Um jogo de motas de luz com a voz: conduz uma mota que deixa um muro de luz para tr\u00e1s, contra um a tr\u00eas rob\u00f4s, e vira a tempo: esquerda e direita, com a voz. Nunca p\u00e1ra. Tr\u00eas rondas ganham o jogo. Diz \u00abjogar Rastros de luz\u00bb.",
+      "examples": [
+        "jogar Rastros de luz",
+        "esquerda",
+        "direita",
+        "esquerda esquerda",
+        "mais r\u00e1pido",
+        "como est\u00e1 o resultado",
+        "pausa",
+        "parar de jogar"
+      ]
+    },
+    "sv-se": {
+      "name": "Ljussp\u00e5r",
+      "description": "Ett ljuscykelspel med r\u00f6sten: k\u00f6r en ljuscykel som drar en v\u00e4gg av ljus efter sig, mot en till tre robotar, och sv\u00e4ng i tid \u2013 v\u00e4nster och h\u00f6ger, med r\u00f6sten. Det g\u00e5r hela tiden. Tre rundor vinner spelet. S\u00e4g \u201dspela Ljussp\u00e5r\u201d.",
+      "examples": [
+        "spela Ljussp\u00e5r",
+        "v\u00e4nster",
+        "h\u00f6ger",
+        "v\u00e4nster v\u00e4nster",
+        "snabbare",
+        "hur st\u00e5r det",
+        "paus",
+        "sluta spela"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-12T00:47:04Z",
+  "last_updated": "2026-12-13T16:16:23.972119Z",
+  "pushed_at": "2026-12-19T11:07:13Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.0",
+  "compat": {
+    "badge_id": "ovos-skill-light-trails.emkay-voice",
+    "channels": {}
+  }
+}
