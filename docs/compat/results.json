@@ -1,7 +1,7 @@
 {
   "channels": {
     "alpha": {
-      "constraints_sha256": "656a06ba48b5dc9e3562f5b39548fa23074f82ba282f45c2aa21a02141d081b7",
+      "constraints_sha256": "150081dd4c46afe423039522abc1a0deaa24b91b71a6263e6b150afc9bbb9271",
       "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt",
       "harness_sha": "b752659c25b2637f57095fa5a585a2a0c588550c",
       "resolved_stack": {
@@ -103,7 +103,7 @@
           }
         ]
       },
-      "run_at": "2026-12-18T12:50:00+00:00",
+      "run_at": "2026-12-19T08:47:00+00:00",
       "runner_version": "3",
       "stack": {
         "packages": {
@@ -384,7 +384,7 @@
       "stack_moved": []
     }
   },
-  "generated_at": "2026-12-18T12:50:00+00:00",
+  "generated_at": "2026-12-19T08:47:00+00:00",
   "installer": {
     "alpha": {
       "OpenVoiceOS-ovos-adapt-pipeline-plugin": {
@@ -912,7 +912,7 @@
     "alpha": {
       "job": {
         "error": "the Klondike profile did not install under the channel constraints: ovos-core[skills-essential,skills-internet] 3.7.27a1 depends on ovos-core 3.7.27a1 (from https://files.pythonhosted.org/packages/49/ce/330ff0752ee0aca4d54d64ae34528dea7583c05bf2c58285147055f1dcf5/ovos_core-3.7.27a1-py3-none-any.whl (from https://pypi.org/simple/ovos-core/) (requires-python:>=3.10)); ovos-core[skills-audio] 3.7.27a1 depends on ovos-core 3.7.27a1 (Installed); channel pins ovos-core==3.7.27a1,>=2.2.4a1",
-        "run_at": "2026-12-18T12:50:00+00:00"
+        "run_at": "2026-12-19T08:47:00+00:00"
       },
       "key": null,
       "profile": {
@@ -16176,11 +16176,11 @@
     },
     "OpenVoiceOS-ovos-skill-alerts": {
       "alpha": {
-        "boot_seconds": 555.7,
+        "boot_seconds": 413.9,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 559.3,
+        "duration_seconds": 416.7,
         "id": "OpenVoiceOS-ovos-skill-alerts",
         "intents_by_lang": {
           "ca-es": 53,
@@ -16255,7 +16255,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:15+00:00",
+        "tested_at": "2026-12-19T08:32:15+00:00",
         "version_tested": "0.13.5a1"
       },
       "stable": {
@@ -16463,11 +16463,11 @@
     },
     "OpenVoiceOS-ovos-skill-application-launcher": {
       "alpha": {
-        "boot_seconds": 3.4,
+        "boot_seconds": 3.8,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 5.1,
+        "duration_seconds": 5.8,
         "id": "OpenVoiceOS-ovos-skill-application-launcher",
         "key": "7e58f41191f13ad1",
         "kind": "skill",
@@ -16512,7 +16512,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:45+00:00",
+        "tested_at": "2026-12-19T08:31:39+00:00",
         "version_tested": "0.14.0a2"
       },
       "stable": {
@@ -16610,11 +16610,11 @@
     },
     "OpenVoiceOS-ovos-skill-audio-recording": {
       "alpha": {
-        "boot_seconds": 21.1,
+        "boot_seconds": 22.3,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 22.7,
+        "duration_seconds": 24.3,
         "id": "OpenVoiceOS-ovos-skill-audio-recording",
         "intents_by_lang": {
           "ca-es": 3,
@@ -16681,7 +16681,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:05+00:00",
+        "tested_at": "2026-12-19T08:32:01+00:00",
         "version_tested": "0.7.2a7"
       },
       "stable": {
@@ -17286,11 +17286,11 @@
     },
     "OpenVoiceOS-ovos-skill-color-picker": {
       "alpha": {
-        "boot_seconds": 7.9,
+        "boot_seconds": 7.6,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.5,
+        "duration_seconds": 10.0,
         "id": "OpenVoiceOS-ovos-skill-color-picker",
         "intents_by_lang": {
           "ca-es": 9,
@@ -17357,7 +17357,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:32+00:00",
+        "tested_at": "2026-12-19T08:32:22+00:00",
         "version_tested": "0.7.4a1"
       },
       "stable": {
@@ -17552,11 +17552,11 @@
     },
     "OpenVoiceOS-ovos-skill-confucius-quotes": {
       "alpha": {
-        "boot_seconds": 6.5,
+        "boot_seconds": 6.3,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.1,
+        "duration_seconds": 8.8,
         "id": "OpenVoiceOS-ovos-skill-confucius-quotes",
         "intents_by_lang": {
           "ca-es": 6,
@@ -17620,7 +17620,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:41+00:00",
+        "tested_at": "2026-12-19T08:32:32+00:00",
         "version_tested": "0.9.0a1"
       },
       "stable": {
@@ -17788,11 +17788,11 @@
     },
     "OpenVoiceOS-ovos-skill-count": {
       "alpha": {
-        "boot_seconds": 98.4,
+        "boot_seconds": 108.7,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 101.0,
+        "duration_seconds": 110.6,
         "id": "OpenVoiceOS-ovos-skill-count",
         "intents_by_lang": {
           "ca-es": 3,
@@ -17861,7 +17861,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:41+00:00",
+        "tested_at": "2026-12-19T08:32:40+00:00",
         "version_tested": "0.7.3a2"
       },
       "stable": {
@@ -18011,11 +18011,11 @@
     },
     "OpenVoiceOS-ovos-skill-date-time": {
       "alpha": {
-        "boot_seconds": 161.5,
+        "boot_seconds": 140.9,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 167.5,
+        "duration_seconds": 146.1,
         "id": "OpenVoiceOS-ovos-skill-date-time",
         "intents_by_lang": {
           "an-cw": 27,
@@ -18075,7 +18075,7 @@
           "an-AN"
         ],
         "level": 2,
-        "log_excerpt": "ill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: de-DE - ['Wie sp\u00e4t ist es?', 'Sag mir den Wochentag', 'Wie viele Tage bis zum 4. Juli', 'Welches Datum haben wir?', 'Zeig mir die Zeit', 'Welcher Tag ist der Memorial Day 2020?', 'Wie sp\u00e4t ist es in Paris?']\n2026-12-18 08:45:46.250 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: fr-FR - ['Quelle heure est-il?', 'Dis-moi le jour de la semaine', 'Combien de jours avant le 14 juillet', 'Quelle est la date ?', \"Montre-moi l'heure\", 'Quel jour est la Toussaint 2025 ?', 'Quelle heure est-il \u00e0 Paris ?']\n2026-12-18 08:45:46.251 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: es-ES - ['\u00bfQu\u00e9 hora es?', 'Dime el d\u00eda de la semana', '\u00bfCuantos d\u00edas faltan para el 24 de junio?', '\u00bfQue d\u00eda es?', 'Dime la hora', '\u00bfCu\u00e1ndo es el d\u00eda del libro?', '\u00bfQu\u00e9 hora es en Par\u00eds?']\n2026-12-18 08:45:46.251 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: kab-kab - ['D acu-t ssa\u025ba tura?', 'Ini-yi-d ass n ddu\u1e5bt', 'Ac\u1e25al n wussan i d-yeqqimen \u0263er 4 yulyu', 'D acu-t wazemz n wass-a?', 'Sken-iyi-d ssa\u025ba', 'Anwa ass i d Yennayer 2027?', 'D acu-t ssa\u025ba tura di Pari?']\n2026-12-18 08:45:46.251 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: nl-NL - ['Hoe laat is het?', 'Welke dag is het?', 'Hoeveel dagen tot 4 juli?', 'Wat is de datum?', 'Wat is de huidige tijd?', 'Welke dag is 4 mei?', 'Hoe laat is het in Parijs?']\n2026-12-18 08:45:46.251 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: sv-FI - ['Vad \u00e4r klockan?', 'S\u00e4g vilken veckodag det \u00e4r', 'Hur m\u00e5nga dagar \u00e4r det till den 4 juli', 'Vilket datum \u00e4r det?', 'Visa mig klockan', 'Vilken dag \u00e4r minnesdagen 2020?', 'Vad \u00e4r klockan i Paris?']\n2026-12-18 08:45:46.252 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: cs-CZ - ['Kolik je hodin?', '\u0158ekni mi, kter\u00fd je den v t\u00fddnu', 'Kolik dn\u00ed zb\u00fdv\u00e1 do 4. \u010dervence', 'Jak\u00e9 je datum?', 'Uka\u017e mi \u010das', 'Na jak\u00fd den p\u0159ipad\u00e1 Memorial Day 2020?', 'Kolik je hodin v Pa\u0159\u00ed\u017ei?']\n2026-12-18 08:45:46.252 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: pl-PL - ['Jak\u0105 mamy godzin\u0119?', 'Jaki dzie\u0144 tygodnia jest dzisiaj?', 'Jaka jest dzisiejsza data?', 'Kt\u00f3rego dzisiaj mamy?', 'Podaj mi godzin\u0119', 'Ile dni zosta\u0142o do Bo\u017cego Narodzenia?', 'Aktualna godzina w Warszawie']\n2026-12-18 08:45:46.252 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: da-DK - ['Hvad er klokken?', 'Fort\u00e6l mig ugedagen', 'Hvor mange dage indtil 4. juli', 'Hvad er datoen?', 'Vis mig tiden', 'Hvilken dag er Memorial Day 2020?', 'Hvad er klokken i Paris?']\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'",
+        "log_excerpt": "os-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: eu-ES - ['Zer ordu da?', 'Esadazu asteko eguna', 'Zenbat egun falta dira uztailaren 4a arte', 'Zein data da?', 'Erakutsi ordua', 'Zein egunetan da 2020ko Oroitzapen Eguna?', 'Zer ordu da Parisen?']\n2026-12-19 08:32:53.183 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: sv-SE - ['Vad \u00e4r klockan?', 'Ber\u00e4tta vilken veckodag det \u00e4r', 'Hur m\u00e5nga dagar \u00e4r det till den 4 juli', 'Vad \u00e4r dagens datum?', 'Visa mig klockan', 'Vilken dag \u00e4r Memorial Day 2020?', 'Vad \u00e4r klockan i Paris?']\n2026-12-19 08:32:53.183 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: es-ES - ['\u00bfQu\u00e9 hora es?', 'Dime el d\u00eda de la semana', '\u00bfCuantos d\u00edas faltan para el 24 de junio?', '\u00bfQue d\u00eda es?', 'Dime la hora', '\u00bfCu\u00e1ndo es el d\u00eda del libro?', '\u00bfQu\u00e9 hora es en Par\u00eds?']\n2026-12-19 08:32:53.183 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: ca-ES - ['Quina hora \u00e9s?', 'Digues-me el dia de la setmana', 'Quants dies falten per al 24 de juny?', 'Quina data som?', \"Mostra'm l'hora\", 'Quin dia \u00e9s el dia del Punt Volat de 2026?', 'Quina hora \u00e9s a Par\u00eds?']\n2026-12-19 08:32:53.184 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: es-CO - ['\u00bfQu\u00e9 hora es?', 'Dime el d\u00eda de la semana', '\u00bfCuantos d\u00edas faltan para el 24 de junio?', '\u00bfQue d\u00eda es?', 'Dime la hora', '\u00bfCu\u00e1ndo es el d\u00eda del libro?', '\u00bfQu\u00e9 hora es en Par\u00eds?']\n2026-12-19 08:32:53.184 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: pl-PL - ['Jak\u0105 mamy godzin\u0119?', 'Jaki dzie\u0144 tygodnia jest dzisiaj?', 'Jaka jest dzisiejsza data?', 'Kt\u00f3rego dzisiaj mamy?', 'Podaj mi godzin\u0119', 'Ile dni zosta\u0142o do Bo\u017cego Narodzenia?', 'Aktualna godzina w Warszawie']\n2026-12-19 08:32:53.184 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: cs-CZ - ['Kolik je hodin?', '\u0158ekni mi, kter\u00fd je den v t\u00fddnu', 'Kolik dn\u00ed zb\u00fdv\u00e1 do 4. \u010dervence', 'Jak\u00e9 je datum?', 'Uka\u017e mi \u010das', 'Na jak\u00fd den p\u0159ipad\u00e1 Memorial Day 2020?', 'Kolik je hodin v Pa\u0159\u00ed\u017ei?']\n2026-12-19 08:32:53.184 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: de-DE - ['Wie sp\u00e4t ist es?', 'Sag mir den Wochentag', 'Wie viele Tage bis zum 4. Juli', 'Welches Datum haben wir?', 'Zeig mir die Zeit', 'Welcher Tag ist der Memorial Day 2020?', 'Wie sp\u00e4t ist es in Paris?']\n2026-12-19 08:32:53.185 - ovos-skill-date-time.openvoiceos - INFO - Registering example utterances with homescreen for lang: it-IT - ['Che ora \u00e8?', 'Che giorno \u00e8 oggi', 'Quanti giorni mancano a 15 maggio', \"Qual'\u00e8 la data di oggi\", 'Che ore sono?', 'Che giorno della settimana \u00e8 15 maggio', \"Dammi l'ora a Parigi\"]\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'\nOVOS-INTENT-1 \u00a73.6: single-branch group (e) is degenerate; treating as the bare branch 'e'",
         "package": "ovos-skill-date-time",
         "plugin_ids": [
           "ovos-skill-date-time.openvoiceos"
@@ -18100,7 +18100,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:35+00:00",
+        "tested_at": "2026-12-19T08:32:44+00:00",
         "version_tested": "1.13.4a1",
         "warnings": [
           "no intents registered for: an-AN"
@@ -18280,11 +18280,11 @@
     },
     "OpenVoiceOS-ovos-skill-days-in-history": {
       "alpha": {
-        "boot_seconds": 44.3,
+        "boot_seconds": 49.1,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 59.3,
+        "duration_seconds": 62.2,
         "id": "OpenVoiceOS-ovos-skill-days-in-history",
         "intents_by_lang": {
           "ca-es": 11,
@@ -18353,7 +18353,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:49:05+00:00",
+        "tested_at": "2026-12-19T08:35:40+00:00",
         "version_tested": "0.10.4a1"
       },
       "stable": {
@@ -18691,11 +18691,11 @@
     },
     "OpenVoiceOS-ovos-skill-diagnostics": {
       "alpha": {
-        "boot_seconds": 13.6,
+        "boot_seconds": 15.0,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 16.5,
+        "duration_seconds": 17.6,
         "id": "OpenVoiceOS-ovos-skill-diagnostics",
         "intents_by_lang": {
           "ca-es": 26,
@@ -18761,7 +18761,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:35+00:00",
+        "tested_at": "2026-12-19T08:35:07+00:00",
         "version_tested": "0.5.1a2"
       },
       "stable": {
@@ -18927,11 +18927,11 @@
     },
     "OpenVoiceOS-ovos-skill-dictation": {
       "alpha": {
-        "boot_seconds": 62.3,
+        "boot_seconds": 66.7,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 66.1,
+        "duration_seconds": 70.1,
         "id": "OpenVoiceOS-ovos-skill-dictation",
         "intents_by_lang": {
           "ca-es": 5,
@@ -19000,7 +19000,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:58+00:00",
+        "tested_at": "2026-12-19T08:35:41+00:00",
         "version_tested": "0.7.0a6"
       },
       "stable": {
@@ -19202,11 +19202,11 @@
     },
     "OpenVoiceOS-ovos-skill-easter-eggs": {
       "alpha": {
-        "boot_seconds": 8.5,
+        "boot_seconds": 9.2,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 12.6,
+        "duration_seconds": 12.3,
         "id": "OpenVoiceOS-ovos-skill-easter-eggs",
         "intents_by_lang": {
           "ca-es": 34,
@@ -19267,7 +19267,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:47+00:00",
+        "tested_at": "2026-12-19T08:33:36+00:00",
         "version_tested": "1.2.5"
       },
       "stable": {
@@ -19518,11 +19518,11 @@
     },
     "OpenVoiceOS-ovos-skill-fallback-unknown": {
       "alpha": {
-        "boot_seconds": 3.5,
+        "boot_seconds": 3.9,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 6.3,
+        "duration_seconds": 5.7,
         "id": "OpenVoiceOS-ovos-skill-fallback-unknown",
         "key": "2825d9dcc24377e8",
         "kind": "skill",
@@ -19570,7 +19570,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:21+00:00",
+        "tested_at": "2026-12-19T08:34:35+00:00",
         "version_tested": "0.3.2a1"
       },
       "stable": {
@@ -19740,11 +19740,11 @@
     },
     "OpenVoiceOS-ovos-skill-fuster-quotes": {
       "alpha": {
-        "boot_seconds": 12.3,
+        "boot_seconds": 9.4,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 16.2,
+        "duration_seconds": 11.2,
         "id": "OpenVoiceOS-ovos-skill-fuster-quotes",
         "intents_by_lang": {
           "ca-es": 6,
@@ -19808,7 +19808,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:35+00:00",
+        "tested_at": "2026-12-19T08:32:33+00:00",
         "version_tested": "0.3.1a1"
       },
       "stable": {
@@ -20066,11 +20066,11 @@
     },
     "OpenVoiceOS-ovos-skill-hello-world": {
       "alpha": {
-        "boot_seconds": 7.1,
+        "boot_seconds": 7.8,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.7,
+        "duration_seconds": 11.6,
         "id": "OpenVoiceOS-ovos-skill-hello-world",
         "intents_by_lang": {
           "ca-es": 6,
@@ -20146,7 +20146,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:28+00:00",
+        "tested_at": "2026-12-19T08:31:47+00:00",
         "version_tested": "0.6.1a1"
       },
       "stable": {
@@ -20370,11 +20370,11 @@
     },
     "OpenVoiceOS-ovos-skill-icanhazdadjokes": {
       "alpha": {
-        "boot_seconds": 10.1,
+        "boot_seconds": 9.2,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 13.4,
+        "duration_seconds": 11.1,
         "id": "OpenVoiceOS-ovos-skill-icanhazdadjokes",
         "intents_by_lang": {
           "ca-es": 3,
@@ -20447,7 +20447,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:52+00:00",
+        "tested_at": "2026-12-19T08:32:45+00:00",
         "version_tested": "0.27.0a1"
       },
       "stable": {
@@ -20633,11 +20633,11 @@
     },
     "OpenVoiceOS-ovos-skill-ip": {
       "alpha": {
-        "boot_seconds": 13.0,
+        "boot_seconds": 11.4,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 16.9,
+        "duration_seconds": 14.8,
         "id": "OpenVoiceOS-ovos-skill-ip",
         "intents_by_lang": {
           "ca-es": 10,
@@ -20705,7 +20705,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:41+00:00",
+        "tested_at": "2026-12-19T08:35:25+00:00",
         "version_tested": "0.9.1a1"
       },
       "stable": {
@@ -21029,11 +21029,11 @@
     },
     "OpenVoiceOS-ovos-skill-iss-location": {
       "alpha": {
-        "boot_seconds": 18.4,
+        "boot_seconds": 13.3,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 22.1,
+        "duration_seconds": 15.5,
         "id": "OpenVoiceOS-ovos-skill-iss-location",
         "intents_by_lang": {
           "ca-es": 8,
@@ -21099,7 +21099,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:58+00:00",
+        "tested_at": "2026-12-19T08:32:06+00:00",
         "version_tested": "0.8.1a1"
       },
       "stable": {
@@ -21494,11 +21494,11 @@
     },
     "OpenVoiceOS-ovos-skill-local-media": {
       "alpha": {
-        "boot_seconds": 6.9,
+        "boot_seconds": 6.1,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.7,
+        "duration_seconds": 8.0,
         "id": "OpenVoiceOS-ovos-skill-local-media",
         "intents_by_lang": {
           "ca-es": 2,
@@ -21555,7 +21555,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:49:10+00:00",
+        "tested_at": "2026-12-19T08:35:14+00:00",
         "version_tested": "0.2.16a1"
       },
       "stable": {
@@ -21844,11 +21844,11 @@
     },
     "OpenVoiceOS-ovos-skill-moviemaster": {
       "alpha": {
-        "boot_seconds": 26.1,
+        "boot_seconds": 27.9,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 29.1,
+        "duration_seconds": 30.0,
         "id": "OpenVoiceOS-ovos-skill-moviemaster",
         "intents_by_lang": {
           "ca-es": 21,
@@ -21916,7 +21916,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:56+00:00",
+        "tested_at": "2026-12-19T08:32:37+00:00",
         "version_tested": "0.7.4a1"
       },
       "stable": {
@@ -22096,11 +22096,11 @@
     },
     "OpenVoiceOS-ovos-skill-naptime": {
       "alpha": {
-        "boot_seconds": 6.3,
+        "boot_seconds": 6.7,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.7,
+        "duration_seconds": 9.3,
         "id": "OpenVoiceOS-ovos-skill-naptime",
         "intents_by_lang": {
           "ca-es": 3,
@@ -22153,7 +22153,7 @@
           "tr-TR"
         ],
         "level": 2,
-        "log_excerpt": "on3.11/site-packages/ovos_skill_naptime/locale/es-ES/SleepCommand.voc (skill_id=ovos-skill-naptime.openvoiceos, resource=sleepcommand, lang=es-ES): 'vete a dormir|ve a dormir' ('vete a dormir|ve a dormir': a pipe outside a group is not a branch separator and cannot be literal input: write two lines, or one group (a|b) (OVOS-INTENT-1 \u00a73.6; \u00a72, \u00a73.1, \u00a73.2))\n2026-12-18 08:44:57.661 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=en-US): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-18 08:44:57.661 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=de-DE): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-18 08:44:57.661 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=es-ES): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-18 08:44:57.661 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=gl-ES): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-18 08:44:57.661 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=ca-ES): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-18 08:44:57.661 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=da-DK): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-18 08:44:57.661 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=fr-FR): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-18 08:44:57.661 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=pt-BR): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-18 08:44:57.661 - ovos-skill-naptime.openvoiceos - INFO - First run of ovos-skill-naptime.openvoiceos\n2026-12-18 08:44:57.662 - OVOS - ovos_workshop.skills.ovos:on_ready_status:755 - INFO - ovos-skill-naptime.openvoiceos is ready.\n2026-12-18 08:44:57.662 - OVOS - ovos_workshop.skill_launcher:_communicate_load_status:373 - INFO - Skill ovos-skill-naptime.openvoiceos loaded successfully\n2026-12-18 08:44:57.662 - OVOS - ovoscope:load_plugin_skills:912 - INFO - Loaded skill: ovos-skill-naptime.openvoiceos\n2026-12-18 08:44:57.662 - OVOS - ovoscope:run:1007 - INFO - Skills all loaded!\n2026-12-18 08:44:57.663 - OVOS - ovos_core.skill_manager:on_ready:58 - INFO - Skills Manager is ready.\n2026-12-18 08:45:02.334 - OVOS - ovos_core.skill_manager:on_stopping:66 - INFO - Skills Manager is shutting down...\n2026-12-18 08:45:02.334 - OVOS - ovos_core.skill_manager:_unload_plugin_skill:664 - INFO - Unloading plugin skill: ovos-skill-naptime.openvoiceos\n2026-12-18 08:45:02.334 - OVOS - ovos_workshop.skills.ovos:on_stopping_status:769 - INFO - ovos-skill-naptime.openvoiceos is shutting down...\n2026-12-18 08:45:02.337 - OVOS - ovos_core.intent_services.service:on_stopping:175 - INFO - IntentService is shutting down...",
+        "log_excerpt": "openvoiceos, resource=sleepcommand, lang=es-ES): 'vete a dormir|ve a dormir' ('vete a dormir|ve a dormir': a pipe outside a group is not a branch separator and cannot be literal input: write two lines, or one group (a|b) (OVOS-INTENT-1 \u00a73.6; \u00a72, \u00a73.1, \u00a73.2))\n2026-12-19 08:31:59.602 - ovos-skill-naptime.openvoiceos - ERROR - Unable to find \"naptime.intent\"\n2026-12-19 08:31:59.609 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=gl-ES): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-19 08:31:59.609 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=en-US): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-19 08:31:59.609 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=de-DE): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-19 08:31:59.609 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=pt-BR): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-19 08:31:59.609 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=fr-FR): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-19 08:31:59.609 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=da-DK): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-19 08:31:59.610 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=es-ES): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-19 08:31:59.610 - OVOS - ovos_workshop.intents:_spec_keyword_langs:573 - WARNING - not emitting ovos.intent.register.keyword for intent WakeUp (lang=ca-ES): no vocabulary samples for ['ovos_skill_naptime_openvoiceossleeping_state']; emitting would register the intent without those constraints\n2026-12-19 08:31:59.610 - ovos-skill-naptime.openvoiceos - INFO - First run of ovos-skill-naptime.openvoiceos\n2026-12-19 08:31:59.611 - OVOS - ovos_workshop.skills.ovos:on_ready_status:755 - INFO - ovos-skill-naptime.openvoiceos is ready.\n2026-12-19 08:31:59.611 - OVOS - ovos_workshop.skill_launcher:_communicate_load_status:373 - INFO - Skill ovos-skill-naptime.openvoiceos loaded successfully\n2026-12-19 08:31:59.611 - OVOS - ovoscope:load_plugin_skills:912 - INFO - Loaded skill: ovos-skill-naptime.openvoiceos\n2026-12-19 08:31:59.611 - OVOS - ovoscope:run:1007 - INFO - Skills all loaded!\n2026-12-19 08:31:59.612 - OVOS - ovos_core.skill_manager:on_ready:58 - INFO - Skills Manager is ready.\n2026-12-19 08:32:04.291 - OVOS - ovos_core.skill_manager:on_stopping:66 - INFO - Skills Manager is shutting down...\n2026-12-19 08:32:04.292 - OVOS - ovos_core.skill_manager:_unload_plugin_skill:664 - INFO - Unloading plugin skill: ovos-skill-naptime.openvoiceos\n2026-12-19 08:32:04.292 - OVOS - ovos_workshop.skills.ovos:on_stopping_status:769 - INFO - ovos-skill-naptime.openvoiceos is shutting down...\n2026-12-19 08:32:04.295 - OVOS - ovos_core.intent_services.service:on_stopping:175 - INFO - IntentService is shutting down...",
         "package": "ovos-skill-naptime",
         "plugin_ids": [
           "ovos-skill-naptime.openvoiceos"
@@ -22173,7 +22173,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:52+00:00",
+        "tested_at": "2026-12-19T08:31:55+00:00",
         "version_tested": "0.4.0a6",
         "warnings": [
           "no intents registered for: cs-CZ, fa-IR, hu-HU, nl-NL, pl-PL, ro-RO, ru-RU, sv-SE, tr-TR"
@@ -22713,7 +22713,7 @@
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 14.4,
+        "duration_seconds": 14.3,
         "id": "OpenVoiceOS-ovos-skill-parrot",
         "intents_by_lang": {
           "ca-es": 12,
@@ -22779,7 +22779,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:46:52+00:00",
+        "tested_at": "2026-12-19T08:33:27+00:00",
         "version_tested": "0.11.1a3"
       },
       "stable": {
@@ -22990,11 +22990,11 @@
     },
     "OpenVoiceOS-ovos-skill-personal": {
       "alpha": {
-        "boot_seconds": 7.0,
+        "boot_seconds": 7.4,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.6,
+        "duration_seconds": 9.3,
         "id": "OpenVoiceOS-ovos-skill-personal",
         "intents_by_lang": {
           "ca-es": 10,
@@ -23054,7 +23054,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:56+00:00",
+        "tested_at": "2026-12-19T08:31:51+00:00",
         "version_tested": "1.1.0a1"
       },
       "stable": {
@@ -23521,11 +23521,11 @@
     },
     "OpenVoiceOS-ovos-skill-randomness": {
       "alpha": {
-        "boot_seconds": 6.7,
+        "boot_seconds": 7.5,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.6,
+        "duration_seconds": 11.4,
         "id": "OpenVoiceOS-ovos-skill-randomness",
         "intents_by_lang": {
           "da-dk": 12,
@@ -23567,7 +23567,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:16+00:00",
+        "tested_at": "2026-12-19T08:32:49+00:00",
         "version_tested": "2.0.2a8"
       },
       "stable": {
@@ -23723,11 +23723,11 @@
     },
     "OpenVoiceOS-ovos-skill-screenshot": {
       "alpha": {
-        "boot_seconds": 6.2,
+        "boot_seconds": 6.3,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.9,
+        "duration_seconds": 8.1,
         "id": "OpenVoiceOS-ovos-skill-screenshot",
         "intents_by_lang": {
           "ca-es": 4,
@@ -23793,7 +23793,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:38+00:00",
+        "tested_at": "2026-12-19T08:33:27+00:00",
         "version_tested": "1.7.1a3"
       },
       "stable": {
@@ -24462,11 +24462,11 @@
     },
     "OpenVoiceOS-ovos-skill-volume": {
       "alpha": {
-        "boot_seconds": 17.7,
+        "boot_seconds": 17.4,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 20.6,
+        "duration_seconds": 20.2,
         "id": "OpenVoiceOS-ovos-skill-volume",
         "intents_by_lang": {
           "ca-es": 21,
@@ -24535,7 +24535,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:21+00:00",
+        "tested_at": "2026-12-19T08:35:16+00:00",
         "version_tested": "0.13.0a1"
       },
       "stable": {
@@ -24717,11 +24717,11 @@
     },
     "OpenVoiceOS-ovos-skill-wallpapers": {
       "alpha": {
-        "boot_seconds": 54.5,
+        "boot_seconds": 50.3,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 57.7,
+        "duration_seconds": 53.6,
         "id": "OpenVoiceOS-ovos-skill-wallpapers",
         "intents_by_lang": {
           "ca-es": 15,
@@ -24788,7 +24788,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:42+00:00",
+        "tested_at": "2026-12-19T08:35:37+00:00",
         "version_tested": "2.8.1a2"
       },
       "stable": {
@@ -24958,11 +24958,11 @@
     },
     "OpenVoiceOS-ovos-skill-weather": {
       "alpha": {
-        "boot_seconds": 506.6,
+        "boot_seconds": 533.2,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 511.2,
+        "duration_seconds": 537.6,
         "id": "OpenVoiceOS-ovos-skill-weather",
         "intents_by_lang": {
           "ca-es": 20,
@@ -25041,7 +25041,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:49:44+00:00",
+        "tested_at": "2026-12-19T08:36:34+00:00",
         "version_tested": "1.5.9a5"
       },
       "stable": {
@@ -25314,11 +25314,11 @@
     },
     "OpenVoiceOS-ovos-skill-wikihow": {
       "alpha": {
-        "boot_seconds": 17.5,
+        "boot_seconds": 12.9,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 23.3,
+        "duration_seconds": 17.4,
         "id": "OpenVoiceOS-ovos-skill-wikihow",
         "intents_by_lang": {
           "ca-es": 2,
@@ -25383,7 +25383,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:22+00:00",
+        "tested_at": "2026-12-19T08:46:00+00:00",
         "version_tested": "0.7.3a3"
       },
       "stable": {
@@ -25989,11 +25989,11 @@
     },
     "OpenVoiceOS-ovos-skill-word-of-the-day": {
       "alpha": {
-        "boot_seconds": 7.8,
+        "boot_seconds": 6.7,
         "channel": "alpha",
         "channel_pinned": true,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.8,
+        "duration_seconds": 9.1,
         "id": "OpenVoiceOS-ovos-skill-word-of-the-day",
         "intents_by_lang": {
           "ca-es": 6,
@@ -26057,7 +26057,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:46+00:00",
+        "tested_at": "2026-12-19T08:34:57+00:00",
         "version_tested": "0.8.0a4"
       },
       "stable": {
@@ -26593,11 +26593,11 @@
     },
     "OscillateLabsLLC-skill-homeassistant": {
       "alpha": {
-        "boot_seconds": 37.7,
+        "boot_seconds": 45.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 40.4,
+        "duration_seconds": 47.1,
         "id": "OscillateLabsLLC-skill-homeassistant",
         "intents_by_lang": {
           "da-dk": 28,
@@ -26645,7 +26645,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:49:00+00:00",
+        "tested_at": "2026-12-19T08:33:48+00:00",
         "version_tested": "1.4.9"
       },
       "stable": {
@@ -27079,11 +27079,11 @@
     },
     "OscillateLabsLLC-skill-musicassistant": {
       "alpha": {
-        "boot_seconds": 6.6,
+        "boot_seconds": 6.9,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.3,
+        "duration_seconds": 8.8,
         "id": "OscillateLabsLLC-skill-musicassistant",
         "intents_by_lang": {
           "en-us": 32,
@@ -27120,7 +27120,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:49:45+00:00",
+        "tested_at": "2026-12-19T08:34:43+00:00",
         "version_tested": "1.0.4"
       },
       "stable": {
@@ -27509,11 +27509,11 @@
     },
     "andlo-ovos-skill-fart": {
       "alpha": {
-        "boot_seconds": 6.7,
+        "boot_seconds": 6.9,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.6,
+        "duration_seconds": 9.9,
         "id": "andlo-ovos-skill-fart",
         "intents_by_lang": {
           "da-dk": 8,
@@ -27557,7 +27557,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:38+00:00",
+        "tested_at": "2026-12-19T08:32:04+00:00",
         "version_tested": "1.0.1"
       },
       "stable": {
@@ -27831,11 +27831,11 @@
     },
     "andlo-ovos-skill-holidays": {
       "alpha": {
-        "boot_seconds": 6.6,
+        "boot_seconds": 6.1,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.3,
+        "duration_seconds": 9.2,
         "id": "andlo-ovos-skill-holidays",
         "intents_by_lang": {
           "da-dk": 9,
@@ -27881,7 +27881,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:18+00:00",
+        "tested_at": "2026-12-19T08:32:07+00:00",
         "version_tested": "0.0.3"
       },
       "stable": {
@@ -28073,11 +28073,11 @@
     },
     "andlo-ovos-skill-metronome": {
       "alpha": {
-        "boot_seconds": 6.3,
+        "boot_seconds": 6.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.2,
+        "duration_seconds": 8.4,
         "id": "andlo-ovos-skill-metronome",
         "intents_by_lang": {
           "da-dk": 6,
@@ -28110,7 +28110,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:27+00:00",
+        "tested_at": "2026-12-19T08:32:11+00:00",
         "version_tested": "0.0.5"
       },
       "stable": {
@@ -28341,11 +28341,11 @@
     },
     "andlo-ovos-skill-ovosblog": {
       "alpha": {
-        "boot_seconds": 3.9,
+        "boot_seconds": 4.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 7.3,
+        "duration_seconds": 6.8,
         "id": "andlo-ovos-skill-ovosblog",
         "key": "0596127f7ae6af04",
         "kind": "skill",
@@ -28380,7 +28380,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:21+00:00",
+        "tested_at": "2026-12-19T08:32:21+00:00",
         "version_tested": "0.1.8"
       },
       "stable": {
@@ -28568,11 +28568,11 @@
     },
     "andlo-ovos-skill-rhythm-box": {
       "alpha": {
-        "boot_seconds": 6.8,
+        "boot_seconds": 6.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.7,
+        "duration_seconds": 8.7,
         "id": "andlo-ovos-skill-rhythm-box",
         "intents_by_lang": {
           "da-dk": 6,
@@ -28605,7 +28605,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:33+00:00",
+        "tested_at": "2026-12-19T08:33:12+00:00",
         "version_tested": "0.0.4"
       },
       "stable": {
@@ -29023,11 +29023,11 @@
     },
     "andlo-ovos-skill-sound-like": {
       "alpha": {
-        "boot_seconds": 6.2,
+        "boot_seconds": 5.9,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.3,
+        "duration_seconds": 7.6,
         "id": "andlo-ovos-skill-sound-like",
         "intents_by_lang": {
           "da-dk": 2,
@@ -29060,7 +29060,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:15+00:00",
+        "tested_at": "2026-12-19T08:35:00+00:00",
         "version_tested": "0.0.3"
       },
       "stable": {
@@ -29264,11 +29264,11 @@
     },
     "andlo-ovos-skill-tuning-fork": {
       "alpha": {
-        "boot_seconds": 6.2,
+        "boot_seconds": 6.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.9,
+        "duration_seconds": 8.6,
         "id": "andlo-ovos-skill-tuning-fork",
         "intents_by_lang": {
           "da-dk": 4,
@@ -29301,7 +29301,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:50:35+00:00",
+        "tested_at": "2026-12-19T08:37:13+00:00",
         "version_tested": "0.0.4"
       },
       "stable": {
@@ -29524,11 +29524,11 @@
     },
     "andlo-ovos-skill-white-noise": {
       "alpha": {
-        "boot_seconds": 6.2,
+        "boot_seconds": 6.3,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.0,
+        "duration_seconds": 9.1,
         "id": "andlo-ovos-skill-white-noise",
         "intents_by_lang": {
           "da-dk": 6,
@@ -29561,7 +29561,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:58:21+00:00",
+        "tested_at": "2026-12-19T08:45:36+00:00",
         "version_tested": "0.0.3"
       },
       "stable": {
@@ -29920,11 +29920,11 @@
     },
     "emkay-voice-ovos-skill-1001-nights": {
       "alpha": {
-        "boot_seconds": 4.9,
+        "boot_seconds": 3.6,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 7.3,
+        "duration_seconds": 5.2,
         "id": "emkay-voice-ovos-skill-1001-nights",
         "key": "a554c2f919cdb48c",
         "kind": "skill",
@@ -29954,7 +29954,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:20+00:00",
+        "tested_at": "2026-12-19T08:31:34+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -30086,11 +30086,11 @@
     },
     "emkay-voice-ovos-skill-365tomorrows-stories": {
       "alpha": {
-        "boot_seconds": 3.8,
+        "boot_seconds": 3.3,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 6.0,
+        "duration_seconds": 5.0,
         "id": "emkay-voice-ovos-skill-365tomorrows-stories",
         "key": "9bf6c06cc60ecf68",
         "kind": "skill",
@@ -30124,7 +30124,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:27+00:00",
+        "tested_at": "2026-12-19T08:31:39+00:00",
         "version_tested": "0.2.1"
       },
       "stable": {
@@ -30289,11 +30289,11 @@
     },
     "emkay-voice-ovos-skill-about-emkay": {
       "alpha": {
-        "boot_seconds": 9.5,
+        "boot_seconds": 8.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.7,
+        "duration_seconds": 10.1,
         "id": "emkay-voice-ovos-skill-about-emkay",
         "intents_by_lang": {
           "ca-es": 26,
@@ -30356,7 +30356,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:33+00:00",
+        "tested_at": "2026-12-19T08:31:45+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -30636,11 +30636,11 @@
     },
     "emkay-voice-ovos-skill-adventure": {
       "alpha": {
-        "boot_seconds": 7.3,
+        "boot_seconds": 6.7,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.5,
+        "duration_seconds": 8.3,
         "id": "emkay-voice-ovos-skill-adventure",
         "intents_by_lang": {
           "ca-es": 4,
@@ -30697,7 +30697,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:46+00:00",
+        "tested_at": "2026-12-19T08:31:55+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -30932,11 +30932,11 @@
     },
     "emkay-voice-ovos-skill-ai-teacher": {
       "alpha": {
-        "boot_seconds": 10.9,
+        "boot_seconds": 9.0,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 13.9,
+        "duration_seconds": 11.4,
         "id": "emkay-voice-ovos-skill-ai-teacher",
         "intents_by_lang": {
           "ca-es": 18,
@@ -30996,7 +30996,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:55+00:00",
+        "tested_at": "2026-12-19T08:32:03+00:00",
         "version_tested": "0.1.0a10"
       },
       "stable": {
@@ -31219,11 +31219,11 @@
     },
     "emkay-voice-ovos-skill-andersen-tales": {
       "alpha": {
-        "boot_seconds": 7.2,
+        "boot_seconds": 4.6,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.4,
+        "duration_seconds": 6.2,
         "id": "emkay-voice-ovos-skill-andersen-tales",
         "key": "18d203999a0379f4",
         "kind": "skill",
@@ -31256,7 +31256,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:54:40+00:00",
+        "tested_at": "2026-12-19T08:39:12+00:00",
         "version_tested": "0.2.2"
       },
       "stable": {
@@ -31390,11 +31390,11 @@
     },
     "emkay-voice-ovos-skill-andrew-lang-tales": {
       "alpha": {
-        "boot_seconds": 3.8,
+        "boot_seconds": 3.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 5.9,
+        "duration_seconds": 5.0,
         "id": "emkay-voice-ovos-skill-andrew-lang-tales",
         "key": "64944e900d4be417",
         "kind": "skill",
@@ -31422,7 +31422,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:54:49+00:00",
+        "tested_at": "2026-12-19T08:39:19+00:00",
         "version_tested": "0.2.2"
       },
       "stable": {
@@ -31536,11 +31536,11 @@
     },
     "emkay-voice-ovos-skill-arxiv-papers": {
       "alpha": {
-        "boot_seconds": 3.5,
+        "boot_seconds": 3.6,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 5.3,
+        "duration_seconds": 5.9,
         "id": "emkay-voice-ovos-skill-arxiv-papers",
         "key": "9aee068e42f83464",
         "kind": "skill",
@@ -31574,7 +31574,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:51+00:00",
+        "tested_at": "2026-12-19T08:31:45+00:00",
         "version_tested": "0.2.1"
       },
       "stable": {
@@ -31711,11 +31711,11 @@
     },
     "emkay-voice-ovos-skill-autovolume": {
       "alpha": {
-        "boot_seconds": 6.4,
+        "boot_seconds": 6.8,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.2,
+        "duration_seconds": 8.9,
         "id": "emkay-voice-ovos-skill-autovolume",
         "intents_by_lang": {
           "ca-es": 8,
@@ -31771,7 +31771,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:28+00:00",
+        "tested_at": "2026-12-19T08:32:25+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -31982,11 +31982,11 @@
     },
     "emkay-voice-ovos-skill-backgammon": {
       "alpha": {
-        "boot_seconds": 6.0,
+        "boot_seconds": 6.3,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 7.8,
+        "duration_seconds": 8.3,
         "id": "emkay-voice-ovos-skill-backgammon",
         "intents_by_lang": {
           "ca-es": 2,
@@ -32043,7 +32043,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:36+00:00",
+        "tested_at": "2026-12-19T08:32:34+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -32233,11 +32233,11 @@
     },
     "emkay-voice-ovos-skill-bechstein-tales": {
       "alpha": {
-        "boot_seconds": 3.4,
+        "boot_seconds": 3.6,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 5.1,
+        "duration_seconds": 5.6,
         "id": "emkay-voice-ovos-skill-bechstein-tales",
         "key": "83e9ad48d036bf86",
         "kind": "skill",
@@ -32266,7 +32266,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:44+00:00",
+        "tested_at": "2026-12-19T08:32:43+00:00",
         "version_tested": "0.2.2"
       },
       "stable": {
@@ -32378,11 +32378,11 @@
     },
     "emkay-voice-ovos-skill-body-teacher": {
       "alpha": {
-        "boot_seconds": 6.3,
+        "boot_seconds": 6.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.6,
+        "duration_seconds": 9.2,
         "id": "emkay-voice-ovos-skill-body-teacher",
         "intents_by_lang": {
           "ca-es": 2,
@@ -32439,7 +32439,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:50+00:00",
+        "tested_at": "2026-12-19T08:32:49+00:00",
         "version_tested": "0.1.0a7"
       },
       "stable": {
@@ -32865,11 +32865,11 @@
     },
     "emkay-voice-ovos-skill-brain-teacher": {
       "alpha": {
-        "boot_seconds": 9.3,
+        "boot_seconds": 9.1,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.7,
+        "duration_seconds": 12.1,
         "id": "emkay-voice-ovos-skill-brain-teacher",
         "intents_by_lang": {
           "ca-es": 20,
@@ -32929,7 +32929,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:37+00:00",
+        "tested_at": "2026-12-19T08:31:18+00:00",
         "version_tested": "0.1.0a7"
       },
       "stable": {
@@ -33178,11 +33178,11 @@
     },
     "emkay-voice-ovos-skill-calculator": {
       "alpha": {
-        "boot_seconds": 7.1,
+        "boot_seconds": 7.0,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.8,
+        "duration_seconds": 9.3,
         "id": "emkay-voice-ovos-skill-calculator",
         "intents_by_lang": {
           "ca-es": 14,
@@ -33240,7 +33240,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:49+00:00",
+        "tested_at": "2026-12-19T08:31:35+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -33532,11 +33532,11 @@
     },
     "emkay-voice-ovos-skill-calendar": {
       "alpha": {
-        "boot_seconds": 8.8,
+        "boot_seconds": 10.2,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.8,
+        "duration_seconds": 12.4,
         "id": "emkay-voice-ovos-skill-calendar",
         "intents_by_lang": {
           "ca-es": 8,
@@ -33592,7 +33592,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:29+00:00",
+        "tested_at": "2026-12-19T08:32:28+00:00",
         "version_tested": "0.1.4"
       },
       "stable": {
@@ -33796,11 +33796,11 @@
     },
     "emkay-voice-ovos-skill-checkers": {
       "alpha": {
-        "boot_seconds": 6.0,
+        "boot_seconds": 5.9,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 7.7,
+        "duration_seconds": 8.5,
         "id": "emkay-voice-ovos-skill-checkers",
         "intents_by_lang": {
           "ca-es": 2,
@@ -33857,7 +33857,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:58+00:00",
+        "tested_at": "2026-12-19T08:31:44+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -34047,11 +34047,11 @@
     },
     "emkay-voice-ovos-skill-chess": {
       "alpha": {
-        "boot_seconds": 6.0,
+        "boot_seconds": 5.8,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 7.7,
+        "duration_seconds": 8.2,
         "id": "emkay-voice-ovos-skill-chess",
         "intents_by_lang": {
           "ca-es": 2,
@@ -34108,7 +34108,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:06+00:00",
+        "tested_at": "2026-12-19T08:31:53+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -34298,11 +34298,11 @@
     },
     "emkay-voice-ovos-skill-code-breaker": {
       "alpha": {
-        "boot_seconds": 6.0,
+        "boot_seconds": 5.9,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 7.6,
+        "duration_seconds": 8.3,
         "id": "emkay-voice-ovos-skill-code-breaker",
         "intents_by_lang": {
           "ca-es": 2,
@@ -34359,7 +34359,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:14+00:00",
+        "tested_at": "2026-12-19T08:32:02+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -34549,11 +34549,11 @@
     },
     "emkay-voice-ovos-skill-code-teacher": {
       "alpha": {
-        "boot_seconds": 7.8,
+        "boot_seconds": 7.6,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.7,
+        "duration_seconds": 10.3,
         "id": "emkay-voice-ovos-skill-code-teacher",
         "intents_by_lang": {
           "ca-es": 14,
@@ -34613,7 +34613,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:22+00:00",
+        "tested_at": "2026-12-19T08:32:11+00:00",
         "version_tested": "0.1.4"
       },
       "stable": {
@@ -34845,11 +34845,11 @@
     },
     "emkay-voice-ovos-skill-convert": {
       "alpha": {
-        "boot_seconds": 8.2,
+        "boot_seconds": 9.0,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.7,
+        "duration_seconds": 11.5,
         "id": "emkay-voice-ovos-skill-convert",
         "intents_by_lang": {
           "ca-es": 5,
@@ -34911,7 +34911,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:01+00:00",
+        "tested_at": "2026-12-19T08:37:22+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -35117,11 +35117,11 @@
     },
     "emkay-voice-ovos-skill-cooking-teacher": {
       "alpha": {
-        "boot_seconds": 11.6,
+        "boot_seconds": 10.8,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 16.5,
+        "duration_seconds": 15.0,
         "id": "emkay-voice-ovos-skill-cooking-teacher",
         "intents_by_lang": {
           "ca-es": 20,
@@ -35185,7 +35185,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:34+00:00",
+        "tested_at": "2026-12-19T08:31:49+00:00",
         "version_tested": "0.1.0a9"
       },
       "stable": {
@@ -35342,11 +35342,11 @@
     },
     "emkay-voice-ovos-skill-copyright-teacher": {
       "alpha": {
-        "boot_seconds": 12.4,
+        "boot_seconds": 11.0,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 18.0,
+        "duration_seconds": 15.7,
         "id": "emkay-voice-ovos-skill-copyright-teacher",
         "intents_by_lang": {
           "ca-es": 16,
@@ -35406,7 +35406,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:53+00:00",
+        "tested_at": "2026-12-19T08:32:05+00:00",
         "version_tested": "0.1.0a7"
       },
       "stable": {
@@ -35595,7 +35595,7 @@
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.1,
+        "duration_seconds": 7.6,
         "id": "emkay-voice-ovos-skill-cosquin-tales",
         "key": "b312a0c7e948ccab",
         "kind": "skill",
@@ -35624,7 +35624,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:12+00:00",
+        "tested_at": "2026-12-19T08:32:21+00:00",
         "version_tested": "0.2.2"
       },
       "stable": {
@@ -35736,11 +35736,11 @@
     },
     "emkay-voice-ovos-skill-dance-teacher": {
       "alpha": {
-        "boot_seconds": 9.7,
+        "boot_seconds": 9.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 13.9,
+        "duration_seconds": 13.3,
         "id": "emkay-voice-ovos-skill-dance-teacher",
         "intents_by_lang": {
           "ca-es": 10,
@@ -35800,7 +35800,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:21+00:00",
+        "tested_at": "2026-12-19T08:32:30+00:00",
         "version_tested": "0.2.2"
       },
       "stable": {
@@ -36014,11 +36014,11 @@
     },
     "emkay-voice-ovos-skill-day-plan": {
       "alpha": {
-        "boot_seconds": 10.5,
+        "boot_seconds": 9.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 14.6,
+        "duration_seconds": 13.0,
         "id": "emkay-voice-ovos-skill-day-plan",
         "intents_by_lang": {
           "ca-es": 16,
@@ -36074,7 +36074,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:26+00:00",
+        "tested_at": "2026-12-19T08:35:12+00:00",
         "version_tested": "0.1.0a5"
       },
       "stable": {
@@ -36383,11 +36383,11 @@
     },
     "emkay-voice-ovos-skill-documents": {
       "alpha": {
-        "boot_seconds": 3.3,
+        "boot_seconds": 3.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 6.0,
+        "duration_seconds": 7.7,
         "id": "emkay-voice-ovos-skill-documents",
         "key": "06fafaa09306b5d8",
         "kind": "skill",
@@ -36427,7 +36427,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:10+00:00",
+        "tested_at": "2026-12-19T08:31:33+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -36585,11 +36585,11 @@
     },
     "emkay-voice-ovos-skill-drawing": {
       "alpha": {
-        "boot_seconds": 10.2,
+        "boot_seconds": 8.7,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 12.1,
+        "duration_seconds": 11.9,
         "id": "emkay-voice-ovos-skill-drawing",
         "intents_by_lang": {
           "ca-es": 10,
@@ -36646,7 +36646,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:16+00:00",
+        "tested_at": "2026-12-19T08:31:41+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -37081,11 +37081,11 @@
     },
     "emkay-voice-ovos-skill-exercise-coach": {
       "alpha": {
-        "boot_seconds": 7.3,
+        "boot_seconds": 7.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.2,
+        "duration_seconds": 10.5,
         "id": "emkay-voice-ovos-skill-exercise-coach",
         "intents_by_lang": {
           "ca-es": 13,
@@ -37145,7 +37145,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:28+00:00",
+        "tested_at": "2026-12-19T08:31:53+00:00",
         "version_tested": "0.1.4"
       },
       "stable": {
@@ -37416,11 +37416,11 @@
     },
     "emkay-voice-ovos-skill-fallback-learn": {
       "alpha": {
-        "boot_seconds": 9.5,
+        "boot_seconds": 12.7,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 12.5,
+        "duration_seconds": 14.9,
         "id": "emkay-voice-ovos-skill-fallback-learn",
         "intents_by_lang": {
           "ca-es": 12,
@@ -37477,7 +37477,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:52+00:00",
+        "tested_at": "2026-12-19T08:35:25+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -37634,11 +37634,11 @@
     },
     "emkay-voice-ovos-skill-four-in-a-row": {
       "alpha": {
-        "boot_seconds": 6.0,
+        "boot_seconds": 6.2,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 7.9,
+        "duration_seconds": 9.1,
         "id": "emkay-voice-ovos-skill-four-in-a-row",
         "intents_by_lang": {
           "ca-es": 2,
@@ -37695,7 +37695,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:47+00:00",
+        "tested_at": "2026-12-19T08:32:14+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -37885,11 +37885,11 @@
     },
     "emkay-voice-ovos-skill-geography": {
       "alpha": {
-        "boot_seconds": 7.4,
+        "boot_seconds": 7.9,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.2,
+        "duration_seconds": 10.8,
         "id": "emkay-voice-ovos-skill-geography",
         "intents_by_lang": {
           "ca-es": 13,
@@ -37949,7 +37949,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:55+00:00",
+        "tested_at": "2026-12-19T08:32:24+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -38241,11 +38241,11 @@
     },
     "emkay-voice-ovos-skill-geography-practice": {
       "alpha": {
-        "boot_seconds": 6.7,
+        "boot_seconds": 7.1,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.8,
+        "duration_seconds": 10.1,
         "id": "emkay-voice-ovos-skill-geography-practice",
         "intents_by_lang": {
           "ca-es": 14,
@@ -38301,7 +38301,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:04+00:00",
+        "tested_at": "2026-12-19T08:32:35+00:00",
         "version_tested": "0.1.5"
       },
       "stable": {
@@ -38492,11 +38492,11 @@
     },
     "emkay-voice-ovos-skill-geometry": {
       "alpha": {
-        "boot_seconds": 9.2,
+        "boot_seconds": 9.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.0,
+        "duration_seconds": 12.4,
         "id": "emkay-voice-ovos-skill-geometry",
         "intents_by_lang": {
           "ca-es": 21,
@@ -38554,7 +38554,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:13+00:00",
+        "tested_at": "2026-12-19T08:32:46+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -38791,11 +38791,11 @@
     },
     "emkay-voice-ovos-skill-geometry-practice": {
       "alpha": {
-        "boot_seconds": 7.1,
+        "boot_seconds": 6.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.4,
+        "duration_seconds": 9.4,
         "id": "emkay-voice-ovos-skill-geometry-practice",
         "intents_by_lang": {
           "ca-es": 14,
@@ -38851,7 +38851,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:33+00:00",
+        "tested_at": "2026-12-19T08:31:26+00:00",
         "version_tested": "0.1.5"
       },
       "stable": {
@@ -39068,11 +39068,11 @@
     },
     "emkay-voice-ovos-skill-grimm-tales": {
       "alpha": {
-        "boot_seconds": 6.5,
+        "boot_seconds": 5.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.8,
+        "duration_seconds": 8.3,
         "id": "emkay-voice-ovos-skill-grimm-tales",
         "key": "c7a1849a0ec2eef9",
         "kind": "skill",
@@ -39106,7 +39106,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:43+00:00",
+        "tested_at": "2026-12-19T08:31:36+00:00",
         "version_tested": "0.2.2"
       },
       "stable": {
@@ -39237,11 +39237,11 @@
     },
     "emkay-voice-ovos-skill-guardian": {
       "alpha": {
-        "boot_seconds": 7.2,
+        "boot_seconds": 6.8,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.2,
+        "duration_seconds": 9.3,
         "id": "emkay-voice-ovos-skill-guardian",
         "intents_by_lang": {
           "ca-es": 14,
@@ -39297,7 +39297,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:54+00:00",
+        "tested_at": "2026-12-19T08:31:45+00:00",
         "version_tested": "0.1.4"
       },
       "stable": {
@@ -39481,11 +39481,11 @@
     },
     "emkay-voice-ovos-skill-health-teacher": {
       "alpha": {
-        "boot_seconds": 9.9,
+        "boot_seconds": 9.7,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 13.3,
+        "duration_seconds": 12.6,
         "id": "emkay-voice-ovos-skill-health-teacher",
         "intents_by_lang": {
           "ca-es": 18,
@@ -39545,7 +39545,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:04+00:00",
+        "tested_at": "2026-12-19T08:31:54+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -39728,11 +39728,11 @@
     },
     "emkay-voice-ovos-skill-home": {
       "alpha": {
-        "boot_seconds": 11.1,
+        "boot_seconds": 9.1,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 14.2,
+        "duration_seconds": 11.8,
         "id": "emkay-voice-ovos-skill-home",
         "intents_by_lang": {
           "ca-es": 28,
@@ -39788,7 +39788,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:29+00:00",
+        "tested_at": "2026-12-19T08:32:17+00:00",
         "version_tested": "0.1.6"
       },
       "stable": {
@@ -40094,11 +40094,11 @@
     },
     "emkay-voice-ovos-skill-horoscope-readings": {
       "alpha": {
-        "boot_seconds": 3.6,
+        "boot_seconds": 3.3,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 6.5,
+        "duration_seconds": 5.8,
         "id": "emkay-voice-ovos-skill-horoscope-readings",
         "key": "34f836112fb18504",
         "kind": "skill",
@@ -40134,7 +40134,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:44+00:00",
+        "tested_at": "2026-12-19T08:32:29+00:00",
         "version_tested": "0.2.2"
       },
       "stable": {
@@ -40410,11 +40410,11 @@
     },
     "emkay-voice-ovos-skill-hygge": {
       "alpha": {
-        "boot_seconds": 7.2,
+        "boot_seconds": 6.6,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.2,
+        "duration_seconds": 9.1,
         "id": "emkay-voice-ovos-skill-hygge",
         "intents_by_lang": {
           "ca-es": 12,
@@ -40470,7 +40470,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:51+00:00",
+        "tested_at": "2026-12-19T08:32:36+00:00",
         "version_tested": "0.2.0"
       },
       "stable": {
@@ -40652,11 +40652,11 @@
     },
     "emkay-voice-ovos-skill-intercom": {
       "alpha": {
-        "boot_seconds": 7.9,
+        "boot_seconds": 7.0,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 13.3,
+        "duration_seconds": 10.8,
         "id": "emkay-voice-ovos-skill-intercom",
         "intents_by_lang": {
           "ca-es": 12,
@@ -40713,7 +40713,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:44+00:00",
+        "tested_at": "2026-12-19T08:31:55+00:00",
         "version_tested": "0.6.0"
       },
       "stable": {
@@ -41080,11 +41080,11 @@
     },
     "emkay-voice-ovos-skill-jamband": {
       "alpha": {
-        "boot_seconds": 10.1,
+        "boot_seconds": 9.1,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 13.7,
+        "duration_seconds": 11.3,
         "id": "emkay-voice-ovos-skill-jamband",
         "intents_by_lang": {
           "ca-es": 20,
@@ -41140,7 +41140,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:21+00:00",
+        "tested_at": "2026-12-19T08:32:22+00:00",
         "version_tested": "0.3.6"
       },
       "stable": {
@@ -41511,11 +41511,11 @@
     },
     "emkay-voice-ovos-skill-kalaha": {
       "alpha": {
-        "boot_seconds": 6.6,
+        "boot_seconds": 5.9,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.9,
+        "duration_seconds": 7.8,
         "id": "emkay-voice-ovos-skill-kalaha",
         "intents_by_lang": {
           "ca-es": 2,
@@ -41572,7 +41572,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:46:06+00:00",
+        "tested_at": "2026-12-19T08:32:56+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -41762,11 +41762,11 @@
     },
     "emkay-voice-ovos-skill-karaoke": {
       "alpha": {
-        "boot_seconds": 8.2,
+        "boot_seconds": 7.3,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.5,
+        "duration_seconds": 9.2,
         "id": "emkay-voice-ovos-skill-karaoke",
         "intents_by_lang": {
           "ca-es": 12,
@@ -41822,7 +41822,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:46:16+00:00",
+        "tested_at": "2026-12-19T08:33:04+00:00",
         "version_tested": "0.2.9"
       },
       "stable": {
@@ -42076,11 +42076,11 @@
     },
     "emkay-voice-ovos-skill-kiosk": {
       "alpha": {
-        "boot_seconds": 6.7,
+        "boot_seconds": 7.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.9,
+        "duration_seconds": 11.5,
         "id": "emkay-voice-ovos-skill-kiosk",
         "intents_by_lang": {
           "ca-es": 10,
@@ -42136,7 +42136,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:38+00:00",
+        "tested_at": "2026-12-19T08:32:00+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -42323,11 +42323,11 @@
     },
     "emkay-voice-ovos-skill-language-teacher": {
       "alpha": {
-        "boot_seconds": 10.9,
+        "boot_seconds": 11.8,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 16.1,
+        "duration_seconds": 15.0,
         "id": "emkay-voice-ovos-skill-language-teacher",
         "intents_by_lang": {
           "ca-es": 22,
@@ -42387,7 +42387,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:35+00:00",
+        "tested_at": "2026-12-19T08:31:32+00:00",
         "version_tested": "0.1.0a10"
       },
       "stable": {
@@ -42604,11 +42604,11 @@
     },
     "emkay-voice-ovos-skill-lists": {
       "alpha": {
-        "boot_seconds": 11.7,
+        "boot_seconds": 15.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 14.5,
+        "duration_seconds": 19.3,
         "id": "emkay-voice-ovos-skill-lists",
         "intents_by_lang": {
           "ca-es": 10,
@@ -42664,7 +42664,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:49+00:00",
+        "tested_at": "2026-12-19T08:32:12+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -42843,11 +42843,11 @@
     },
     "emkay-voice-ovos-skill-ludo": {
       "alpha": {
-        "boot_seconds": 6.4,
+        "boot_seconds": 6.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.4,
+        "duration_seconds": 8.8,
         "id": "emkay-voice-ovos-skill-ludo",
         "intents_by_lang": {
           "ca-es": 2,
@@ -42904,7 +42904,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:55+00:00",
+        "tested_at": "2026-12-19T08:31:48+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -43089,11 +43089,11 @@
     },
     "emkay-voice-ovos-skill-math-practice": {
       "alpha": {
-        "boot_seconds": 10.2,
+        "boot_seconds": 11.1,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 13.4,
+        "duration_seconds": 13.2,
         "id": "emkay-voice-ovos-skill-math-practice",
         "intents_by_lang": {
           "ca-es": 28,
@@ -43149,7 +43149,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:05+00:00",
+        "tested_at": "2026-12-19T08:31:57+00:00",
         "version_tested": "0.1.5"
       },
       "stable": {
@@ -43530,11 +43530,11 @@
     },
     "emkay-voice-ovos-skill-mill": {
       "alpha": {
-        "boot_seconds": 6.4,
+        "boot_seconds": 6.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.3,
+        "duration_seconds": 8.6,
         "id": "emkay-voice-ovos-skill-mill",
         "intents_by_lang": {
           "ca-es": 2,
@@ -43591,7 +43591,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:37+00:00",
+        "tested_at": "2026-12-19T08:32:19+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -43781,11 +43781,11 @@
     },
     "emkay-voice-ovos-skill-morse-code": {
       "alpha": {
-        "boot_seconds": 6.3,
+        "boot_seconds": 6.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.4,
+        "duration_seconds": 8.6,
         "id": "emkay-voice-ovos-skill-morse-code",
         "intents_by_lang": {
           "da-dk": 2,
@@ -43822,7 +43822,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:46+00:00",
+        "tested_at": "2026-12-19T08:32:28+00:00",
         "version_tested": "0.2.4"
       },
       "stable": {
@@ -43950,11 +43950,11 @@
     },
     "emkay-voice-ovos-skill-music-teacher": {
       "alpha": {
-        "boot_seconds": 12.4,
+        "boot_seconds": 13.2,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 16.6,
+        "duration_seconds": 16.1,
         "id": "emkay-voice-ovos-skill-music-teacher",
         "intents_by_lang": {
           "ca-es": 22,
@@ -44014,7 +44014,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:25+00:00",
+        "tested_at": "2026-12-19T08:33:07+00:00",
         "version_tested": "0.2.1"
       },
       "stable": {
@@ -44315,11 +44315,11 @@
     },
     "emkay-voice-ovos-skill-my-devices": {
       "alpha": {
-        "boot_seconds": 6.5,
+        "boot_seconds": 6.9,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.8,
+        "duration_seconds": 9.2,
         "id": "emkay-voice-ovos-skill-my-devices",
         "intents_by_lang": {
           "ca-es": 6,
@@ -44375,7 +44375,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:42+00:00",
+        "tested_at": "2026-12-19T08:31:45+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -44562,11 +44562,11 @@
     },
     "emkay-voice-ovos-skill-nato-alphabet": {
       "alpha": {
-        "boot_seconds": 6.2,
+        "boot_seconds": 6.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.7,
+        "duration_seconds": 8.7,
         "id": "emkay-voice-ovos-skill-nato-alphabet",
         "intents_by_lang": {
           "da-dk": 2,
@@ -44602,7 +44602,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:02+00:00",
+        "tested_at": "2026-12-19T08:32:04+00:00",
         "version_tested": "0.2.3"
       },
       "stable": {
@@ -44729,11 +44729,11 @@
     },
     "emkay-voice-ovos-skill-network-scanner": {
       "alpha": {
-        "boot_seconds": 9.2,
+        "boot_seconds": 12.7,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 12.0,
+        "duration_seconds": 16.6,
         "id": "emkay-voice-ovos-skill-network-scanner",
         "intents_by_lang": {
           "ca-es": 10,
@@ -44789,7 +44789,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:04+00:00",
+        "tested_at": "2026-12-19T08:32:32+00:00",
         "version_tested": "0.1.4"
       },
       "stable": {
@@ -44965,11 +44965,11 @@
     },
     "emkay-voice-ovos-skill-opds-books": {
       "alpha": {
-        "boot_seconds": 3.6,
+        "boot_seconds": 3.8,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 7.9,
+        "duration_seconds": 7.1,
         "id": "emkay-voice-ovos-skill-opds-books",
         "key": "c1358a153870b07a",
         "kind": "skill",
@@ -45009,7 +45009,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:13+00:00",
+        "tested_at": "2026-12-19T08:32:13+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -45209,11 +45209,11 @@
     },
     "emkay-voice-ovos-skill-photo-frame": {
       "alpha": {
-        "boot_seconds": 10.0,
+        "boot_seconds": 8.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 14.7,
+        "duration_seconds": 11.4,
         "id": "emkay-voice-ovos-skill-photo-frame",
         "intents_by_lang": {
           "ca-es": 20,
@@ -45269,7 +45269,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:47:07+00:00",
+        "tested_at": "2026-12-19T08:32:05+00:00",
         "version_tested": "0.1.0a3"
       },
       "stable": {
@@ -45500,11 +45500,11 @@
     },
     "emkay-voice-ovos-skill-pixman": {
       "alpha": {
-        "boot_seconds": 7.1,
+        "boot_seconds": 6.8,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.1,
+        "duration_seconds": 9.5,
         "id": "emkay-voice-ovos-skill-pixman",
         "intents_by_lang": {
           "ca-es": 2,
@@ -45561,7 +45561,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:47:22+00:00",
+        "tested_at": "2026-12-19T08:32:17+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -45751,11 +45751,11 @@
     },
     "emkay-voice-ovos-skill-reading-teacher": {
       "alpha": {
-        "boot_seconds": 17.6,
+        "boot_seconds": 13.9,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 22.5,
+        "duration_seconds": 16.8,
         "id": "emkay-voice-ovos-skill-reading-teacher",
         "intents_by_lang": {
           "ca-es": 16,
@@ -45815,7 +45815,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:47:34+00:00",
+        "tested_at": "2026-12-19T08:32:26+00:00",
         "version_tested": "0.1.0a9"
       },
       "stable": {
@@ -46108,11 +46108,11 @@
     },
     "emkay-voice-ovos-skill-recipe-helper": {
       "alpha": {
-        "boot_seconds": 6.7,
+        "boot_seconds": 6.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.4,
+        "duration_seconds": 8.9,
         "id": "emkay-voice-ovos-skill-recipe-helper",
         "intents_by_lang": {
           "da-dk": 2,
@@ -46153,7 +46153,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:47:57+00:00",
+        "tested_at": "2026-12-19T08:32:44+00:00",
         "version_tested": "0.1.1"
       },
       "stable": {
@@ -46438,11 +46438,11 @@
     },
     "emkay-voice-ovos-skill-religion-teacher": {
       "alpha": {
-        "boot_seconds": 7.6,
+        "boot_seconds": 7.3,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 12.0,
+        "duration_seconds": 10.0,
         "id": "emkay-voice-ovos-skill-religion-teacher",
         "intents_by_lang": {
           "da-dk": 18,
@@ -46478,7 +46478,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:09+00:00",
+        "tested_at": "2026-12-19T08:32:53+00:00",
         "version_tested": "0.1.0a4"
       },
       "stable": {
@@ -46625,11 +46625,11 @@
     },
     "emkay-voice-ovos-skill-reversi": {
       "alpha": {
-        "boot_seconds": 6.8,
+        "boot_seconds": 6.5,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.8,
+        "duration_seconds": 8.9,
         "id": "emkay-voice-ovos-skill-reversi",
         "intents_by_lang": {
           "ca-es": 2,
@@ -46686,7 +46686,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:21+00:00",
+        "tested_at": "2026-12-19T08:33:03+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -46876,11 +46876,11 @@
     },
     "emkay-voice-ovos-skill-rights-teacher": {
       "alpha": {
-        "boot_seconds": 7.9,
+        "boot_seconds": 9.3,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 11.2,
+        "duration_seconds": 12.0,
         "id": "emkay-voice-ovos-skill-rights-teacher",
         "intents_by_lang": {
           "ca-es": 12,
@@ -46940,7 +46940,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:47:59+00:00",
+        "tested_at": "2026-12-19T08:33:21+00:00",
         "version_tested": "0.1.0a5"
       },
       "stable": {
@@ -47142,11 +47142,11 @@
     },
     "emkay-voice-ovos-skill-schedule": {
       "alpha": {
-        "boot_seconds": 7.9,
+        "boot_seconds": 9.6,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.7,
+        "duration_seconds": 13.6,
         "id": "emkay-voice-ovos-skill-schedule",
         "intents_by_lang": {
           "ca-es": 6,
@@ -47202,7 +47202,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:26+00:00",
+        "tested_at": "2026-12-19T08:33:01+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -47367,11 +47367,11 @@
     },
     "emkay-voice-ovos-skill-science-practice": {
       "alpha": {
-        "boot_seconds": 9.7,
+        "boot_seconds": 10.3,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 12.5,
+        "duration_seconds": 12.4,
         "id": "emkay-voice-ovos-skill-science-practice",
         "intents_by_lang": {
           "ca-es": 56,
@@ -47427,7 +47427,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:11+00:00",
+        "tested_at": "2026-12-19T08:33:02+00:00",
         "version_tested": "0.1.5"
       },
       "stable": {
@@ -47640,11 +47640,11 @@
     },
     "emkay-voice-ovos-skill-science-teacher": {
       "alpha": {
-        "boot_seconds": 10.5,
+        "boot_seconds": 10.4,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 13.6,
+        "duration_seconds": 12.7,
         "id": "emkay-voice-ovos-skill-science-teacher",
         "intents_by_lang": {
           "ca-es": 28,
@@ -47704,7 +47704,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:24+00:00",
+        "tested_at": "2026-12-19T08:33:14+00:00",
         "version_tested": "0.1.0a7"
       },
       "stable": {
@@ -47912,7 +47912,7 @@
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 8.7,
+        "duration_seconds": 7.7,
         "id": "emkay-voice-ovos-skill-snakes-and-ladders",
         "intents_by_lang": {
           "ca-es": 2,
@@ -47969,7 +47969,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:49:55+00:00",
+        "tested_at": "2026-12-19T08:34:52+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -48163,7 +48163,7 @@
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.6,
+        "duration_seconds": 9.0,
         "id": "emkay-voice-ovos-skill-star-patrol",
         "intents_by_lang": {
           "ca-es": 2,
@@ -48220,7 +48220,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:25+00:00",
+        "tested_at": "2026-12-19T08:34:57+00:00",
         "version_tested": "0.1.0"
       },
       "stable": {
@@ -48418,11 +48418,11 @@
     },
     "emkay-voice-ovos-skill-store": {
       "alpha": {
-        "boot_seconds": 6.7,
+        "boot_seconds": 7.8,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.0,
+        "duration_seconds": 11.7,
         "id": "emkay-voice-ovos-skill-store",
         "intents_by_lang": {
           "ca-es": 6,
@@ -48478,7 +48478,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:45:37+00:00",
+        "tested_at": "2026-12-19T08:33:15+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -48657,11 +48657,11 @@
     },
     "emkay-voice-ovos-skill-tooth-teacher": {
       "alpha": {
-        "boot_seconds": 8.7,
+        "boot_seconds": 10.6,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 13.1,
+        "duration_seconds": 14.8,
         "id": "emkay-voice-ovos-skill-tooth-teacher",
         "intents_by_lang": {
           "ca-es": 20,
@@ -48721,7 +48721,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:50:10+00:00",
+        "tested_at": "2026-12-19T08:36:48+00:00",
         "version_tested": "0.1.1"
       },
       "stable": {
@@ -49013,11 +49013,11 @@
     },
     "emkay-voice-ovos-skill-trivia-quiz": {
       "alpha": {
-        "boot_seconds": 6.7,
+        "boot_seconds": 7.2,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 9.8,
+        "duration_seconds": 9.5,
         "id": "emkay-voice-ovos-skill-trivia-quiz",
         "intents_by_lang": {
           "ca-es": 4,
@@ -49074,7 +49074,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:50:24+00:00",
+        "tested_at": "2026-12-19T08:37:03+00:00",
         "version_tested": "0.1.6"
       },
       "stable": {
@@ -49342,11 +49342,11 @@
     },
     "emkay-voice-ovos-skill-voices-of-tomorrow": {
       "alpha": {
-        "boot_seconds": 4.2,
+        "boot_seconds": 13.7,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 7.7,
+        "duration_seconds": 16.8,
         "id": "emkay-voice-ovos-skill-voices-of-tomorrow",
         "key": "55085174d7e51e9a",
         "kind": "skill",
@@ -49382,7 +49382,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:13+00:00",
+        "tested_at": "2026-12-19T08:34:59+00:00",
         "version_tested": "0.2.1"
       },
       "stable": {
@@ -49558,7 +49558,7 @@
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 6.8,
+        "duration_seconds": 6.6,
         "id": "emkay-voice-ovos-skill-wiki-offline",
         "key": "c5c53e880a9a1011",
         "kind": "skill",
@@ -49590,7 +49590,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:58:30+00:00",
+        "tested_at": "2026-12-19T08:45:46+00:00",
         "version_tested": "0.2.4"
       },
       "stable": {
@@ -49791,7 +49791,7 @@
     },
     "emkay-voice-ovos-skill-wikidata": {
       "alpha": {
-        "boot_seconds": 3.6,
+        "boot_seconds": 3.7,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
@@ -49835,7 +49835,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:58:38+00:00",
+        "tested_at": "2026-12-19T08:45:53+00:00",
         "version_tested": "0.1.2"
       },
       "stable": {
@@ -50074,11 +50074,11 @@
     },
     "emkay-voice-ovos-skill-yatzy": {
       "alpha": {
-        "boot_seconds": 6.8,
+        "boot_seconds": 6.0,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 10.7,
+        "duration_seconds": 8.0,
         "id": "emkay-voice-ovos-skill-yatzy",
         "intents_by_lang": {
           "ca-es": 2,
@@ -50135,7 +50135,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:48:58+00:00",
+        "tested_at": "2026-12-19T08:35:06+00:00",
         "version_tested": "0.1.3"
       },
       "stable": {
@@ -50631,11 +50631,11 @@
     },
     "thalovant-thalovant-skill-interaction-modes": {
       "alpha": {
-        "boot_seconds": 10.4,
+        "boot_seconds": 8.6,
         "channel": "alpha",
         "channel_pinned": false,
         "driver": "ovoscope modern",
-        "duration_seconds": 15.5,
+        "duration_seconds": 11.1,
         "id": "thalovant-thalovant-skill-interaction-modes",
         "intents_by_lang": {
           "an-es": 6,
@@ -50788,7 +50788,7 @@
         },
         "stage": "load",
         "status": "pass",
-        "tested_at": "2026-12-18T08:44:28+00:00",
+        "tested_at": "2026-12-19T08:31:43+00:00",
         "version_tested": "0.1.13"
       },
       "stable": {
