@@ -1695,8 +1695,8 @@ def main():
             entry["languages"] = sorted(set(lang.lower() for lang in entry["languages"]))
 
     # PyPI versions for every entry, not only those reprocessed this run
-    changed = refresh_pypi_versions(list(merged_entries.values()))
-    print(f"PyPI versions refreshed for every entry ({changed} changed)")
+    pypi_changed = refresh_pypi_versions(list(merged_entries.values()))
+    print(f"PyPI versions refreshed for every entry ({pypi_changed} changed)")
 
     entries = sorted(merged_entries.values(), key=lambda e: (e["name"] or "").lower())
     # Channel test results (skill-compat.yml) are the source of truth for
